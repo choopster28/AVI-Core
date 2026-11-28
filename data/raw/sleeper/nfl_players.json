@@ -57839,7 +57839,7 @@
       "injury_override_regular_2025_1": "IR",
       "rookie_year": "2024"
     },
-    "news_updated": 1795887333306,
+    "news_updated": 1795890633720,
     "number": 11,
     "oddsjam_id": "E4EB05AD5052",
     "opta_id": null,
@@ -58982,7 +58982,7 @@
       "genius_id": "1463651",
       "rookie_year": "2024"
     },
-    "news_updated": 1795878332559,
+    "news_updated": 1795890333561,
     "number": 15,
     "oddsjam_id": "756F5E81CF21",
     "opta_id": null,
@@ -59768,7 +59768,7 @@
       "genius_id": "1464108",
       "rookie_year": "2024"
     },
-    "news_updated": 1795431615892,
+    "news_updated": 1795890033772,
     "number": 28,
     "oddsjam_id": "0AC65EBD1FE6",
     "opta_id": null,
@@ -62764,7 +62764,7 @@
     "sport": "nfl",
     "sportradar_id": "136f06ed-a718-4551-b1b2-feda889b9b98",
     "stats_id": null,
-    "status": "Inactive",
+    "status": "Active",
     "swish_id": 1176967,
     "team": "NYJ",
     "team_abbr": null,
@@ -114929,10 +114929,10 @@
     "hashtag": "#raheimsanders-NFL-CLE-23",
     "height": "72",
     "high_school": "Rockledge (FL)",
-    "injury_body_part": "Hip",
+    "injury_body_part": null,
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "IR",
+    "injury_status": null,
     "kalshi_id": "3c7b7bfc-f459-4102-90b9-84a835315d66",
     "last_name": "Sanders",
     "metadata": {
@@ -114941,7 +114941,7 @@
       "rookie_year": "2025",
       "source_id": "a67caa52-9473-4373-873a-7ac326a7be2f"
     },
-    "news_updated": 1795816228526,
+    "news_updated": 1795893033905,
     "number": 23,
     "oddsjam_id": "A69B77EC9DC9C5E3",
     "opta_id": null,
@@ -115003,7 +115003,7 @@
       "rookie_year": "2025",
       "source_id": "3d4476d2-c63b-4723-be68-7e0955112b23"
     },
-    "news_updated": 1795813227098,
+    "news_updated": 1795892433800,
     "number": 84,
     "oddsjam_id": "CDAC4A663D7A9400",
     "opta_id": null,
@@ -117347,7 +117347,7 @@
       "rookie_year": "2025",
       "source_id": "655f27c0-91f6-11ec-9587-0f8fa2cff168"
     },
-    "news_updated": 1795491320735,
+    "news_updated": 1795889733571,
     "number": 8,
     "oddsjam_id": "E3451FFC31D3D886",
     "opta_id": null,
@@ -117473,7 +117473,7 @@
       "rookie_year": "2025",
       "source_id": "7a751562-a506-4844-813c-c399196e02d9"
     },
-    "news_updated": 1795431916738,
+    "news_updated": 1795891833672,
     "number": 9,
     "oddsjam_id": "1654C3CD86BF1746",
     "opta_id": null,
@@ -118022,7 +118022,7 @@
       "rookie_year": "2025",
       "source_id": "1b06fda0-8a81-11ec-9b75-81689e0737c4"
     },
-    "news_updated": 1795802726136,
+    "news_updated": 1795890333561,
     "number": 84,
     "oddsjam_id": "FF9DCBB08A70EF89",
     "opta_id": null,
@@ -135351,7 +135351,7 @@
       "genius_id": "1490755",
       "rookie_year": "2025"
     },
-    "news_updated": 1795818627636,
+    "news_updated": 1795889733597,
     "number": 7,
     "oddsjam_id": "D7104F9D254ACE6F",
     "opta_id": null,
@@ -206621,7 +206621,7 @@
       "genius_id": "1485451",
       "rookie_year": "2026"
     },
-    "news_updated": 1795488621874,
+    "news_updated": 1795889733571,
     "number": 34,
     "oddsjam_id": null,
     "opta_id": null,
@@ -294563,7 +294563,7 @@
       "genius_id": "835484",
       "rookie_year": "2015"
     },
-    "news_updated": 1795817428858,
+    "news_updated": 1795892133836,
     "number": 88,
     "oddsjam_id": "0A3F18022F3C",
     "opta_id": null,
@@ -571037,7 +571037,7 @@
       "injury_override_regular_2024_3": "IR",
       "rookie_year": "2020"
     },
-    "news_updated": 1792193137723,
+    "news_updated": 1795891833672,
     "number": 1,
     "oddsjam_id": "66B708A8FB24",
     "opta_id": null,
@@ -574100,7 +574100,7 @@
       "genius_id": "1017450",
       "rookie_year": "2020"
     },
-    "news_updated": 1795876232311,
+    "news_updated": 1795893034000,
     "number": 28,
     "oddsjam_id": "289ADC2AF8BD",
     "opta_id": null,
@@ -632104,7 +632104,7 @@
       "genius_id": "1079181",
       "rookie_year": "2021"
     },
-    "news_updated": 1795812927253,
+    "news_updated": 1795892433801,
     "number": 82,
     "oddsjam_id": "C2C604CCB3D4",
     "opta_id": null,
@@ -716601,7 +716601,7 @@
       "genius_id": "1398559",
       "rookie_year": "2023"
     },
-    "news_updated": 1795580405416,
+    "news_updated": 1795892733741,
     "number": 5,
     "oddsjam_id": "FD2C905B710A",
     "opta_id": null,
