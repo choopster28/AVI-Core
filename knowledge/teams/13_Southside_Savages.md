@@ -21,23 +21,23 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 364.5
-- championship_lineup_c_avi_avg: 45.56
-- offensive_roster_c_avi_sum: 542.4
-- offensive_roster_c_avi_avg: 33.90
-- offensive_roster_d_avi_sum: 840.5
-- offensive_roster_d_avi_avg: 52.53
+- championship_lineup_c_avi_sum: 366.1
+- championship_lineup_c_avi_avg: 45.76
+- offensive_roster_c_avi_sum: 544.0
+- offensive_roster_c_avi_avg: 34.00
+- offensive_roster_d_avi_sum: 840.8
+- offensive_roster_d_avi_avg: 52.55
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Mason Rudolph | C-AVI: 10.8 | D-AVI: 33.8
 - RB: Justice Hill | C-AVI: 32.9 | D-AVI: 45.3
 - RB: Emanuel Wilson | C-AVI: 32.7 | D-AVI: 46.2
-- WR: Tetairoa McMillan | C-AVI: 80.5 | D-AVI: 91.7
+- WR: Tetairoa McMillan | C-AVI: 82.0 | D-AVI: 92.0
 - WR: Luther Burden III | C-AVI: 76.5 | D-AVI: 89.4
 - TE: Pat Freiermuth | C-AVI: 56.8 | D-AVI: 53.6
 - FLEX: DK Metcalf | C-AVI: 38.1 | D-AVI: 70.0
-- FLEX: Mack Hollins | C-AVI: 36.2 | D-AVI: 26.9
+- FLEX: Mack Hollins | C-AVI: 36.3 | D-AVI: 26.9
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -189,8 +189,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 23.0
-- Championship AVI (C-AVI, 0-100): 80.5
-- Dynasty AVI (D-AVI, 0-100): 91.7
+- Championship AVI (C-AVI, 0-100): 82.0
+- Dynasty AVI (D-AVI, 0-100): 92.0
 - Projected PPR points: 223.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -240,7 +240,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 33.0
-- Championship AVI (C-AVI, 0-100): 36.2
+- Championship AVI (C-AVI, 0-100): 36.3
 - Dynasty AVI (D-AVI, 0-100): 26.9
 - Projected PPR points: 57.6
 - Category: offense

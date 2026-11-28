@@ -1,7 +1,169 @@
 {
-  "count": 25,
+  "count": 24,
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-11-28 18:07:15",
+      "created_formated": "Sat, Nov 28th 6:07pm UTC",
+      "desc": "Benjamin Morrison has been ruled out for Monday's game against the Panthers. ",
+      "id": 623108,
+      "impact": "Morrison is sidelined with a hamstring injury. He may be a candidate to be placed on IR. ",
+      "link": "https://www.fantasypros.com/nfl/news/623108/benjamin-morrison-hamstring-ruled-out-week-12.php",
+      "player_id": 27019,
+      "sport_id": "NFL",
+      "team_id": "TB",
+      "title": "Benjamin Morrison (hamstring) ruled out for Week 12"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-11-28 18:05:57",
+      "created_formated": "Sat, Nov 28th 6:05pm UTC",
+      "desc": "Antoine Winfield Jr. has been ruled out for Monday's game against the Panthers. ",
+      "id": 623107,
+      "impact": "Winfield was unable to practice due to an ankle injury, leaving him sidelined on Monday. ",
+      "link": "https://www.fantasypros.com/nfl/news/623107/antoine-winfield-jr-ankle-ruled-out-week-12.php",
+      "player_id": 19266,
+      "sport_id": "NFL",
+      "team_id": "TB",
+      "title": "Antoine Winfield Jr. (ankle) ruled out for Week 12"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-11-28 18:04:02",
+      "created_formated": "Sat, Nov 28th 6:04pm UTC",
+      "desc": "The Rams won't know if TE Tyler Higbee has a chance to play in Week 13 against the Chiefs until Wednesday. ",
+      "id": 623106,
+      "impact": "Higbee was week-to-week after going down in the Rams' Week 12 win over the Packers. ",
+      "link": "https://www.fantasypros.com/nfl/news/623106/tyler-higbee-chest-uncertain-week-13.php",
+      "player_id": 15623,
+      "sport_id": "NFL",
+      "team_id": "LAR",
+      "title": "Tyler Higbee (chest) uncertain for Week 13"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-11-28 18:01:56",
+      "created_formated": "Sat, Nov 28th 6:01pm UTC",
+      "desc": "Rams head coach Sean McVay told reporters that Steve Avila will return to practice this week. ",
+      "id": 623105,
+      "impact": "Avila will be hopeful to return for Week 13 against the Chiefs.  ",
+      "link": "https://www.fantasypros.com/nfl/news/623105/steve-avila-hamstring-to-return-to-practice-this-week.php",
+      "player_id": 24108,
+      "sport_id": "NFL",
+      "team_id": "LAR",
+      "title": "Steve Avila (hamstring) to return to practice this week"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-11-28 17:58:04",
+      "created_formated": "Sat, Nov 28th 5:58pm UTC",
+      "desc": "Rams OG Bill Murray ruptured his Achilles tendon in the Rams' Week 12 win over the Packers. ",
+      "id": 623104,
+      "impact": "It is another injury to the offensive line for the Rams. Murray will miss the rest of this season. ",
+      "link": "https://www.fantasypros.com/nfl/news/623104/bill-murray-suffers-ruptured-achilles-tendon.php",
+      "player_id": 19850,
+      "sport_id": "NFL",
+      "team_id": "LAR",
+      "title": "Bill Murray suffers ruptured Achilles tendon"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-11-28 17:56:45",
+      "created_formated": "Sat, Nov 28th 5:56pm UTC",
+      "desc": "Rams head coach Sean McVay told reporters WR Davante Adams will not have his practice window opened this week. ",
+      "id": 623103,
+      "impact": "McVay clarified that Adams did not suffer a setback. He will not return for Week 13 against the Chiefs. ",
+      "link": "https://www.fantasypros.com/nfl/news/623103/davante-adams-hamstring-will-not-have-practice-window-opened-this-week.php",
+      "player_id": 12123,
+      "sport_id": "NFL",
+      "team_id": "LAR",
+      "title": "Davante Adams (hamstring) will not have practice window opened this week"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-11-28 17:54:18",
+      "created_formated": "Sat, Nov 28th 5:54pm UTC",
+      "desc": "Rams head coach Sean McVay told reporters TE Davis Allen will be placed on injured reserve.",
+      "id": 623102,
+      "impact": "Allen suffered a high ankle sprain in Wednesday's win over the Packers. He will miss at least the next four games. ",
+      "link": "https://www.fantasypros.com/nfl/news/623102/davis-allen-ankle-to-be-placed-on-ir.php",
+      "player_id": 23761,
+      "sport_id": "NFL",
+      "team_id": "LAR",
+      "title": "Davis Allen (ankle) to be placed on IR"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-11-28 17:52:48",
+      "created_formated": "Sat, Nov 28th 5:52pm UTC",
+      "desc": "Tetairoa McMillan is off the injury report for Sunday's game against the Buccaneers. ",
+      "id": 623101,
+      "impact": "McMillan had missed practice to begin the week, but he will be good to go in his usual role for the Panthers. ",
+      "link": "https://www.fantasypros.com/nfl/news/623101/tetairoa-mcmillan-foot-off-injury-report-week-12.php",
+      "player_id": 25417,
+      "sport_id": "NFL",
+      "team_id": "CAR",
+      "title": "Tetairoa McMillan (foot) off injury report for Week 12"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-11-28 17:51:46",
+      "created_formated": "Sat, Nov 28th 5:51pm UTC",
+      "desc": "Jonathon Brooks is listed as questionable for Monday's game against the Buccaneers. ",
+      "id": 623100,
+      "impact": "Brooks practiced in full this week. He'll have a chance to return from injured reserve to a depth role in the Panthers backfield. ",
+      "link": "https://www.fantasypros.com/nfl/news/623100/jonathon-brooks-groin-listed-questionable-week-12.php",
+      "player_id": 26148,
+      "sport_id": "NFL",
+      "team_id": "CAR",
+      "title": "Jonathon Brooks (groin) listed questionable for Week 12"
+    },
     {
       "author": "Ari Koslow",
       "categories": [
@@ -243,24 +405,6 @@
         "News",
         "Injury"
       ],
-      "created": "2026-11-27 22:09:02",
-      "created_formated": "Fri, Nov 27th 10:09pm UTC",
-      "desc": "Tetairoa McMillan returned to a limited practice on Friday. ",
-      "id": 622989,
-      "impact": "McMillan was back after he sat out of practice on Thursday. He is trending towards being good to go for Monday's game against the Buccaneers. ",
-      "link": "https://www.fantasypros.com/nfl/news/622989/tetairoa-mcmillan-foot-limited-practice-friday.php",
-      "player_id": 25417,
-      "sport_id": "NFL",
-      "team_id": "CAR",
-      "title": "Tetairoa McMillan (foot) limited in practice Friday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
       "created": "2026-11-27 22:07:29",
       "created_formated": "Fri, Nov 27th 10:07pm UTC",
       "desc": "Darren Waller was limited in practice on Friday. ",
@@ -289,168 +433,6 @@
       "sport_id": "NFL",
       "team_id": "NYJ",
       "title": "Isaiah Williams (ribs) off injury report for Week 12"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-11-27 22:04:55",
-      "created_formated": "Fri, Nov 27th 10:04pm UTC",
-      "desc": "Jalen McMillan was limited in practice on Friday. ",
-      "id": 622986,
-      "impact": "McMillan practiced in full on Thursday. He'll need to be monitored again on Saturday. ",
-      "link": "https://www.fantasypros.com/nfl/news/622986/jalen-mcmillan-knee-limited-practice-friday.php",
-      "player_id": 23179,
-      "sport_id": "NFL",
-      "team_id": "TB",
-      "title": "Jalen McMillan (knee) limited in practice Friday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-11-27 22:01:45",
-      "created_formated": "Fri, Nov 27th 10:01pm UTC",
-      "desc": "Brock Bowers has been listed as questionable for Sunday's game against the Browns. ",
-      "id": 622985,
-      "impact": "Bowers did not practice on Friday after he was able to practice on Wednesday and Thursday. His status will need to be monitored closer to kickoff on Sunday. ",
-      "link": "https://www.fantasypros.com/nfl/news/622985/brock-bowers-ankle-listed-questionable-week-12.php",
-      "player_id": 22955,
-      "sport_id": "NFL",
-      "team_id": "LV",
-      "title": "Brock Bowers (ankle) listed questionable for Week 12"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-11-27 21:59:44",
-      "created_formated": "Fri, Nov 27th 9:59pm UTC",
-      "desc": "Marvin Harrison Jr. is off the injury report for Sunday's game against the Ravens. ",
-      "id": 622984,
-      "impact": "Harrison will make his return as had been expected. He'll be a risky flex/WR4 for fantasy managers. ",
-      "link": "https://www.fantasypros.com/nfl/news/622984/marvin-harrison-jr-hamstring-off-injury-report-week-12.php",
-      "player_id": 23064,
-      "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "Marvin Harrison Jr. (hamstring) off injury report for Week 12"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-11-27 21:58:52",
-      "created_formated": "Fri, Nov 27th 9:58pm UTC",
-      "desc": "Kayshon Boutte has been ruled out for Sunday's game against the Ravens. ",
-      "id": 622983,
-      "impact": "Boutte was unable to practice all week. He remains off the fantasy radar when healthy. ",
-      "link": "https://www.fantasypros.com/nfl/news/622983/kayshon-boutte-hip-ruled-out-week-12.php",
-      "player_id": 22989,
-      "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "Kayshon Boutte (hip) ruled out for Week 12"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-11-27 21:56:39",
-      "created_formated": "Fri, Nov 27th 9:56pm UTC",
-      "desc": "Derrick Henry is off the injury report for Sunday's game against the Texans. ",
-      "id": 622982,
-      "impact": "Henry should be in line for his usual workload in the Ravens backfield. ",
-      "link": "https://www.fantasypros.com/nfl/news/622982/derrick-henry-concussion-off-injury-report-week-12.php",
-      "player_id": 15514,
-      "sport_id": "NFL",
-      "team_id": "BAL",
-      "title": "Derrick Henry (concussion) off injury report for Week 12"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-11-27 21:55:59",
-      "created_formated": "Fri, Nov 27th 9:55pm UTC",
-      "desc": "Zay Flowers is off the injury report for Sunday's game against the Texans. ",
-      "id": 622981,
-      "impact": "Flowers will be a full-go for the Ravens. He will remain a borderline WR1/WR2 with Jacoby Brissett behind center. ",
-      "link": "https://www.fantasypros.com/nfl/news/622981/zay-flowers-ankle-off-injury-report-week-12.php",
-      "player_id": 22916,
-      "sport_id": "NFL",
-      "team_id": "BAL",
-      "title": "Zay Flowers (ankle) off injury report for Week 12"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-11-27 21:55:07",
-      "created_formated": "Fri, Nov 27th 9:55pm UTC",
-      "desc": "Rashod Bateman is off the injury report for Sunday's game against the Texans. ",
-      "id": 622980,
-      "impact": "Bateman hauled in a touchdown last week. He will remain an upside WR4 for fantasy managers. ",
-      "link": "https://www.fantasypros.com/nfl/news/622980/rashod-bateman-groin-off-injury-report-week-12.php",
-      "player_id": 19794,
-      "sport_id": "NFL",
-      "team_id": "BAL",
-      "title": "Rashod Bateman (groin) off injury report for Week 12"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-11-27 21:53:57",
-      "created_formated": "Fri, Nov 27th 9:53pm UTC",
-      "desc": "Jakobi Meyers is off the injury report for Sunday's game against the Titans. ",
-      "id": 622979,
-      "impact": "Meyers will figure to step into a bigger role with Parker Washington ruled out for the Jaguars. ",
-      "link": "https://www.fantasypros.com/nfl/news/622979/jakobi-meyers-ankle-off-injury-report-week-12.php",
-      "player_id": 18598,
-      "sport_id": "NFL",
-      "team_id": "JAC",
-      "title": "Jakobi Meyers (ankle) off injury report for Week 12"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-11-27 21:53:14",
-      "created_formated": "Fri, Nov 27th 9:53pm UTC",
-      "desc": "Treylon Burks is off the injury report for Sunday's game against the Cardinals. ",
-      "id": 622978,
-      "impact": "Burks has struggled the past couple of weeks. He will be an upside WR4 play for fantasy managers. ",
-      "link": "https://www.fantasypros.com/nfl/news/622978/treylon-burks-foot-off-injury-report-week-12.php",
-      "player_id": 22905,
-      "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Treylon Burks (foot) off injury report for Week 12"
     }
   ],
   "public_api": true,

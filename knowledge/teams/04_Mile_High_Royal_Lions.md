@@ -21,10 +21,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 492.1
-- championship_lineup_c_avi_avg: 61.51
-- offensive_roster_c_avi_sum: 721.0
-- offensive_roster_c_avi_avg: 45.06
+- championship_lineup_c_avi_sum: 492.2
+- championship_lineup_c_avi_avg: 61.52
+- offensive_roster_c_avi_sum: 721.1
+- offensive_roster_c_avi_avg: 45.07
 - offensive_roster_d_avi_sum: 1071.7
 - offensive_roster_d_avi_avg: 66.98
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
@@ -35,7 +35,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Jonah Coleman | C-AVI: 68.0 | D-AVI: 80.3
 - WR: Drake London | C-AVI: 76.4 | D-AVI: 92.8
 - WR: Garrett Wilson | C-AVI: 70.6 | D-AVI: 86.1
-- TE: Dalton Schultz | C-AVI: 38.8 | D-AVI: 55.2
+- TE: Dalton Schultz | C-AVI: 38.9 | D-AVI: 55.2
 - FLEX: Deebo Samuel Sr. | C-AVI: 54.4 | D-AVI: 61.7
 - FLEX: Jaylen Waddle | C-AVI: 45.6 | D-AVI: 76.8
 
@@ -308,7 +308,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 30.0
-- Championship AVI (C-AVI, 0-100): 38.8
+- Championship AVI (C-AVI, 0-100): 38.9
 - Dynasty AVI (D-AVI, 0-100): 55.2
 - Projected PPR points: 150.9
 - Category: offense
