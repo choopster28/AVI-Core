@@ -1989,9 +1989,9 @@
     "sleeper_id": "5947"
   },
   {
-    "confidence": "verified",
+    "confidence": "review",
     "fantasypros_id": "25876",
-    "match_method": "exact_name_position_unique",
+    "match_method": "exact_name_position",
     "nfl_team": "CLE",
     "player_name": "Jaleel McLaughlin",
     "position": "RB",
@@ -4230,9 +4230,9 @@
     "sleeper_id": "11627"
   },
   {
-    "confidence": "verified",
+    "confidence": "review",
     "fantasypros_id": "19198",
-    "match_method": "exact_name_position_unique",
+    "match_method": "exact_name_position",
     "nfl_team": "ATL",
     "player_name": "Tua Tagovailoa",
     "position": "QB",

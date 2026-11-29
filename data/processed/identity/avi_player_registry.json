@@ -5032,8 +5032,8 @@
     "avi_id": "AVI-00011439",
     "canonical_name": "Jaleel McLaughlin",
     "match": {
-      "confidence": "verified",
-      "method": "exact_name_position_unique"
+      "confidence": "review",
+      "method": "exact_name_position"
     },
     "nfl_team": "CLE",
     "normalized_name": "jaleel mclaughlin",
@@ -8113,7 +8113,7 @@
       "confidence": "review",
       "method": "exact_name_position"
     },
-    "nfl_team": "PIT",
+    "nfl_team": "FA",
     "normalized_name": "marquez valdes scantling",
     "position": "WR",
     "source_ids": {
@@ -11089,8 +11089,8 @@
     "avi_id": "AVI-00006768",
     "canonical_name": "Tua Tagovailoa",
     "match": {
-      "confidence": "verified",
-      "method": "exact_name_position_unique"
+      "confidence": "review",
+      "method": "exact_name_position"
     },
     "nfl_team": "ATL",
     "normalized_name": "tua tagovailoa",

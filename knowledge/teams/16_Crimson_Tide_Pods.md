@@ -21,22 +21,22 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 238.2
-- championship_lineup_c_avi_avg: 29.77
-- offensive_roster_c_avi_sum: 360.6
-- offensive_roster_c_avi_avg: 24.04
-- offensive_roster_d_avi_sum: 850.7
-- offensive_roster_d_avi_avg: 56.71
+- championship_lineup_c_avi_sum: 238.1
+- championship_lineup_c_avi_avg: 29.76
+- offensive_roster_c_avi_sum: 360.4
+- offensive_roster_c_avi_avg: 24.03
+- offensive_roster_d_avi_sum: 843.7
+- offensive_roster_d_avi_avg: 56.25
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Anthony Richardson Sr. | C-AVI: 17.5 | D-AVI: 37.1
-- RB: Dylan Sampson | C-AVI: 28.8 | D-AVI: 57.7
+- RB: Dylan Sampson | C-AVI: 28.7 | D-AVI: 57.7
 - RB: Jadarian Price | C-AVI: 24.3 | D-AVI: 72.2
-- WR: Michael Pittman Jr. | C-AVI: 30.9 | D-AVI: 62.2
-- WR: Germie Bernard | C-AVI: 27.2 | D-AVI: 64.6
+- WR: Michael Pittman Jr. | C-AVI: 30.9 | D-AVI: 62.5
+- WR: Germie Bernard | C-AVI: 27.2 | D-AVI: 64.4
 - TE: Dalton Kincaid | C-AVI: 62.8 | D-AVI: 78.7
-- FLEX: Brian Thomas Jr. | C-AVI: 24.2 | D-AVI: 67.0
+- FLEX: Brian Thomas Jr. | C-AVI: 24.2 | D-AVI: 66.4
 - FLEX: Gunnar Helm | C-AVI: 22.5 | D-AVI: 51.1
 
 ## Current Roster — All Player Cards
@@ -87,7 +87,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 22.0
-- Championship AVI (C-AVI, 0-100): 28.8
+- Championship AVI (C-AVI, 0-100): 28.7
 - Dynasty AVI (D-AVI, 0-100): 57.7
 - Projected PPR points: 88.7
 - Category: offense
@@ -139,7 +139,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 29.0
 - Championship AVI (C-AVI, 0-100): 30.9
-- Dynasty AVI (D-AVI, 0-100): 62.2
+- Dynasty AVI (D-AVI, 0-100): 62.5
 - Projected PPR points: 170.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -156,7 +156,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 22.0
 - Championship AVI (C-AVI, 0-100): 27.2
-- Dynasty AVI (D-AVI, 0-100): 64.6
+- Dynasty AVI (D-AVI, 0-100): 64.4
 - Projected PPR points: 98.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -173,7 +173,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Inactive
 - Age: 26.0
 - Championship AVI (C-AVI, 0-100): 25.3
-- Dynasty AVI (D-AVI, 0-100): 68.6
+- Dynasty AVI (D-AVI, 0-100): 68.5
 - Projected PPR points: 177.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -190,7 +190,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 24.0
 - Championship AVI (C-AVI, 0-100): 24.2
-- Dynasty AVI (D-AVI, 0-100): 67.0
+- Dynasty AVI (D-AVI, 0-100): 66.4
 - Projected PPR points: 195.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -207,7 +207,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 26.0
 - Championship AVI (C-AVI, 0-100): 14.5
-- Dynasty AVI (D-AVI, 0-100): 25.2
+- Dynasty AVI (D-AVI, 0-100): 23.0
 - Projected PPR points: 71.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -223,8 +223,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 24.0
-- Championship AVI (C-AVI, 0-100): 13.4
-- Dynasty AVI (D-AVI, 0-100): 39.2
+- Championship AVI (C-AVI, 0-100): 13.3
+- Dynasty AVI (D-AVI, 0-100): 35.2
 - Projected PPR points: 38.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -241,7 +241,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 22.0
 - Championship AVI (C-AVI, 0-100): 11.3
-- Dynasty AVI (D-AVI, 0-100): 45.5
+- Dynasty AVI (D-AVI, 0-100): 45.3
 - Projected PPR points: 78.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

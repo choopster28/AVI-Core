@@ -21,20 +21,21 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 361.4
-- championship_lineup_c_avi_avg: 51.63
-- offensive_roster_c_avi_sum: 624.3
-- offensive_roster_c_avi_avg: 41.62
-- offensive_roster_d_avi_sum: 954.1
-- offensive_roster_d_avi_avg: 63.61
+- championship_lineup_c_avi_sum: 385.3
+- championship_lineup_c_avi_avg: 48.16
+- offensive_roster_c_avi_sum: 609.7
+- offensive_roster_c_avi_avg: 40.65
+- offensive_roster_d_avi_sum: 951.7
+- offensive_roster_d_avi_avg: 63.45
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Bo Nix | C-AVI: 36.9 | D-AVI: 66.6
 - RB: Kyren Williams | C-AVI: 75.4 | D-AVI: 85.8
 - RB: Alvin Kamara | C-AVI: 46.4 | D-AVI: 54.2
-- WR: Jameson Williams | C-AVI: 68.8 | D-AVI: 81.8
+- WR: Jameson Williams | C-AVI: 68.8 | D-AVI: 80.8
 - WR: Emeka Egbuka | C-AVI: 48.5 | D-AVI: 83.7
+- TE: Mason Taylor | C-AVI: 23.9 | D-AVI: 49.0
 - FLEX: Braelon Allen | C-AVI: 44.1 | D-AVI: 66.6
 - FLEX: Aaron Jones Sr. | C-AVI: 41.3 | D-AVI: 58.8
 
@@ -154,7 +155,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Inactive
 - Age: 23.0
-- Championship AVI (C-AVI, 0-100): 22.2
+- Championship AVI (C-AVI, 0-100): 22.1
 - Dynasty AVI (D-AVI, 0-100): 60.3
 - Projected PPR points: 154.9
 - Category: offense
@@ -189,7 +190,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 27.0
 - Championship AVI (C-AVI, 0-100): 81.6
-- Dynasty AVI (D-AVI, 0-100): 87.1
+- Dynasty AVI (D-AVI, 0-100): 86.6
 - Projected PPR points: 207.6
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -206,7 +207,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 25.0
 - Championship AVI (C-AVI, 0-100): 68.8
-- Dynasty AVI (D-AVI, 0-100): 81.8
+- Dynasty AVI (D-AVI, 0-100): 80.8
 - Projected PPR points: 206.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -228,23 +229,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: DeMario Douglas
-- Player name: DeMario Douglas
-- Player ID: 9501
-- Current owner team: Gringo’s Goblins 
-- Current owner roster ID: 15
-- Position: WR
-- Fantasy positions: ['WR']
-- NFL team: NE
-- Active: True
-- Status: Active
-- Age: 25.0
-- Championship AVI (C-AVI, 0-100): 38.4
-- Dynasty AVI (D-AVI, 0-100): 49.2
-- Projected PPR points: 80.4
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
 ### PLAYER: Romeo Doubs
 - Player name: Romeo Doubs
 - Player ID: 8121
@@ -257,7 +241,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Inactive
 - Age: 26.0
 - Championship AVI (C-AVI, 0-100): 31.2
-- Dynasty AVI (D-AVI, 0-100): 58.4
+- Dynasty AVI (D-AVI, 0-100): 57.7
 - Projected PPR points: 161.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -276,6 +260,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 29.5
 - Dynasty AVI (D-AVI, 0-100): 57.6
 - Projected PPR points: 140.9
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Mason Taylor
+- Player name: Mason Taylor
+- Player ID: 12498
+- Current owner team: Gringo’s Goblins 
+- Current owner roster ID: 15
+- Position: TE
+- Fantasy positions: ['TE']
+- NFL team: NYJ
+- Active: True
+- Status: Active
+- Age: 22.0
+- Championship AVI (C-AVI, 0-100): 23.9
+- Dynasty AVI (D-AVI, 0-100): 49.0
+- Projected PPR points: 96.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
