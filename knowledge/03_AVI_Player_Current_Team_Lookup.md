@@ -540,14 +540,6 @@ Retrieval purpose: identify whether a player is rostered or available. For roste
 - Current owner roster ID: 1
 - Team file: 01_Conquistadors.md
 
-## PLAYER LOOKUP: DeMario Douglas
-- Player name: DeMario Douglas
-- Player ID: 9501
-- Position: WR
-- Current owner team: Gringo’s Goblins 
-- Current owner roster ID: 15
-- Team file: 15_Gringo_s_Goblins.md
-
 ## PLAYER LOOKUP: DeVonta Smith
 - Player name: DeVonta Smith
 - Player ID: 7525
@@ -1420,6 +1412,14 @@ Retrieval purpose: identify whether a player is rostered or available. For roste
 - Current owner roster ID: 13
 - Team file: 13_Southside_Savages.md
 
+## PLAYER LOOKUP: Mason Taylor
+- Player name: Mason Taylor
+- Player ID: 12498
+- Position: TE
+- Current owner team: Gringo’s Goblins 
+- Current owner roster ID: 15
+- Team file: 15_Gringo_s_Goblins.md
+
 ## PLAYER LOOKUP: Matthew Golden
 - Player name: Matthew Golden
 - Player ID: 12501
@@ -2030,6 +2030,15 @@ Retrieval purpose: identify whether a player is rostered or available. For roste
 
 ## Available Player Board
 
+## AVAILABLE PLAYER: DeMario Douglas
+- Player name: DeMario Douglas
+- Player ID: 9501
+- Position: WR
+- NFL team: NE
+- Championship AVI (C-AVI, 0-100): 38.4
+- Dynasty AVI (D-AVI, 0-100): 49.2
+- Availability: available
+
 ## AVAILABLE PLAYER: Tyquan Thornton
 - Player name: Tyquan Thornton
 - Player ID: 8188
@@ -2055,15 +2064,6 @@ Retrieval purpose: identify whether a player is rostered or available. For roste
 - NFL team: FA
 - Championship AVI (C-AVI, 0-100): 24.4
 - Dynasty AVI (D-AVI, 0-100): 30.1
-- Availability: available
-
-## AVAILABLE PLAYER: Mason Taylor
-- Player name: Mason Taylor
-- Player ID: 12498
-- Position: TE
-- NFL team: NYJ
-- Championship AVI (C-AVI, 0-100): 23.9
-- Dynasty AVI (D-AVI, 0-100): 49.0
 - Availability: available
 
 ## AVAILABLE PLAYER: Aaron Rodgers
