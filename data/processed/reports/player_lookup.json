@@ -730,7 +730,7 @@
       "player_name": "Andrei Iosivas",
       "position": "WR",
       "sleeper_id": "10226",
-      "status": "Inactive"
+      "status": "Active"
     },
     {
       "active": true,
@@ -2730,7 +2730,7 @@
       "position": "WR",
       "roster_id": 9,
       "sleeper_id": "5859",
-      "status": "Active",
+      "status": "Inactive",
       "team_file": "09_Big_Balder_Brand.md",
       "team_name": "Big Balder Brand"
     },
