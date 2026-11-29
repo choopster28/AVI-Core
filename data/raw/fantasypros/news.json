@@ -1,7 +1,77 @@
 {
-  "count": 24,
+  "count": 25,
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-11-28 20:44:25",
+      "created_formated": "Sat, Nov 28th 8:44pm UTC",
+      "desc": "Jalen McMillan has been listed as questionable for Monday's game against the Panthers. ",
+      "id": 623147,
+      "impact": "McMillan remains on IR. Tampa Bay will need to activate him for him to return on Monday. ",
+      "link": "https://www.fantasypros.com/nfl/news/623147/jalen-mcmillan-knee-listed-questionable-week-12.php",
+      "player_id": 23179,
+      "sport_id": "NFL",
+      "team_id": "TB",
+      "title": "Jalen McMillan (knee) listed questionable for Week 12"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-11-28 20:42:53",
+      "created_formated": "Sat, Nov 28th 8:42pm UTC",
+      "desc": "The Browns waived RB Jaleel McLaughlin. ",
+      "id": 623146,
+      "impact": "McLaughlin will head to waivers with Raheim Sanders activated from injured reserve. ",
+      "link": "https://www.fantasypros.com/nfl/news/623146/jaleel-mclaughlin-waived-by-browns.php",
+      "player_id": 25876,
+      "sport_id": "NFL",
+      "team_id": "CLE",
+      "title": "Jaleel McLaughlin waived by Browns"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-11-28 20:42:03",
+      "created_formated": "Sat, Nov 28th 8:42pm UTC",
+      "desc": "The Browns activated RB Raheim Sanders from injured reserve. ",
+      "id": 623145,
+      "impact": "Sanders will make his return to the field on Sunday. He'll add depth in the backfield for Cleveland behind Quinshon Judkins and Dylan Sampson. ",
+      "link": "https://www.fantasypros.com/nfl/news/623145/raheim-sanders-hip-activated-from-ir.php",
+      "player_id": 24351,
+      "sport_id": "NFL",
+      "team_id": "CLE",
+      "title": "Raheim Sanders (hip) activated from IR"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-11-28 20:40:16",
+      "created_formated": "Sat, Nov 28th 8:40pm UTC",
+      "desc": "The Falcons released QB Tua Tagovailoa.",
+      "id": 623144,
+      "impact": "Tagovailoa did not make it the full season in his first year with Atlanta. He will now head to waivers. ",
+      "link": "https://www.fantasypros.com/nfl/news/623144/tua-tagovailoa-released-by-falcons.php",
+      "player_id": 19198,
+      "sport_id": "NFL",
+      "team_id": "FA",
+      "title": "Tua Tagovailoa released by Falcons "
+    },
     {
       "author": "Ari Koslow",
       "categories": [
@@ -378,61 +448,6 @@
       "sport_id": "NFL",
       "team_id": "SF",
       "title": "Mac Jones to start for 49ers in Week 12"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury",
-        "Breaking"
-      ],
-      "created": "2026-11-27 22:26:28",
-      "created_formated": "Fri, Nov 27th 10:26pm UTC",
-      "desc": "Brock Purdy has been ruled out for Sunday's game against the Seahawks. ",
-      "id": 622998,
-      "impact": "Purdy was unable to practice all week after suffering an ankle injury last Sunday. It will be Mac Jones behind center for the 49ers. ",
-      "link": "https://www.fantasypros.com/nfl/news/622998/brock-purdy-ankle-ruled-out-week-12.php",
-      "player_id": 19797,
-      "sport_id": "NFL",
-      "team_id": "SF",
-      "title": "Brock Purdy (ankle) ruled out for Week 12"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-11-27 22:07:29",
-      "created_formated": "Fri, Nov 27th 10:07pm UTC",
-      "desc": "Darren Waller was limited in practice on Friday. ",
-      "id": 622988,
-      "impact": "Waller has logged back-to-back limited practices. He will remain a TE2 play for fantasy managers if he is cleared. ",
-      "link": "https://www.fantasypros.com/nfl/news/622988/darren-waller-knee-limited-practice-friday.php",
-      "player_id": 14104,
-      "sport_id": "NFL",
-      "team_id": "CAR",
-      "title": "Darren Waller (knee) limited in practice Friday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-11-27 22:06:05",
-      "created_formated": "Fri, Nov 27th 10:06pm UTC",
-      "desc": "Isaiah Williams is off the injury report for Sunday's game against the Dolphins. ",
-      "id": 622987,
-      "impact": "Williams will be a WR4/WR5 play for fantasy managers. ",
-      "link": "https://www.fantasypros.com/nfl/news/622987/isaiah-williams-ribs-off-injury-report-week-12.php",
-      "player_id": 26379,
-      "sport_id": "NFL",
-      "team_id": "NYJ",
-      "title": "Isaiah Williams (ribs) off injury report for Week 12"
     }
   ],
   "public_api": true,

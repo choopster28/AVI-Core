@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-28T19:58:16.112065+00:00",
+  "fetched_at_utc": "2026-11-29T03:07:36.824771+00:00",
   "players": {
     "10212": {
       "gms_active": 1.0,
@@ -1674,7 +1674,6 @@
       "bonus_fd_rb": 2.0,
       "gms_active": 1.0,
       "gp": 1.0,
-      "off_snp": 7.0,
       "pass_rush_yd": 27.0,
       "pos_rank_half_ppr": 16.0,
       "pos_rank_ppr": 18.0,
@@ -1687,10 +1686,7 @@
       "rush_lng": 9.0,
       "rush_rec_yd": 27.0,
       "rush_yd": 27.0,
-      "rush_ypa": 3.86,
-      "tm_def_snp": 48.0,
-      "tm_off_snp": 71.0,
-      "tm_st_snp": 27.0
+      "rush_ypa": 3.86
     },
     "11657": {
       "gms_active": 1.0,

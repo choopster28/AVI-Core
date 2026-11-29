@@ -12553,7 +12553,7 @@
     },
     {
       "cbs_player_id": "3122324",
-      "player_bye_week": "8",
+      "player_bye_week": null,
       "player_ecr_delta": null,
       "player_eligibility": "LB",
       "player_filename": "tatum-bethune.php",
@@ -12566,7 +12566,7 @@
       "player_position_id": "LB",
       "player_positions": "LB",
       "player_short_name": "T. Bethune",
-      "player_team_id": "SF",
+      "player_team_id": "FA",
       "player_yahoo_id": "41123",
       "player_yahoo_positions": "LB",
       "pos_rank": "LB116",
