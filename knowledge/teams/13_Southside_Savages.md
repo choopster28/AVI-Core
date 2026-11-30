@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 998253660243054592
 - Division: 2
 - Waiver position: 14
-- Last updated from Sleeper exports: 2026-11-29
+- Last updated from Sleeper exports: 2026-11-30
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 346.3
-- championship_lineup_c_avi_avg: 43.29
-- offensive_roster_c_avi_sum: 538.0
-- offensive_roster_c_avi_avg: 33.62
-- offensive_roster_d_avi_sum: 838.6
-- offensive_roster_d_avi_avg: 52.41
+- championship_lineup_c_avi_sum: 338.7
+- championship_lineup_c_avi_avg: 42.34
+- offensive_roster_c_avi_sum: 527.4
+- offensive_roster_c_avi_avg: 32.96
+- offensive_roster_d_avi_sum: 836.9
+- offensive_roster_d_avi_avg: 52.31
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -37,7 +37,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: Luther Burden III | C-AVI: 76.5 | D-AVI: 89.4
 - TE: Pat Freiermuth | C-AVI: 56.8 | D-AVI: 53.6
 - FLEX: DK Metcalf | C-AVI: 38.1 | D-AVI: 69.4
-- FLEX: Mack Hollins | C-AVI: 36.3 | D-AVI: 27.8
+- FLEX: Mack Hollins | C-AVI: 28.7 | D-AVI: 26.6
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -155,8 +155,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 25.0
-- Championship AVI (C-AVI, 0-100): 12.8
-- Dynasty AVI (D-AVI, 0-100): 32.9
+- Championship AVI (C-AVI, 0-100): 9.8
+- Dynasty AVI (D-AVI, 0-100): 32.4
 - Projected PPR points: 10.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -240,8 +240,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 33.0
-- Championship AVI (C-AVI, 0-100): 36.3
-- Dynasty AVI (D-AVI, 0-100): 27.8
+- Championship AVI (C-AVI, 0-100): 28.7
+- Dynasty AVI (D-AVI, 0-100): 26.6
 - Projected PPR points: 57.6
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

@@ -17,7 +17,7 @@
     "long_term_security": 0.15,
     "position_liquidity": 0.1
   },
-  "generated_at_utc": "2026-11-29T20:27:53.701909+00:00",
+  "generated_at_utc": "2026-11-30T03:32:13.449971+00:00",
   "in_season_transition": {
     "activation_policy": "Use every verified completed 2026 week. If FantasyPros has begun publishing an incomplete current week, ignore that partial week rather than reverting C-AVI to preseason values.",
     "completed_through_week": 11,
@@ -27,7 +27,7 @@
     ],
     "current_week_schedule_complete": false,
     "fantasypros_max_observed_week": 12,
-    "mapped_player_point_records": 434,
+    "mapped_player_point_records": 435,
     "nfl_season": "2026",
     "nfl_season_type": "regular",
     "nfl_week": 12,
@@ -40,7 +40,7 @@
   "injury_availability_adjustments": {
     "championship_horizon_end_week": 17,
     "current_week": 12,
-    "players_capped": 105,
+    "players_capped": 116,
     "players_evaluated": 479,
     "policy": "Bounded injury-risk deduction with hard availability caps for credible missed-game expectations; questionable/probable tags below half a likely missed game retain risk only, not a mathematically disproportionate horizon cap.",
     "source_priority": [

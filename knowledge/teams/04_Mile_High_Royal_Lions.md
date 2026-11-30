@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 736992907139158016
 - Division: 4
 - Waiver position: 3
-- Last updated from Sleeper exports: 2026-11-29
+- Last updated from Sleeper exports: 2026-11-30
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,9 +21,9 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 492.1
-- championship_lineup_c_avi_avg: 61.51
-- offensive_roster_c_avi_sum: 721.0
+- championship_lineup_c_avi_sum: 492.0
+- championship_lineup_c_avi_avg: 61.50
+- offensive_roster_c_avi_sum: 720.9
 - offensive_roster_c_avi_avg: 45.06
 - offensive_roster_d_avi_sum: 1074.9
 - offensive_roster_d_avi_avg: 67.18
@@ -35,7 +35,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Jonah Coleman | C-AVI: 68.0 | D-AVI: 80.3
 - WR: Drake London | C-AVI: 76.4 | D-AVI: 92.8
 - WR: Garrett Wilson | C-AVI: 70.6 | D-AVI: 86.5
-- TE: Dalton Schultz | C-AVI: 38.9 | D-AVI: 55.2
+- TE: Dalton Schultz | C-AVI: 38.8 | D-AVI: 55.2
 - FLEX: Deebo Samuel Sr. | C-AVI: 54.4 | D-AVI: 61.9
 - FLEX: Jaylen Waddle | C-AVI: 45.5 | D-AVI: 76.7
 
@@ -308,7 +308,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 30.0
-- Championship AVI (C-AVI, 0-100): 38.9
+- Championship AVI (C-AVI, 0-100): 38.8
 - Dynasty AVI (D-AVI, 0-100): 55.2
 - Projected PPR points: 150.9
 - Category: offense
