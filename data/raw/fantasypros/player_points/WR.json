@@ -1,17 +1,18 @@
 {
   "players": [
     {
-      "average": 10.2,
+      "average": 11.4,
       "filename": "emeka-egbuka.php",
-      "games": 8,
+      "games": 9,
       "player_id": 23062,
       "player_name": "Emeka Egbuka",
-      "points": 81.8,
+      "points": 102.19999999999999,
       "position_id": "WR",
       "team_id": "TB",
       "weeks": {
         "1": 11.3,
         "11": 3.8,
+        "12": 20.4,
         "2": 10.3,
         "3": 11.2,
         "4": 3.3,
@@ -125,9 +126,9 @@
       }
     },
     {
-      "average": 2.1,
+      "average": 1.7,
       "filename": "xavier-legette.php",
-      "games": 4,
+      "games": 5,
       "player_id": 26136,
       "player_name": "Xavier Legette",
       "points": 8.4,
@@ -137,6 +138,7 @@
         "1": 0,
         "10": 0,
         "11": 0,
+        "12": 0,
         "2": 8.4
       }
     },
@@ -612,9 +614,9 @@
       }
     },
     {
-      "average": 2.1,
+      "average": 1.9,
       "filename": "brycen-tremayne.php",
-      "games": 10,
+      "games": 11,
       "player_id": 25631,
       "player_name": "Brycen Tremayne",
       "points": 21.200000000000003,
@@ -624,6 +626,7 @@
         "1": 0,
         "10": 0,
         "11": 1.6,
+        "12": 0,
         "2": 0,
         "3": 12.3,
         "4": 5.2,
@@ -1626,18 +1629,19 @@
       }
     },
     {
-      "average": 10.6,
+      "average": 12.3,
       "filename": "jalen-coker.php",
-      "games": 9,
+      "games": 10,
       "player_id": 26403,
       "player_name": "Jalen Coker",
-      "points": 94.99999999999999,
+      "points": 123.19999999999999,
       "position_id": "WR",
       "team_id": "CAR",
       "weeks": {
         "1": 33.8,
         "10": 0.3,
         "11": 8.7,
+        "12": 28.2,
         "2": 14.6,
         "3": 3.8,
         "6": 15.7,
@@ -1976,18 +1980,19 @@
       }
     },
     {
-      "average": 15,
+      "average": 14.9,
       "filename": "tetairoa-mcmillan.php",
-      "games": 10,
+      "games": 11,
       "player_id": 25417,
       "player_name": "Tetairoa McMillan",
-      "points": 150.1,
+      "points": 163.79999999999998,
       "position_id": "WR",
       "team_id": "CAR",
       "weeks": {
         "1": 10.5,
         "10": 6.5,
         "11": 19.1,
+        "12": 13.7,
         "2": 15.1,
         "3": 3.7,
         "4": 45.2,
@@ -2056,17 +2061,18 @@
       }
     },
     {
-      "average": 5.6,
+      "average": 5.8,
       "filename": "ted-hurst.php",
-      "games": 10,
+      "games": 11,
       "player_id": 28130,
       "player_name": "Ted Hurst III",
-      "points": 56.4,
+      "points": 64,
       "position_id": "WR",
       "team_id": "TB",
       "weeks": {
         "1": 6.6,
         "11": 22.6,
+        "12": 7.6,
         "2": 4.7,
         "3": 11,
         "4": 4.5,
@@ -2529,17 +2535,18 @@
       }
     },
     {
-      "average": 4.8,
+      "average": 4.7,
       "filename": "tez-johnson.php",
-      "games": 10,
+      "games": 11,
       "player_id": 27147,
       "player_name": "Tez Johnson",
-      "points": 48.1,
+      "points": 51.4,
       "position_id": "WR",
       "team_id": "TB",
       "weeks": {
         "1": -0.4,
         "11": 3.7,
+        "12": 3.3,
         "2": 5.9,
         "3": 1.8,
         "4": 4.7,
@@ -2641,17 +2648,18 @@
       }
     },
     {
-      "average": 6.2,
+      "average": 6.5,
       "filename": "chris-godwin.php",
-      "games": 10,
+      "games": 11,
       "player_id": 16406,
       "player_name": "Chris Godwin Jr.",
-      "points": 62.2,
+      "points": 71.10000000000001,
       "position_id": "WR",
       "team_id": "TB",
       "weeks": {
         "1": 8.3,
         "11": 4.3,
+        "12": 8.9,
         "2": 8.8,
         "3": 5.5,
         "4": 9.1,
@@ -3599,17 +3607,18 @@
       }
     },
     {
-      "average": 4.4,
+      "average": 4.1,
       "filename": "john-metchie.php",
-      "games": 9,
+      "games": 10,
       "player_id": 22895,
       "player_name": "John Metchie III",
-      "points": 39.699999999999996,
+      "points": 41.199999999999996,
       "position_id": "WR",
       "team_id": "CAR",
       "weeks": {
         "10": 1.4,
         "11": 2.9,
+        "12": 1.5,
         "2": 0,
         "3": 9.9,
         "4": 6.7,

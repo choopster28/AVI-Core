@@ -3,431 +3,384 @@
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
     {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-01 01:38:33",
-      "created_formated": "Tue, Dec 1st 1:38am UTC",
-      "desc": "DJ Uiagalelei could see another start in Week 13 for the Chargers. ",
-      "id": 623778,
-      "impact": "Chargers head coach Jim Harbaugh said Monday that Justin Herbert remains in concussion protocol. Uiagalelei would remain off the fantasy radar. ",
-      "link": "https://www.fantasypros.com/nfl/news/623778/dj-uiagalelei-could-start-week-13.php",
-      "player_id": 22932,
-      "sport_id": "NFL",
-      "team_id": "LAC",
-      "title": "DJ Uiagalelei could start in Week 13"
-    },
-    {
-      "author": "Ari Koslow",
+      "author": "Matthew Adam",
       "categories": [
         "Commentary",
         "News",
-        "Injury"
+        "Results"
       ],
-      "created": "2026-12-01 01:34:43",
-      "created_formated": "Tue, Dec 1st 1:34am UTC",
-      "desc": "Chargers head coach Jim Harbaugh said Justin Herbert remains in concussion protocol. ",
-      "id": 623777,
-      "impact": "If Herbert remains sidelined, DJ Uiagalelei would see another start. ",
-      "link": "https://www.fantasypros.com/nfl/news/623777/justin-herbert-concussion-remains-concussion-protocol.php",
-      "player_id": 18635,
-      "sport_id": "NFL",
-      "team_id": "LAC",
-      "title": "Justin Herbert remains in concussion protocol "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 01:26:25",
-      "created_formated": "Tue, Dec 1st 1:26am UTC",
-      "desc": "Saints coach Kellen Moore said the team is \"still going through the evaluation process\" on Tyler Shough's shoulder injury.",
-      "id": 623776,
-      "impact": "Shough left Sunday's game against the Bengals before later returning. He will need to be monitored in practice this week. If he sits, Spencer Rattler would start. ",
-      "link": "https://www.fantasypros.com/nfl/news/623776/tyler-shough-shoulder-being-evaluated-injury.php",
-      "player_id": 23096,
-      "sport_id": "NFL",
-      "team_id": "NO",
-      "title": "Tyler Shough (shoulder) being evaluated for injury"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 01:24:45",
-      "created_formated": "Tue, Dec 1st 1:24am UTC",
-      "desc": "Bengals coach Zac Taylor said Tee Higgins won't practice on Wednesday. ",
-      "id": 623775,
-      "impact": "Higgins was ruled out in Week 12 for Cincinnati. He'll need to be monitored in practice the rest of the week. ",
-      "link": "https://www.fantasypros.com/nfl/news/623775/tee-higgins-hamstring-will-not-practice-wednesday.php",
-      "player_id": 19211,
-      "sport_id": "NFL",
-      "team_id": "CIN",
-      "title": "Tee Higgins (hamstring) will not practice Wednesday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 01:23:00",
-      "created_formated": "Tue, Dec 1st 1:23am UTC",
-      "desc": "Bengals head coach Zac Taylor said he isn't concerned about Joe Burrow's Week 13 availability against the Browns.",
-      "id": 623774,
-      "impact": "Burrow is dealing with soreness in his ankle. He'll need to be monitored in practice on Wednesday to begin the week. ",
-      "link": "https://www.fantasypros.com/nfl/news/623774/joe-burrow-ankle-not-concerned-about-injury.php",
-      "player_id": 19196,
-      "sport_id": "NFL",
-      "team_id": "CIN",
-      "title": "Joe Burrow (ankle) not concerned about injury"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-01 01:21:12",
-      "created_formated": "Tue, Dec 1st 1:21am UTC",
-      "desc": "Commanders head coach Dan Quinn said the team has \"not ruled anything out\" regarding Brandon Aiyuk playing in Week 13 against the Titans.",
-      "id": 623773,
-      "impact": "It was announced on Monday that Antonio Williams will miss the next few weeks due to surgery on his meniscus. He'll be tough for fantasy managers to trust in his first game with Washington. ",
-      "link": "https://www.fantasypros.com/nfl/news/623773/brandon-aiyuk-could-be-elevated-week-13-by-commanders.php",
-      "player_id": 19252,
-      "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Brandon Aiyuk could be elevated in Week 13 by Commanders "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 01:18:40",
-      "created_formated": "Tue, Dec 1st 1:18am UTC",
-      "desc": "Giants coach John Harbaugh said there's a \"possibility\" that Tyrone Tracy returns and gets activated for Week 13.",
-      "id": 623772,
-      "impact": "Tracy remains on injured reserve. He would likely return to a backup role behind  Cam Skattebo. ",
-      "link": "https://www.fantasypros.com/nfl/news/623772/tyrone-tracy-jr-hamstring-could-be-activated-week-13.php",
-      "player_id": 22980,
-      "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "Tyrone Tracy Jr. (hamstring) could be activated in Week 13"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 01:16:33",
-      "created_formated": "Tue, Dec 1st 1:16am UTC",
-      "desc": "Cowboys head coach Brian Schottenheimer said RG T.J. Bass will miss time with a knee injury.",
-      "id": 623771,
-      "impact": "Bass has started six games this season for the Cowboys. Drew Shelton could be an option to slide into the starting lineup. ",
-      "link": "https://www.fantasypros.com/nfl/news/623771/tj-bass-knee-to-miss-time-with-injury.php",
-      "player_id": 25297,
-      "sport_id": "NFL",
-      "team_id": "DAL",
-      "title": "T.J. Bass (knee) to miss time with injury"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-01 01:14:08",
-      "created_formated": "Tue, Dec 1st 1:14am UTC",
-      "desc": "The Panthers waived RB AJ Dillon.",
-      "id": 623770,
-      "impact": "Dillon was in a depth role in the Panthers backfield this season. He will seek a depth role with another team. ",
-      "link": "https://www.fantasypros.com/nfl/news/623770/aj-dillon-waived-by-panthers.php",
-      "player_id": 19358,
-      "sport_id": "NFL",
-      "team_id": "FA",
-      "title": "AJ Dillon waived by Panthers "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 01:11:54",
-      "created_formated": "Tue, Dec 1st 1:11am UTC",
-      "desc": "Packers head coach Matt LaFleur said he is \"not concerned\" about Matthew Golden's ankle injury.",
-      "id": 623769,
-      "impact": "Golden suffered the injury late in last week's loss against the Rams. His status will still be worth monitoring in practice this week. ",
-      "link": "https://www.fantasypros.com/nfl/news/623769/matthew-golden-ankle-not-dealing-with-serious-injury.php",
-      "player_id": 26024,
-      "sport_id": "NFL",
-      "team_id": "GB",
-      "title": "Matthew Golden (ankle) not dealing with serious injury"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 01:09:47",
-      "created_formated": "Tue, Dec 1st 1:09am UTC",
-      "desc": "Cardinals coach Mike LaFleur said the team will plan to have Jeremiyah Love at practice on Thursday.",
-      "id": 623768,
-      "impact": "Love is eligible to have his practice window opened this week. It remains up in the air if he may be activated going into Week 13. ",
-      "link": "https://www.fantasypros.com/nfl/news/623768/jeremiyah-love-ankle-could-practice-thursday.php",
-      "player_id": 25403,
-      "sport_id": "NFL",
-      "team_id": "ARI",
-      "title": "Jeremiyah Love (ankle) could practice Thursday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-01 01:08:20",
-      "created_formated": "Tue, Dec 1st 1:08am UTC",
-      "desc": "The Vikings waived WR Jauan Jennings.",
-      "id": 623767,
-      "impact": "Jennings signed a one-year deal with the Vikings this offseason. He caught just 10 passes for 84 yards without a touchdown on the season. He will head to waivers. ",
-      "link": "https://www.fantasypros.com/nfl/news/623767/jauan-jennings-waived-by-vikings.php",
-      "player_id": 19590,
-      "sport_id": "NFL",
-      "team_id": "FA",
-      "title": "Jauan Jennings waived by Vikings"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 01:06:35",
-      "created_formated": "Tue, Dec 1st 1:06am UTC",
-      "desc": "Kimani Vidal is expected to be sidelined multiple weeks with a sprained MCL.",
-      "id": 623766,
-      "impact": "Vidal suffered the injury in Sunday's loss against the Patriots. Jaleel McLaughlin was claimed from waivers by the Chargers on Monday. ",
-      "link": "https://www.fantasypros.com/nfl/news/623766/kimani-vidal-mcl-to-miss-multiple-weeks.php",
-      "player_id": 26355,
-      "sport_id": "NFL",
-      "team_id": "LAC",
-      "title": "Kimani Vidal (MCL) to miss multiple weeks"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-11-30 23:25:06",
-      "created_formated": "Mon, Nov 30th 11:25pm UTC",
-      "desc": "Seahawks coach Mike Macdonald said Sam Darnold will remain the starter in Week 13 against the Cowboys. ",
-      "id": 623744,
-      "impact": "Darnold struggled in the second half in Sunday's loss against the 49ers, taking nine sacks and throwing two interceptions. He will draw a very favorable matchup next Monday against Dallas. ",
-      "link": "https://www.fantasypros.com/nfl/news/623744/sam-darnold-to-remain-seahawks-starter-week-13.php",
-      "player_id": 17236,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Sam Darnold to remain Seahawks starter in Week 13"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-11-30 22:22:26",
-      "created_formated": "Mon, Nov 30th 10:22pm UTC",
-      "desc": "Packers coach Matt LaFleur said Josh Jacobs needs to get through Thursday's padded practice before he can say for sure if he will return in Week 13. ",
-      "id": 623731,
-      "impact": "Jacobs will need to be monitored in practice later this week as he works his way back from a broken finger. ",
-      "link": "https://www.fantasypros.com/nfl/news/623731/josh-jacobs-finger-to-determine-status-after-padded-practice-thursday.php",
-      "player_id": 18269,
-      "sport_id": "NFL",
-      "team_id": "GB",
-      "title": "Josh Jacobs (finger) to determine status after padded practice Thursday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-11-30 22:20:51",
-      "created_formated": "Mon, Nov 30th 10:20pm UTC",
-      "desc": "Brock Bowers told reporters he was close to playing in Week 12's win over the Browns.",
-      "id": 623730,
-      "impact": "The Raiders have their bye coming up in Week 13. It sounds like Bowers will have a good chance to return in Week 14. ",
-      "link": "https://www.fantasypros.com/nfl/news/623730/brock-bowers-ankle-was-close-to-playing-week-12.php",
-      "player_id": 22955,
-      "sport_id": "NFL",
-      "team_id": "LV",
-      "title": "Brock Bowers (ankle) was close to playing in Week 12"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-11-30 22:19:30",
-      "created_formated": "Mon, Nov 30th 10:19pm UTC",
-      "desc": "Cardinals coach Mike LaFleur said it was \"most likely\" that Bam Knight would not play in Arizona's Week 13 game against the Eagles.",
-      "id": 623729,
-      "impact": "Knight suffered the injury in Sunday's loss against the Commanders. Tyler Allgeier should be in line to lead the Cardinals backfield against Philadelphia. ",
-      "link": "https://www.fantasypros.com/nfl/news/623729/bam-knight-back-not-expected-to-play-week-13.php",
-      "player_id": 24901,
-      "sport_id": "NFL",
-      "team_id": "ARI",
-      "title": "Bam Knight (back) not expected to play in Week 13"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-11-30 22:03:55",
-      "created_formated": "Mon, Nov 30th 10:03pm UTC",
-      "desc": "Jalen McMillan (knee) has been ruled out for Week 12 for the Tampa Bay Buccaneers according to Greg Auman.",
-      "id": 623721,
-      "impact": "McMillan will remain out while containing to progress back from his knee injury after being able to practice throughout the week ahead of Monday night's contest, with the pass-catcher next in line to return in Week 13.",
-      "link": "https://www.fantasypros.com/nfl/news/623721/jalen-mcmillan-knee-ruled-out-week-12.php",
-      "player_id": 23179,
+      "created": "2026-12-01 10:55:56",
+      "created_formated": "Tue, Dec 1st 10:55am UTC",
+      "desc": "Emeka Egbuka caught seven of his nine targets for 74 yards and a touchdown in a 38-20 loss to the Panthers in Week 12's Monday night game.",
+      "id": 623884,
+      "impact": "Egbuka delivered his best performance in what has been a disappointing second season for him, tying his previous high of seven catches while setting a new high in receiving yards. Sitting on 40 catches for 370 yards and three touchdowns in nine games, Egbuka will look to build upon this in Week 13 vs. the Chargers.",
+      "link": "https://www.fantasypros.com/nfl/news/623884/emeka-egbuka-finds-end-zone-week-12.php",
+      "player_id": 23062,
       "sport_id": "NFL",
       "team_id": "TB",
-      "title": "Jalen McMillan (knee) ruled out for Week 12"
+      "title": "Emeka Egbuka finds the end zone in Week 12"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Matthew Adam",
       "categories": [
         "Commentary",
         "News",
-        "Injury"
+        "Injury",
+        "Results"
       ],
-      "created": "2026-11-30 22:03:08",
-      "created_formated": "Mon, Nov 30th 10:03pm UTC",
-      "desc": "Kenneth Walker III was a full participant in practice on Monday. ",
-      "id": 623720,
-      "impact": "Walker has been sidelined for the past three games for Kansas City. A full practice to begin the week gives him a chance to return for Thursday's game against the Rams. ",
-      "link": "https://www.fantasypros.com/nfl/news/623720/kenneth-walker-iii-groin-logs-full-practice-monday.php",
-      "player_id": 23021,
+      "created": "2026-12-01 10:52:34",
+      "created_formated": "Tue, Dec 1st 10:52am UTC",
+      "desc": "Sean Tucker caught his lone target for a nine-yard gain in a 38-20 loss to the Panthers in Week 12's Monday night game.",
+      "id": 623883,
+      "impact": "Tucker is an interesting name this week when waivers run as Kenny Gainwell injured his shoulder during the second half of the loss. If Gainwell is unable to play in Week 13 vs. the Chargers, Tucker would slide into the backup role behind Bucky Irving.",
+      "link": "https://www.fantasypros.com/nfl/news/623883/sean-tucker-catches-one-pass-week-12-loss.php",
+      "player_id": 23679,
       "sport_id": "NFL",
-      "team_id": "KC",
-      "title": "Kenneth Walker III (groin) logs full practice Monday "
+      "team_id": "TB",
+      "title": "Sean Tucker catches one pass in Week 12 loss"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Matthew Adam",
       "categories": [
         "Commentary",
         "News",
-        "Injury"
+        "Injury",
+        "Results"
       ],
-      "created": "2026-11-30 21:48:36",
-      "created_formated": "Mon, Nov 30th 9:48pm UTC",
-      "desc": "Packers head coach Matt LaFleur said Christian Watson is still in concussion protocol. ",
-      "id": 623719,
-      "impact": "LaFleur added that it sounds like Watson may have already cleared some parts of it. \"He passed everything at the game in terms of the testing,\" LaFleur said. \"Don't know if he got knocked out, but a lot of times when guys get into that type of state, they're better than just being groggy. It was unfortunate.\" He will need to be monitored the rest of the week in practice. ",
-      "link": "https://www.fantasypros.com/nfl/news/623719/christian-watson-still-concussion-protocol.php",
-      "player_id": 23886,
+      "created": "2026-12-01 10:50:31",
+      "created_formated": "Tue, Dec 1st 10:50am UTC",
+      "desc": "Kenny Gainwell caught all four of his targets for 23 yards in a 38-20 loss to the Panthers in Week 12.",
+      "id": 623882,
+      "impact": "Gainwell did not see any carries in the lopsided loss. He injured his shoulder in the second half, however, so his status is worth monitoring heading into a Week 13 matchup vs. the Chargers. Sean Tucker would be an interesting waiver add this week in case Gainwell is unable to suit up.",
+      "link": "https://www.fantasypros.com/nfl/news/623882/kenny-gainwell-catches-four-passes-injures-shoulder-on-mnf.php",
+      "player_id": 23310,
       "sport_id": "NFL",
-      "team_id": "GB",
-      "title": "Christian Watson still in concussion protocol "
+      "team_id": "TB",
+      "title": "Kenny Gainwell catches four passes, injures shoulder on MNF"
     },
     {
-      "author": "Chris Schommer",
+      "author": "Matthew Adam",
       "categories": [
         "Commentary",
         "News",
-        "Injury"
+        "Results"
       ],
-      "created": "2026-11-30 21:10:42",
-      "created_formated": "Mon, Nov 30th 9:10pm UTC",
-      "desc": "Jonathan Brooks (groin) has been ruled out for Week 12 by the Carolina Panthers according to Mike Kaye.",
-      "id": 623709,
-      "impact": "Brooks was able practice in some capacity throughout last week leading up to the Monday night contest against the Tampa Bay Buccaneers, but the team opted against activating the running back in time to suit up. Chuba Hubbard should once again see the majority of backfield work for head coach Dave Caneles Monday night.",
-      "link": "https://www.fantasypros.com/nfl/news/623709/jonathan-brooks-groin-ruled-out-week-12.php",
-      "player_id": 26148,
+      "created": "2026-12-01 10:47:41",
+      "created_formated": "Tue, Dec 1st 10:47am UTC",
+      "desc": "Bucky Irving carried the ball 15 times for 144 yards and two touchdowns while catching both of his targets for 13 yards in a 38-20 loss to the Panthers in Week 12's Monday night game.",
+      "id": 623881,
+      "impact": "Irving's effort was one of the few bright spots for the Buccaneers in the loss on Monday night. He scored on touchdown runs of 69 and eight yards. Irving notched his second career 1,000-yard rushing season in the loss as he is now sitting at 1,037 rushing yards with 11 all-purpose touchdowns in 11 games. He will be an RB1 in fantasy in Week 13 vs. the Chargers.",
+      "link": "https://www.fantasypros.com/nfl/news/623881/bucky-irving-finds-end-zone-twice-week-12-loss.php",
+      "player_id": 25981,
       "sport_id": "NFL",
-      "team_id": "CAR",
-      "title": "Jonathan Brooks (groin) ruled out for Week 12"
+      "team_id": "TB",
+      "title": "Bucky Irving finds the end zone twice in Week 12 loss"
     },
     {
-      "author": "Chris Schommer",
+      "author": "Matthew Adam",
       "categories": [
         "Commentary",
         "News",
-        "Injury"
+        "Results"
       ],
-      "created": "2026-11-30 20:38:47",
-      "created_formated": "Mon, Nov 30th 8:38pm UTC",
-      "desc": "Malachi Lawrence (ankle) had his practice window opened by the Dallas Cowboys Monday according to the organization.",
-      "id": 623706,
-      "impact": "Lawrence will look to clear any further hurdles during the 21-day practice window in hopes of returning to boost an underwhelming Dallas front seven late in the season.",
-      "link": "https://www.fantasypros.com/nfl/news/623706/malachi-lawrence-ankle-has-practice-window-opened.php",
-      "player_id": 28203,
+      "created": "2026-12-01 10:42:44",
+      "created_formated": "Tue, Dec 1st 10:42am UTC",
+      "desc": "Baker Mayfield completed 31 of his 46 passes for 323 yards, one touchdown, and two interceptions while adding 20 rushing yards on two carries in a 38-20 loss to the Panthers in Week 12.",
+      "id": 623879,
+      "impact": "Mayfield struggled on Monday night, taking six sacks in the loss. The veteran quarterback's lone touchdown pass went to Emeka Egbuka on an eight-yard completion in the second quarter. From a fantasy standpoint, the 323 passing yards were Mayfield's best effort of the season, although he's thrown for multiple touchdowns just once all year. Mayfield has thrown for 1,432 yards, six touchdowns, and six interceptions in eight games this year. He will now prepare to face off against the Chargers at home in Week 13.",
+      "link": "https://www.fantasypros.com/nfl/news/623879/baker-mayfield-struggles-mnf-loss.php",
+      "player_id": 17237,
+      "sport_id": "NFL",
+      "team_id": "TB",
+      "title": "Baker Mayfield struggles in MNF loss"
+    },
+    {
+      "author": "Luke Monaldo",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-01 10:43:20",
+      "created_formated": "Tue, Dec 1st 10:43am UTC",
+      "desc": "Ryan Flournoy was not targeted in Dallas' Week 12 loss to Philadelphia.",
+      "id": 623880,
+      "impact": "Flournoy has now been targeted once and caught just one pass for 11 yards in the two games since his 6/71/1 line in Week 10. Flournoy had become a solid WR3 for Dallas with three touchdowns in five games from Week 6 to Week 10. He remains rosterable in deep leagues because of the potency of Dallas' offense, but he isn't startable right now. Dallas is also on bye in Week 14, so no waiver wire targeting is necessary. ",
+      "link": "https://www.fantasypros.com/nfl/news/623880/ryan-flournoy-targetless-week-12-win.php",
+      "player_id": 26398,
       "sport_id": "NFL",
       "team_id": "DAL",
-      "title": "Malachi Lawrence (ankle) has practice window opened"
+      "title": "Ryan Flournoy targetless in Week 12 loss"
     },
     {
-      "author": "Chris Schommer",
+      "author": "Matthew Adam",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-01 10:38:20",
+      "created_formated": "Tue, Dec 1st 10:38am UTC",
+      "desc": "The Panthers D/ST allowed 20 points while picking up six sacks and forcing two turnovers in a 38-20 win over the Buccaneers in Week 12's Monday night game.",
+      "id": 623877,
+      "impact": "Carolina made things difficult for Baker Mayfield on Monday night, sacking him six times and intercepting him twice. They were led by Tershawn Wharton, who had two sacks. The Panthers will look to stay hot in Week 13 vs. the Vikings.",
+      "link": "https://www.fantasypros.com/nfl/news/623877/panthers-dst-forces-two-turnovers-week-12-win.php",
+      "player_id": 8040,
+      "sport_id": "NFL",
+      "team_id": "CAR",
+      "title": "Panthers D/ST forces two turnovers in Week 12 win"
+    },
+    {
+      "author": "Matthew Adam",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-01 10:36:15",
+      "created_formated": "Tue, Dec 1st 10:36am UTC",
+      "desc": "Ryan Fitzgerald made his lone field-goal attempt and added five extra points in a 38-20 win over Tampa Bay in Week 12's Monday night game.",
+      "id": 623876,
+      "impact": "Fitzgerald hit a 21-yard field goal late in the first quarter to give the Panthers their first points of the evening. The veteran kicker has made 18 of his 20 field-goal attempts and added 26 extra points. He will now prepare to face the Vikings in Week 13.",
+      "link": "https://www.fantasypros.com/nfl/news/623876/ryan-fitzgerald-makes-one-fg-week-12.php",
+      "player_id": 27261,
+      "sport_id": "NFL",
+      "team_id": "CAR",
+      "title": "Ryan Fitzgerald makes one FG in Week 12"
+    },
+    {
+      "author": "Matthew Adam",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-01 10:34:20",
+      "created_formated": "Tue, Dec 1st 10:34am UTC",
+      "desc": "Mitchell Evans caught three of his four targets for 19 yards and a touchdown in a 38-20 win over the Buccaneers in Week 12's Monday night game.",
+      "id": 623875,
+      "impact": "Evans dealt with an Achilles injury during the week but was able to suit up, catching his second touchdown pass of the season. The second-year tight end will now prepare for a tough matchup vs. the Vikings in Week 13.",
+      "link": "https://www.fantasypros.com/nfl/news/623875/mitchell-evans-hauls-td-pass-week-12.php",
+      "player_id": 27138,
+      "sport_id": "NFL",
+      "team_id": "CAR",
+      "title": "Mitchell Evans hauls in TD pass in Week 12"
+    },
+    {
+      "author": "Luke Monaldo",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-01 10:33:55",
+      "created_formated": "Tue, Dec 1st 10:33am UTC",
+      "desc": "Xavier Gipson finished Week 12 with one carry for 49 yards and two touchdowns (rushing/punt return) in New York's Week 12 win over the Colts. ",
+      "id": 623874,
+      "impact": "Gipson's touchdowns put New York up 20-10 and 34-30, with the latter score coming on a 67-yard punt return with 6:48 remaining. Gipson just signed with New York on Nov. 17, and it remains to be seen how the G-Men will use the speedster going forward. Desperate managers in deep leagues can keep an eye on him, but he is the definition of \"boom-or-bust,\" with production like Week 12 hard to count on.",
+      "link": "https://www.fantasypros.com/nfl/news/623874/xavier-gipson-scores-twice-week-12-win.php",
+      "player_id": 25758,
+      "sport_id": "NFL",
+      "team_id": "NYG",
+      "title": "Xavier Gipson scores twice in Week 12 win"
+    },
+    {
+      "author": "Matthew Adam",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-01 10:32:21",
+      "created_formated": "Tue, Dec 1st 10:32am UTC",
+      "desc": "Tommy Tremble caught one of his two targets for a five-yard gain in a 38-20 win over the Buccaneers in Week 12's Monday night game.",
+      "id": 623873,
+      "impact": "Tremble didn't do much despite Bryce Young throwing for 304 yards in the high-scoring win. The veteran tight end has caught exactly one pass in four of his past six games, making him a very touchdown-dependent fantasy option. He will not be a recommended fantasy choice in Week 13 vs. the Vikings.",
+      "link": "https://www.fantasypros.com/nfl/news/623873/tommy-tremble-catches-one-pass-week-12.php",
+      "player_id": 22795,
+      "sport_id": "NFL",
+      "team_id": "CAR",
+      "title": "Tommy Tremble catches one pass in Week 12"
+    },
+    {
+      "author": "Matthew Adam",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-01 10:30:17",
+      "created_formated": "Tue, Dec 1st 10:30am UTC",
+      "desc": "Darren Waller caught one of his three targets for 14 yards in a 38-20 win over the Buccaneers in Week 12's Monday night game.",
+      "id": 623872,
+      "impact": "Waller was quiet despite a big passing day from Bryce Young. The veteran has been up and down this season, making him tough to trust in fantasy. He will not be a strong option in Week 13 in a tough matchup vs. the Vikings.",
+      "link": "https://www.fantasypros.com/nfl/news/623872/darren-waller-held-to-one-catch-week-12-win.php",
+      "player_id": 14104,
+      "sport_id": "NFL",
+      "team_id": "CAR",
+      "title": "Darren Waller held to one catch in Week 12 win"
+    },
+    {
+      "author": "Matthew Adam",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-01 10:27:54",
+      "created_formated": "Tue, Dec 1st 10:27am UTC",
+      "desc": "Jalen Coker caught six of his seven targets for 162 yards and a touchdown in a 38-20 win over the Buccaneers in Week 12's Monday night game.",
+      "id": 623869,
+      "impact": "Coker dominated the Buccaneers' secondary on his way to a season high in receiving. He did most of his damage on a 60-yard reception while also hauling in a 15-yard TD pass from Bryce Young. Coker has 41 catches for 602 yards and four touchdowns in 10 games this season. He draws a tough Week 13 matchup vs. the Vikings but should still remain in fantasy lineups as a flex option.",
+      "link": "https://www.fantasypros.com/nfl/news/623869/jalen-coker-explodes-162-yards-td-mnf-win.php",
+      "player_id": 26403,
+      "sport_id": "NFL",
+      "team_id": "CAR",
+      "title": "Jalen Coker explodes for 162 yards, TD in MNF win"
+    },
+    {
+      "author": "Luke Monaldo",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-01 10:26:12",
+      "created_formated": "Tue, Dec 1st 10:26am UTC",
+      "desc": "Darnell Washington finished Week 12 with zeros across the board against the Broncos.",
+      "id": 623867,
+      "impact": "Washington was already a touchdown dependent tight end option under Aaron Rodgers, but the goose egg could be a harbinger of where the Pittsburgh offense is headed. Prior to Week 12, Washington had finished every week with at least two targets or a touchdown. Even at a volatile position like tight end, until we see more reps with Mason Rudolph under center, it's best to leave Washington on the waiver wire. ",
+      "link": "https://www.fantasypros.com/nfl/news/623867/darnell-washington-blanked-week-12.php",
+      "player_id": 22967,
+      "sport_id": "NFL",
+      "team_id": "PIT",
+      "title": "Darnell Washington blanked in Week 12"
+    },
+    {
+      "author": "Matthew Adam",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-01 10:24:48",
+      "created_formated": "Tue, Dec 1st 10:24am UTC",
+      "desc": "Tetairoa McMillan caught all six of his targets for 77 yards in a 38-20 win over the Buccaneers in Week 12.",
+      "id": 623866,
+      "impact": "McMillan turned in a solid game, finishing second in receiving behind only Jalen Coker. The second-year wideout continues to post steady production, with 61 catches for 808 yards and four touchdowns in 11 games. He will be a WR2 in Week 13 in a tough matchup vs. the Vikings.",
+      "link": "https://www.fantasypros.com/nfl/news/623866/tetairoa-mcmillan-goes-77-yards-week-12.php",
+      "player_id": 25417,
+      "sport_id": "NFL",
+      "team_id": "CAR",
+      "title": "Tetairoa McMillan goes for 77 yards in Week 12"
+    },
+    {
+      "author": "Matthew Adam",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-01 10:22:25",
+      "created_formated": "Tue, Dec 1st 10:22am UTC",
+      "desc": "Chuba Hubbard carried the ball 25 times for 198 yards and three touchdowns while catching four of his five targets for 22 yards in a 38-20 win over the Buccaneers in Week 12's Monday night game.",
+      "id": 623864,
+      "impact": "Hubbard turned in a dominant performance in the big win over Carolina's division rivals. The 198 rushing yards were the fourth-most in Carolina Panthers history as Hubbard's career season continues. He now has 1,029 rushing yards, 35 receptions, 269 receiving yards, and 14 all-purpose touchdowns on the season. Hubbard will be an RB1 in fantasy in Week 13, despite a tough matchup vs. the Vikings.",
+      "link": "https://www.fantasypros.com/nfl/news/623864/chuba-hubbard-runs-three-tds-week-12-win.php",
+      "player_id": 19792,
+      "sport_id": "NFL",
+      "team_id": "CAR",
+      "title": "Chuba Hubbard runs for three TDs in Week 12 win"
+    },
+    {
+      "author": "Matthew Adam",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-01 10:17:43",
+      "created_formated": "Tue, Dec 1st 10:17am UTC",
+      "desc": "Bryce Young completed 22 of his 29 passes for 304 yards and two touchdowns in a 38-20 win over the Buccaneers in Week 12's Monday night game.",
+      "id": 623863,
+      "impact": "Young was efficient in the win, completing 75.9% of his passes while averaging 10.5 yards per attempt. His touchdown passes went to Mitchell Evans and Jalen Coker. Young has thrown for 2,955 yards, 20 touchdowns, and seven interceptions across 11 contests this year. He draws a tough Week 13 matchup vs. the Vikings.",
+      "link": "https://www.fantasypros.com/nfl/news/623863/bryce-young-throws-two-tds-mnf-win.php",
+      "player_id": 22900,
+      "sport_id": "NFL",
+      "team_id": "CAR",
+      "title": "Bryce Young throws two TDs in MNF win"
+    },
+    {
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-11-30 20:35:24",
-      "created_formated": "Mon, Nov 30th 8:35pm UTC",
-      "desc": "Treylon Burks (hip) will be limited in practice sessions this week according to JP Finlay.",
-      "id": 623704,
-      "impact": "Burks is not expected to miss time according to head coach Dan Quinn, but the wideout will practice conservatively while potentially sliding into a WR2 role behind Stefon Diggs heading into Week 13.",
-      "link": "https://www.fantasypros.com/nfl/news/623704/treylon-burks-hip-to-be-limited-practice.php",
-      "player_id": 22905,
+      "created": "2026-12-01 09:16:14",
+      "created_formated": "Tue, Dec 1st 9:16am UTC",
+      "desc": "C.J. West is day-to-day with a knee injury. ",
+      "id": 623860,
+      "impact": "West got banged up in Sunday's win over the Seahawks. ",
+      "link": "https://www.fantasypros.com/nfl/news/623860/cj-west-dealing-with-knee-injury.php",
+      "player_id": 27274,
       "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Treylon Burks (hip) to be limited in practice "
+      "team_id": "SF",
+      "title": "C.J. West dealing with knee injury"
     },
     {
-      "author": "Chris Schommer",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-11-30 20:31:37",
-      "created_formated": "Mon, Nov 30th 8:31pm UTC",
-      "desc": "Luke McCaffrey (neck) will undergo further testing after suffering a stinger according to John Keim.",
-      "id": 623700,
-      "impact": "McCaffrey will hope for the best case scenario after suffering the injury Sunday, offering the majority of his value in the return game for head coach Dan Quinn to this point.",
-      "link": "https://www.fantasypros.com/nfl/news/623700/luke-mccaffrey-neck-to-undergo-testing.php",
-      "player_id": 26328,
+      "created": "2026-12-01 09:15:32",
+      "created_formated": "Tue, Dec 1st 9:15am UTC",
+      "desc": "49ers head coach Kyle Shanahan said Deebo Samuel Sr. will be evaluated as the week goes on. ",
+      "id": 623859,
+      "impact": "Samuel suffered the injury in Sunday's win over the Seahawks. His status heading into Week 13 is uncertain. ",
+      "link": "https://www.fantasypros.com/nfl/news/623859/deebo-samuel-sr-shoulder-to-be-evaluated.php",
+      "player_id": 18244,
       "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Luke McCaffrey (neck) to undergo testing"
+      "team_id": "SF",
+      "title": "Deebo Samuel Sr. (shoulder) to be evaluated "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-01 09:14:04",
+      "created_formated": "Tue, Dec 1st 9:14am UTC",
+      "desc": "Renardo Green is day-to-day with a knee injury. ",
+      "id": 623858,
+      "impact": "Green will need to be monitored in practice the rest of the week. ",
+      "link": "https://www.fantasypros.com/nfl/news/623858/renardo-green-knee-day-to-day.php",
+      "player_id": 26451,
+      "sport_id": "NFL",
+      "team_id": "SF",
+      "title": "Renardo Green (knee) day-to-day "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-01 09:13:18",
+      "created_formated": "Tue, Dec 1st 9:13am UTC",
+      "desc": "The Panthers activated Thomas Incoom from injured reserve. ",
+      "id": 623857,
+      "impact": "Incoom had been sidelined with a calf injury. ",
+      "link": "https://www.fantasypros.com/nfl/news/623857/thomas-incoom-calf-activated-from-ir.php",
+      "player_id": 25878,
+      "sport_id": "NFL",
+      "team_id": "CAR",
+      "title": "Thomas Incoom (calf) activated from IR"
     },
     {
       "author": "Ari Koslow",
@@ -435,16 +388,69 @@
         "Commentary",
         "News"
       ],
-      "created": "2026-11-30 19:44:04",
-      "created_formated": "Mon, Nov 30th 7:44pm UTC",
-      "desc": "The Bears signed RB Dameon Pierce. ",
-      "id": 623672,
-      "impact": "Pierce was recently released by the Eagles. He will add depth in the backfield for Chicago. ",
-      "link": "https://www.fantasypros.com/nfl/news/623672/dameon-pierce-signs-with-bears.php",
-      "player_id": 22947,
+      "created": "2026-12-01 09:12:29",
+      "created_formated": "Tue, Dec 1st 9:12am UTC",
+      "desc": "The 49ers signed TE Josiah Deguara to their practice squad. ",
+      "id": 623856,
+      "impact": "Deguara will add depth in the tight end room for San Francisco. ",
+      "link": "https://www.fantasypros.com/nfl/news/623856/josiah-deguara-signs-with-49ers.php",
+      "player_id": 19456,
       "sport_id": "NFL",
-      "team_id": "FA",
-      "title": "Dameon Pierce signs with Bears "
+      "team_id": "SF",
+      "title": "Josiah Deguara signs with 49ers "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-01 09:11:44",
+      "created_formated": "Tue, Dec 1st 9:11am UTC",
+      "desc": "The Bills signed QB Clayton Tune to their practice squad. ",
+      "id": 623855,
+      "impact": "Tune will add depth in the quarterback room for Buffalo. ",
+      "link": "https://www.fantasypros.com/nfl/news/623855/clayton-tune-signs-with-bills.php",
+      "player_id": 25227,
+      "sport_id": "NFL",
+      "team_id": "BUF",
+      "title": "Clayton Tune signs with Bills"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-01 09:10:59",
+      "created_formated": "Tue, Dec 1st 9:10am UTC",
+      "desc": "49ers WR Jordan Watkins has \"got a good chance to get back into practice on Wednesday.\" ",
+      "id": 623854,
+      "impact": "Watkins was sidelined last week. He remains off the fantasy radar. ",
+      "link": "https://www.fantasypros.com/nfl/news/623854/jordan-watkins-groin-could-practice-saturday.php",
+      "player_id": 27486,
+      "sport_id": "NFL",
+      "team_id": "SF",
+      "title": "Jordan Watkins (groin) could practice Saturday "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-01 09:09:56",
+      "created_formated": "Tue, Dec 1st 9:09am UTC",
+      "desc": "Vikings head coach Kevin O'Connell said Christian Darrisaw is making progress in his return from his injury. ",
+      "id": 623853,
+      "impact": "Darrisaw has a chance to return in Week 13 against the Panthers. He will need to be monitored in practice throughout the week. ",
+      "link": "https://www.fantasypros.com/nfl/news/623853/christian-darrisaw-shoulder-making-progress-from-injury.php",
+      "player_id": 22688,
+      "sport_id": "NFL",
+      "team_id": "MIN",
+      "title": "Christian Darrisaw (shoulder) making progress from injury"
     }
   ],
   "public_api": true,

@@ -1,6 +1,6 @@
 {
-  "avi_generated_at_utc": "2026-12-01T01:51:45.575188+00:00",
-  "checked_at_utc": "2026-12-01T01:51:47.138347+00:00",
+  "avi_generated_at_utc": "2026-12-01T11:00:36.696962+00:00",
+  "checked_at_utc": "2026-12-01T11:00:38.004128+00:00",
   "counts": {
     "avi_players": 479,
     "player_lookup": 479,
@@ -10,17 +10,17 @@
   "failures": [],
   "in_season_transition": {
     "activation_policy": "Use every verified completed 2026 week. If FantasyPros has begun publishing an incomplete current week, ignore that partial week rather than reverting C-AVI to preseason values.",
-    "completed_through_week": 11,
+    "completed_through_week": 12,
     "completion_sources": [
       "Sleeper NFL state",
       "ESPN NFL scoreboard"
     ],
-    "current_week_schedule_complete": false,
+    "current_week_schedule_complete": null,
     "fantasypros_max_observed_week": 12,
     "mapped_player_point_records": 435,
     "nfl_season": "2026",
     "nfl_season_type": "regular",
-    "nfl_week": 12,
+    "nfl_week": 13,
     "production_source_priority": [
       "sleeper",
       "fantasypros"
