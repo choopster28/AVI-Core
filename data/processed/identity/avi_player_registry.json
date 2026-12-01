@@ -2385,7 +2385,7 @@
       "confidence": "review",
       "method": "exact_name_position"
     },
-    "nfl_team": "PHI",
+    "nfl_team": "CHI",
     "normalized_name": "dameon pierce",
     "position": "RB",
     "source_ids": {
@@ -2460,7 +2460,7 @@
       "confidence": "review",
       "method": "exact_name_position"
     },
-    "nfl_team": "IND",
+    "nfl_team": "ATL",
     "normalized_name": "daniel jones",
     "position": "QB",
     "source_ids": {
@@ -5035,7 +5035,7 @@
       "confidence": "review",
       "method": "exact_name_position"
     },
-    "nfl_team": "CLE",
+    "nfl_team": "LAC",
     "normalized_name": "jaleel mclaughlin",
     "position": "RB",
     "source_ids": {

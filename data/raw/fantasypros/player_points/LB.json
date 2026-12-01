@@ -279,18 +279,19 @@
       }
     },
     {
-      "average": 17.2,
+      "average": 17,
       "filename": "nakobe-dean.php",
-      "games": 11,
+      "games": 12,
       "player_id": 23702,
       "player_name": "Nakobe Dean",
-      "points": 189.25,
+      "points": 204.5,
       "position_id": "LB",
       "team_id": "LV",
       "weeks": {
         "1": 21.3,
         "10": 16.3,
         "11": 24,
+        "12": 15.3,
         "2": 17.3,
         "3": 25.3,
         "4": 6,
@@ -1521,7 +1522,7 @@
       "player_name": "Mohamoud Diabate",
       "points": 3,
       "position_id": "LB",
-      "team_id": "TEN",
+      "team_id": "FA",
       "weeks": {
         "1": 0,
         "10": 3
@@ -1981,17 +1982,18 @@
       }
     },
     {
-      "average": 12.6,
+      "average": 12.1,
       "filename": "quincy-williams.php",
-      "games": 10,
+      "games": 11,
       "player_id": 18679,
       "player_name": "Quincy Williams",
-      "points": 125.75,
+      "points": 133.5,
       "position_id": "LB",
       "team_id": "CLE",
       "weeks": {
         "1": 5.3,
         "10": 12,
+        "12": 7.8,
         "2": 10,
         "3": 13,
         "4": 4.5,
@@ -2257,9 +2259,9 @@
       }
     },
     {
-      "average": 2,
+      "average": 1.9,
       "filename": "tommy-eichenberg.php",
-      "games": 11,
+      "games": 12,
       "player_id": 26181,
       "player_name": "Tommy Eichenberg",
       "points": 22.5,
@@ -2269,6 +2271,7 @@
         "1": 0,
         "10": 0,
         "11": 0,
+        "12": 0,
         "2": 1.5,
         "3": 0,
         "4": 0.8,
@@ -3066,15 +3069,16 @@
     {
       "average": 0.5,
       "filename": "easton-mascarenas-arnold.php",
-      "games": 10,
+      "games": 11,
       "player_id": 27877,
       "player_name": "Easton Mascarenas-Arnold",
-      "points": 4.5,
+      "points": 6,
       "position_id": "LB",
       "team_id": "CLE",
       "weeks": {
         "1": 1.5,
         "10": 1.5,
+        "12": 1.5,
         "2": 0,
         "3": 0,
         "4": 1.5,
@@ -3384,17 +3388,18 @@
       }
     },
     {
-      "average": 15.3,
+      "average": 16.7,
       "filename": "carson-schwesinger.php",
-      "games": 10,
+      "games": 11,
       "player_id": 27236,
       "player_name": "Carson Schwesinger",
-      "points": 153,
+      "points": 183.25,
       "position_id": "LB",
       "team_id": "CLE",
       "weeks": {
         "1": 12.3,
         "10": 18.3,
+        "12": 30.3,
         "2": 13.8,
         "3": 5.3,
         "4": 9,
@@ -3909,16 +3914,17 @@
     {
       "average": 11.9,
       "filename": "quay-walker.php",
-      "games": 11,
+      "games": 12,
       "player_id": 23729,
       "player_name": "Quay Walker",
-      "points": 131,
+      "points": 142.5,
       "position_id": "LB",
       "team_id": "LV",
       "weeks": {
         "1": 10,
         "10": 15.5,
         "11": 13.5,
+        "12": 11.5,
         "2": 11.3,
         "3": 10,
         "4": 14,
@@ -3994,9 +4000,9 @@
       }
     },
     {
-      "average": 0.2,
+      "average": 0.1,
       "filename": "winston-reid.php",
-      "games": 10,
+      "games": 11,
       "player_id": 26680,
       "player_name": "Winston Reid",
       "points": 1.5,
@@ -4005,6 +4011,7 @@
       "weeks": {
         "1": 0,
         "10": 0,
+        "12": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -4351,7 +4358,7 @@
       "player_name": "Elias Neal",
       "points": 0,
       "position_id": "LB",
-      "team_id": "NE",
+      "team_id": "FA",
       "weeks": {
         "2": 0,
         "3": 0
@@ -4889,7 +4896,7 @@
       "player_name": "Shaka Heyward",
       "points": 0,
       "position_id": "LB",
-      "team_id": "FA",
+      "team_id": "NE",
       "weeks": {
         "10": 0,
         "11": 0,
@@ -5032,13 +5039,14 @@
     {
       "average": 0,
       "filename": "justin-jefferson-lb.php",
-      "games": 2,
+      "games": 3,
       "player_id": 28472,
       "player_name": "Justin Jefferson",
       "points": 0,
       "position_id": "LB",
       "team_id": "CLE",
       "weeks": {
+        "12": 0,
         "5": 0,
         "6": 0
       }
@@ -5105,7 +5113,7 @@
       "player_name": "Tatum Bethune",
       "points": 0.75,
       "position_id": "LB",
-      "team_id": "FA",
+      "team_id": "TEN",
       "weeks": {
         "11": 0.8,
         "6": 0,

@@ -3,454 +3,448 @@
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
     {
-      "author": "Garrett Ball",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
-        "News",
-        "Results"
+        "News"
       ],
-      "created": "2026-11-30 03:23:41",
-      "created_formated": "Mon, Nov 30th 3:23am UTC",
-      "desc": "The Houston Texans D/ST failed to record a sack or turnover in the team's 26-23 win over the Ravens on Sunday.",
-      "id": 623451,
-      "impact": "It was a bit of a downer for the Texans' defense, failing to get Ravens QB Jacoby Brissett on the ground or force him into a mistake. Still, they did enough to help get the win, and they will have a chance to make some noise against the Steelers next time out.",
-      "link": "https://www.fantasypros.com/nfl/news/623451/houston-texans-dst-struggle-win-over-ravens.php",
-      "player_id": 8120,
+      "created": "2026-12-01 01:38:33",
+      "created_formated": "Tue, Dec 1st 1:38am UTC",
+      "desc": "DJ Uiagalelei could see another start in Week 13 for the Chargers. ",
+      "id": 623778,
+      "impact": "Chargers head coach Jim Harbaugh said Monday that Justin Herbert remains in concussion protocol. Uiagalelei would remain off the fantasy radar. ",
+      "link": "https://www.fantasypros.com/nfl/news/623778/dj-uiagalelei-could-start-week-13.php",
+      "player_id": 22932,
       "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "Houston Texans D/ST struggle in win over Ravens"
+      "team_id": "LAC",
+      "title": "DJ Uiagalelei could start in Week 13"
     },
     {
-      "author": "Garrett Ball",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
-        "Results"
+        "Injury"
       ],
-      "created": "2026-11-30 03:21:29",
-      "created_formated": "Mon, Nov 30th 3:21am UTC",
-      "desc": "Ka'imi Fairbairn hit four of five field goal attempts and both of his PATs in the Texans' 26-23 OT win over the Ravens on Sunday.",
-      "id": 623450,
-      "impact": "The Texans' kicker managed 14 kicking points against the struggling Ravens squad, helped along by an offense that often got him into field goal range, but couldn't seal the deal with touchdowns. He will try to keep up the momentum next week against Pittsburgh.",
-      "link": "https://www.fantasypros.com/nfl/news/623450/kaimi-fairbairn-goes-ham-against-ravens-on-sunday.php",
-      "player_id": 15756,
+      "created": "2026-12-01 01:34:43",
+      "created_formated": "Tue, Dec 1st 1:34am UTC",
+      "desc": "Chargers head coach Jim Harbaugh said Justin Herbert remains in concussion protocol. ",
+      "id": 623777,
+      "impact": "If Herbert remains sidelined, DJ Uiagalelei would see another start. ",
+      "link": "https://www.fantasypros.com/nfl/news/623777/justin-herbert-concussion-remains-concussion-protocol.php",
+      "player_id": 18635,
       "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "Ka'imi Fairbairn goes ham against Ravens on Sunday"
+      "team_id": "LAC",
+      "title": "Justin Herbert remains in concussion protocol "
     },
     {
-      "author": "Garrett Ball",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
-        "Results"
+        "Injury"
       ],
-      "created": "2026-11-30 03:04:10",
-      "created_formated": "Mon, Nov 30th 3:04am UTC",
-      "desc": "Marvin Harrison Jr. caught all four of his targets for 63 yards and a touchdown in the Texans' 26-23 OT win over the Ravens on Sunday.",
-      "id": 623449,
-      "impact": "In the closing stages of the game, Harrison was the recipient of a great 32-yard strike from CJ Stroud for a touchdown, setting up the Texans to tie the game and force overtime. Harrison is giving us a taste of what he might, and still could, be if given the shot. However, there's no telling whether he will truly see that come to fruition, so he's best left off of starting lineups right now.",
-      "link": "https://www.fantasypros.com/nfl/news/623449/marvin-harrison-jr-hauls-critical-touchdown-pass-win.php",
-      "player_id": 23064,
+      "created": "2026-12-01 01:26:25",
+      "created_formated": "Tue, Dec 1st 1:26am UTC",
+      "desc": "Saints coach Kellen Moore said the team is \"still going through the evaluation process\" on Tyler Shough's shoulder injury.",
+      "id": 623776,
+      "impact": "Shough left Sunday's game against the Bengals before later returning. He will need to be monitored in practice this week. If he sits, Spencer Rattler would start. ",
+      "link": "https://www.fantasypros.com/nfl/news/623776/tyler-shough-shoulder-being-evaluated-injury.php",
+      "player_id": 23096,
       "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "Marvin Harrison Jr. hauls in critical touchdown pass in win"
+      "team_id": "NO",
+      "title": "Tyler Shough (shoulder) being evaluated for injury"
     },
     {
-      "author": "Garrett Ball",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
-        "Results"
+        "Injury"
       ],
-      "created": "2026-11-30 03:00:47",
-      "created_formated": "Mon, Nov 30th 3:00am UTC",
-      "desc": "Dalton Schultz caught three of five targets for 26 yards and a score in the Texans' 26-23 win over the Ravens on Sunday.",
-      "id": 623448,
-      "impact": "Schultz hauled in a touchdown near the end of the third quarter that brought the Texans back into this game after being down 20-6. He didn't have much else going on for the rest of the game aside from a nice 18-yard reception. He's a touchdown-or-bust option at tight end given his low target volume.",
-      "link": "https://www.fantasypros.com/nfl/news/623448/dalton-schultz-hauls-touchdown-win-over-ravens.php",
-      "player_id": 17349,
+      "created": "2026-12-01 01:24:45",
+      "created_formated": "Tue, Dec 1st 1:24am UTC",
+      "desc": "Bengals coach Zac Taylor said Tee Higgins won't practice on Wednesday. ",
+      "id": 623775,
+      "impact": "Higgins was ruled out in Week 12 for Cincinnati. He'll need to be monitored in practice the rest of the week. ",
+      "link": "https://www.fantasypros.com/nfl/news/623775/tee-higgins-hamstring-will-not-practice-wednesday.php",
+      "player_id": 19211,
       "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "Dalton Schultz hauls in touchdown in win over Ravens"
+      "team_id": "CIN",
+      "title": "Tee Higgins (hamstring) will not practice Wednesday "
     },
     {
-      "author": "Garrett Ball",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
-        "Results"
+        "Injury"
       ],
-      "created": "2026-11-30 02:56:54",
-      "created_formated": "Mon, Nov 30th 2:56am UTC",
-      "desc": "Xavier Hutchinson caught just one of three targets for 11 yards in the Texans' 26-23 win over the Ravens on Sunday.",
-      "id": 623447,
-      "impact": "Hutchinson took a backseat in this contest; of the nine Texans to catch a pass on Sunday, he had the eighth-fewest receiving yards. It's a rough outing for him, and this now makes it back-to-back weeks with fewer than 15 receiving yards. And all this right as we were beginning to trust him and his role in the offense.",
-      "link": "https://www.fantasypros.com/nfl/news/623447/xavier-hutchinson-quiet-week-12-win.php",
-      "player_id": 25332,
+      "created": "2026-12-01 01:23:00",
+      "created_formated": "Tue, Dec 1st 1:23am UTC",
+      "desc": "Bengals head coach Zac Taylor said he isn't concerned about Joe Burrow's Week 13 availability against the Browns.",
+      "id": 623774,
+      "impact": "Burrow is dealing with soreness in his ankle. He'll need to be monitored in practice on Wednesday to begin the week. ",
+      "link": "https://www.fantasypros.com/nfl/news/623774/joe-burrow-ankle-not-concerned-about-injury.php",
+      "player_id": 19196,
       "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "Xavier Hutchinson quiet in Week 12 win"
+      "team_id": "CIN",
+      "title": "Joe Burrow (ankle) not concerned about injury"
     },
     {
-      "author": "Garrett Ball",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
-        "News",
-        "Results"
+        "News"
       ],
-      "created": "2026-11-30 02:53:18",
-      "created_formated": "Mon, Nov 30th 2:53am UTC",
-      "desc": "Tank Dell caught four of six targets for 64 yards in the Texans' 26-23 win over the Ravens on Sunday.",
-      "id": 623446,
-      "impact": "Dell bounced back from two down performances in this game, coming in second on the team in receiving yards and tied for second in receptions. Dell is a bit boom-or-bust right now, given how C.J. Stroud is spreading the ball around, but he still carries that big-play upside thanks to his speed and downfield ability. ",
-      "link": "https://www.fantasypros.com/nfl/news/623446/tank-dell-goes-64-yards-win.php",
-      "player_id": 25361,
+      "created": "2026-12-01 01:21:12",
+      "created_formated": "Tue, Dec 1st 1:21am UTC",
+      "desc": "Commanders head coach Dan Quinn said the team has \"not ruled anything out\" regarding Brandon Aiyuk playing in Week 13 against the Titans.",
+      "id": 623773,
+      "impact": "It was announced on Monday that Antonio Williams will miss the next few weeks due to surgery on his meniscus. He'll be tough for fantasy managers to trust in his first game with Washington. ",
+      "link": "https://www.fantasypros.com/nfl/news/623773/brandon-aiyuk-could-be-elevated-week-13-by-commanders.php",
+      "player_id": 19252,
       "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "Tank Dell goes for 64 yards in win over Ravens"
+      "team_id": "WAS",
+      "title": "Brandon Aiyuk could be elevated in Week 13 by Commanders "
     },
     {
-      "author": "Garrett Ball",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
-        "Results"
+        "Injury"
       ],
-      "created": "2026-11-30 02:50:40",
-      "created_formated": "Mon, Nov 30th 2:50am UTC",
-      "desc": "Woody Marks ran seven times for 13 yards and caught four of seven targets for 35 yards in the Texans' 26-23 win over the Ravens.",
-      "id": 623445,
-      "impact": "Marks may have taken a backseat to David Montgomery in terms of touch-split, but Marks was the more efficient player when all told. He managed 48 yards on 11 touches compared to Montgomery's 49 yards on 15, largely thanks to his pass-catching role. Marks will continue to have some PPR flex upside, but he will be tough to project for much more than that with Montgomery taking away a large chunk of the work.",
-      "link": "https://www.fantasypros.com/nfl/news/623445/woody-marks-hauls-four-passes-week-12-win.php",
-      "player_id": 27520,
+      "created": "2026-12-01 01:18:40",
+      "created_formated": "Tue, Dec 1st 1:18am UTC",
+      "desc": "Giants coach John Harbaugh said there's a \"possibility\" that Tyrone Tracy returns and gets activated for Week 13.",
+      "id": 623772,
+      "impact": "Tracy remains on injured reserve. He would likely return to a backup role behind  Cam Skattebo. ",
+      "link": "https://www.fantasypros.com/nfl/news/623772/tyrone-tracy-jr-hamstring-could-be-activated-week-13.php",
+      "player_id": 22980,
       "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "Woody Marks hauls in four passes in Week 12 win"
+      "team_id": "NYG",
+      "title": "Tyrone Tracy Jr. (hamstring) could be activated in Week 13"
     },
     {
-      "author": "Garrett Ball",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
-        "Results"
+        "Injury"
       ],
-      "created": "2026-11-30 02:47:08",
-      "created_formated": "Mon, Nov 30th 2:47am UTC",
-      "desc": "David Montgomery ran 13 times for 35 yards and caught two of three targets for 14 yards in the Texans' 26-23 win over the Ravens on Sunday.",
-      "id": 623444,
-      "impact": "Montgomery may have led the backfield in touches, but it didn't amount to much as he managed just 49 yards on 15 touches. He's been struggling to get much going all year outside of his 107-yard outburst last week, and that trend will likely continue against Pittsburgh next week.",
-      "link": "https://www.fantasypros.com/nfl/news/623444/david-montgomery-inefficient-win-over-ravens.php",
-      "player_id": 18239,
+      "created": "2026-12-01 01:16:33",
+      "created_formated": "Tue, Dec 1st 1:16am UTC",
+      "desc": "Cowboys head coach Brian Schottenheimer said RG T.J. Bass will miss time with a knee injury.",
+      "id": 623771,
+      "impact": "Bass has started six games this season for the Cowboys. Drew Shelton could be an option to slide into the starting lineup. ",
+      "link": "https://www.fantasypros.com/nfl/news/623771/tj-bass-knee-to-miss-time-with-injury.php",
+      "player_id": 25297,
       "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "David Montgomery inefficient in win over Ravens"
+      "team_id": "DAL",
+      "title": "T.J. Bass (knee) to miss time with injury"
     },
     {
-      "author": "Garrett Ball",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
-        "News",
-        "Results"
+        "News"
       ],
-      "created": "2026-11-30 02:44:34",
-      "created_formated": "Mon, Nov 30th 2:44am UTC",
-      "desc": "Nico Collins caught six of eight targets for 102 yards in the Texans' 26-23 win over the Ravens on Sunday.",
-      "id": 623443,
-      "impact": "Collins now has either 102 yards or a touchdown in each of his last four games for the Texans. He's been a solid WR1 for most of the year, and should continue to be down the stretch. He gets a tough test against Pittsburgh next week.",
-      "link": "https://www.fantasypros.com/nfl/news/623443/nico-collins-goes-102-yards-win-over-ravens.php",
-      "player_id": 20130,
+      "created": "2026-12-01 01:14:08",
+      "created_formated": "Tue, Dec 1st 1:14am UTC",
+      "desc": "The Panthers waived RB AJ Dillon.",
+      "id": 623770,
+      "impact": "Dillon was in a depth role in the Panthers backfield this season. He will seek a depth role with another team. ",
+      "link": "https://www.fantasypros.com/nfl/news/623770/aj-dillon-waived-by-panthers.php",
+      "player_id": 19358,
       "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "Nico Collins goes for 102 yards in win over Ravens"
+      "team_id": "FA",
+      "title": "AJ Dillon waived by Panthers "
     },
     {
-      "author": "Garrett Ball",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
-        "Results"
+        "Injury"
       ],
-      "created": "2026-11-30 02:31:19",
-      "created_formated": "Mon, Nov 30th 2:31am UTC",
-      "desc": "C.J. Stroud completed 26 of 42 passes for 346 yards and two scores in the Texans' 26-23 win over the Ravens on Sunday. He also ran five times for 27 yards.",
-      "id": 623442,
-      "impact": "Stroud had himself a day in this one, going for nearly 350 yards in a close win over the Ravens and getting the Texans back into playoff contention. He now has at least two touchdown passes in six straight games, with at least three in four of them. He'll face a tough task next week against the Steelers.",
-      "link": "https://www.fantasypros.com/nfl/news/623442/cj-stroud-tosses-two-touchdowns-win-over-ravens.php",
-      "player_id": 23071,
+      "created": "2026-12-01 01:11:54",
+      "created_formated": "Tue, Dec 1st 1:11am UTC",
+      "desc": "Packers head coach Matt LaFleur said he is \"not concerned\" about Matthew Golden's ankle injury.",
+      "id": 623769,
+      "impact": "Golden suffered the injury late in last week's loss against the Rams. His status will still be worth monitoring in practice this week. ",
+      "link": "https://www.fantasypros.com/nfl/news/623769/matthew-golden-ankle-not-dealing-with-serious-injury.php",
+      "player_id": 26024,
       "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "C.J. Stroud tosses two touchdowns in win over Ravens"
+      "team_id": "GB",
+      "title": "Matthew Golden (ankle) not dealing with serious injury"
     },
     {
-      "author": "Garrett Ball",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
-        "Results"
+        "Injury"
       ],
-      "created": "2026-11-30 02:26:02",
-      "created_formated": "Mon, Nov 30th 2:26am UTC",
-      "desc": "The Baltimore Ravens D/ST racked up eight sacks in the Ravens' 26-23 loss to the Texans on Sunday.",
-      "id": 623441,
-      "impact": "The eight sacks were great for those who started the D/ST in fantasy, keeping their score afloat despite giving up 26 points. They get the Bucs struggling offense next week. ",
-      "link": "https://www.fantasypros.com/nfl/news/623441/baltimore-ravens-dst-rack-up-8-sacks-loss.php",
-      "player_id": 8020,
+      "created": "2026-12-01 01:09:47",
+      "created_formated": "Tue, Dec 1st 1:09am UTC",
+      "desc": "Cardinals coach Mike LaFleur said the team will plan to have Jeremiyah Love at practice on Thursday.",
+      "id": 623768,
+      "impact": "Love is eligible to have his practice window opened this week. It remains up in the air if he may be activated going into Week 13. ",
+      "link": "https://www.fantasypros.com/nfl/news/623768/jeremiyah-love-ankle-could-practice-thursday.php",
+      "player_id": 25403,
       "sport_id": "NFL",
-      "team_id": "BAL",
-      "title": "Baltimore Ravens D/ST rack up 8 sacks in loss"
+      "team_id": "ARI",
+      "title": "Jeremiyah Love (ankle) could practice Thursday "
     },
     {
-      "author": "Garrett Ball",
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-01 01:08:20",
+      "created_formated": "Tue, Dec 1st 1:08am UTC",
+      "desc": "The Vikings waived WR Jauan Jennings.",
+      "id": 623767,
+      "impact": "Jennings signed a one-year deal with the Vikings this offseason. He caught just 10 passes for 84 yards without a touchdown on the season. He will head to waivers. ",
+      "link": "https://www.fantasypros.com/nfl/news/623767/jauan-jennings-waived-by-vikings.php",
+      "player_id": 19590,
+      "sport_id": "NFL",
+      "team_id": "FA",
+      "title": "Jauan Jennings waived by Vikings"
+    },
+    {
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
-        "Results"
+        "Injury"
       ],
-      "created": "2026-11-29 21:55:06",
-      "created_formated": "Sun, Nov 29th 9:55pm UTC",
-      "desc": "The Kansas City Chiefs D/ST managed two sacks and two picks in the team's 13-10 loss to the Bills on Thanksgiving.",
-      "id": 623373,
-      "impact": "The defense contained the Bills' offense for most of the night, holding Josh Allen to just 81 yards on 21 passing attempts with two picks. Overall, it was a good performance by the unit, but the offense did them few favors, failing to capitalize on either turnover and largely struggling just the same as the Bills had. They will look to get a bounce-back win against the Rams on Thursday.",
-      "link": "https://www.fantasypros.com/nfl/news/623373/kansas-city-chiefs-dst-stifle-bills-tough-loss.php",
-      "player_id": 8150,
+      "created": "2026-12-01 01:06:35",
+      "created_formated": "Tue, Dec 1st 1:06am UTC",
+      "desc": "Kimani Vidal is expected to be sidelined multiple weeks with a sprained MCL.",
+      "id": 623766,
+      "impact": "Vidal suffered the injury in Sunday's loss against the Patriots. Jaleel McLaughlin was claimed from waivers by the Chargers on Monday. ",
+      "link": "https://www.fantasypros.com/nfl/news/623766/kimani-vidal-mcl-to-miss-multiple-weeks.php",
+      "player_id": 26355,
+      "sport_id": "NFL",
+      "team_id": "LAC",
+      "title": "Kimani Vidal (MCL) to miss multiple weeks"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-11-30 23:25:06",
+      "created_formated": "Mon, Nov 30th 11:25pm UTC",
+      "desc": "Seahawks coach Mike Macdonald said Sam Darnold will remain the starter in Week 13 against the Cowboys. ",
+      "id": 623744,
+      "impact": "Darnold struggled in the second half in Sunday's loss against the 49ers, taking nine sacks and throwing two interceptions. He will draw a very favorable matchup next Monday against Dallas. ",
+      "link": "https://www.fantasypros.com/nfl/news/623744/sam-darnold-to-remain-seahawks-starter-week-13.php",
+      "player_id": 17236,
+      "sport_id": "NFL",
+      "team_id": "SEA",
+      "title": "Sam Darnold to remain Seahawks starter in Week 13"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-11-30 22:22:26",
+      "created_formated": "Mon, Nov 30th 10:22pm UTC",
+      "desc": "Packers coach Matt LaFleur said Josh Jacobs needs to get through Thursday's padded practice before he can say for sure if he will return in Week 13. ",
+      "id": 623731,
+      "impact": "Jacobs will need to be monitored in practice later this week as he works his way back from a broken finger. ",
+      "link": "https://www.fantasypros.com/nfl/news/623731/josh-jacobs-finger-to-determine-status-after-padded-practice-thursday.php",
+      "player_id": 18269,
+      "sport_id": "NFL",
+      "team_id": "GB",
+      "title": "Josh Jacobs (finger) to determine status after padded practice Thursday "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-11-30 22:20:51",
+      "created_formated": "Mon, Nov 30th 10:20pm UTC",
+      "desc": "Brock Bowers told reporters he was close to playing in Week 12's win over the Browns.",
+      "id": 623730,
+      "impact": "The Raiders have their bye coming up in Week 13. It sounds like Bowers will have a good chance to return in Week 14. ",
+      "link": "https://www.fantasypros.com/nfl/news/623730/brock-bowers-ankle-was-close-to-playing-week-12.php",
+      "player_id": 22955,
+      "sport_id": "NFL",
+      "team_id": "LV",
+      "title": "Brock Bowers (ankle) was close to playing in Week 12"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-11-30 22:19:30",
+      "created_formated": "Mon, Nov 30th 10:19pm UTC",
+      "desc": "Cardinals coach Mike LaFleur said it was \"most likely\" that Bam Knight would not play in Arizona's Week 13 game against the Eagles.",
+      "id": 623729,
+      "impact": "Knight suffered the injury in Sunday's loss against the Commanders. Tyler Allgeier should be in line to lead the Cardinals backfield against Philadelphia. ",
+      "link": "https://www.fantasypros.com/nfl/news/623729/bam-knight-back-not-expected-to-play-week-13.php",
+      "player_id": 24901,
+      "sport_id": "NFL",
+      "team_id": "ARI",
+      "title": "Bam Knight (back) not expected to play in Week 13"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-11-30 22:03:55",
+      "created_formated": "Mon, Nov 30th 10:03pm UTC",
+      "desc": "Jalen McMillan (knee) has been ruled out for Week 12 for the Tampa Bay Buccaneers according to Greg Auman.",
+      "id": 623721,
+      "impact": "McMillan will remain out while containing to progress back from his knee injury after being able to practice throughout the week ahead of Monday night's contest, with the pass-catcher next in line to return in Week 13.",
+      "link": "https://www.fantasypros.com/nfl/news/623721/jalen-mcmillan-knee-ruled-out-week-12.php",
+      "player_id": 23179,
+      "sport_id": "NFL",
+      "team_id": "TB",
+      "title": "Jalen McMillan (knee) ruled out for Week 12"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-11-30 22:03:08",
+      "created_formated": "Mon, Nov 30th 10:03pm UTC",
+      "desc": "Kenneth Walker III was a full participant in practice on Monday. ",
+      "id": 623720,
+      "impact": "Walker has been sidelined for the past three games for Kansas City. A full practice to begin the week gives him a chance to return for Thursday's game against the Rams. ",
+      "link": "https://www.fantasypros.com/nfl/news/623720/kenneth-walker-iii-groin-logs-full-practice-monday.php",
+      "player_id": 23021,
       "sport_id": "NFL",
       "team_id": "KC",
-      "title": "Kansas City Chiefs D/ST stifle Bills in tough loss"
+      "title": "Kenneth Walker III (groin) logs full practice Monday "
     },
     {
-      "author": "Garrett Ball",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
-        "Results"
+        "Injury"
       ],
-      "created": "2026-11-29 21:41:20",
-      "created_formated": "Sun, Nov 29th 9:41pm UTC",
-      "desc": "Josh Downs caught one of four targets for 13 yards in the Chiefs' 13-10 loss to the Bills on Thanksgiving.",
-      "id": 623363,
-      "impact": "Downs only managed to snag a single pass in the close loss, though he did have one go off his fingertips. It wouldn't have saved his fantasy day, but it would have made it a little better. Hopefully he will have a better day against the Rams indoors on Thursday.",
-      "link": "https://www.fantasypros.com/nfl/news/623363/josh-downs-snags-one-pass-loss.php",
-      "player_id": 24706,
+      "created": "2026-11-30 21:48:36",
+      "created_formated": "Mon, Nov 30th 9:48pm UTC",
+      "desc": "Packers head coach Matt LaFleur said Christian Watson is still in concussion protocol. ",
+      "id": 623719,
+      "impact": "LaFleur added that it sounds like Watson may have already cleared some parts of it. \"He passed everything at the game in terms of the testing,\" LaFleur said. \"Don't know if he got knocked out, but a lot of times when guys get into that type of state, they're better than just being groggy. It was unfortunate.\" He will need to be monitored the rest of the week in practice. ",
+      "link": "https://www.fantasypros.com/nfl/news/623719/christian-watson-still-concussion-protocol.php",
+      "player_id": 23886,
       "sport_id": "NFL",
-      "team_id": "KC",
-      "title": "Josh Downs snags one pass in loss"
+      "team_id": "GB",
+      "title": "Christian Watson still in concussion protocol "
     },
     {
-      "author": "Garrett Ball",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Results"
+        "Injury"
       ],
-      "created": "2026-11-29 21:36:58",
-      "created_formated": "Sun, Nov 29th 9:36pm UTC",
-      "desc": "Rashee Rice caught two of five targets for 19 yards in the Chiefs' 13-10 loss to the Bills on Thanksgiving.",
-      "id": 623359,
-      "impact": "Rice struggled along with the rest of the offense, failing to get much going on his five targets. He's been a mid-WR2 for much of the last few weeks, and it's likely to continue being that way against the Rams on Thursday.",
-      "link": "https://www.fantasypros.com/nfl/news/623359/rashee-rice-snags-two-passes-loss.php",
-      "player_id": 23113,
+      "created": "2026-11-30 21:10:42",
+      "created_formated": "Mon, Nov 30th 9:10pm UTC",
+      "desc": "Jonathan Brooks (groin) has been ruled out for Week 12 by the Carolina Panthers according to Mike Kaye.",
+      "id": 623709,
+      "impact": "Brooks was able practice in some capacity throughout last week leading up to the Monday night contest against the Tampa Bay Buccaneers, but the team opted against activating the running back in time to suit up. Chuba Hubbard should once again see the majority of backfield work for head coach Dave Caneles Monday night.",
+      "link": "https://www.fantasypros.com/nfl/news/623709/jonathan-brooks-groin-ruled-out-week-12.php",
+      "player_id": 26148,
       "sport_id": "NFL",
-      "team_id": "KC",
-      "title": "Rashee Rice snags two passes in loss"
+      "team_id": "CAR",
+      "title": "Jonathan Brooks (groin) ruled out for Week 12"
     },
     {
-      "author": "Garrett Ball",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Results"
+        "Injury"
       ],
-      "created": "2026-11-30 02:13:45",
-      "created_formated": "Mon, Nov 30th 2:13am UTC",
-      "desc": "Riley Patterson hit three of four field goal attempts and hit both of his PATs in the Ravens' 26-23 loss to the Texans on Sunday.",
-      "id": 623440,
-      "impact": "Patterson had a good game all said and done, but his missed field goal looms large over the final result. Still, it's not solely on his shoulders, but fans will certainly be wondering, \"What if?\" He should be in position to have another good performance next week against the Bucs.",
-      "link": "https://www.fantasypros.com/nfl/news/623440/riley-patterson-goes-11-kicking-points-loss.php",
-      "player_id": 23370,
+      "created": "2026-11-30 20:38:47",
+      "created_formated": "Mon, Nov 30th 8:38pm UTC",
+      "desc": "Malachi Lawrence (ankle) had his practice window opened by the Dallas Cowboys Monday according to the organization.",
+      "id": 623706,
+      "impact": "Lawrence will look to clear any further hurdles during the 21-day practice window in hopes of returning to boost an underwhelming Dallas front seven late in the season.",
+      "link": "https://www.fantasypros.com/nfl/news/623706/malachi-lawrence-ankle-has-practice-window-opened.php",
+      "player_id": 28203,
       "sport_id": "NFL",
-      "team_id": "BAL",
-      "title": "Riley Patterson goes for 11 kicking points in loss"
+      "team_id": "DAL",
+      "title": "Malachi Lawrence (ankle) has practice window opened"
     },
     {
-      "author": "Garrett Ball",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Results"
+        "Injury"
       ],
-      "created": "2026-11-30 02:09:40",
-      "created_formated": "Mon, Nov 30th 2:09am UTC",
-      "desc": "Matt Hibner caught two of three targets for 37 yards in the Ravens' 26-23 loss to the Texans.",
-      "id": 623439,
-      "impact": "Hibner led the way for the Ravens' tight ends in this game, outpacing Mark Andrews in yards but matching him in targets and receptions. He's an interesting dynasty asset, but not one you can start right now.",
-      "link": "https://www.fantasypros.com/nfl/news/623439/matt-hibner-snags-two-passes-loss-to-houston.php",
-      "player_id": 28168,
+      "created": "2026-11-30 20:35:24",
+      "created_formated": "Mon, Nov 30th 8:35pm UTC",
+      "desc": "Treylon Burks (hip) will be limited in practice sessions this week according to JP Finlay.",
+      "id": 623704,
+      "impact": "Burks is not expected to miss time according to head coach Dan Quinn, but the wideout will practice conservatively while potentially sliding into a WR2 role behind Stefon Diggs heading into Week 13.",
+      "link": "https://www.fantasypros.com/nfl/news/623704/treylon-burks-hip-to-be-limited-practice.php",
+      "player_id": 22905,
       "sport_id": "NFL",
-      "team_id": "BAL",
-      "title": "Matt Hibner snags two passes in loss to Houston"
+      "team_id": "WAS",
+      "title": "Treylon Burks (hip) to be limited in practice "
     },
     {
-      "author": "Garrett Ball",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Results"
+        "Injury"
       ],
-      "created": "2026-11-30 02:07:23",
-      "created_formated": "Mon, Nov 30th 2:07am UTC",
-      "desc": "Mark Andrews caught two of three targets for 20 yards in the Ravens' 26-23 loss to the Texans on Sunday.",
-      "id": 623438,
-      "impact": "After what looked like a promising start with Jacoby Brissett, Andrews now has two straight dud games. He'll have his good games, but he's tough to trust for fantasy.",
-      "link": "https://www.fantasypros.com/nfl/news/623438/mark-andrews-goes-20-yards-loss-to-houston.php",
-      "player_id": 17269,
+      "created": "2026-11-30 20:31:37",
+      "created_formated": "Mon, Nov 30th 8:31pm UTC",
+      "desc": "Luke McCaffrey (neck) will undergo further testing after suffering a stinger according to John Keim.",
+      "id": 623700,
+      "impact": "McCaffrey will hope for the best case scenario after suffering the injury Sunday, offering the majority of his value in the return game for head coach Dan Quinn to this point.",
+      "link": "https://www.fantasypros.com/nfl/news/623700/luke-mccaffrey-neck-to-undergo-testing.php",
+      "player_id": 26328,
       "sport_id": "NFL",
-      "team_id": "BAL",
-      "title": "Mark Andrews goes for 20 yards in loss to Houston"
+      "team_id": "WAS",
+      "title": "Luke McCaffrey (neck) to undergo testing"
     },
     {
-      "author": "Garrett Ball",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
-        "News",
-        "Results"
+        "News"
       ],
-      "created": "2026-11-30 01:51:02",
-      "created_formated": "Mon, Nov 30th 1:51am UTC",
-      "desc": "Justice Hill ran eight times for 41 yards and a touchdown, also catching two of three targets for 24 yards in the Ravens' 26-23 loss to the Texans on Sunday.",
-      "id": 623437,
-      "impact": "Hill only had 10 touches in this game, but he made it count for fantasy, punching in a score as well as running for 5.1 yards per carry. He's becoming more and more of a reliable flex play every week, and should continue to be, especially if he keeps seeing the receiving work.",
-      "link": "https://www.fantasypros.com/nfl/news/623437/justice-hill-punches-touchdown-loss-to-texans.php",
-      "player_id": 18256,
+      "created": "2026-11-30 19:44:04",
+      "created_formated": "Mon, Nov 30th 7:44pm UTC",
+      "desc": "The Bears signed RB Dameon Pierce. ",
+      "id": 623672,
+      "impact": "Pierce was recently released by the Eagles. He will add depth in the backfield for Chicago. ",
+      "link": "https://www.fantasypros.com/nfl/news/623672/dameon-pierce-signs-with-bears.php",
+      "player_id": 22947,
       "sport_id": "NFL",
-      "team_id": "BAL",
-      "title": "Justice Hill punches in touchdown in loss to Texans"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-11-30 01:30:34",
-      "created_formated": "Mon, Nov 30th 1:30am UTC",
-      "desc": "Zay Flowers caught five of seven targets for 110 yards and a touchdown in the Ravens' 26-23 loss to the Texans on Sunday.",
-      "id": 623436,
-      "impact": "After a rough stretch of 11 targets for only six yards with low-quality backup QBs, Flowers now has three straight games with at least 74 yards with Jacoby Brissett, with this game being his best by far. His WR1 status has been restored with Brissett at QB.",
-      "link": "https://www.fantasypros.com/nfl/news/623436/zay-flowers-goes-110-yards-loss-to-texans.php",
-      "player_id": 22916,
-      "sport_id": "NFL",
-      "team_id": "BAL",
-      "title": "Zay Flowers goes for 110 yards in loss to Texans"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-11-30 01:17:41",
-      "created_formated": "Mon, Nov 30th 1:17am UTC",
-      "desc": "Derrick Henry ran 20 times for 83 yards and caught one of three targets for three yards in the Ravens' 26-23 loss to the Texans on Sunday.",
-      "id": 623435,
-      "impact": "Henry broke off on a 25-yard run in this game, showing that he can still make explosive plays. Prime Henry likely would have made it a house call, but it was still a great run. He's been a bit up and down recently, but should still be a volume RB2 most weeks.",
-      "link": "https://www.fantasypros.com/nfl/news/623435/derrick-henry-runs-83-yards-loss.php",
-      "player_id": 15514,
-      "sport_id": "NFL",
-      "team_id": "BAL",
-      "title": "Derrick Henry runs for 83 yards in loss"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-11-30 01:05:08",
-      "created_formated": "Mon, Nov 30th 1:05am UTC",
-      "desc": "Jacoby Brissett completed 13 of 27 passes for 251 yards and a touchdown in the Ravens' 26-23 loss to the Texans on Sunday. He also ran four times for four yards.",
-      "id": 623434,
-      "impact": "Brissett struggled to get much going against the Texans' defense, with 132 of his 251 yards coming on two plays. His sub-50% completion percentage is less than optimal, and despite having over 250 passing yards in each of his first three games as the Ravens' starter, he has yet to notch a win. He's their best option for now, but the team badly needs Lamar Jackson to return to reach a ceiling.",
-      "link": "https://www.fantasypros.com/nfl/news/623434/jacoby-brissett-throws-251-yards-loss-to-houston.php",
-      "player_id": 15642,
-      "sport_id": "NFL",
-      "team_id": "BAL",
-      "title": "Jacoby Brissett throws for 251 yards in loss to Houston"
-    },
-    {
-      "author": "Jesse Garcia",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-11-30 00:51:55",
-      "created_formated": "Mon, Nov 30th 12:51am UTC",
-      "desc": "The Colts D/ST allowed 268 rushing yards, 136 rushing yards, and 34 points in a 34-30 loss to the Giants.",
-      "id": 623433,
-      "impact": "The Colts' tallied four sacks and one interception in the loss. They also allowed a punt return in the fourth quarter that gave the Giants the lead and the win. The Colts' defense will have a week off before taking on the Eagles in Week 14. ",
-      "link": "https://www.fantasypros.com/nfl/news/623433/colts-dst-allows-34-points-week-12-loss.php",
-      "player_id": 8130,
-      "sport_id": "NFL",
-      "team_id": "IND",
-      "title": "Colts D/ST allows 34 points in Week 12 loss"
-    },
-    {
-      "author": "Jesse Garcia",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-11-30 00:44:33",
-      "created_formated": "Mon, Nov 30th 12:44am UTC",
-      "desc": "Anthony Richardson Sr. completed 14-of-25 passes for 198 yards and an interception in a 34-30 loss to the Giants. He rushed for 53 yards and a touchdown on 13 carries.",
-      "id": 623429,
-      "impact": "Richardson was making his first start of the season and found the end zone on a one-yard rush in the fourth quarter. Richardson and the Colts will head to their bye week.",
-      "link": "https://www.fantasypros.com/nfl/news/623429/anthony-richardson-sr-solid-first-start-season.php",
-      "player_id": 24347,
-      "sport_id": "NFL",
-      "team_id": "IND",
-      "title": "Anthony Richardson Sr. solid in first start of the season "
-    },
-    {
-      "author": "Jesse Garcia",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-11-30 00:49:30",
-      "created_formated": "Mon, Nov 30th 12:49am UTC",
-      "desc": "Spencer Shrader connected on all three of his field goal attempts and all three extra point attempts in a 34-30 loss to the Giants. ",
-      "id": 623432,
-      "impact": "Shrader needed a bounce back performance after missing two field goals last week. Shrader made field goals from  38, 44, and 49 yards out in the loss. Shrader and the Colts will head to their bye week. ",
-      "link": "https://www.fantasypros.com/nfl/news/623432/spencer-shrader-perfect-week-12-loss.php",
-      "player_id": 26763,
-      "sport_id": "NFL",
-      "team_id": "IND",
-      "title": "Spencer Shrader perfect in Week 12 loss"
-    },
-    {
-      "author": "Jesse Garcia",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-11-30 00:47:51",
-      "created_formated": "Mon, Nov 30th 12:47am UTC",
-      "desc": "Tyler Warren caught 6-of-9 targets for 63 yards in a 34-30 loss to the Giants.",
-      "id": 623431,
-      "impact": "Warren led the team in receptions, receiving yards, and targets in the loss. With Anthony Richardson back at the helm for the Colts, fantasy managers should expect Warren to continue to receive plenty of targets. Warren and the Colts will head to their bye in Week 13. ",
-      "link": "https://www.fantasypros.com/nfl/news/623431/tyler-warren-hauls-six-passes-week-12.php",
-      "player_id": 26434,
-      "sport_id": "NFL",
-      "team_id": "IND",
-      "title": "Tyler Warren hauls in six passes in Week 12 "
+      "team_id": "FA",
+      "title": "Dameon Pierce signs with Bears "
     }
   ],
   "public_api": true,

@@ -331,7 +331,7 @@
       "player_name": "Daniel Jones",
       "points": 103.76,
       "position_id": "QB",
-      "team_id": "FA",
+      "team_id": "ATL",
       "weeks": {
         "1": 10,
         "10": 7.2,
@@ -400,17 +400,18 @@
       }
     },
     {
-      "average": 15.9,
+      "average": 16.1,
       "filename": "deshaun-watson.php",
-      "games": 9,
+      "games": 10,
       "player_id": 16398,
       "player_name": "Deshaun Watson",
-      "points": 143.32,
+      "points": 160.72,
       "position_id": "QB",
       "team_id": "CLE",
       "weeks": {
         "1": 15,
         "10": 22.4,
+        "12": 17.4,
         "2": 19.7,
         "3": 20.3,
         "4": 13.9,
@@ -953,15 +954,16 @@
       }
     },
     {
-      "average": 7.6,
+      "average": 5.7,
       "filename": "shedeur-sanders.php",
-      "games": 3,
+      "games": 4,
       "player_id": 25968,
       "player_name": "Shedeur Sanders",
       "points": 22.759999999999998,
       "position_id": "QB",
       "team_id": "CLE",
       "weeks": {
+        "12": 0,
         "3": 0,
         "8": 0.1,
         "9": 22.7
@@ -1097,17 +1099,18 @@
       }
     },
     {
-      "average": 13.3,
+      "average": 13,
       "filename": "fernando-mendoza.php",
-      "games": 3,
+      "games": 4,
       "player_id": 28013,
       "player_name": "Fernando Mendoza",
-      "points": 40.019999999999996,
+      "points": 51.98,
       "position_id": "QB",
       "team_id": "LV",
       "weeks": {
         "10": 13.9,
         "11": 23.9,
+        "12": 12,
         "5": 2.2
       }
     },

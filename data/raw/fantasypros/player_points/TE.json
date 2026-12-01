@@ -1196,15 +1196,16 @@
     {
       "average": 11.8,
       "filename": "harold-fannin-jr.php",
-      "games": 10,
+      "games": 11,
       "player_id": 27050,
       "player_name": "Harold Fannin Jr.",
-      "points": 118.4,
+      "points": 129.3,
       "position_id": "TE",
       "team_id": "CLE",
       "weeks": {
         "1": 4.1,
         "10": 16.1,
+        "12": 10.9,
         "2": 10.4,
         "3": 24.1,
         "4": 11.7,
@@ -1216,9 +1217,9 @@
       }
     },
     {
-      "average": 1.5,
+      "average": 1.3,
       "filename": "blake-whiteheart.php",
-      "games": 10,
+      "games": 11,
       "player_id": 25657,
       "player_name": "Blake Whiteheart",
       "points": 14.8,
@@ -1227,6 +1228,7 @@
       "weeks": {
         "1": 2.4,
         "10": 0,
+        "12": 0,
         "2": 8.7,
         "3": 0,
         "4": 0,
@@ -1741,18 +1743,19 @@
       }
     },
     {
-      "average": 7.9,
+      "average": 8.8,
       "filename": "michael-mayer.php",
-      "games": 11,
+      "games": 12,
       "player_id": 23056,
       "player_name": "Michael Mayer",
-      "points": 87,
+      "points": 105.3,
       "position_id": "TE",
       "team_id": "LV",
       "weeks": {
         "1": 9.2,
         "10": 3.8,
         "11": 1.4,
+        "12": 18.3,
         "2": 5.3,
         "3": 12.2,
         "4": 16.2,
@@ -1764,18 +1767,19 @@
       }
     },
     {
-      "average": 0.6,
+      "average": 0.7,
       "filename": "connor-heyward.php",
-      "games": 11,
+      "games": 12,
       "player_id": 24562,
       "player_name": "Connor Heyward",
-      "points": 6.6,
+      "points": 8.6,
       "position_id": "TE",
       "team_id": "LV",
       "weeks": {
         "1": 0.1,
         "10": 2.6,
         "11": 0,
+        "12": 2,
         "2": 0.1,
         "3": 0,
         "4": 1.5,
@@ -2676,7 +2680,7 @@
       "player_name": "Josiah Deguara",
       "points": 0,
       "position_id": "TE",
-      "team_id": "FA",
+      "team_id": "SF",
       "weeks": {
         "4": 0
       }
@@ -3002,14 +3006,15 @@
     {
       "average": 0,
       "filename": "zaire-mitchell-paden.php",
-      "games": 1,
+      "games": 2,
       "player_id": 24853,
       "player_name": "Zaire Mitchell-Paden",
       "points": 0,
       "position_id": "TE",
       "team_id": "CLE",
       "weeks": {
-        "10": 0
+        "10": 0,
+        "12": 0
       }
     },
     {

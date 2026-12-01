@@ -1579,17 +1579,18 @@
       }
     },
     {
-      "average": 8.2,
+      "average": 8.5,
       "filename": "mason-graham.php",
-      "games": 8,
+      "games": 9,
       "player_id": 27010,
       "player_name": "Mason Graham",
-      "points": 65.5,
+      "points": 76.5,
       "position_id": "DT",
       "team_id": "CLE",
       "weeks": {
         "1": 15,
         "10": 1.5,
+        "12": 11,
         "2": 9.5,
         "3": 23.8,
         "4": 0,
@@ -1599,17 +1600,18 @@
       }
     },
     {
-      "average": 4,
+      "average": 4.8,
       "filename": "adin-huntington.php",
-      "games": 10,
+      "games": 11,
       "player_id": 27588,
       "player_name": "Adin Huntington",
-      "points": 40.25,
+      "points": 53,
       "position_id": "DT",
       "team_id": "CLE",
       "weeks": {
         "1": 1.5,
         "10": 0.8,
+        "12": 12.8,
         "2": 0.8,
         "3": 0.8,
         "4": 9.5,
@@ -1621,17 +1623,18 @@
       }
     },
     {
-      "average": 6.1,
+      "average": 6,
       "filename": "isaiah-mcguire.php",
-      "games": 10,
+      "games": 11,
       "player_id": 25299,
       "player_name": "Isaiah McGuire",
-      "points": 61,
+      "points": 66.5,
       "position_id": "DT",
       "team_id": "CLE",
       "weeks": {
         "1": 1.5,
         "10": 9.5,
+        "12": 5.5,
         "2": 7.8,
         "3": 12.8,
         "4": 10.3,
@@ -1643,17 +1646,18 @@
       }
     },
     {
-      "average": 6.1,
+      "average": 7,
       "filename": "maliek-collins.php",
-      "games": 9,
+      "games": 10,
       "player_id": 15533,
       "player_name": "Maliek Collins",
-      "points": 54.75,
+      "points": 69.75,
       "position_id": "DT",
       "team_id": "CLE",
       "weeks": {
         "1": 0,
         "10": 0.8,
+        "12": 15,
         "2": 2.3,
         "3": 2.3,
         "4": 13.5,
@@ -2367,18 +2371,19 @@
       }
     },
     {
-      "average": 3.1,
+      "average": 3,
       "filename": "folorunso-fatukasi.php",
-      "games": 11,
+      "games": 12,
       "player_id": 17417,
       "player_name": "Folorunso Fatukasi",
-      "points": 33.75,
+      "points": 36,
       "position_id": "DT",
       "team_id": "LV",
       "weeks": {
         "1": 7.3,
         "10": 6.8,
         "11": 6.8,
+        "12": 2.3,
         "2": 1.5,
         "3": 0,
         "4": 3,
@@ -2390,17 +2395,18 @@
       }
     },
     {
-      "average": 2.4,
+      "average": 2.6,
       "filename": "thomas-booker.php",
-      "games": 8,
+      "games": 9,
       "player_id": 23857,
       "player_name": "Thomas Booker IV",
-      "points": 19,
+      "points": 23,
       "position_id": "DT",
       "team_id": "LV",
       "weeks": {
         "1": 5.5,
         "11": 0,
+        "12": 4,
         "2": 1.5,
         "3": 0,
         "4": 4.5,
@@ -4020,16 +4026,17 @@
       }
     },
     {
-      "average": 1,
+      "average": 3.1,
       "filename": "chris-williams-dt.php",
-      "games": 3,
+      "games": 4,
       "player_id": 19999,
       "player_name": "Chris Williams",
-      "points": 3,
+      "points": 12.5,
       "position_id": "DT",
       "team_id": "LV",
       "weeks": {
         "11": 2.3,
+        "12": 9.5,
         "5": 0,
         "6": 0.8
       }
