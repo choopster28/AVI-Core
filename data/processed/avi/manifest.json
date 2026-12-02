@@ -66,7 +66,7 @@
       "TE": 24,
       "WR": 64
     },
-    "player_points": "Ranked PPR points/game and season points, with up to 25% recent-four-game lower-half consistency adjustment; small samples receive reduced consistency weight",
+    "player_points": "Ranked season PPR/game (85% of base) and season points (15% of base), with lower-median consistency over up to eight games; consistency weight rises to 25% at four games and tapers to 10% at eight games",
     "weekly_ceiling": "best completed-week PPR rank within the same fantasy-relevant positional pool"
   },
   "record_counts": {
