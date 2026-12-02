@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from pathlib import Path
-from statistics import median
+from statistics import median_low
 from typing import Any
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
@@ -289,7 +289,7 @@ def _player_point_components(points: dict[str, dict[str, Any]]) -> dict[str, flo
     for avi_id, record in points.items():
         weeks = record.get("weeks") or {}
         recent = [value for _, value in sorted(weeks.items())[-8:]]
-        weekly_records[avi_id] = {**record, "typical_game": median(recent) if recent else 0.0}
+        weekly_records[avi_id] = {**record, "typical_game": median_low(recent) if recent else 0.0}
     stability = _rank_scores(weekly_records, "typical_game")
     result: dict[str, float] = {}
     for avi_id, record in points.items():
@@ -298,11 +298,16 @@ def _player_point_components(points: dict[str, dict[str, Any]]) -> dict[str, flo
         stability_score = stability.get(avi_id, 0.0)
         # Season-long per-game output remains dominant; cumulative points
         # provide a smaller availability signal rather than double-counting it.
-        reliability = min(1.0, len(record.get("weeks") or {}) / 8.0)
+        games = len(record.get("weeks") or {})
+        # Small samples need stronger spike protection; taper to 10% once
+        # eight games establish a reliable season-long production baseline.
+        consistency_weight = 0.25 * min(1.0, games / 4.0)
+        if games > 4:
+            consistency_weight = 0.25 - 0.15 * min(1.0, (games - 4) / 4.0)
         base_score = 0.85 * ppg_score + 0.15 * total_score
         result[avi_id] = round(
-            (1.0 - 0.10 * reliability) * base_score
-            + 0.10 * reliability * stability_score,
+            (1.0 - consistency_weight) * base_score
+            + consistency_weight * stability_score,
             1,
         )
     return result
@@ -510,7 +515,7 @@ def apply_in_season_transition(*, offline: bool = False) -> dict[str, Any]:
     )
     manifest["injury_rebound_policy"] = "Bounded credit for verified current injuries with missed games and established healthy ceiling; never applied to healthy underperformers or unproven upside."
     manifest["production_component_policy"] = {
-        "player_points": "Ranked season PPR/game (85% of base) and season points (15% of base), with up to 10% eight-game median consistency adjustment; small samples receive reduced consistency weight",
+        "player_points": "Ranked season PPR/game (85% of base) and season points (15% of base), with lower-median consistency over up to eight games; consistency weight rises to 25% at four games and tapers to 10% at eight games",
         "weekly_ceiling": "best completed-week PPR rank within the same fantasy-relevant positional pool",
         "fantasy_relevant_pool": FANTASY_RELEVANT_POOL,
     }
