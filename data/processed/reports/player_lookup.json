@@ -219,18 +219,6 @@
     {
       "active": true,
       "availability": "available",
-      "avi_id": "AVI-00006783",
-      "c_avi": 19.0,
-      "d_avi": 53.7,
-      "nfl_team": "CLE",
-      "player_name": "Jerry Jeudy",
-      "position": "WR",
-      "sleeper_id": "6783",
-      "status": "Active"
-    },
-    {
-      "active": true,
-      "availability": "available",
       "avi_id": "AVI-00013288",
       "c_avi": 18.6,
       "d_avi": 63.5,
@@ -1138,6 +1126,18 @@
       "player_name": "Charlie Kolar",
       "position": "TE",
       "sleeper_id": "8127",
+      "status": "Active"
+    },
+    {
+      "active": true,
+      "availability": "available",
+      "avi_id": "AVI-00005857",
+      "c_avi": 13.4,
+      "d_avi": 47.8,
+      "nfl_team": "NO",
+      "player_name": "Noah Fant",
+      "position": "TE",
+      "sleeper_id": "5857",
       "status": "Active"
     },
     {
@@ -4765,6 +4765,22 @@
     {
       "active": true,
       "availability": "rostered",
+      "avi_id": "AVI-00006783",
+      "c_avi": 19.0,
+      "d_avi": 53.7,
+      "nfl_team": "CLE",
+      "owner_id": "863881053000011776",
+      "player_name": "Jerry Jeudy",
+      "position": "WR",
+      "roster_id": 9,
+      "sleeper_id": "6783",
+      "status": "Active",
+      "team_file": "09_Big_Balder_Brand.md",
+      "team_name": "Big Balder Brand"
+    },
+    {
+      "active": true,
+      "availability": "rostered",
       "avi_id": "AVI-00006770",
       "c_avi": 92.2,
       "d_avi": 89.4,
@@ -5705,22 +5721,6 @@
       "status": "Active",
       "team_file": "09_Big_Balder_Brand.md",
       "team_name": "Big Balder Brand"
-    },
-    {
-      "active": true,
-      "availability": "rostered",
-      "avi_id": "AVI-00005857",
-      "c_avi": 13.4,
-      "d_avi": 47.8,
-      "nfl_team": "NO",
-      "owner_id": "737531831641128960",
-      "player_name": "Noah Fant",
-      "position": "TE",
-      "roster_id": 7,
-      "sleeper_id": "5857",
-      "status": "Active",
-      "team_file": "07_Badland_Banditos.md",
-      "team_name": "Badland Banditos "
     },
     {
       "active": true,
