@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+from statistics import median
 from typing import Any
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
@@ -282,27 +283,26 @@ def _player_point_components(points: dict[str, dict[str, Any]]) -> dict[str, flo
     """Blend PPR/game and season production inside a fantasy-relevant pool."""
     ppg = _rank_scores(points, "raw_points")
     total = _rank_scores(points, "season_points")
-    # The lower-half average of the four most recent completed games rewards
-    # sustainable weekly output, rather than two isolated spike performances.
+    # Use a longer typical-game sample. Two poor games must not dominate
+    # the consistency signal, and two spike games must not establish a breakout.
     weekly_records = {}
     for avi_id, record in points.items():
         weeks = record.get("weeks") or {}
-        last_four = [value for _, value in sorted(weeks.items())[-4:]]
-        lower_half = sorted(last_four)[:(len(last_four) + 1) // 2]
-        weekly_records[avi_id] = {**record, "recent_floor": sum(lower_half) / len(lower_half) if lower_half else 0.0}
-    stability = _rank_scores(weekly_records, "recent_floor")
+        recent = [value for _, value in sorted(weeks.items())[-8:]]
+        weekly_records[avi_id] = {**record, "typical_game": median(recent) if recent else 0.0}
+    stability = _rank_scores(weekly_records, "typical_game")
     result: dict[str, float] = {}
     for avi_id, record in points.items():
         ppg_score = ppg.get(avi_id, 0.0)
         total_score = total.get(avi_id, 0.0)
         stability_score = stability.get(avi_id, 0.0)
-        # With fewer than four observed games, reduce reliance on a volatile
-        # recent floor rather than treating two big weeks as established form.
-        reliability = min(1.0, len(record.get("weeks") or {}) / 4.0)
-        base_score = 0.70 * ppg_score + 0.30 * total_score
+        # Season-long per-game output remains dominant; cumulative points
+        # provide a smaller availability signal rather than double-counting it.
+        reliability = min(1.0, len(record.get("weeks") or {}) / 8.0)
+        base_score = 0.85 * ppg_score + 0.15 * total_score
         result[avi_id] = round(
-            (1.0 - 0.25 * reliability) * base_score
-            + 0.25 * reliability * stability_score,
+            (1.0 - 0.10 * reliability) * base_score
+            + 0.10 * reliability * stability_score,
             1,
         )
     return result
@@ -510,7 +510,7 @@ def apply_in_season_transition(*, offline: bool = False) -> dict[str, Any]:
     )
     manifest["injury_rebound_policy"] = "Bounded credit for verified current injuries with missed games and established healthy ceiling; never applied to healthy underperformers or unproven upside."
     manifest["production_component_policy"] = {
-        "player_points": "Ranked PPR points/game and season points, with up to 25% recent-four-game lower-half consistency adjustment; small samples receive reduced consistency weight",
+        "player_points": "Ranked season PPR/game (85% of base) and season points (15% of base), with up to 10% eight-game median consistency adjustment; small samples receive reduced consistency weight",
         "weekly_ceiling": "best completed-week PPR rank within the same fantasy-relevant positional pool",
         "fantasy_relevant_pool": FANTASY_RELEVANT_POOL,
     }
