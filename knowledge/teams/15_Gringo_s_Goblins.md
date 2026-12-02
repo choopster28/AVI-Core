@@ -25,12 +25,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - championship_lineup_c_avi_avg: 54.65
 - offensive_roster_c_avi_sum: 596.0
 - offensive_roster_c_avi_avg: 39.73
-- offensive_roster_d_avi_sum: 1074.4
-- offensive_roster_d_avi_avg: 71.63
+- offensive_roster_d_avi_sum: 1073.7
+- offensive_roster_d_avi_avg: 71.58
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
-- QB: Bo Nix | C-AVI: 21.8 | D-AVI: 67.8
+- QB: Bo Nix | C-AVI: 21.8 | D-AVI: 67.1
 - RB: Kyren Williams | C-AVI: 78.5 | D-AVI: 89.2
 - RB: Aaron Jones Sr. | C-AVI: 46.6 | D-AVI: 69.9
 - WR: Christian Watson | C-AVI: 84.1 | D-AVI: 90.5
@@ -54,7 +54,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 26.0
 - Championship AVI (C-AVI, 0-100): 21.8
-- Dynasty AVI (D-AVI, 0-100): 67.8
+- Dynasty AVI (D-AVI, 0-100): 67.1
 - Projected PPR points: 295.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

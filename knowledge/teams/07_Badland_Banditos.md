@@ -14,19 +14,19 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 
 ## Roster Counts
 - total_players: 22
-- offense: 18
+- offense: 17
 - kickers: 1
-- idp: 3
+- idp: 4
 - other: 0
 - keepers: 4
 
 ## Raw Team Score Inputs, Not Static Rankings
 - championship_lineup_c_avi_sum: 571.4
 - championship_lineup_c_avi_avg: 71.42
-- offensive_roster_c_avi_sum: 843.2
-- offensive_roster_c_avi_avg: 49.60
-- offensive_roster_d_avi_sum: 1245.6
-- offensive_roster_d_avi_avg: 73.27
+- offensive_roster_c_avi_sum: 829.8
+- offensive_roster_c_avi_avg: 51.86
+- offensive_roster_d_avi_sum: 1197.1
+- offensive_roster_d_avi_avg: 74.82
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -71,7 +71,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 29.0
 - Championship AVI (C-AVI, 0-100): 14.8
-- Dynasty AVI (D-AVI, 0-100): 54.9
+- Dynasty AVI (D-AVI, 0-100): 54.2
 - Projected PPR points: 223.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -331,23 +331,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Noah Fant
-- Player name: Noah Fant
-- Player ID: 5857
-- Current owner team: Badland Banditos 
-- Current owner roster ID: 7
-- Position: TE
-- Fantasy positions: ['TE']
-- NFL team: NO
-- Active: True
-- Status: Active
-- Age: 29.0
-- Championship AVI (C-AVI, 0-100): 13.4
-- Dynasty AVI (D-AVI, 0-100): 47.8
-- Projected PPR points: 36.6
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
 ### PLAYER: Chase McLaughlin
 - Player name: Chase McLaughlin
 - Player ID: 6650
@@ -363,6 +346,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None
 - Category: kicker
+- Valuation status: EXCLUDED_FROM_AVI
+
+### PLAYER: Blake Cashman
+- Player name: Blake Cashman
+- Player ID: 6217
+- Current owner team: Badland Banditos 
+- Current owner roster ID: 7
+- Position: LB
+- Fantasy positions: ['LB']
+- NFL team: MIN
+- Active: True
+- Status: Active
+- Age: 30.0
+- Championship AVI (C-AVI, 0-100): None
+- Dynasty AVI (D-AVI, 0-100): None
+- Projected PPR points: None
+- Category: idp
 - Valuation status: EXCLUDED_FROM_AVI
 
 ### PLAYER: Devin Lloyd

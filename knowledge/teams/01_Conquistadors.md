@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 1
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 656.8
-- championship_lineup_c_avi_avg: 82.10
-- offensive_roster_c_avi_sum: 823.1
-- offensive_roster_c_avi_avg: 45.73
-- offensive_roster_d_avi_sum: 1332.8
-- offensive_roster_d_avi_avg: 74.04
+- championship_lineup_c_avi_sum: 655.3
+- championship_lineup_c_avi_avg: 81.91
+- offensive_roster_c_avi_sum: 821.6
+- offensive_roster_c_avi_avg: 45.64
+- offensive_roster_d_avi_sum: 1332.6
+- offensive_roster_d_avi_avg: 74.03
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -36,7 +36,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: George Pickens | C-AVI: 89.6 | D-AVI: 93.5
 - WR: Matthew Golden | C-AVI: 79.0 | D-AVI: 89.9
 - TE: Isaiah Likely | C-AVI: 85.5 | D-AVI: 88.0
-- FLEX: Harold Fannin Jr. | C-AVI: 77.8 | D-AVI: 88.0
+- FLEX: Harold Fannin Jr. | C-AVI: 76.3 | D-AVI: 87.8
 - FLEX: Breece Hall | C-AVI: 61.3 | D-AVI: 87.8
 
 ## Current Roster — All Player Cards
@@ -342,8 +342,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 22.0
-- Championship AVI (C-AVI, 0-100): 77.8
-- Dynasty AVI (D-AVI, 0-100): 88.0
+- Championship AVI (C-AVI, 0-100): 76.3
+- Dynasty AVI (D-AVI, 0-100): 87.8
 - Projected PPR points: 180.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

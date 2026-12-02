@@ -25,12 +25,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - championship_lineup_c_avi_avg: 73.31
 - offensive_roster_c_avi_sum: 693.6
 - offensive_roster_c_avi_avg: 53.35
-- offensive_roster_d_avi_sum: 990.3
-- offensive_roster_d_avi_avg: 76.18
+- offensive_roster_d_avi_sum: 991.0
+- offensive_roster_d_avi_avg: 76.23
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
-- QB: Brock Purdy | C-AVI: 80.1 | D-AVI: 85.1
+- QB: Brock Purdy | C-AVI: 80.1 | D-AVI: 85.8
 - RB: D'Andre Swift | C-AVI: 81.2 | D-AVI: 87.8
 - RB: Tony Pollard | C-AVI: 70.9 | D-AVI: 80.4
 - WR: Amon-Ra St. Brown | C-AVI: 94.7 | D-AVI: 98.4
@@ -54,7 +54,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 26.0
 - Championship AVI (C-AVI, 0-100): 80.1
-- Dynasty AVI (D-AVI, 0-100): 85.1
+- Dynasty AVI (D-AVI, 0-100): 85.8
 - Projected PPR points: 303.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

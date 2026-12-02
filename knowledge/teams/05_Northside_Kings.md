@@ -382,14 +382,14 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: idp
 - Valuation status: EXCLUDED_FROM_AVI
 
-### PLAYER: Jamien Sherwood
-- Player name: Jamien Sherwood
-- Player ID: 7841
+### PLAYER: Payton Wilson
+- Player name: Payton Wilson
+- Player ID: 11727
 - Current owner team: Northside Kings 
 - Current owner roster ID: 5
 - Position: LB
 - Fantasy positions: ['LB']
-- NFL team: NYJ
+- NFL team: PIT
 - Active: True
 - Status: Active
 - Age: 26.0
@@ -399,17 +399,17 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: idp
 - Valuation status: EXCLUDED_FROM_AVI
 
-### PLAYER: Malaki Starks
-- Player name: Malaki Starks
-- Player ID: 12567
+### PLAYER: Brandon Jones
+- Player name: Brandon Jones
+- Player ID: 6911
 - Current owner team: Northside Kings 
 - Current owner roster ID: 5
 - Position: DB
 - Fantasy positions: ['DB']
-- NFL team: BAL
+- NFL team: DEN
 - Active: True
 - Status: Active
-- Age: 23.0
+- Age: 28.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None

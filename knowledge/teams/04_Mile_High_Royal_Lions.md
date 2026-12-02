@@ -25,8 +25,8 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - championship_lineup_c_avi_avg: 63.19
 - offensive_roster_c_avi_sum: 692.7
 - offensive_roster_c_avi_avg: 43.29
-- offensive_roster_d_avi_sum: 1180.5
-- offensive_roster_d_avi_avg: 73.78
+- offensive_roster_d_avi_sum: 1181.3
+- offensive_roster_d_avi_avg: 73.83
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -88,7 +88,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 26.0
 - Championship AVI (C-AVI, 0-100): 13.8
-- Dynasty AVI (D-AVI, 0-100): 57.4
+- Dynasty AVI (D-AVI, 0-100): 58.2
 - Projected PPR points: 143.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -314,17 +314,17 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Jason Sanders
-- Player name: Jason Sanders
-- Player ID: 5119
+### PLAYER: Dominic Zvada
+- Player name: Dominic Zvada
+- Player ID: 13833
 - Current owner team: Mile High Royal Lions
 - Current owner roster ID: 4
 - Position: K
 - Fantasy positions: ['K']
-- NFL team: NYJ
+- NFL team: NYG
 - Active: True
 - Status: Active
-- Age: 31.0
+- Age: 23.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None
@@ -382,14 +382,14 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: idp
 - Valuation status: EXCLUDED_FROM_AVI
 
-### PLAYER: Dane Belton
-- Player name: Dane Belton
-- Player ID: 8395
+### PLAYER: Jordan Battle
+- Player name: Jordan Battle
+- Player ID: 10927
 - Current owner team: Mile High Royal Lions
 - Current owner roster ID: 4
 - Position: DB
 - Fantasy positions: ['DB']
-- NFL team: NYJ
+- NFL team: CIN
 - Active: True
 - Status: Active
 - Age: 25.0

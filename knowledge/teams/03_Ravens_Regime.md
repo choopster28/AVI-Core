@@ -25,8 +25,8 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - championship_lineup_c_avi_avg: 64.76
 - offensive_roster_c_avi_sum: 705.4
 - offensive_roster_c_avi_avg: 41.49
-- offensive_roster_d_avi_sum: 1253.1
-- offensive_roster_d_avi_avg: 73.71
+- offensive_roster_d_avi_sum: 1252.4
+- offensive_roster_d_avi_avg: 73.67
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -88,7 +88,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Inactive
 - Age: 29.0
 - Championship AVI (C-AVI, 0-100): 20.0
-- Dynasty AVI (D-AVI, 0-100): 76.4
+- Dynasty AVI (D-AVI, 0-100): 75.7
 - Projected PPR points: 326.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -382,17 +382,17 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: idp
 - Valuation status: EXCLUDED_FROM_AVI
 
-### PLAYER: Chris Johnson
-- Player name: Chris Johnson
-- Player ID: 13370
+### PLAYER: Byron Murphy Jr.
+- Player name: Byron Murphy Jr.
+- Player ID: 5864
 - Current owner team: Ravens Regime 
 - Current owner roster ID: 3
 - Position: DB
 - Fantasy positions: ['DB']
-- NFL team: MIA
+- NFL team: MIN
 - Active: True
 - Status: Active
-- Age: 22.0
+- Age: 28.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None

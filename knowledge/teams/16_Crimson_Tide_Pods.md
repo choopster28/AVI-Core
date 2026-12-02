@@ -25,8 +25,8 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - championship_lineup_c_avi_avg: 27.77
 - offensive_roster_c_avi_sum: 335.7
 - offensive_roster_c_avi_avg: 22.38
-- offensive_roster_d_avi_sum: 975.1
-- offensive_roster_d_avi_avg: 65.01
+- offensive_roster_d_avi_sum: 976.5
+- offensive_roster_d_avi_avg: 65.10
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -71,7 +71,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 24.0
 - Championship AVI (C-AVI, 0-100): 16.8
-- Dynasty AVI (D-AVI, 0-100): 49.7
+- Dynasty AVI (D-AVI, 0-100): 51.1
 - Projected PPR points: 21.3
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -297,17 +297,17 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Harrison Butker
-- Player name: Harrison Butker
-- Player ID: 4227
+### PLAYER: Jason Myers
+- Player name: Jason Myers
+- Player ID: 2747
 - Current owner team: Crimson Tide Pods
 - Current owner roster ID: 16
 - Position: K
 - Fantasy positions: ['K']
-- NFL team: KC
+- NFL team: SEA
 - Active: True
 - Status: Active
-- Age: 31.0
+- Age: 35.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None

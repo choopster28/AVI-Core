@@ -2093,7 +2093,7 @@
     {
       "cbs_player_id": "1631476",
       "player_age": "36",
-      "player_bye_week": null,
+      "player_bye_week": "6",
       "player_ecr_delta": null,
       "player_eligibility": "LB",
       "player_filename": "bobby-wagner.php",
@@ -2106,7 +2106,7 @@
       "player_position_id": "LB",
       "player_positions": "LB",
       "player_short_name": "B. Wagner",
-      "player_team_id": "FA",
+      "player_team_id": "DET",
       "player_yahoo_id": "25757",
       "player_yahoo_positions": "LB",
       "pos_rank": "LB68",
