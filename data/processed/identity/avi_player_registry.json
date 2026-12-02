@@ -57,8 +57,8 @@
     "avi_id": "AVI-00006828",
     "canonical_name": "AJ Dillon",
     "match": {
-      "confidence": "verified",
-      "method": "exact_name_position_unique"
+      "confidence": "review",
+      "method": "exact_name_position"
     },
     "nfl_team": "CAR",
     "normalized_name": "aj dillon",
@@ -5407,8 +5407,8 @@
     "avi_id": "AVI-00007049",
     "canonical_name": "Jauan Jennings",
     "match": {
-      "confidence": "verified",
-      "method": "exact_name_position_unique"
+      "confidence": "review",
+      "method": "exact_name_position"
     },
     "nfl_team": "MIN",
     "normalized_name": "jauan jennings",

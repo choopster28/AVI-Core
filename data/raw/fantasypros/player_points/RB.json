@@ -125,9 +125,9 @@
       }
     },
     {
-      "average": 0.6,
+      "average": 0.5,
       "filename": "reggie-gilliam.php",
-      "games": 5,
+      "games": 6,
       "player_id": 19844,
       "player_name": "Reggie Gilliam",
       "points": 3,
@@ -136,6 +136,7 @@
       "weeks": {
         "1": 0,
         "10": 1.6,
+        "12": 0,
         "2": 1.4,
         "3": 0,
         "4": 0
@@ -251,9 +252,9 @@
       }
     },
     {
-      "average": 3.5,
+      "average": 3.1,
       "filename": "kyle-juszczyk.php",
-      "games": 9,
+      "games": 10,
       "player_id": 11798,
       "player_name": "Kyle Juszczyk",
       "points": 31.3,
@@ -263,6 +264,7 @@
         "1": 0,
         "10": 0,
         "11": 3.3,
+        "12": 0,
         "2": 10.7,
         "3": 0,
         "4": 4.8,
@@ -2162,7 +2164,7 @@
     {
       "average": 0.2,
       "filename": "travis-homer.php",
-      "games": 9,
+      "games": 10,
       "player_id": 18616,
       "player_name": "Travis Homer",
       "points": 1.5,
@@ -2171,6 +2173,7 @@
       "weeks": {
         "10": 0,
         "11": 0,
+        "12": 0,
         "2": 1.6,
         "3": 0,
         "4": -0.1,
@@ -2492,7 +2495,7 @@
     {
       "average": 0,
       "filename": "kene-nwangwu.php",
-      "games": 7,
+      "games": 8,
       "player_id": 23249,
       "player_name": "Kene Nwangwu",
       "points": 0,
@@ -2501,6 +2504,7 @@
       "weeks": {
         "10": 0,
         "11": 0,
+        "12": 0,
         "4": 0,
         "5": 0,
         "6": 0,
@@ -2735,9 +2739,9 @@
       }
     },
     {
-      "average": 3,
+      "average": 2.4,
       "filename": "khalil-herbert.php",
-      "games": 4,
+      "games": 5,
       "player_id": 22763,
       "player_name": "Khalil Herbert",
       "points": 11.899999999999999,
@@ -2745,6 +2749,7 @@
       "team_id": "ATL",
       "weeks": {
         "10": 2.7,
+        "12": 0,
         "7": 3.8,
         "8": 2.5,
         "9": 2.9
@@ -2790,7 +2795,7 @@
       "player_name": "Elijah Mitchell",
       "points": 19.700000000000003,
       "position_id": "RB",
-      "team_id": "PHI",
+      "team_id": "FA",
       "weeks": {
         "7": 6.4,
         "8": 7.7,
@@ -2834,7 +2839,7 @@
       "player_name": "Cody Schrader",
       "points": 3,
       "position_id": "RB",
-      "team_id": "FA",
+      "team_id": "DEN",
       "weeks": {
         "11": 0.3,
         "12": 2.7,
@@ -2845,14 +2850,15 @@
     {
       "average": 0,
       "filename": "jaydon-blue.php",
-      "games": 3,
+      "games": 4,
       "player_id": 24344,
       "player_name": "Jaydon Blue",
       "points": -0.10000000000000009,
       "position_id": "RB",
-      "team_id": "PHI",
+      "team_id": "FA",
       "weeks": {
         "11": -2,
+        "12": 0,
         "8": 1.9,
         "9": 0
       }
