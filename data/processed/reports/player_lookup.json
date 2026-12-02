@@ -22,7 +22,7 @@
       "player_name": "Deshaun Watson",
       "position": "QB",
       "sleeper_id": "4017",
-      "status": "Active"
+      "status": "Inactive"
     },
     {
       "active": true,
@@ -5462,7 +5462,7 @@
       "position": "WR",
       "roster_id": 5,
       "sleeper_id": "11610",
-      "status": "Active",
+      "status": "Inactive",
       "team_file": "05_Northside_Kings.md",
       "team_name": "Northside Kings "
     },
@@ -6566,7 +6566,7 @@
       "position": "QB",
       "roster_id": 11,
       "sleeper_id": "12545",
-      "status": "Active",
+      "status": "Inactive",
       "team_file": "11_Corgi_Loaf_Baking_Co.md",
       "team_name": "Corgi Loaf Baking Co. "
     },
