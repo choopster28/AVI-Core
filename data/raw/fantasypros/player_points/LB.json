@@ -1536,7 +1536,7 @@
       "player_name": "Mohamoud Diabate",
       "points": 3,
       "position_id": "LB",
-      "team_id": "FA",
+      "team_id": "GB",
       "weeks": {
         "1": 0,
         "10": 3
@@ -3450,7 +3450,7 @@
       "player_name": "Von Miller",
       "points": 16.5,
       "position_id": "LB",
-      "team_id": "FA",
+      "team_id": "NYG",
       "weeks": {
         "1": 0,
         "10": 0.8,
@@ -4125,19 +4125,19 @@
       }
     },
     {
-      "average": 4.1,
+      "average": 4.2,
       "filename": "ivan-pace-jr.php",
       "games": 11,
       "player_id": 25452,
       "player_name": "Ivan Pace Jr.",
-      "points": 45,
+      "points": 46.5,
       "position_id": "LB",
       "team_id": "MIN",
       "weeks": {
         "1": 4,
         "10": 3.8,
         "11": 3.8,
-        "12": 15.3,
+        "12": 16.8,
         "2": 2.3,
         "3": 3.5,
         "4": 0.8,
@@ -5121,7 +5121,7 @@
       "player_name": "Jacob Bobenmoyer",
       "points": 0,
       "position_id": "LB",
-      "team_id": "FA",
+      "team_id": "SEA",
       "weeks": {
         "10": 0,
         "6": 0

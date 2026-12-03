@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 872509429436829696
 - Division: 2
 - Waiver position: 11
-- Last updated from Sleeper exports: 2026-12-02
+- Last updated from Sleeper exports: 2026-12-03
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -25,8 +25,8 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - championship_lineup_c_avi_avg: 59.52
 - offensive_roster_c_avi_sum: 640.8
 - offensive_roster_c_avi_avg: 40.05
-- offensive_roster_d_avi_sum: 1122.2
-- offensive_roster_d_avi_avg: 70.14
+- offensive_roster_d_avi_sum: 1120.6
+- offensive_roster_d_avi_avg: 70.04
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -35,7 +35,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Chase Brown | C-AVI: 67.9 | D-AVI: 88.8
 - WR: Parker Washington | C-AVI: 77.4 | D-AVI: 91.7
 - WR: Ladd McConkey | C-AVI: 48.4 | D-AVI: 82.8
-- TE: Mike Gesicki | C-AVI: 45.1 | D-AVI: 63.9
+- TE: Mike Gesicki | C-AVI: 45.1 | D-AVI: 62.8
 - FLEX: Travis Etienne Jr. | C-AVI: 38.2 | D-AVI: 77.8
 - FLEX: Kyle Pitts Sr. | C-AVI: 32.3 | D-AVI: 76.4
 
@@ -258,7 +258,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 31.0
 - Championship AVI (C-AVI, 0-100): 45.1
-- Dynasty AVI (D-AVI, 0-100): 63.9
+- Dynasty AVI (D-AVI, 0-100): 62.8
 - Projected PPR points: 104.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -292,7 +292,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 25.0
 - Championship AVI (C-AVI, 0-100): 16.5
-- Dynasty AVI (D-AVI, 0-100): 56.9
+- Dynasty AVI (D-AVI, 0-100): 56.4
 - Projected PPR points: 85.1
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 990097041671892992
 - Division: 4
 - Waiver position: 4
-- Last updated from Sleeper exports: 2026-12-02
+- Last updated from Sleeper exports: 2026-12-03
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,21 +21,21 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 437.2
-- championship_lineup_c_avi_avg: 54.65
-- offensive_roster_c_avi_sum: 596.0
-- offensive_roster_c_avi_avg: 39.73
-- offensive_roster_d_avi_sum: 1073.7
-- offensive_roster_d_avi_avg: 71.58
+- championship_lineup_c_avi_sum: 438.7
+- championship_lineup_c_avi_avg: 54.84
+- offensive_roster_c_avi_sum: 609.0
+- offensive_roster_c_avi_avg: 40.60
+- offensive_roster_d_avi_sum: 1076.4
+- offensive_roster_d_avi_avg: 71.76
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Bo Nix | C-AVI: 21.8 | D-AVI: 67.1
-- RB: Kyren Williams | C-AVI: 78.5 | D-AVI: 89.2
+- RB: Kyren Williams | C-AVI: 80.0 | D-AVI: 89.4
 - RB: Aaron Jones Sr. | C-AVI: 46.6 | D-AVI: 69.9
 - WR: Christian Watson | C-AVI: 84.1 | D-AVI: 90.5
 - WR: Jameson Williams | C-AVI: 73.9 | D-AVI: 87.2
-- TE: Juwan Johnson | C-AVI: 29.4 | D-AVI: 70.1
+- TE: Juwan Johnson | C-AVI: 29.4 | D-AVI: 70.6
 - FLEX: Emeka Egbuka | C-AVI: 60.1 | D-AVI: 86.5
 - FLEX: Braelon Allen | C-AVI: 42.8 | D-AVI: 74.5
 
@@ -87,8 +87,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 26.0
-- Championship AVI (C-AVI, 0-100): 78.5
-- Dynasty AVI (D-AVI, 0-100): 89.2
+- Championship AVI (C-AVI, 0-100): 80.0
+- Dynasty AVI (D-AVI, 0-100): 89.4
 - Projected PPR points: 208.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -144,6 +144,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
+### PLAYER: Jonathon Brooks
+- Player name: Jonathon Brooks
+- Player ID: 11583
+- Current owner team: Gringo’s Goblins 
+- Current owner roster ID: 15
+- Position: RB
+- Fantasy positions: ['RB']
+- NFL team: CAR
+- Active: True
+- Status: Active
+- Age: 23.0
+- Championship AVI (C-AVI, 0-100): 31.5
+- Dynasty AVI (D-AVI, 0-100): 70.2
+- Projected PPR points: 154.9
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
 ### PLAYER: Samaje Perine
 - Player name: Samaje Perine
 - Player ID: 4147
@@ -158,23 +175,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 20.7
 - Dynasty AVI (D-AVI, 0-100): 52.9
 - Projected PPR points: 69.8
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Jonathon Brooks
-- Player name: Jonathon Brooks
-- Player ID: 11583
-- Current owner team: Gringo’s Goblins 
-- Current owner roster ID: 15
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: CAR
-- Active: True
-- Status: Inactive
-- Age: 23.0
-- Championship AVI (C-AVI, 0-100): 20.0
-- Dynasty AVI (D-AVI, 0-100): 68.2
-- Projected PPR points: 154.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -258,7 +258,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 30.0
 - Championship AVI (C-AVI, 0-100): 29.4
-- Dynasty AVI (D-AVI, 0-100): 70.1
+- Dynasty AVI (D-AVI, 0-100): 70.6
 - Projected PPR points: 140.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

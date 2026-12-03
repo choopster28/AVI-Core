@@ -60,7 +60,7 @@
       "confidence": "review",
       "method": "exact_name_position"
     },
-    "nfl_team": "CAR",
+    "nfl_team": "PHI",
     "normalized_name": "aj dillon",
     "position": "RB",
     "source_ids": {
@@ -8113,7 +8113,7 @@
       "confidence": "review",
       "method": "exact_name_position"
     },
-    "nfl_team": "FA",
+    "nfl_team": "DAL",
     "normalized_name": "marquez valdes scantling",
     "position": "WR",
     "source_ids": {

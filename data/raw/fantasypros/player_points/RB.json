@@ -318,7 +318,7 @@
       "player_name": "AJ Dillon",
       "points": 6.6000000000000005,
       "position_id": "RB",
-      "team_id": "FA",
+      "team_id": "PHI",
       "weeks": {
         "1": 2.8,
         "2": -0.3,
@@ -2049,7 +2049,7 @@
       "player_name": "J.K. Dobbins",
       "points": 62.5,
       "position_id": "RB",
-      "team_id": "DEN",
+      "team_id": "FA",
       "weeks": {
         "1": 3.6,
         "11": 0,
@@ -2487,7 +2487,7 @@
       "player_name": "Craig Reynolds",
       "points": 0.4,
       "position_id": "RB",
-      "team_id": "FA",
+      "team_id": "TB",
       "weeks": {
         "4": 0.4
       }
@@ -2520,7 +2520,7 @@
       "player_name": "Dare Ogunbowale",
       "points": 3.8,
       "position_id": "RB",
-      "team_id": "FA",
+      "team_id": "HOU",
       "weeks": {
         "10": 2.5,
         "4": 0,

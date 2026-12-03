@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 872351659366539264
 - Division: 1
 - Waiver position: 12
-- Last updated from Sleeper exports: 2026-12-02
+- Last updated from Sleeper exports: 2026-12-03
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,18 +21,18 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 286.9
-- championship_lineup_c_avi_avg: 35.86
-- offensive_roster_c_avi_sum: 429.9
-- offensive_roster_c_avi_avg: 26.87
-- offensive_roster_d_avi_sum: 1040.6
-- offensive_roster_d_avi_avg: 65.04
+- championship_lineup_c_avi_sum: 281.4
+- championship_lineup_c_avi_avg: 35.17
+- offensive_roster_c_avi_sum: 427.1
+- offensive_roster_c_avi_avg: 26.69
+- offensive_roster_d_avi_sum: 1040.2
+- offensive_roster_d_avi_avg: 65.01
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Jordan Love | C-AVI: 65.9 | D-AVI: 79.4
-- RB: Kenny Gainwell | C-AVI: 22.8 | D-AVI: 67.9
 - RB: MarShawn Lloyd | C-AVI: 21.5 | D-AVI: 60.5
+- RB: Chris Brooks | C-AVI: 17.3 | D-AVI: 47.5
 - WR: Khalil Shakir | C-AVI: 42.1 | D-AVI: 72.2
 - WR: Xavier Worthy | C-AVI: 21.8 | D-AVI: 67.3
 - TE: T.J. Hockenson | C-AVI: 70.8 | D-AVI: 80.6
@@ -93,23 +93,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Kenny Gainwell
-- Player name: Kenny Gainwell
-- Player ID: 7567
-- Current owner team: Northside Kings 
-- Current owner roster ID: 5
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: TB
-- Active: True
-- Status: Active
-- Age: 27.0
-- Championship AVI (C-AVI, 0-100): 22.8
-- Dynasty AVI (D-AVI, 0-100): 67.9
-- Projected PPR points: 152.3
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
 ### PLAYER: MarShawn Lloyd
 - Player name: MarShawn Lloyd
 - Player ID: 11581
@@ -124,6 +107,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 21.5
 - Dynasty AVI (D-AVI, 0-100): 60.5
 - Projected PPR points: 149.0
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Kenny Gainwell
+- Player name: Kenny Gainwell
+- Player ID: 7567
+- Current owner team: Northside Kings 
+- Current owner roster ID: 5
+- Position: RB
+- Fantasy positions: ['RB']
+- NFL team: TB
+- Active: True
+- Status: Inactive
+- Age: 27.0
+- Championship AVI (C-AVI, 0-100): 20.0
+- Dynasty AVI (D-AVI, 0-100): 67.5
+- Projected PPR points: 152.3
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 

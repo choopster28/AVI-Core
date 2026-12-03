@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 737531831641128960
 - Division: 3
 - Waiver position: 10
-- Last updated from Sleeper exports: 2026-12-02
+- Last updated from Sleeper exports: 2026-12-03
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,10 +21,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 4
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 571.4
-- championship_lineup_c_avi_avg: 71.42
-- offensive_roster_c_avi_sum: 829.8
-- offensive_roster_c_avi_avg: 51.86
+- championship_lineup_c_avi_sum: 565.4
+- championship_lineup_c_avi_avg: 70.67
+- offensive_roster_c_avi_sum: 823.8
+- offensive_roster_c_avi_avg: 51.49
 - offensive_roster_d_avi_sum: 1197.1
 - offensive_roster_d_avi_avg: 74.82
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
@@ -34,7 +34,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Kenneth Walker III | C-AVI: 93.5 | D-AVI: 96.4
 - RB: Bucky Irving | C-AVI: 84.3 | D-AVI: 92.1
 - WR: Ja'Marr Chase | C-AVI: 94.0 | D-AVI: 98.7
-- WR: Mike Evans | C-AVI: 74.9 | D-AVI: 82.7
+- WR: Mike Evans | C-AVI: 68.9 | D-AVI: 81.7
 - TE: Cade Otton | C-AVI: 16.8 | D-AVI: 61.4
 - FLEX: Stefon Diggs | C-AVI: 60.0 | D-AVI: 69.2
 - FLEX: Emmett Johnson | C-AVI: 55.7 | D-AVI: 79.0
@@ -172,8 +172,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 33.0
-- Championship AVI (C-AVI, 0-100): 74.9
-- Dynasty AVI (D-AVI, 0-100): 82.7
+- Championship AVI (C-AVI, 0-100): 68.9
+- Dynasty AVI (D-AVI, 0-100): 81.7
 - Projected PPR points: 222.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -326,7 +326,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 32.0
 - Championship AVI (C-AVI, 0-100): 15.0
-- Dynasty AVI (D-AVI, 0-100): 58.1
+- Dynasty AVI (D-AVI, 0-100): 59.1
 - Projected PPR points: 70.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

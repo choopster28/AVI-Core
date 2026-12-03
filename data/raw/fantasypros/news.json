@@ -1,5 +1,5 @@
 {
-  "count": 24,
+  "count": 25,
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
     {
@@ -8,16 +8,345 @@
         "Commentary",
         "News"
       ],
-      "created": "2026-12-01 22:33:40",
-      "created_formated": "Tue, Dec 1st 10:33pm UTC",
-      "desc": "The Eagles waived Jaydon Blue.",
-      "id": 623943,
-      "impact": "Blue could return to the Eagles practice squad. ",
-      "link": "https://www.fantasypros.com/nfl/news/623943/jaydon-blue-waived-by-eagles.php",
-      "player_id": 24344,
+      "created": "2026-12-03 07:50:03",
+      "created_formated": "Thu, Dec 3rd 7:50am UTC",
+      "desc": "The Titans released Bishop Fitzgerald from their practice squad. ",
+      "id": 624272,
+      "impact": "Fitzgerald will figure to seek another opportunity. ",
+      "link": "https://www.fantasypros.com/nfl/news/624272/bishop-fitzgerald-released-by-titans.php",
+      "player_id": 28265,
+      "sport_id": "NFL",
+      "team_id": "PIT",
+      "title": "Bishop Fitzgerald released by Titans"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-03 07:49:16",
+      "created_formated": "Thu, Dec 3rd 7:49am UTC",
+      "desc": "The Titans signed James Proche II to their practice squad. ",
+      "id": 624271,
+      "impact": "Proche will return to Tennessee in a depth role. ",
+      "link": "https://www.fantasypros.com/nfl/news/624271/james-proche-ii-signs-with-titans.php",
+      "player_id": 19359,
+      "sport_id": "NFL",
+      "team_id": "TEN",
+      "title": "James Proche II signs with Titans"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-03 07:48:30",
+      "created_formated": "Thu, Dec 3rd 7:48am UTC",
+      "desc": "The Titans released K Matthew Wright. ",
+      "id": 624270,
+      "impact": "Wright will figure to seek another opportunity. ",
+      "link": "https://www.fantasypros.com/nfl/news/624270/matthew-wright-released-by-titans.php",
+      "player_id": 18779,
+      "sport_id": "NFL",
+      "team_id": "FA",
+      "title": "Matthew Wright released by Titans"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-03 07:47:57",
+      "created_formated": "Thu, Dec 3rd 7:47am UTC",
+      "desc": "The Titans signed DB Nazeeh Johnson to the team's practice squad.",
+      "id": 624269,
+      "impact": "Johnson will add depth in the secondary for Tennessee. ",
+      "link": "https://www.fantasypros.com/nfl/news/624269/nazeeh-johnson-signs-with-titans.php",
+      "player_id": 24582,
+      "sport_id": "NFL",
+      "team_id": "TEN",
+      "title": "Nazeeh Johnson signs with Titans"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-03 07:47:10",
+      "created_formated": "Thu, Dec 3rd 7:47am UTC",
+      "desc": "The Bears waived DB Isaac Yiadom. ",
+      "id": 624268,
+      "impact": "Yiadom will figure to seek another opportunity. ",
+      "link": "https://www.fantasypros.com/nfl/news/624268/isaac-yiadom-waived-by-bears.php",
+      "player_id": 17570,
+      "sport_id": "NFL",
+      "team_id": "FA",
+      "title": "Isaac Yiadom waived by Bears"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-03 07:46:32",
+      "created_formated": "Thu, Dec 3rd 7:46am UTC",
+      "desc": "The Bears designated TE Hayden Large for return from IR. ",
+      "id": 624267,
+      "impact": "Large will have 21 days to officially be activated. ",
+      "link": "https://www.fantasypros.com/nfl/news/624267/hayden-large-has-practice-window-opened-by-bears.php",
+      "player_id": 28597,
+      "sport_id": "NFL",
+      "team_id": "CHI",
+      "title": "Hayden Large has practice window opened by Bears"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-03 07:45:23",
+      "created_formated": "Thu, Dec 3rd 7:45am UTC",
+      "desc": "The Giants signed QB Jake Haener to their active roster. ",
+      "id": 624266,
+      "impact": "Haener will add depth in the quarterback room for the Giants. ",
+      "link": "https://www.fantasypros.com/nfl/news/624266/jake-haener-signs-with-giants-active-roster.php",
+      "player_id": 24728,
+      "sport_id": "NFL",
+      "team_id": "NYG",
+      "title": "Jake Haener signs with Giants active roster "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-03 07:44:37",
+      "created_formated": "Thu, Dec 3rd 7:44am UTC",
+      "desc": "The Eagles released RB Elijah Mitchell. ",
+      "id": 624265,
+      "impact": "Mitchell will seek another opportunity. ",
+      "link": "https://www.fantasypros.com/nfl/news/624265/elijah-mitchell-released-by-eagles.php",
+      "player_id": 17219,
+      "sport_id": "NFL",
+      "team_id": "FA",
+      "title": "Elijah Mitchell released by Eagles "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-03 07:44:05",
+      "created_formated": "Thu, Dec 3rd 7:44am UTC",
+      "desc": "The Eagles released Evan Beerntsen. ",
+      "id": 624264,
+      "impact": "Beerntsen will figure to seek another opportunity. ",
+      "link": "https://www.fantasypros.com/nfl/news/624264/evan-beerntsen-released-by-eagles.php",
+      "player_id": 28495,
+      "sport_id": "NFL",
+      "team_id": "FA",
+      "title": "Evan Beerntsen released by Eagles "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-03 07:43:08",
+      "created_formated": "Thu, Dec 3rd 7:43am UTC",
+      "desc": "The Cardinals released Andrew Billings. ",
+      "id": 624263,
+      "impact": "Billings will figure to seek another opportunity. ",
+      "link": "https://www.fantasypros.com/nfl/news/624263/andrew-billings-released-by-cardinals.php",
+      "player_id": 15523,
+      "sport_id": "NFL",
+      "team_id": "FA",
+      "title": "Andrew Billings released by Cardinals "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-03 07:41:59",
+      "created_formated": "Thu, Dec 3rd 7:41am UTC",
+      "desc": "The Steelers placed DeShon Elliott on injured reserve. ",
+      "id": 624262,
+      "impact": "Elliott will miss at least the next four games for Pittsburgh. ",
+      "link": "https://www.fantasypros.com/nfl/news/624262/deshon-elliott-knee-placed-on-ir.php",
+      "player_id": 17344,
+      "sport_id": "NFL",
+      "team_id": "PIT",
+      "title": "DeShon Elliott (knee) placed on IR"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-03 07:41:08",
+      "created_formated": "Thu, Dec 3rd 7:41am UTC",
+      "desc": "Lions coach Dan Campbell said DJ Wonnum is trending in the right direction for Sunday's game against the Falcons. ",
+      "id": 624261,
+      "impact": "Wonnum will need to continue to be monitored in practice. ",
+      "link": "https://www.fantasypros.com/nfl/news/624261/dj-wonnum-trending-right-direction-week-13.php",
+      "player_id": 19355,
+      "sport_id": "NFL",
+      "team_id": "DET",
+      "title": "DJ Wonnum trending in right direction for Week 13"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-03 07:40:38",
+      "created_formated": "Thu, Dec 3rd 7:40am UTC",
+      "desc": "Lions coach Dan Campbell said Derrick Moore is trending in the right direction for Sunday's game against the Falcons. ",
+      "id": 624260,
+      "impact": "Moore will need to continue to be monitored in practice. ",
+      "link": "https://www.fantasypros.com/nfl/news/624260/derrick-moore-trending-right-direction-week-13.php",
+      "player_id": 27977,
+      "sport_id": "NFL",
+      "team_id": "DET",
+      "title": "Derrick Moore trending in right direction for Week 13"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-03 07:39:08",
+      "created_formated": "Thu, Dec 3rd 7:39am UTC",
+      "desc": "The Titans opened the practice window for Jackson Slater. ",
+      "id": 624259,
+      "impact": "Slater has been sidelined since Week 3 with a foot injury. ",
+      "link": "https://www.fantasypros.com/nfl/news/624259/jackson-slater-foot-has-practice-window-opened.php",
+      "player_id": 27523,
+      "sport_id": "NFL",
+      "team_id": "TEN",
+      "title": "Jackson Slater (foot) has practice window opened "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-03 07:38:10",
+      "created_formated": "Thu, Dec 3rd 7:38am UTC",
+      "desc": "The Vikings signed Dayton Wade to their practice squad. ",
+      "id": 624258,
+      "impact": "Wade will add depth for Minnesota. ",
+      "link": "https://www.fantasypros.com/nfl/news/624258/dayton-wade-signs-with-vikings.php",
+      "player_id": 26406,
+      "sport_id": "NFL",
+      "team_id": "MIN",
+      "title": "Dayton Wade signs with Vikings "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-03 07:37:21",
+      "created_formated": "Thu, Dec 3rd 7:37am UTC",
+      "desc": "The Texans released Joshua Pitsenberger. ",
+      "id": 624257,
+      "impact": "Pitsenberger will seek another opportunity. ",
+      "link": "https://www.fantasypros.com/nfl/news/624257/joshua-pitsenberger-released-by-texans.php",
+      "player_id": 28776,
+      "sport_id": "NFL",
+      "team_id": "FA",
+      "title": "Joshua Pitsenberger released by Texans"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-03 07:36:36",
+      "created_formated": "Thu, Dec 3rd 7:36am UTC",
+      "desc": "The Texans signed RB Dare Ogunbowale to their practice squad. ",
+      "id": 624256,
+      "impact": "Ogunbowale will return to a depth role in the backfield for Houston. ",
+      "link": "https://www.fantasypros.com/nfl/news/624256/dare-ogunbowale-signs-with-texans.php",
+      "player_id": 16879,
+      "sport_id": "NFL",
+      "team_id": "HOU",
+      "title": "Dare Ogunbowale signs with Texans "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-03 07:35:59",
+      "created_formated": "Thu, Dec 3rd 7:35am UTC",
+      "desc": "The Texans signed Kenneth Murray Jr. to their active roster. ",
+      "id": 624255,
+      "impact": "Murray will add depth on the active roster for Houston. ",
+      "link": "https://www.fantasypros.com/nfl/news/624255/kenneth-murray-jr-signs-with-texans-active-roster.php",
+      "player_id": 19212,
+      "sport_id": "NFL",
+      "team_id": "HOU",
+      "title": "Kenneth Murray Jr. signs with Texans active roster"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-03 07:35:04",
+      "created_formated": "Thu, Dec 3rd 7:35am UTC",
+      "desc": "The Jaguars opened the practice window for Caleb Ransaw. ",
+      "id": 624254,
+      "impact": "Ransaw will have 21 days to officially be activated. ",
+      "link": "https://www.fantasypros.com/nfl/news/624254/caleb-ransaw-has-practice-window-opened.php",
+      "player_id": 27267,
+      "sport_id": "NFL",
+      "team_id": "JAC",
+      "title": "Caleb Ransaw has practice window opened "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-03 07:33:54",
+      "created_formated": "Thu, Dec 3rd 7:33am UTC",
+      "desc": "The Eagles signed RB AJ Dillon to their practice squad. ",
+      "id": 624253,
+      "impact": "Dillon will add depth in the backfield for Philadelphia. ",
+      "link": "https://www.fantasypros.com/nfl/news/624253/aj-dillon-signs-with-eagles.php",
+      "player_id": 19358,
       "sport_id": "NFL",
       "team_id": "PHI",
-      "title": "Jaydon Blue waived by Eagles "
+      "title": "AJ Dillon signs with Eagles "
     },
     {
       "author": "Ari Koslow",
@@ -25,70 +354,16 @@
         "Commentary",
         "News"
       ],
-      "created": "2026-12-01 22:33:00",
-      "created_formated": "Tue, Dec 1st 10:33pm UTC",
-      "desc": "Free agent LB Bobby Wagner is visiting the Lions on Tuesday.",
-      "id": 623942,
-      "impact": "Wagner has not been played for a team so far this season. He could add veteran experience to the linebacker room for Detroit. ",
-      "link": "https://www.fantasypros.com/nfl/news/623942/bobby-wagner-visiting-lions.php",
-      "player_id": 11252,
-      "sport_id": "NFL",
-      "team_id": "FA",
-      "title": "Bobby Wagner visiting Lions "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 22:31:10",
-      "created_formated": "Tue, Dec 1st 10:31pm UTC",
-      "desc": "Deebo Samuel Sr. is reportedly \"day to day\" and has \"a good chance\" to play in San Francisco's Week 13 game against the Giants.",
-      "id": 623941,
-      "impact": "Samuel will need to be monitored in practice throughout the week. ",
-      "link": "https://www.fantasypros.com/nfl/news/623941/deebo-samuel-sr-shoulder-day-to-day-could-play-week-13.php",
-      "player_id": 18244,
-      "sport_id": "NFL",
-      "team_id": "SF",
-      "title": "Deebo Samuel Sr. (shoulder) day-to-day, could play in Week 13"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 22:28:01",
-      "created_formated": "Tue, Dec 1st 10:28pm UTC",
-      "desc": "49ers coach Kyle Shanahan said Brock Purdy has \"a chance\" of being there healthy at practice on Wednesday. ",
-      "id": 623940,
-      "impact": "Shanahan added that \"we're going to be cautious and make sure he's healthy.\" Purdy will need to continue to be monitored in practice the rest of the week. ",
-      "link": "https://www.fantasypros.com/nfl/news/623940/brock-purdy-ankle-could-practice-wednesday.php",
-      "player_id": 19797,
-      "sport_id": "NFL",
-      "team_id": "SF",
-      "title": "Brock Purdy (ankle) could practice Wednesday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 22:23:08",
-      "created_formated": "Tue, Dec 1st 10:23pm UTC",
-      "desc": "The Seahawks placed QB Drew Lock on injured reserve. ",
-      "id": 623939,
-      "impact": "Lock has been battling with elbow tendinitis since Week 6 that has landed him on the injury report. Jalen Milroe will backup Sam Darnold. ",
-      "link": "https://www.fantasypros.com/nfl/news/623939/drew-lock-elbow-placed-on-ir.php",
-      "player_id": 18225,
+      "created": "2026-12-03 07:33:04",
+      "created_formated": "Thu, Dec 3rd 7:33am UTC",
+      "desc": "The Seahawks signed Jacob Bobenmoyer to their practice squad. ",
+      "id": 624252,
+      "impact": "Bobenmoyer will add depth at long snapper for Seattle. ",
+      "link": "https://www.fantasypros.com/nfl/news/624252/jacob-bobenmoyer-signs-with-seahawks.php",
+      "player_id": 18812,
       "sport_id": "NFL",
       "team_id": "SEA",
-      "title": "Drew Lock (elbow) placed on IR"
+      "title": "Jacob Bobenmoyer signs with Seahawks "
     },
     {
       "author": "Ari Koslow",
@@ -96,16 +371,16 @@
         "Commentary",
         "News"
       ],
-      "created": "2026-12-01 21:40:13",
-      "created_formated": "Tue, Dec 1st 9:40pm UTC",
-      "desc": "The Cardinals signed WR Ke'Shawn Williams off the Bengals practice squad.",
-      "id": 623936,
-      "impact": "Williams will add depth in the wide receiver room for Arizona. He will remain off the fantasy radar. ",
-      "link": "https://www.fantasypros.com/nfl/news/623936/keshawn-williams-signed-by-cardinals.php",
-      "player_id": 27724,
+      "created": "2026-12-03 07:32:18",
+      "created_formated": "Thu, Dec 3rd 7:32am UTC",
+      "desc": "The Seahawks signed RB Velus Jones Jr. to their active roster. ",
+      "id": 624251,
+      "impact": "Jones will remain off the fantasy radar. ",
+      "link": "https://www.fantasypros.com/nfl/news/624251/velus-jones-jr-signs-with-seahawks-active-roster.php",
+      "player_id": 24214,
       "sport_id": "NFL",
-      "team_id": "CIN",
-      "title": "Ke'Shawn Williams signed by Cardinals "
+      "team_id": "SEA",
+      "title": "Velus Jones Jr. signs with Seahawks active roster"
     },
     {
       "author": "Ari Koslow",
@@ -113,68 +388,16 @@
         "Commentary",
         "News"
       ],
-      "created": "2026-12-01 21:39:08",
-      "created_formated": "Tue, Dec 1st 9:39pm UTC",
-      "desc": "The Cardinals waived WR/KR Devin Duvernay.",
-      "id": 623935,
-      "impact": "Duvernay remains off the fantasy radar. ",
-      "link": "https://www.fantasypros.com/nfl/news/623935/devin-duvernay-waived-by-cardinals.php",
-      "player_id": 19270,
-      "sport_id": "NFL",
-      "team_id": "FA",
-      "title": "Devin Duvernay waived by Cardinals "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-01 21:38:33",
-      "created_formated": "Tue, Dec 1st 9:38pm UTC",
-      "desc": "The Browns signed WR Dillon Bell off Minnesota's practice squad.",
-      "id": 623934,
-      "impact": "Bell will add depth in the wide receiver room for Cleveland. ",
-      "link": "https://www.fantasypros.com/nfl/news/623934/dillon-bell-signed-by-browns.php",
-      "player_id": 28140,
-      "sport_id": "NFL",
-      "team_id": "CLE",
-      "title": "Dillon Bell signed by Browns "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 21:37:34",
-      "created_formated": "Tue, Dec 1st 9:37pm UTC",
-      "desc": "Commanders coach Dan Quinn said he's \"optimistic\" that Treylon Burks will play in Washington's Week 13 game against the Titans.",
-      "id": 623933,
-      "impact": "Burks was limited in practice to begin the week. He left Week 12's win early before later returning. ",
-      "link": "https://www.fantasypros.com/nfl/news/623933/treylon-burks-hip-optimistic-to-play-week-13.php",
-      "player_id": 22905,
-      "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Treylon Burks (hip) 'optimistic' to play in Week 13"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-01 20:50:25",
-      "created_formated": "Tue, Dec 1st 8:50pm UTC",
-      "desc": "The Cowboys waived LB Von Miller. ",
-      "id": 623931,
-      "impact": "Miller has appeared in all 12 games for Dallas this season, totaling one sack and six tackles. ",
-      "link": "https://www.fantasypros.com/nfl/news/623931/von-miller-waived-by-cowboys.php",
+      "created": "2026-12-03 07:31:35",
+      "created_formated": "Thu, Dec 3rd 7:31am UTC",
+      "desc": "The Giants claimed Von Miller off waivers.",
+      "id": 624250,
+      "impact": "Miller had been waived by Dallas. He will remain in the NFC East. ",
+      "link": "https://www.fantasypros.com/nfl/news/624250/von-miller-claimed-by-giants.php",
       "player_id": 9863,
       "sport_id": "NFL",
-      "team_id": "DAL",
-      "title": "Von Miller waived by Cowboys "
+      "team_id": "NYG",
+      "title": "Von Miller claimed by Giants "
     },
     {
       "author": "Ari Koslow",
@@ -182,52 +405,16 @@
         "Commentary",
         "News"
       ],
-      "created": "2026-12-01 20:48:58",
-      "created_formated": "Tue, Dec 1st 8:48pm UTC",
-      "desc": "Spencer Rattler will start in Week 13 against the Packers. ",
-      "id": 623930,
-      "impact": "Tyler Shough will be sidelined indefinitely with a shoulder injury. Rattler will be a QB2 for fantasy managers. ",
-      "link": "https://www.fantasypros.com/nfl/news/623930/spencer-rattler-to-start-week-13-saints.php",
-      "player_id": 23081,
-      "sport_id": "NFL",
-      "team_id": "NO",
-      "title": "Spencer Rattler to start in Week 13 for Saints"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 20:42:14",
-      "created_formated": "Tue, Dec 1st 8:42pm UTC",
-      "desc": "The Browns placed QB Deshaun Watson on injured reserve. ",
-      "id": 623929,
-      "impact": "Watson is out for the season after tearing his ACL in Sunday's game against the Raiders. ",
-      "link": "https://www.fantasypros.com/nfl/news/623929/deshaun-watson-knee-placed-on-ir.php",
-      "player_id": 16398,
-      "sport_id": "NFL",
-      "team_id": "CLE",
-      "title": "Deshaun Watson (knee) placed on IR"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 20:29:26",
-      "created_formated": "Tue, Dec 1st 8:29pm UTC",
-      "desc": "Jaylon Moore remained limited in practice on Tuesday. ",
-      "id": 623928,
-      "impact": "Moore is on track to be good to go for Thursday's game against the Rams. ",
-      "link": "https://www.fantasypros.com/nfl/news/623928/jaylen-moore-ankle-limited-practice-tuesday.php",
-      "player_id": 22827,
+      "created": "2026-12-03 07:30:32",
+      "created_formated": "Thu, Dec 3rd 7:30am UTC",
+      "desc": "The Chiefs signed TE John FitzPatrick to their active roster. ",
+      "id": 624249,
+      "impact": "FitzPatrick will add depth in the tight end room for Kansas City. ",
+      "link": "https://www.fantasypros.com/nfl/news/624249/john-fitzpatrick-signs-with-chiefs-active-roster.php",
+      "player_id": 24181,
       "sport_id": "NFL",
       "team_id": "KC",
-      "title": "Jaylen Moore (ankle) limited in practice Tuesday "
+      "title": "John FitzPatrick signs with Chiefs' active roster "
     },
     {
       "author": "Ari Koslow",
@@ -236,196 +423,16 @@
         "News",
         "Injury"
       ],
-      "created": "2026-12-01 20:28:24",
-      "created_formated": "Tue, Dec 1st 8:28pm UTC",
-      "desc": "Jalen Royals did not practice on Tuesday. ",
-      "id": 623927,
-      "impact": "Royals misses back-to-back practices to begin the week. He is on track to be sidelined for Thursday's game against the Rams. ",
-      "link": "https://www.fantasypros.com/nfl/news/623927/jalen-royals-ankle-misses-practice-tuesday.php",
+      "created": "2026-12-03 07:29:34",
+      "created_formated": "Thu, Dec 3rd 7:29am UTC",
+      "desc": "The Royals placed Jalen Royals on injured reserve. ",
+      "id": 624248,
+      "impact": "Royals will be sidelined for at least the next four games. ",
+      "link": "https://www.fantasypros.com/nfl/news/624248/jalen-royals-ankle-placed-on-ir.php",
       "player_id": 27076,
       "sport_id": "NFL",
       "team_id": "KC",
-      "title": "Jalen Royals (ankle) misses practice Tuesday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 20:26:38",
-      "created_formated": "Tue, Dec 1st 8:26pm UTC",
-      "desc": "Myles Garrett was limited in practice on Tuesday. ",
-      "id": 623926,
-      "impact": "Garrett remains on track to be good to go for Thursday's game against the Chiefs. ",
-      "link": "https://www.fantasypros.com/nfl/news/623926/myles-garrett-knee-limited-practice-tuesday.php",
-      "player_id": 16370,
-      "sport_id": "NFL",
-      "team_id": "LAR",
-      "title": "Myles Garrett (knee) limited in practice Tuesday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 20:09:27",
-      "created_formated": "Tue, Dec 1st 8:09pm UTC",
-      "desc": "Trey Smith is not expected to play Thursday against the Rams. ",
-      "id": 623923,
-      "impact": "Smith did not practice on Monday or Tuesday to begin the week. He is continuing to work his way back from an ankle injury. ",
-      "link": "https://www.fantasypros.com/nfl/news/623923/trey-smith-ankle-not-expected-to-play-thursday.php",
-      "player_id": 19241,
-      "sport_id": "NFL",
-      "team_id": "KC",
-      "title": "Trey Smith (ankle) not expected to play Thursday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 20:08:34",
-      "created_formated": "Tue, Dec 1st 8:08pm UTC",
-      "desc": "Kenneth Walker III is expected to play in Thursday's game against the Rams. ",
-      "id": 623922,
-      "impact": "Walker was a full participant in practice to begin the week on Monday. Emmett Johnson could still be involved, but Walker should return to his lead role. ",
-      "link": "https://www.fantasypros.com/nfl/news/623922/kenneth-walker-iii-groin-expected-to-play-thursday.php",
-      "player_id": 23021,
-      "sport_id": "NFL",
-      "team_id": "KC",
-      "title": "Kenneth Walker III (groin) expected to play Thursday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 20:06:29",
-      "created_formated": "Tue, Dec 1st 8:06pm UTC",
-      "desc": "Kam Curl is expected to be good to go for Thursday's game against the Chiefs. ",
-      "id": 623921,
-      "impact": "Curl will be limited in practice on Tuesday as he manages a toe injury. ",
-      "link": "https://www.fantasypros.com/nfl/news/623921/kam-curl-toe-expected-to-play-thursday.php",
-      "player_id": 19459,
-      "sport_id": "NFL",
-      "team_id": "LAR",
-      "title": "Kam Curl (toe) expected to play Thursday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 20:05:27",
-      "created_formated": "Tue, Dec 1st 8:05pm UTC",
-      "desc": "Steve Avila is expected to play in Thursday's game against the Chiefs. ",
-      "id": 623920,
-      "impact": "Avila was limited in practice to begin the week on Monday. He is managing a hamstring injury. ",
-      "link": "https://www.fantasypros.com/nfl/news/623920/steve-avila-hamstring-expected-to-play-thursday.php",
-      "player_id": 24108,
-      "sport_id": "NFL",
-      "team_id": "LAR",
-      "title": "Steve Avila (hamstring) expected to play Thursday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 20:04:09",
-      "created_formated": "Tue, Dec 1st 8:04pm UTC",
-      "desc": "Tyler Higbee is expected to play in Thursday's game against the Chiefs. ",
-      "id": 623919,
-      "impact": "Rams head coach Sean McVay said Higbee will get a scan on Wednesday. \"It's more of just ensuring when you're coughing up some blood, just making sure the scan reveals that he's safe to be able to play.\" ",
-      "link": "https://www.fantasypros.com/nfl/news/623919/tyler-higbee-chest-expected-to-play-thursday.php",
-      "player_id": 15623,
-      "sport_id": "NFL",
-      "team_id": "LAR",
-      "title": "Tyler Higbee (chest) expected to play Thursday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 20:02:18",
-      "created_formated": "Tue, Dec 1st 8:02pm UTC",
-      "desc": "Kyren Williams is expected to play in Thursday's game against the Chiefs. ",
-      "id": 623918,
-      "impact": "Williams will continue to play through a toe injury. He remains a touchdown dependent RB2 for fantasy managers. ",
-      "link": "https://www.fantasypros.com/nfl/news/623918/kyren-williams-toe-expected-to-play-thursday.php",
-      "player_id": 23059,
-      "sport_id": "NFL",
-      "team_id": "LAR",
-      "title": "Kyren Williams (toe) expected to play Thursday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 19:01:15",
-      "created_formated": "Tue, Dec 1st 7:01pm UTC",
-      "desc": "Saints QB Tyler Shough is out indefinitely because of a significant AC joint injury in his throwing shoulder.  ",
-      "id": 623916,
-      "impact": "Shough was able to finish Sunday's game playing through the injury. Spencer Rattler will take over behind center for New Orleans. ",
-      "link": "https://www.fantasypros.com/nfl/news/623916/tyler-shough-shoulder-out-indefinitely.php",
-      "player_id": 23096,
-      "sport_id": "NFL",
-      "team_id": "NO",
-      "title": "Tyler Shough (shoulder) out indefinitely "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 18:52:37",
-      "created_formated": "Tue, Dec 1st 6:52pm UTC",
-      "desc": "Panthers coach Dave Canales said Jaycee Horn is getting closer to returning. ",
-      "id": 623915,
-      "impact": "Horn remains on injured reserve with a quad injury. He could be activated in the upcoming weeks. ",
-      "link": "https://www.fantasypros.com/nfl/news/623915/jaycee-horn-quad-nearing-return.php",
-      "player_id": 22701,
-      "sport_id": "NFL",
-      "team_id": "CAR",
-      "title": "Jaycee Horn (quad) nearing return"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-01 18:51:08",
-      "created_formated": "Tue, Dec 1st 6:51pm UTC",
-      "desc": "Panthers coach Dave Canales said Jonathon Brooks will be activated this week. ",
-      "id": 623914,
-      "impact": "Brooks will likely step into the backup role behind Chuba Hubbard in the Panthers backfield. He'll likely be eased back. ",
-      "link": "https://www.fantasypros.com/nfl/news/623914/jonathon-brooks-groin-to-be-activated-week-13.php",
-      "player_id": 26148,
-      "sport_id": "NFL",
-      "team_id": "CAR",
-      "title": "Jonathon Brooks (groin) to be activated for Week 13"
+      "title": "Jalen Royals (ankle) placed on IR"
     }
   ],
   "public_api": true,

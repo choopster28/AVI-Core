@@ -9,24 +9,24 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 736994691492519936
 - Division: 4
 - Waiver position: 7
-- Last updated from Sleeper exports: 2026-12-02
+- Last updated from Sleeper exports: 2026-12-03
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
-- total_players: 21
-- offense: 13
+- total_players: 22
+- offense: 14
 - kickers: 1
 - idp: 7
 - other: 0
 - keepers: 1
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 586.5
-- championship_lineup_c_avi_avg: 73.31
-- offensive_roster_c_avi_sum: 693.6
-- offensive_roster_c_avi_avg: 53.35
-- offensive_roster_d_avi_sum: 991.0
-- offensive_roster_d_avi_avg: 76.23
+- championship_lineup_c_avi_sum: 585.5
+- championship_lineup_c_avi_avg: 73.19
+- offensive_roster_c_avi_sum: 691.1
+- offensive_roster_c_avi_avg: 53.16
+- offensive_roster_d_avi_sum: 990.6
+- offensive_roster_d_avi_avg: 76.20
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -37,7 +37,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: Tee Higgins | C-AVI: 87.9 | D-AVI: 91.8
 - TE: Tucker Kraft | C-AVI: 50.3 | D-AVI: 82.2
 - FLEX: Justin Jefferson | C-AVI: 75.6 | D-AVI: 94.0
-- FLEX: Dallas Goedert | C-AVI: 45.8 | D-AVI: 74.4
+- FLEX: Dallas Goedert | C-AVI: 44.8 | D-AVI: 74.8
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -58,6 +58,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Projected PPR points: 303.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Tommy DeVito
+- Player name: Tommy DeVito
+- Player ID: 11292
+- Current owner team: All Hail King Jesus
+- Current owner roster ID: 8
+- Position: QB
+- Fantasy positions: ['QB']
+- NFL team: NE
+- Active: True
+- Status: Active
+- Age: 28.0
+- Championship AVI (C-AVI, 0-100): None
+- Dynasty AVI (D-AVI, 0-100): None
+- Projected PPR points: None
+- Category: offense
+- Valuation status: NOT_IN_AVI_OUTPUT
 
 ### PLAYER: D'Andre Swift
 - Player name: D'Andre Swift
@@ -240,8 +257,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 31.0
-- Championship AVI (C-AVI, 0-100): 45.8
-- Dynasty AVI (D-AVI, 0-100): 74.4
+- Championship AVI (C-AVI, 0-100): 44.8
+- Dynasty AVI (D-AVI, 0-100): 74.8
 - Projected PPR points: 136.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -257,8 +274,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 34.0
-- Championship AVI (C-AVI, 0-100): 28.9
-- Dynasty AVI (D-AVI, 0-100): 58.1
+- Championship AVI (C-AVI, 0-100): 27.4
+- Dynasty AVI (D-AVI, 0-100): 57.3
 - Projected PPR points: 122.6
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

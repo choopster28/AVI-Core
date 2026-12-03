@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 998253660243054592
 - Division: 2
 - Waiver position: 14
-- Last updated from Sleeper exports: 2026-12-02
+- Last updated from Sleeper exports: 2026-12-03
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -23,10 +23,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Raw Team Score Inputs, Not Static Rankings
 - championship_lineup_c_avi_sum: 352.6
 - championship_lineup_c_avi_avg: 44.08
-- offensive_roster_c_avi_sum: 525.3
+- offensive_roster_c_avi_sum: 525.2
 - offensive_roster_c_avi_avg: 32.83
-- offensive_roster_d_avi_sum: 1002.7
-- offensive_roster_d_avi_avg: 62.67
+- offensive_roster_d_avi_sum: 1003.3
+- offensive_roster_d_avi_avg: 62.71
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -35,7 +35,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Justice Hill | C-AVI: 27.9 | D-AVI: 59.8
 - WR: Tetairoa McMillan | C-AVI: 82.7 | D-AVI: 93.4
 - WR: Luther Burden III | C-AVI: 69.7 | D-AVI: 90.1
-- TE: Pat Freiermuth | C-AVI: 54.5 | D-AVI: 70.4
+- TE: Pat Freiermuth | C-AVI: 54.5 | D-AVI: 71.5
 - FLEX: DK Metcalf | C-AVI: 46.4 | D-AVI: 76.0
 - FLEX: Mack Hollins | C-AVI: 29.2 | D-AVI: 48.8
 
@@ -138,7 +138,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 24.0
-- Championship AVI (C-AVI, 0-100): 13.1
+- Championship AVI (C-AVI, 0-100): 13.0
 - Dynasty AVI (D-AVI, 0-100): 51.3
 - Projected PPR points: 15.1
 - Category: offense
@@ -292,7 +292,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 28.0
 - Championship AVI (C-AVI, 0-100): 54.5
-- Dynasty AVI (D-AVI, 0-100): 70.4
+- Dynasty AVI (D-AVI, 0-100): 71.5
 - Projected PPR points: 128.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -309,7 +309,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 27.0
 - Championship AVI (C-AVI, 0-100): 15.3
-- Dynasty AVI (D-AVI, 0-100): 59.2
+- Dynasty AVI (D-AVI, 0-100): 58.7
 - Projected PPR points: 76.3
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

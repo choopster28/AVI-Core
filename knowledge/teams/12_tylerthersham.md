@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 1002040303710224384
 - Division: 4
 - Waiver position: 9
-- Last updated from Sleeper exports: 2026-12-02
+- Last updated from Sleeper exports: 2026-12-03
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 258.8
-- championship_lineup_c_avi_avg: 32.35
-- offensive_roster_c_avi_sum: 352.6
-- offensive_roster_c_avi_avg: 25.19
-- offensive_roster_d_avi_sum: 890.4
-- offensive_roster_d_avi_avg: 63.60
+- championship_lineup_c_avi_sum: 246.7
+- championship_lineup_c_avi_avg: 30.84
+- offensive_roster_c_avi_sum: 353.6
+- offensive_roster_c_avi_avg: 25.26
+- offensive_roster_d_avi_sum: 887.9
+- offensive_roster_d_avi_avg: 63.42
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -34,10 +34,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Jacory Croskey-Merritt | C-AVI: 42.7 | D-AVI: 73.1
 - RB: Rachaad White | C-AVI: 21.9 | D-AVI: 66.8
 - WR: Jalen Coker | C-AVI: 61.7 | D-AVI: 81.3
-- WR: Antonio Williams | C-AVI: 29.9 | D-AVI: 74.0
+- WR: Jauan Jennings | C-AVI: 18.6 | D-AVI: 50.7
 - TE: Brenton Strange | C-AVI: 42.1 | D-AVI: 77.2
-- FLEX: Chig Okonkwo | C-AVI: 23.8 | D-AVI: 71.4
-- FLEX: Jauan Jennings | C-AVI: 18.6 | D-AVI: 50.7
+- FLEX: Chig Okonkwo | C-AVI: 23.8 | D-AVI: 70.9
+- FLEX: Isaac TeSlaa | C-AVI: 17.8 | D-AVI: 59.9
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -189,8 +189,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 22.0
-- Championship AVI (C-AVI, 0-100): 29.9
-- Dynasty AVI (D-AVI, 0-100): 74.0
+- Championship AVI (C-AVI, 0-100): 29.4
+- Dynasty AVI (D-AVI, 0-100): 73.9
 - Projected PPR points: 75.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -275,7 +275,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 27.0
 - Championship AVI (C-AVI, 0-100): 23.8
-- Dynasty AVI (D-AVI, 0-100): 71.4
+- Dynasty AVI (D-AVI, 0-100): 70.9
 - Projected PPR points: 144.1
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -291,8 +291,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 33.0
-- Championship AVI (C-AVI, 0-100): 12.3
-- Dynasty AVI (D-AVI, 0-100): 52.9
+- Championship AVI (C-AVI, 0-100): 13.8
+- Dynasty AVI (D-AVI, 0-100): 51.0
 - Projected PPR points: 32.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
