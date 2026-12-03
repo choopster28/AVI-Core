@@ -21,10 +21,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 281.4
-- championship_lineup_c_avi_avg: 35.17
-- offensive_roster_c_avi_sum: 427.1
-- offensive_roster_c_avi_avg: 26.69
+- championship_lineup_c_avi_sum: 281.5
+- championship_lineup_c_avi_avg: 35.19
+- offensive_roster_c_avi_sum: 427.3
+- offensive_roster_c_avi_avg: 26.71
 - offensive_roster_d_avi_sum: 1040.2
 - offensive_roster_d_avi_avg: 65.01
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
@@ -32,7 +32,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Jordan Love | C-AVI: 65.9 | D-AVI: 79.4
 - RB: MarShawn Lloyd | C-AVI: 21.5 | D-AVI: 60.5
-- RB: Chris Brooks | C-AVI: 17.3 | D-AVI: 47.5
+- RB: Chris Brooks | C-AVI: 17.4 | D-AVI: 47.5
 - WR: Khalil Shakir | C-AVI: 42.1 | D-AVI: 72.2
 - WR: Xavier Worthy | C-AVI: 21.8 | D-AVI: 67.3
 - TE: T.J. Hockenson | C-AVI: 70.8 | D-AVI: 80.6
@@ -155,7 +155,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 26.0
-- Championship AVI (C-AVI, 0-100): 17.3
+- Championship AVI (C-AVI, 0-100): 17.4
 - Dynasty AVI (D-AVI, 0-100): 47.5
 - Projected PPR points: 56.3
 - Category: offense
@@ -172,7 +172,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 27.0
-- Championship AVI (C-AVI, 0-100): 17.2
+- Championship AVI (C-AVI, 0-100): 17.3
 - Dynasty AVI (D-AVI, 0-100): 46.4
 - Projected PPR points: 58.0
 - Category: offense

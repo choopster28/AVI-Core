@@ -21,22 +21,22 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 512.1
-- championship_lineup_c_avi_avg: 64.01
-- offensive_roster_c_avi_sum: 691.9
-- offensive_roster_c_avi_avg: 40.70
+- championship_lineup_c_avi_sum: 511.9
+- championship_lineup_c_avi_avg: 63.99
+- offensive_roster_c_avi_sum: 691.7
+- offensive_roster_c_avi_avg: 40.69
 - offensive_roster_d_avi_sum: 1249.1
 - offensive_roster_d_avi_avg: 73.48
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Bryce Young | C-AVI: 51.9 | D-AVI: 69.7
-- RB: Derrick Henry | C-AVI: 77.5 | D-AVI: 86.0
+- RB: Derrick Henry | C-AVI: 77.4 | D-AVI: 86.0
 - RB: Blake Corum | C-AVI: 61.7 | D-AVI: 81.4
 - WR: Zay Flowers | C-AVI: 82.4 | D-AVI: 94.1
 - WR: Carnell Tate | C-AVI: 57.5 | D-AVI: 87.2
 - TE: Travis Kelce | C-AVI: 79.1 | D-AVI: 80.4
-- FLEX: Kyle Monangai | C-AVI: 52.3 | D-AVI: 78.6
+- FLEX: Kyle Monangai | C-AVI: 52.2 | D-AVI: 78.6
 - FLEX: KC Concepcion Jr. | C-AVI: 49.7 | D-AVI: 82.5
 
 ## Current Roster — All Player Cards
@@ -104,7 +104,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 32.0
-- Championship AVI (C-AVI, 0-100): 77.5
+- Championship AVI (C-AVI, 0-100): 77.4
 - Dynasty AVI (D-AVI, 0-100): 86.0
 - Projected PPR points: 246.9
 - Category: offense
@@ -138,7 +138,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 24.0
-- Championship AVI (C-AVI, 0-100): 52.3
+- Championship AVI (C-AVI, 0-100): 52.2
 - Dynasty AVI (D-AVI, 0-100): 78.6
 - Projected PPR points: 154.6
 - Category: offense

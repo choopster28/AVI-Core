@@ -25,13 +25,13 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - championship_lineup_c_avi_avg: 37.85
 - offensive_roster_c_avi_sum: 478.1
 - offensive_roster_c_avi_avg: 29.88
-- offensive_roster_d_avi_sum: 1099.5
-- offensive_roster_d_avi_avg: 68.72
+- offensive_roster_d_avi_sum: 1099.4
+- offensive_roster_d_avi_avg: 68.71
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Caleb Williams | C-AVI: 70.8 | D-AVI: 86.2
-- RB: Quinshon Judkins | C-AVI: 55.2 | D-AVI: 84.4
+- RB: Quinshon Judkins | C-AVI: 55.2 | D-AVI: 84.3
 - RB: J.K. Dobbins | C-AVI: 22.1 | D-AVI: 65.5
 - WR: Denzel Boston | C-AVI: 46.8 | D-AVI: 80.7
 - WR: Adonai Mitchell | C-AVI: 45.1 | D-AVI: 73.0
@@ -71,7 +71,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 23.0
 - Championship AVI (C-AVI, 0-100): 55.2
-- Dynasty AVI (D-AVI, 0-100): 84.4
+- Dynasty AVI (D-AVI, 0-100): 84.3
 - Projected PPR points: 196.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -83,7 +83,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Current owner roster ID: 2
 - Position: RB
 - Fantasy positions: ['RB']
-- NFL team: DEN
+- NFL team: None
 - Active: True
 - Status: Active
 - Age: 27.0
@@ -314,17 +314,17 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Spencer Shrader
-- Player name: Spencer Shrader
-- Player ID: 12185
+### PLAYER: Brandon McManus
+- Player name: Brandon McManus
+- Player ID: 1433
 - Current owner team: Rapid Valley Annihilation
 - Current owner roster ID: 2
 - Position: K
 - Fantasy positions: ['K']
-- NFL team: IND
+- NFL team: LAR
 - Active: True
 - Status: Active
-- Age: 27.0
+- Age: 35.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None
@@ -365,17 +365,17 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: idp
 - Valuation status: EXCLUDED_FROM_AVI
 
-### PLAYER: Kyler Gordon
-- Player name: Kyler Gordon
-- Player ID: 8365
+### PLAYER: Kamari Lassiter
+- Player name: Kamari Lassiter
+- Player ID: 11685
 - Current owner team: Rapid Valley Annihilation
 - Current owner roster ID: 2
 - Position: DB
 - Fantasy positions: ['DB']
-- NFL team: CHI
+- NFL team: HOU
 - Active: True
 - Status: Active
-- Age: 26.0
+- Age: 23.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None

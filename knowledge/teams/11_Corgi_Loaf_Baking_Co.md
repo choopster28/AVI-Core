@@ -21,17 +21,17 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 549.5
-- championship_lineup_c_avi_avg: 68.69
-- offensive_roster_c_avi_sum: 791.9
-- offensive_roster_c_avi_avg: 49.49
-- offensive_roster_d_avi_sum: 1220.7
-- offensive_roster_d_avi_avg: 76.29
+- championship_lineup_c_avi_sum: 549.4
+- championship_lineup_c_avi_avg: 68.67
+- offensive_roster_c_avi_sum: 771.6
+- offensive_roster_c_avi_avg: 48.23
+- offensive_roster_d_avi_sum: 1201.9
+- offensive_roster_d_avi_avg: 75.12
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Patrick Mahomes | C-AVI: 67.8 | D-AVI: 80.7
-- RB: Josh Jacobs | C-AVI: 52.5 | D-AVI: 78.1
+- RB: Josh Jacobs | C-AVI: 52.4 | D-AVI: 78.1
 - RB: Cam Skattebo | C-AVI: 48.9 | D-AVI: 81.6
 - WR: Jaxon Smith-Njigba | C-AVI: 99.2 | D-AVI: 99.8
 - WR: Malik Nabers | C-AVI: 81.9 | D-AVI: 95.2
@@ -68,7 +68,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Fantasy positions: ['QB']
 - NFL team: NO
 - Active: True
-- Status: Inactive
+- Status: Active
 - Age: 27.0
 - Championship AVI (C-AVI, 0-100): 39.1
 - Dynasty AVI (D-AVI, 0-100): 68.4
@@ -87,7 +87,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 28.0
-- Championship AVI (C-AVI, 0-100): 52.5
+- Championship AVI (C-AVI, 0-100): 52.4
 - Dynasty AVI (D-AVI, 0-100): 78.1
 - Projected PPR points: 139.4
 - Category: offense
@@ -144,20 +144,20 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Mike Washington Jr.
-- Player name: Mike Washington Jr.
-- Player ID: 13305
+### PLAYER: Will Shipley
+- Player name: Will Shipley
+- Player ID: 11577
 - Current owner team: Corgi Loaf Baking Co. 
 - Current owner roster ID: 11
 - Position: RB
 - Fantasy positions: ['RB']
-- NFL team: LV
+- NFL team: PHI
 - Active: True
 - Status: Active
-- Age: 23.0
-- Championship AVI (C-AVI, 0-100): 18.4
-- Dynasty AVI (D-AVI, 0-100): 68.7
-- Projected PPR points: 97.5
+- Age: 24.0
+- Championship AVI (C-AVI, 0-100): 7.4
+- Dynasty AVI (D-AVI, 0-100): 54.2
+- Projected PPR points: 33.8
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -246,23 +246,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Jack Bech
-- Player name: Jack Bech
-- Player ID: 12483
-- Current owner team: Corgi Loaf Baking Co. 
-- Current owner roster ID: 11
-- Position: WR
-- Fantasy positions: ['WR']
-- NFL team: LV
-- Active: True
-- Status: Active
-- Age: 23.0
-- Championship AVI (C-AVI, 0-100): 21.4
-- Dynasty AVI (D-AVI, 0-100): 57.3
-- Projected PPR points: 77.9
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
 ### PLAYER: Tank Dell
 - Player name: Tank Dell
 - Player ID: 9502
@@ -311,6 +294,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 38.9
 - Dynasty AVI (D-AVI, 0-100): 66.5
 - Projected PPR points: 80.8
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Sam Roush
+- Player name: Sam Roush
+- Player ID: 13322
+- Current owner team: Corgi Loaf Baking Co. 
+- Current owner roster ID: 11
+- Position: TE
+- Fantasy positions: ['TE']
+- NFL team: CHI
+- Active: True
+- Status: Active
+- Age: 23.0
+- Championship AVI (C-AVI, 0-100): 12.2
+- Dynasty AVI (D-AVI, 0-100): 53.0
+- Projected PPR points: 33.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 

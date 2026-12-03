@@ -52,31 +52,6 @@
   {
     "active": true,
     "aliases": [
-      "AJ Dillon"
-    ],
-    "avi_id": "AVI-00006828",
-    "canonical_name": "AJ Dillon",
-    "match": {
-      "confidence": "review",
-      "method": "exact_name_position"
-    },
-    "nfl_team": "PHI",
-    "normalized_name": "aj dillon",
-    "position": "RB",
-    "source_ids": {
-      "espn_id": 4239934,
-      "fantasy_data_id": 21802,
-      "fantasypros_id": "19358",
-      "nfl_id": "2563986",
-      "rotowire_id": 14370,
-      "sleeper_id": "6828",
-      "sportradar_id": "e10bfeb8-ea01-47bc-bfa8-45f6dcbf71b3",
-      "sportsdata_player_id": "e10bfeb8-ea01-47bc-bfa8-45f6dcbf71b3"
-    }
-  },
-  {
-    "active": true,
-    "aliases": [
       "Aaron Jones Sr."
     ],
     "avi_id": "AVI-00004199",
@@ -4557,8 +4532,8 @@
     "avi_id": "AVI-00006806",
     "canonical_name": "J.K. Dobbins",
     "match": {
-      "confidence": "verified",
-      "method": "exact_name_position_unique"
+      "confidence": "review",
+      "method": "exact_name_position"
     },
     "nfl_team": "DEN",
     "normalized_name": "j k dobbins",
@@ -5582,8 +5557,8 @@
     "avi_id": "AVI-00012457",
     "canonical_name": "Jaydon Blue",
     "match": {
-      "confidence": "review",
-      "method": "exact_name_position"
+      "confidence": "verified",
+      "method": "exact_name_position_unique"
     },
     "nfl_team": "PHI",
     "normalized_name": "jaydon blue",

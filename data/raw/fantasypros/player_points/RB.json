@@ -315,7 +315,7 @@
       "filename": "aj-dillon.php",
       "games": 4,
       "player_id": 19358,
-      "player_name": "AJ Dillon",
+      "player_name": "A.J. Dillon",
       "points": 6.6000000000000005,
       "position_id": "RB",
       "team_id": "PHI",
@@ -2855,7 +2855,7 @@
       "player_name": "Jaydon Blue",
       "points": -0.10000000000000009,
       "position_id": "RB",
-      "team_id": "FA",
+      "team_id": "PHI",
       "weeks": {
         "11": -2,
         "12": 0,

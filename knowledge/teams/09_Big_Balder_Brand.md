@@ -21,8 +21,8 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 1
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 568.3
-- championship_lineup_c_avi_avg: 71.04
+- championship_lineup_c_avi_sum: 568.1
+- championship_lineup_c_avi_avg: 71.01
 - offensive_roster_c_avi_sum: 815.9
 - offensive_roster_c_avi_avg: 45.33
 - offensive_roster_d_avi_sum: 1344.5
@@ -31,8 +31,8 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: C.J. Stroud | C-AVI: 74.3 | D-AVI: 79.2
-- RB: Chuba Hubbard | C-AVI: 87.3 | D-AVI: 87.5
-- RB: Bhayshul Tuten | C-AVI: 66.8 | D-AVI: 88.5
+- RB: Chuba Hubbard | C-AVI: 87.2 | D-AVI: 87.5
+- RB: Bhayshul Tuten | C-AVI: 66.7 | D-AVI: 88.5
 - WR: Nico Collins | C-AVI: 85.4 | D-AVI: 94.0
 - WR: DeVonta Smith | C-AVI: 82.6 | D-AVI: 90.1
 - TE: Tyler Warren | C-AVI: 66.5 | D-AVI: 87.1
@@ -87,7 +87,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 26.0
-- Championship AVI (C-AVI, 0-100): 30.4
+- Championship AVI (C-AVI, 0-100): 30.5
 - Dynasty AVI (D-AVI, 0-100): 48.8
 - Projected PPR points: 12.4
 - Category: offense
@@ -104,7 +104,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 27.0
-- Championship AVI (C-AVI, 0-100): 87.3
+- Championship AVI (C-AVI, 0-100): 87.2
 - Dynasty AVI (D-AVI, 0-100): 87.5
 - Projected PPR points: 147.9
 - Category: offense
@@ -121,7 +121,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 23.0
-- Championship AVI (C-AVI, 0-100): 66.8
+- Championship AVI (C-AVI, 0-100): 66.7
 - Dynasty AVI (D-AVI, 0-100): 88.5
 - Projected PPR points: 174.8
 - Category: offense
@@ -155,7 +155,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 26.0
-- Championship AVI (C-AVI, 0-100): 38.8
+- Championship AVI (C-AVI, 0-100): 38.9
 - Dynasty AVI (D-AVI, 0-100): 69.9
 - Projected PPR points: 77.2
 - Category: offense

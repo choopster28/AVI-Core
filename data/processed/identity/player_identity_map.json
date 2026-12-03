@@ -18,15 +18,6 @@
     "sleeper_id": "11603"
   },
   {
-    "confidence": "review",
-    "fantasypros_id": "19358",
-    "match_method": "exact_name_position",
-    "nfl_team": "CAR",
-    "player_name": "AJ Dillon",
-    "position": "RB",
-    "sleeper_id": "6828"
-  },
-  {
     "confidence": "verified",
     "fantasypros_id": "16673",
     "match_method": "exact_name_position_unique",
@@ -1800,9 +1791,9 @@
     "sleeper_id": "11565"
   },
   {
-    "confidence": "verified",
+    "confidence": "review",
     "fantasypros_id": "19245",
-    "match_method": "exact_name_position_unique",
+    "match_method": "exact_name_position",
     "nfl_team": "DEN",
     "player_name": "J.K. Dobbins",
     "position": "RB",
@@ -2205,9 +2196,9 @@
     "sleeper_id": "10222"
   },
   {
-    "confidence": "review",
+    "confidence": "verified",
     "fantasypros_id": "24344",
-    "match_method": "exact_name_position",
+    "match_method": "exact_name_position_unique",
     "nfl_team": "PHI",
     "player_name": "Jaydon Blue",
     "position": "RB",

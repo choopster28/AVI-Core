@@ -21,17 +21,17 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 476.2
-- championship_lineup_c_avi_avg: 59.52
-- offensive_roster_c_avi_sum: 640.8
-- offensive_roster_c_avi_avg: 40.05
+- championship_lineup_c_avi_sum: 476.1
+- championship_lineup_c_avi_avg: 59.51
+- offensive_roster_c_avi_sum: 640.7
+- offensive_roster_c_avi_avg: 40.04
 - offensive_roster_d_avi_sum: 1120.6
 - offensive_roster_d_avi_avg: 70.04
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Dak Prescott | C-AVI: 83.1 | D-AVI: 82.8
-- RB: Javonte Williams | C-AVI: 83.8 | D-AVI: 89.8
+- RB: Javonte Williams | C-AVI: 83.7 | D-AVI: 89.8
 - RB: Chase Brown | C-AVI: 67.9 | D-AVI: 88.8
 - WR: Parker Washington | C-AVI: 77.4 | D-AVI: 91.7
 - WR: Ladd McConkey | C-AVI: 48.4 | D-AVI: 82.8
@@ -87,7 +87,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 26.0
-- Championship AVI (C-AVI, 0-100): 83.8
+- Championship AVI (C-AVI, 0-100): 83.7
 - Dynasty AVI (D-AVI, 0-100): 89.8
 - Projected PPR points: 212.0
 - Category: offense
