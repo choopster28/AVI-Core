@@ -214,7 +214,7 @@
       "player_name": "Xavier Legette",
       "position": "WR",
       "sleeper_id": "11626",
-      "status": "Active"
+      "status": "Inactive"
     },
     {
       "active": true,
@@ -1222,7 +1222,7 @@
       "player_name": "Jalen Royals",
       "position": "WR",
       "sleeper_id": "12505",
-      "status": "Active"
+      "status": "Inactive"
     },
     {
       "active": true,
@@ -4854,7 +4854,7 @@
       "position": "RB",
       "roster_id": 15,
       "sleeper_id": "11583",
-      "status": "Inactive",
+      "status": "Active",
       "team_file": "15_Gringo_s_Goblins.md",
       "team_name": "Gringo’s Goblins "
     },
@@ -5174,7 +5174,7 @@
       "position": "RB",
       "roster_id": 5,
       "sleeper_id": "7567",
-      "status": "Active",
+      "status": "Inactive",
       "team_file": "05_Northside_Kings.md",
       "team_name": "Northside Kings "
     },
