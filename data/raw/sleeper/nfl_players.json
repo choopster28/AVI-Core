@@ -2795,7 +2795,7 @@
       "genius_id": "1398981",
       "rookie_year": "2023"
     },
-    "news_updated": 1796244901852,
+    "news_updated": 1796360102148,
     "number": 4,
     "oddsjam_id": "D5BE2AF21C8F",
     "opta_id": null,
@@ -20556,10 +20556,10 @@
     "hashtag": "#ethanevans-NFL-LAR-42",
     "height": "75",
     "high_school": "North Surry (NC)",
-    "injury_body_part": null,
+    "injury_body_part": "Knee",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "30031461-eaae-45fe-9b99-28c7c8b5aa35",
     "last_name": "Evans",
     "metadata": {
@@ -20567,7 +20567,7 @@
       "genius_id": "1399266",
       "rookie_year": "2023"
     },
-    "news_updated": 1731112827696,
+    "news_updated": 1796356801743,
     "number": 42,
     "oddsjam_id": "8516D0804AE8",
     "opta_id": null,
@@ -55688,7 +55688,7 @@
       "genius_id": "1463727",
       "rookie_year": "2024"
     },
-    "news_updated": 1796247302149,
+    "news_updated": 1796365501951,
     "number": 24,
     "oddsjam_id": "F443223E322F",
     "opta_id": null,
@@ -168794,7 +168794,7 @@
       "rookie_year": "2026",
       "source_id": "970f7241-ce14-4d28-80ea-392675e4a14a"
     },
-    "news_updated": 1796328657623,
+    "news_updated": 1796356200888,
     "number": 19,
     "oddsjam_id": null,
     "opta_id": null,
@@ -169715,7 +169715,7 @@
       "rookie_year": "2026",
       "source_id": "0d044fc0-8953-11ec-a69b-29b9a26b6a2e"
     },
-    "news_updated": 1796341859908,
+    "news_updated": 1796362801602,
     "number": 8,
     "oddsjam_id": null,
     "opta_id": null,
@@ -173203,7 +173203,7 @@
       "rookie_year": "2026",
       "source_id": "e092f2e0-8ebe-11ec-8d02-85ead82574a9"
     },
-    "news_updated": 1796266249850,
+    "news_updated": 1796361302070,
     "number": 10,
     "oddsjam_id": null,
     "opta_id": null,
@@ -227392,7 +227392,7 @@
       "genius_id": "758163",
       "rookie_year": "2013"
     },
-    "news_updated": 1796244901863,
+    "news_updated": 1796360702352,
     "number": 87,
     "oddsjam_id": "A7EC5CA607D1",
     "opta_id": null,
@@ -270449,7 +270449,7 @@
       "genius_id": "796224",
       "rookie_year": "2014"
     },
-    "news_updated": 1795888834814,
+    "news_updated": 1796363701684,
     "number": 17,
     "oddsjam_id": "616DA87E3731",
     "opta_id": null,
@@ -275779,7 +275779,7 @@
       "injury_override_regular_2025_4": "Out",
       "rookie_year": "2014"
     },
-    "news_updated": 1796339159755,
+    "news_updated": 1796355600658,
     "number": 5,
     "oddsjam_id": "4CE26B1D3BB5",
     "opta_id": null,
@@ -344001,7 +344001,7 @@
       "genius_id": "941514",
       "rookie_year": "2016"
     },
-    "news_updated": 1796264149767,
+    "news_updated": 1796362202638,
     "number": 89,
     "oddsjam_id": "B48599605FD0",
     "opta_id": null,
@@ -389418,10 +389418,10 @@
     "hashtag": "#mylesgarrett-NFL-LAR-95",
     "height": "76",
     "high_school": "Arlington Martin (TX)",
-    "injury_body_part": null,
+    "injury_body_part": "Hamstring",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "df583ee1-8e17-4887-b0b8-0a42ed3974b1",
     "last_name": "Garrett",
     "metadata": {
@@ -389429,7 +389429,7 @@
       "genius_id": "998602",
       "rookie_year": "2017"
     },
-    "news_updated": 1796242201951,
+    "news_updated": 1796360702349,
     "number": 95,
     "oddsjam_id": "FF569529F1AC",
     "opta_id": null,
@@ -394112,7 +394112,7 @@
       "genius_id": "998871",
       "rookie_year": "2017"
     },
-    "news_updated": 1796244301936,
+    "news_updated": 1796358301893,
     "number": 15,
     "oddsjam_id": "B671C99CB711",
     "opta_id": null,
@@ -404971,10 +404971,10 @@
     "hashtag": "#matthewstafford-NFL-LAR-9",
     "height": "75",
     "high_school": "Highland Park (TX)",
-    "injury_body_part": null,
+    "injury_body_part": "Shoulder",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "3a248cd7-2cbc-4ec7-ad38-1d1712298293",
     "last_name": "Stafford",
     "metadata": {
@@ -404982,7 +404982,7 @@
       "genius_id": "180838",
       "rookie_year": "2009"
     },
-    "news_updated": 1796248202359,
+    "news_updated": 1796360702369,
     "number": 9,
     "oddsjam_id": "DD2E6E11452C",
     "opta_id": null,
@@ -662451,7 +662451,7 @@
       "genius_id": "1344062",
       "rookie_year": "2022"
     },
-    "news_updated": 1796247002064,
+    "news_updated": 1796359802386,
     "number": 23,
     "oddsjam_id": "C3619260E06D",
     "opta_id": null,
@@ -662512,7 +662512,7 @@
       "genius_id": "1343381",
       "rookie_year": "2022"
     },
-    "news_updated": 1796343360395,
+    "news_updated": 1796364601804,
     "number": 9,
     "oddsjam_id": "59696B50F9E5",
     "opta_id": null,
@@ -719840,7 +719840,7 @@
       "genius_id": "1399008",
       "rookie_year": "2023"
     },
-    "news_updated": 1796315456006,
+    "news_updated": 1796360402372,
     "number": 12,
     "oddsjam_id": "ABFB4947D508",
     "opta_id": null,
@@ -722206,7 +722206,7 @@
       "genius_id": "1398978",
       "rookie_year": "2023"
     },
-    "news_updated": 1796317856283,
+    "news_updated": 1796361901341,
     "number": 26,
     "oddsjam_id": "DD41FF156D28",
     "opta_id": null,
