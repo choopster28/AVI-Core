@@ -471,6 +471,18 @@
     {
       "active": true,
       "availability": "available",
+      "avi_id": "AVI-00012540",
+      "c_avi": 16.1,
+      "d_avi": 57.1,
+      "nfl_team": "TEN",
+      "player_name": "Chimere Dike",
+      "position": "WR",
+      "sleeper_id": "12540",
+      "status": "Active"
+    },
+    {
+      "active": true,
+      "availability": "available",
       "avi_id": "AVI-00008698",
       "c_avi": 16.0,
       "d_avi": 46.9,
@@ -2714,8 +2726,8 @@
     }
   ],
   "counts": {
-    "available_players": 226,
-    "rostered_players": 252
+    "available_players": 227,
+    "rostered_players": 251
   },
   "rostered_players": [
     {
@@ -3277,22 +3289,6 @@
       "status": "Active",
       "team_file": "12_tylerthersham.md",
       "team_name": "tylerthersham"
-    },
-    {
-      "active": true,
-      "availability": "rostered",
-      "avi_id": "AVI-00012540",
-      "c_avi": 16.1,
-      "d_avi": 57.1,
-      "nfl_team": "TEN",
-      "owner_id": "736993578450030592",
-      "player_name": "Chimere Dike",
-      "position": "WR",
-      "roster_id": 1,
-      "sleeper_id": "12540",
-      "status": "Active",
-      "team_file": "01_Conquistadors.md",
-      "team_name": "Conquistadors"
     },
     {
       "active": true,
