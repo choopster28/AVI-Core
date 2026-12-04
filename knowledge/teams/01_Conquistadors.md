@@ -23,20 +23,20 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Raw Team Score Inputs, Not Static Rankings
 - championship_lineup_c_avi_sum: 653.8
 - championship_lineup_c_avi_avg: 81.72
-- offensive_roster_c_avi_sum: 836.4
-- offensive_roster_c_avi_avg: 46.47
-- offensive_roster_d_avi_sum: 1376.0
-- offensive_roster_d_avi_avg: 76.44
+- offensive_roster_c_avi_sum: 820.3
+- offensive_roster_c_avi_avg: 48.25
+- offensive_roster_d_avi_sum: 1319.5
+- offensive_roster_d_avi_avg: 77.62
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Josh Allen | C-AVI: 89.3 | D-AVI: 91.5
 - RB: Bijan Robinson | C-AVI: 91.3 | D-AVI: 96.7
 - RB: Jonathan Taylor | C-AVI: 83.0 | D-AVI: 93.1
-- WR: George Pickens | C-AVI: 89.6 | D-AVI: 93.5
+- WR: George Pickens | C-AVI: 89.6 | D-AVI: 93.8
 - WR: Matthew Golden | C-AVI: 77.5 | D-AVI: 89.7
-- TE: Isaiah Likely | C-AVI: 85.5 | D-AVI: 88.6
-- FLEX: Harold Fannin Jr. | C-AVI: 76.3 | D-AVI: 87.2
+- TE: Isaiah Likely | C-AVI: 85.5 | D-AVI: 88.0
+- FLEX: Harold Fannin Jr. | C-AVI: 76.3 | D-AVI: 87.8
 - FLEX: Breece Hall | C-AVI: 61.3 | D-AVI: 87.8
 
 ## Current Roster — All Player Cards
@@ -207,7 +207,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 25.0
 - Championship AVI (C-AVI, 0-100): 89.6
-- Dynasty AVI (D-AVI, 0-100): 93.5
+- Dynasty AVI (D-AVI, 0-100): 93.8
 - Projected PPR points: 245.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -275,25 +275,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Inactive
 - Age: 25.0
 - Championship AVI (C-AVI, 0-100): 20.0
-- Dynasty AVI (D-AVI, 0-100): 85.7
+- Dynasty AVI (D-AVI, 0-100): 85.4
 - Projected PPR points: 312.5
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Chimere Dike
-- Player name: Chimere Dike
-- Player ID: 12540
-- Current owner team: Conquistadors
-- Current owner roster ID: 1
-- Position: WR
-- Fantasy positions: ['WR']
-- NFL team: TEN
-- Active: True
-- Status: Active
-- Age: 24.0
-- Championship AVI (C-AVI, 0-100): 16.1
-- Dynasty AVI (D-AVI, 0-100): 57.1
-- Projected PPR points: 89.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -309,10 +292,27 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 24.0
 - Championship AVI (C-AVI, 0-100): 15.7
-- Dynasty AVI (D-AVI, 0-100): 47.5
+- Dynasty AVI (D-AVI, 0-100): 48.1
 - Projected PPR points: 41.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Simi Fehoko
+- Player name: Simi Fehoko
+- Player ID: 7812
+- Current owner team: Conquistadors
+- Current owner roster ID: 1
+- Position: WR
+- Fantasy positions: ['WR']
+- NFL team: ARI
+- Active: True
+- Status: Active
+- Age: 29.0
+- Championship AVI (C-AVI, 0-100): None
+- Dynasty AVI (D-AVI, 0-100): None
+- Projected PPR points: None
+- Category: offense
+- Valuation status: NOT_IN_AVI_OUTPUT
 
 ### PLAYER: Isaiah Likely
 - Player name: Isaiah Likely
@@ -326,7 +326,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 26.0
 - Championship AVI (C-AVI, 0-100): 85.5
-- Dynasty AVI (D-AVI, 0-100): 88.6
+- Dynasty AVI (D-AVI, 0-100): 88.0
 - Projected PPR points: 157.3
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -343,7 +343,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 22.0
 - Championship AVI (C-AVI, 0-100): 76.3
-- Dynasty AVI (D-AVI, 0-100): 87.2
+- Dynasty AVI (D-AVI, 0-100): 87.8
 - Projected PPR points: 180.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

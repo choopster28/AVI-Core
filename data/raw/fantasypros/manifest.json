@@ -1,5 +1,5 @@
 {
-  "downloaded_at_utc": "2026-12-04T11:08:11.588094+00:00",
+  "downloaded_at_utc": "2026-12-04T20:44:42.739743+00:00",
   "methodology_version": "2026.3",
   "player_points": {
     "collected": true,
@@ -13,7 +13,7 @@
   },
   "scoring": "PPR",
   "season": 2026,
-  "snapshot_id": "2026-12-04T11-08-11Z",
+  "snapshot_id": "2026-12-04T20-44-42Z",
   "status": "passed",
   "warnings": [
     "FantasyPros player directory refresh was implausibly small (0 total / 0 offensive); preserved last-known-good directory (522 total / 489 offensive)."

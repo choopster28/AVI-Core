@@ -25,16 +25,16 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - championship_lineup_c_avi_avg: 59.51
 - offensive_roster_c_avi_sum: 640.7
 - offensive_roster_c_avi_avg: 40.04
-- offensive_roster_d_avi_sum: 1120.6
-- offensive_roster_d_avi_avg: 70.04
+- offensive_roster_d_avi_sum: 1121.4
+- offensive_roster_d_avi_avg: 70.09
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Dak Prescott | C-AVI: 83.1 | D-AVI: 82.8
 - RB: Javonte Williams | C-AVI: 83.7 | D-AVI: 89.8
 - RB: Chase Brown | C-AVI: 67.9 | D-AVI: 88.8
-- WR: Parker Washington | C-AVI: 77.4 | D-AVI: 91.7
-- WR: Ladd McConkey | C-AVI: 48.4 | D-AVI: 82.8
+- WR: Parker Washington | C-AVI: 77.4 | D-AVI: 90.8
+- WR: Ladd McConkey | C-AVI: 48.4 | D-AVI: 83.1
 - TE: Mike Gesicki | C-AVI: 45.1 | D-AVI: 62.8
 - FLEX: Travis Etienne Jr. | C-AVI: 38.2 | D-AVI: 77.8
 - FLEX: Kyle Pitts Sr. | C-AVI: 32.3 | D-AVI: 76.4
@@ -139,7 +139,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 24.0
 - Championship AVI (C-AVI, 0-100): 77.4
-- Dynasty AVI (D-AVI, 0-100): 91.7
+- Dynasty AVI (D-AVI, 0-100): 90.8
 - Projected PPR points: 212.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -156,7 +156,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 25.0
 - Championship AVI (C-AVI, 0-100): 48.4
-- Dynasty AVI (D-AVI, 0-100): 82.8
+- Dynasty AVI (D-AVI, 0-100): 83.1
 - Projected PPR points: 228.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -190,7 +190,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 23.0
 - Championship AVI (C-AVI, 0-100): 22.8
-- Dynasty AVI (D-AVI, 0-100): 62.2
+- Dynasty AVI (D-AVI, 0-100): 61.6
 - Projected PPR points: 85.8
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -207,7 +207,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 27.0
 - Championship AVI (C-AVI, 0-100): 20.8
-- Dynasty AVI (D-AVI, 0-100): 54.2
+- Dynasty AVI (D-AVI, 0-100): 54.8
 - Projected PPR points: 102.3
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -224,7 +224,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Inactive
 - Age: 23.0
 - Championship AVI (C-AVI, 0-100): 0.0
-- Dynasty AVI (D-AVI, 0-100): 41.2
+- Dynasty AVI (D-AVI, 0-100): 39.7
 - Projected PPR points: None
 - Category: offense
 - Valuation status: INACTIVE_UNRANKED
@@ -241,7 +241,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 24.0
 - Championship AVI (C-AVI, 0-100): 0.0
-- Dynasty AVI (D-AVI, 0-100): 33.5
+- Dynasty AVI (D-AVI, 0-100): 34.3
 - Projected PPR points: None
 - Category: offense
 - Valuation status: INACTIVE_UNRANKED
@@ -292,7 +292,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 25.0
 - Championship AVI (C-AVI, 0-100): 16.5
-- Dynasty AVI (D-AVI, 0-100): 56.4
+- Dynasty AVI (D-AVI, 0-100): 58.5
 - Projected PPR points: 85.1
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

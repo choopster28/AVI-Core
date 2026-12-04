@@ -1,7 +1,169 @@
 {
-  "count": 25,
+  "count": 24,
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
+    {
+      "author": "Leo Sells",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-04 20:39:52",
+      "created_formated": "Fri, Dec 4th 8:39pm UTC",
+      "desc": "Pat Freiermuth (illness) is questionable to play in Sunday night's game against the Houston Texans.",
+      "id": 624442,
+      "impact": "The veteran tight end is still recovering from an illness right now and is uncertain to play on Sunday night as a result. If he's ruled out ahead of kickoff, fantasy managers should expect Darnell Washington to see more work in the passing game as a result of his absence.",
+      "link": "https://www.fantasypros.com/nfl/news/624442/pat-freiermuth-illness-questionable-to-play-sunday.php",
+      "player_id": 20163,
+      "sport_id": "NFL",
+      "team_id": "PIT",
+      "title": "Pat Freiermuth (illness) questionable to play Sunday"
+    },
+    {
+      "author": "Leo Sells",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-04 20:38:20",
+      "created_formated": "Fri, Dec 4th 8:38pm UTC",
+      "desc": "DK Metcalf (groin) is off of the injury report for Sunday's game against the Houston Texans.",
+      "id": 624441,
+      "impact": "Metcalf was managing a groin issue earlier in the week, but he's over it now and it won't affect his availability for Week 13. He will continue to be an unreliable week-to-week fantasy option for the foreseeable future.",
+      "link": "https://www.fantasypros.com/nfl/news/624441/dk-metcalf-groin-off-injury-report-sunday.php",
+      "player_id": 18219,
+      "sport_id": "NFL",
+      "team_id": "PIT",
+      "title": "DK Metcalf (groin) off injury report for Sunday"
+    },
+    {
+      "author": "Leo Sells",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-04 20:35:52",
+      "created_formated": "Fri, Dec 4th 8:35pm UTC",
+      "desc": "Michael Pittman Jr. (foot) is officially questionable for Sunday's game against the Houston Texans.",
+      "id": 624440,
+      "impact": "The Steelers may be without their veteran wideout on Sunday, as Pittman is officially questionable to play thanks to a foot injury that he's managing. Germie Bernard will see more work if he's ruled out ahead of game time.",
+      "link": "https://www.fantasypros.com/nfl/news/624440/michael-pittman-jr-foot-officially-questionable-sunday.php",
+      "player_id": 19278,
+      "sport_id": "NFL",
+      "team_id": "PIT",
+      "title": "Michael Pittman Jr. (foot) officially questionable for Sunday"
+    },
+    {
+      "author": "Leo Sells",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-04 20:34:10",
+      "created_formated": "Fri, Dec 4th 8:34pm UTC",
+      "desc": "Jaylen Warren (personal) is good to go for Sunday night's game against the Houston Texans.",
+      "id": 624439,
+      "impact": "Warren missed Thursday's practice while tending to a personal issue of some kind, but it will not be an issue for him heading into the weekend and he is fully good to go ahead of Sunday night's game. He should see a full workload and will be looking to get back on track after struggling with efficiency over the past few weeks.",
+      "link": "https://www.fantasypros.com/nfl/news/624439/jaylen-warren-personal-good-to-go-sunday.php",
+      "player_id": 24209,
+      "sport_id": "NFL",
+      "team_id": "PIT",
+      "title": "Jaylen Warren (personal) good to go for Sunday"
+    },
+    {
+      "author": "Leo Sells",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-04 20:25:54",
+      "created_formated": "Fri, Dec 4th 8:25pm UTC",
+      "desc": "Jared Wilson (elbow) is considered questionable for Sunday's game against the Buffalo Bills.",
+      "id": 624438,
+      "impact": "Wilson is one of several New England offensive linemen uncertain to play on Sunday due to injury. If he's ruled out, the interior of their offensive line may struggle to contain Ed Oliver on the other side of the ball.",
+      "link": "https://www.fantasypros.com/nfl/news/624438/jared-wilson-elbow-considered-questionable-sunday.php",
+      "player_id": 27120,
+      "sport_id": "NFL",
+      "team_id": "NE",
+      "title": "Jared Wilson (elbow) considered questionable for Sunday"
+    },
+    {
+      "author": "Leo Sells",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-04 20:23:04",
+      "created_formated": "Fri, Dec 4th 8:23pm UTC",
+      "desc": "Alijah Vera-Tucker (hamstring) is listed as questionable to play in Sunday's game against the Buffalo Bills.",
+      "id": 624437,
+      "impact": "Vera-Tucker's hamstring injury may leave him sidelined on Sunday, as he's officially considered questionable to play heading into the weekend. Will Campbell (ankle) is also uncertain to play, so New England's offensive front may be much weaker than usual this week if both of those guys are ruled out.",
+      "link": "https://www.fantasypros.com/nfl/news/624437/alijah-vera-tucker-hamstring-listed-questionable-sunday.php",
+      "player_id": 22687,
+      "sport_id": "NFL",
+      "team_id": "NE",
+      "title": "Alijah Vera-Tucker (hamstring) listed questionable for Sunday"
+    },
+    {
+      "author": "Leo Sells",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-04 20:20:08",
+      "created_formated": "Fri, Dec 4th 8:20pm UTC",
+      "desc": "Will Campbell (ankle) is questionable for Sunday's game against the Buffalo Bills.",
+      "id": 624436,
+      "impact": "Campbell is uncertain to play on Sunday, as he's officially considered questionable to play due to an ankle issue of some kind. New England's offensive front will be significantly weaker if they are without their starting left tackle against Buffalo this week.",
+      "link": "https://www.fantasypros.com/nfl/news/624436/will-campbell-ankle-questionable-sunday.php",
+      "player_id": 27011,
+      "sport_id": "NFL",
+      "team_id": "NE",
+      "title": "Will Campbell (ankle) questionable for Sunday"
+    },
+    {
+      "author": "Leo Sells",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-04 20:14:55",
+      "created_formated": "Fri, Dec 4th 8:14pm UTC",
+      "desc": "Tee Higgins (hamstring) is questionable to play in Sunday's game against the Cleveland Browns.",
+      "id": 624435,
+      "impact": "Higgins has been dealing with a hamstring injury for a little while and will be questionable to play in Sunday's game as a result. QB Joe Burrow (ankle) is also uncertain to play right now, so there are several significant variables for Cincinnati's offense heading into the weekend. ",
+      "link": "https://www.fantasypros.com/nfl/news/624435/tee-higgins-hamstring-questionable-to-play-sunday.php",
+      "player_id": 19211,
+      "sport_id": "NFL",
+      "team_id": "CIN",
+      "title": "Tee Higgins (hamstring) questionable to play Sunday"
+    },
+    {
+      "author": "Leo Sells",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-04 20:12:40",
+      "created_formated": "Fri, Dec 4th 8:12pm UTC",
+      "desc": "Joe Burrow (ankle) is officially questionable for Sunday's game against the Cleveland Browns.",
+      "id": 624434,
+      "impact": "Burrow is officially left with a questionable tag heading into the weekend. It was previously reported that he is expected to play on Sunday, so it seems more likely than not that he will be able to play through his ankle issue against the Browns this week. In the off-chance that he's ruled out, Joe Flacco would get the start in his absence, which wouldn't necessarily be a significant step back for the fantasy outlook of Tee Higgins (hamstring) and Ja'Marr Chase in Week 13.",
+      "link": "https://www.fantasypros.com/nfl/news/624434/joe-burrow-ankle-officially-questionable-sunday.php",
+      "player_id": 19196,
+      "sport_id": "NFL",
+      "team_id": "CIN",
+      "title": "Joe Burrow (ankle) officially questionable for Sunday"
+    },
     {
       "author": "Ari Koslow",
       "categories": [
@@ -9,446 +171,268 @@
         "News",
         "Injury"
       ],
-      "created": "2026-12-04 04:55:00",
-      "created_formated": "Fri, Dec 4th 4:55am UTC",
-      "desc": "Myles Garrett suffered a hamstring injury in Thursday's loss against the Chiefs. ",
-      "id": 624364,
-      "impact": "Garrett was shown hobbling off the field late in the game. His status is up in the air heading into Week 14 against the 49ers. ",
-      "link": "https://www.fantasypros.com/nfl/news/624364/myles-garrett-suffers-hamstring-injury-week-13.php",
-      "player_id": 16370,
+      "created": "2026-12-04 20:02:23",
+      "created_formated": "Fri, Dec 4th 8:02pm UTC",
+      "desc": "Jalen McMillan is listed as questionable for Sunday's game against the Chargers. ",
+      "id": 624433,
+      "impact": "McMillan will need to be monitored closer to kickoff on Sunday. ",
+      "link": "https://www.fantasypros.com/nfl/news/624433/jalen-mcmillan-knee-listed-questionable-week-13.php",
+      "player_id": 23179,
       "sport_id": "NFL",
-      "team_id": "LAR",
-      "title": "Myles Garrett suffers hamstring injury in Week 13"
+      "team_id": "TB",
+      "title": "Jalen McMillan (knee) listed questionable for Week 13"
     },
     {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-04 00:47:42",
-      "created_formated": "Fri, Dec 4th 12:47am UTC",
-      "desc": "Harrison Butker (healthy scratch) is inactive for the Chiefs' Thursday night game against the Rams.",
-      "id": 624356,
-      "impact": "Butker has not had a good season in any respect, and has been replaced by Justin Tucker. He will have to fight to get his job back either in KC or elsewhere.",
-      "link": "https://www.fantasypros.com/nfl/news/624356/harrison-butker-healthy-scratch-inactive-on-thursday.php",
-      "player_id": 16712,
-      "sport_id": "NFL",
-      "team_id": "KC",
-      "title": "Harrison Butker (healthy scratch) inactive on Thursday"
-    },
-    {
-      "author": "Garrett Ball",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-04 00:13:36",
-      "created_formated": "Fri, Dec 4th 12:13am UTC",
-      "desc": "Kenneth Walker III is officially active for Thursday night football against the Rams.",
-      "id": 624355,
-      "impact": "Walker was taken off of the injury report ahead of Thursday's game, and is officially active. Walker should walk right back into the RB1 role, but expect Emmett Johnson to still be a decent flex-play.",
-      "link": "https://www.fantasypros.com/nfl/news/624355/kenneth-walker-iii-officially-active-on-thursday-night.php",
-      "player_id": 23021,
+      "created": "2026-12-04 20:01:28",
+      "created_formated": "Fri, Dec 4th 8:01pm UTC",
+      "desc": "Mack Hollins is off the injury report for Sunday's game against the Bills. ",
+      "id": 624432,
+      "impact": "Hollins will be good to go for the Patriots. He will be a WR3/WR4 for fantasy managers. ",
+      "link": "https://www.fantasypros.com/nfl/news/624432/mack-hollins-ankle-off-injury-report-week-13.php",
+      "player_id": 16489,
       "sport_id": "NFL",
-      "team_id": "KC",
-      "title": "Kenneth Walker III officially active on Thursday night"
+      "team_id": "NE",
+      "title": "Mack Hollins (ankle) off injury report for Week 13"
     },
     {
-      "author": "Leo Sells",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-03 22:39:38",
-      "created_formated": "Thu, Dec 3rd 10:39pm UTC",
-      "desc": "Keaton Mitchell (knee) was back at Los Angeles' practice on Thursday as a limited participant.",
-      "id": 624348,
-      "impact": "Mitchell was able to take part in Thursday's practice after being sidelined by a knee issue on Wednesday. He wasn't a full participant, however, so his availability for Week 13 is still uncertain. Either way, he won't be fantasy relevant for the foreseeable future, though his workload will see a slight increase with Kimani Vidal (knee) set to miss time.",
-      "link": "https://www.fantasypros.com/nfl/news/624348/keaton-mitchell-knee-back-practice-thursday.php",
-      "player_id": 25360,
+      "created": "2026-12-04 20:00:27",
+      "created_formated": "Fri, Dec 4th 8:00pm UTC",
+      "desc": "James Cook III is off the injury report for Sunday's game against the Patriots. ",
+      "id": 624431,
+      "impact": "Cook will remain an RB1 play for fantasy managers. ",
+      "link": "https://www.fantasypros.com/nfl/news/624431/james-cook-iii-illness-off-injury-report-week-13.php",
+      "player_id": 22958,
+      "sport_id": "NFL",
+      "team_id": "BUF",
+      "title": "James Cook III (illness) off injury report for Week 13"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-04 19:59:24",
+      "created_formated": "Fri, Dec 4th 7:59pm UTC",
+      "desc": "Deebo Samuel Sr. was not seen at the start of practice on Friday. ",
+      "id": 624430,
+      "impact": "Samuel is trending towards being ruled out for Sunday's game against the Giants. He will need to be monitored on the official injury report. ",
+      "link": "https://www.fantasypros.com/nfl/news/624430/deebo-samuel-sr-shoulder-not-seen-practice-friday.php",
+      "player_id": 18244,
+      "sport_id": "NFL",
+      "team_id": "SF",
+      "title": "Deebo Samuel Sr. (shoulder) not seen at practice Friday "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-04 19:56:04",
+      "created_formated": "Fri, Dec 4th 7:56pm UTC",
+      "desc": "Mike Evans was at practice on Friday. ",
+      "id": 624429,
+      "impact": "Evans appears on track to be good to go for Sunday's game against the Giants. He will need to be monitored on the official injury report. ",
+      "link": "https://www.fantasypros.com/nfl/news/624429/mike-evans-achilles-practices-friday.php",
+      "player_id": 12119,
+      "sport_id": "NFL",
+      "team_id": "SF",
+      "title": "Mike Evans (Achilles) practices Friday "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-04 19:55:11",
+      "created_formated": "Fri, Dec 4th 7:55pm UTC",
+      "desc": "Brock Purdy practiced again on Friday. ",
+      "id": 624428,
+      "impact": "Purdy appears on track to start for Sunday's game against the Giants. He'll need to be monitored on the official injury report. ",
+      "link": "https://www.fantasypros.com/nfl/news/624428/brock-purdy-ankle-practices-friday.php",
+      "player_id": 19797,
+      "sport_id": "NFL",
+      "team_id": "SF",
+      "title": "Brock Purdy (ankle) practices Friday "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-04 19:49:51",
+      "created_formated": "Fri, Dec 4th 7:49pm UTC",
+      "desc": "Justin Herbert is listed as questionable for Sunday's game against the Buccaneers. ",
+      "id": 624427,
+      "impact": "Herbert was able to get in a full practice on Friday. He should have a chance to clear concussion protocol by Saturday.",
+      "link": "https://www.fantasypros.com/nfl/news/624427/justin-herbert-concussion-listed-questionable-week-13.php",
+      "player_id": 18635,
       "sport_id": "NFL",
       "team_id": "LAC",
-      "title": "Keaton Mitchell (knee) back at practice Thursday"
+      "title": "Justin Herbert (concussion) listed questionable for Week 13"
     },
     {
-      "author": "Leo Sells",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-03 22:37:09",
-      "created_formated": "Thu, Dec 3rd 10:37pm UTC",
-      "desc": "Derius Davis (concussion) was absent from Los Angeles' practice again on Thursday.",
-      "id": 624347,
-      "impact": "Davis seems unlikely to play in Week 13. He wasn't able to practice on Thursday and is still in the NFL's concussion protocols, so it seems unlikely that he will be cleared to play in time. His absence wouldn't have a big impact for fantasy purposes, however.",
-      "link": "https://www.fantasypros.com/nfl/news/624347/derius-davis-concussion-absent-from-practice-again-thursday.php",
-      "player_id": 25334,
+      "created": "2026-12-04 19:48:37",
+      "created_formated": "Fri, Dec 4th 7:48pm UTC",
+      "desc": "Seahawks QB Drew Lock is scheduled to undergo a season-ending elbow tendon repair. ",
+      "id": 624426,
+      "impact": "Lock will undergo the surgery next week. He is slated to enter free agency this offseason. ",
+      "link": "https://www.fantasypros.com/nfl/news/624426/drew-lock-elbow-to-undergo-season-ending-surgery.php",
+      "player_id": 18225,
       "sport_id": "NFL",
-      "team_id": "LAC",
-      "title": "Derius Davis (concussion) absent from practice again Thursday"
+      "team_id": "SEA",
+      "title": "Drew Lock (elbow) to undergo season-ending surgery"
     },
     {
-      "author": "Leo Sells",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-03 22:35:16",
-      "created_formated": "Thu, Dec 3rd 10:35pm UTC",
-      "desc": "David Njoku (shoulder) was back at practice for the Chargers on Thursday.",
-      "id": 624346,
-      "impact": "Njoku was back at practice on Thursday after missing Wednesday's practice with a shoulder issue. This is a step in the right direction for his Week 13 availability, but we likely won't get an official update on his status until sometime after the team's last practice of the week on Friday.",
-      "link": "https://www.fantasypros.com/nfl/news/624346/david-njoku-shoulder-back-practice-thursday.php",
-      "player_id": 16399,
-      "sport_id": "NFL",
-      "team_id": "LAC",
-      "title": "David Njoku (shoulder) back at practice Thursday"
-    },
-    {
-      "author": "Leo Sells",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-03 22:33:36",
-      "created_formated": "Thu, Dec 3rd 10:33pm UTC",
-      "desc": "Tre' Harris (back) remained limited for another practice on Thursday.",
-      "id": 624344,
-      "impact": "Harris was limited for a second-straight practice session on Thursday due to a nagging back issue of some kind. Friday's practice should tell us more about his official status for Week 13.",
-      "link": "https://www.fantasypros.com/nfl/news/624344/tre-harris-back-still-limited-thursday.php",
-      "player_id": 26215,
-      "sport_id": "NFL",
-      "team_id": "LAC",
-      "title": "Tre' Harris (back) still limited Thursday"
-    },
-    {
-      "author": "Leo Sells",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-03 22:30:50",
-      "created_formated": "Thu, Dec 3rd 10:30pm UTC",
-      "desc": "Myles Price (groin) was downgraded to a non-participant at practice on Thursday.",
-      "id": 624343,
-      "impact": "Price was limited at Wednesday's practice due to a groin issue, but he was downgraded to a non-participant on Thursday and may be sidelined in Week 13 as a result. Minnesota could be very thin at the wide receiver position if he's ruled out in light of Jordan Addison's thumb injury and the recent release of Jauan Jennings.",
-      "link": "https://www.fantasypros.com/nfl/news/624343/myles-price-groin-downgraded-to-non-participant-thursday.php",
-      "player_id": 27805,
-      "sport_id": "NFL",
-      "team_id": "MIN",
-      "title": "Myles Price (groin) downgraded to non-participant Thursday"
-    },
-    {
-      "author": "Leo Sells",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-03 22:28:24",
-      "created_formated": "Thu, Dec 3rd 10:28pm UTC",
-      "desc": "Jordan Addison (thumb) was limited at practice again on Thursday.",
-      "id": 624341,
-      "impact": "Addison was limited for another practice session on Thursday. He's still recovering from a thumb issue, but he seems to be trending towards playing through it in Week 13. He isn't likely to have a lot of fantasy value even if active this week, however.",
-      "link": "https://www.fantasypros.com/nfl/news/624341/jordan-addison-thumb-limited-again-thursday.php",
+      "created": "2026-12-04 19:45:29",
+      "created_formated": "Fri, Dec 4th 7:45pm UTC",
+      "desc": "Jordan Addison has been listed as questionable for Sunday's game against the Panthers. ",
+      "id": 624425,
+      "impact": "Addison was limited in practice on Thursday. His status will need to be monitored closer to kickoff. ",
+      "link": "https://www.fantasypros.com/nfl/news/624425/jordan-addison-thumb-listed-questionable-week-13.php",
       "player_id": 23107,
       "sport_id": "NFL",
       "team_id": "MIN",
-      "title": "Jordan Addison (thumb) limited again Thursday"
+      "title": "Jordan Addison (thumb) listed questionable for Week 13"
     },
     {
-      "author": "Leo Sells",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-03 22:26:29",
-      "created_formated": "Thu, Dec 3rd 10:26pm UTC",
-      "desc": "Christian Darrisaw (shoulder) was a limited participant at practice on Thursday.",
-      "id": 624340,
-      "impact": "Darrisaw was limited for another practice on Thursday as he continues to nurse a shoulder injury. He seems likely to play in Week 13, but we won't know for sure until sometime after practice on Friday.",
-      "link": "https://www.fantasypros.com/nfl/news/624340/christian-darrisaw-shoulder-limited-participant-thursday.php",
+      "created": "2026-12-04 19:44:49",
+      "created_formated": "Fri, Dec 4th 7:44pm UTC",
+      "desc": "Christian Darrisaw has been listed as questionable for Sunday's game against the Panthers. ",
+      "id": 624424,
+      "impact": "Darrisaw was limited in practice on Thursday. His status will need to be monitored closer to kickoff. ",
+      "link": "https://www.fantasypros.com/nfl/news/624424/christian-darrisaw-shoulder-listed-questionable-week-13.php",
       "player_id": 22688,
       "sport_id": "NFL",
       "team_id": "MIN",
-      "title": "Christian Darrisaw (shoulder) limited participant Thursday"
+      "title": "Christian Darrisaw (shoulder) listed questionable for Week 13"
     },
     {
-      "author": "Leo Sells",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-03 22:24:37",
-      "created_formated": "Thu, Dec 3rd 10:24pm UTC",
-      "desc": "J.K. Dobbins officially cleared waivers and is now an unrestricted free agent.",
-      "id": 624339,
-      "impact": "Dobbins was recently released by the Broncos, and he wasn't claimed by any team on waivers, making him now an unrestricted free agent. There seems to be a good chance that he will sign with another team at some point this season, but it's hard to say when or with who that would happen at this point.",
-      "link": "https://www.fantasypros.com/nfl/news/624339/jk-dobbins-officially-clears-waivers.php",
-      "player_id": 19245,
-      "sport_id": "NFL",
-      "team_id": "FA",
-      "title": "J.K. Dobbins officially clears waivers"
-    },
-    {
-      "author": "Leo Sells",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-03 22:09:33",
-      "created_formated": "Thu, Dec 3rd 10:09pm UTC",
-      "desc": "Dru Phillips (neck) was upgraded to a full participant at practice on Thursday.",
-      "id": 624338,
-      "impact": "Phillips was able to log a full practice session on Thursday after being a limited participant on Wednesday. He seems to be pretty well over his neck injury at this point, which means there's a very good chance that he will suit up and play in Week 13.",
-      "link": "https://www.fantasypros.com/nfl/news/624338/dru-phillips-neck-upgraded-to-full-participant-thursday.php",
-      "player_id": 26164,
+      "created": "2026-12-04 19:41:43",
+      "created_formated": "Fri, Dec 4th 7:41pm UTC",
+      "desc": "Isaiah Rodgers Sr. has been ruled out for Sunday's game against the Panthers. ",
+      "id": 624422,
+      "impact": "Rodgers will miss at least one more game due to a quad injury. ",
+      "link": "https://www.fantasypros.com/nfl/news/624422/isaiah-rodgers-sr-quad-ruled-out-week-13.php",
+      "player_id": 19821,
       "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "Dru Phillips (neck) upgraded to full participant Thursday"
+      "team_id": "MIN",
+      "title": "Isaiah Rodgers Sr. (quad) ruled out for Week 13"
     },
     {
-      "author": "Leo Sells",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-03 22:08:12",
-      "created_formated": "Thu, Dec 3rd 10:08pm UTC",
-      "desc": "Tyrone Tracy Jr. (hamstring) was limited at practice again on Thursday.",
-      "id": 624337,
-      "impact": "Tracy is still in his 21-day practice window and was limited for another session on Thursday. He will have a chance to play in Week 13, and if he's cleared to play, he may be primed for a lot of work in the event that Cam Skattebo (calf) isn't able to suit up for this week's matchup against the 49ers.",
-      "link": "https://www.fantasypros.com/nfl/news/624337/tyrone-tracy-jr-hamstring-limited-again-thursday.php",
+      "created": "2026-12-04 19:40:57",
+      "created_formated": "Fri, Dec 4th 7:40pm UTC",
+      "desc": "Blake Cashman has been ruled out for Sunday's game against the Panthers. ",
+      "id": 624421,
+      "impact": "Cashman will miss at least one more game due to a back injury. ",
+      "link": "https://www.fantasypros.com/nfl/news/624421/blake-cashman-back-ruled-out-week-13.php",
+      "player_id": 18421,
+      "sport_id": "NFL",
+      "team_id": "MIN",
+      "title": "Blake Cashman (back) ruled out for Week 13"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-04 19:06:38",
+      "created_formated": "Fri, Dec 4th 7:06pm UTC",
+      "desc": "Giants head coach John Harbaugh said Tyrone Tracy will not play in Week 13 against the 49ers.",
+      "id": 624418,
+      "impact": "Tracy had his practice window opened this week. With Cam Skattebo missing practice all week, Devin Singletary could be in line to lead the Giants backfield on Sunday. ",
+      "link": "https://www.fantasypros.com/nfl/news/624418/tyrone-tracy-jr-hamstring-will-not-be-activated-week-13.php",
       "player_id": 22980,
       "sport_id": "NFL",
       "team_id": "NYG",
-      "title": "Tyrone Tracy Jr. (hamstring) limited again Thursday"
+      "title": "Tyrone Tracy Jr. (hamstring) will not be activated for Week 13"
     },
     {
-      "author": "Leo Sells",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-03 22:06:07",
-      "created_formated": "Thu, Dec 3rd 10:06pm UTC",
-      "desc": "Abdul Carter (neck) was sidelined at New York's practice on Thursday.",
-      "id": 624336,
-      "impact": "The Giants were without Carter at practice again on Thursday, which is a bad sign for his availability this week. New York's defensive front is going to be short-handed if their young edge rusher isn't available to suit up against the 49ers this week.",
-      "link": "https://www.fantasypros.com/nfl/news/624336/abdul-carter-neck-sidelined-practice-thursday.php",
-      "player_id": 27022,
+      "created": "2026-12-04 19:03:32",
+      "created_formated": "Fri, Dec 4th 7:03pm UTC",
+      "desc": "Jahan Dotson has been ruled out for Sunday's game against the Lions. ",
+      "id": 624417,
+      "impact": "Dotson remains off the fantasy radar when he is healthy. ",
+      "link": "https://www.fantasypros.com/nfl/news/624417/jahan-dotson-hamstring-ruled-out-week-13.php",
+      "player_id": 23101,
       "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "Abdul Carter (neck) sidelined at practice Thursday"
+      "team_id": "ATL",
+      "title": "Jahan Dotson (hamstring) ruled out for Week 13"
     },
     {
-      "author": "Leo Sells",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-03 22:04:06",
-      "created_formated": "Thu, Dec 3rd 10:04pm UTC",
-      "desc": "Deonte Banks (hamstring) was a limited participant at practice on Thursday.",
-      "id": 624333,
-      "impact": "Banks was again limited on Thursday due to the same hamstring injury that continues to bother him. Friday's practice should shed light on what his status will be heading into the weekend.",
-      "link": "https://www.fantasypros.com/nfl/news/624333/deonte-banks-hamstring-limited-participant-thursday.php",
-      "player_id": 25365,
+      "created": "2026-12-04 19:02:37",
+      "created_formated": "Fri, Dec 4th 7:02pm UTC",
+      "desc": "Zachariah Branch is listed as questionable for Sunday's game against the Lions. ",
+      "id": 624416,
+      "impact": "Branch was limited in practice on Thursday and Friday. He remains off the fantasy radar if he is cleared. ",
+      "link": "https://www.fantasypros.com/nfl/news/624416/zachariah-branch-hamstring-listed-questionable-week-13.php",
+      "player_id": 25419,
       "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "Deonte Banks (hamstring) limited participant Thursday"
-    },
-    {
-      "author": "Leo Sells",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-03 22:02:25",
-      "created_formated": "Thu, Dec 3rd 10:02pm UTC",
-      "desc": "Jevon Holland (groin) logged a full practice session on Thursday.",
-      "id": 624331,
-      "impact": "Holland was able to log a full practice session on Thursday after being limited on Wednesday, which indicates that he's trending towards playing on Sunday. His presence would be great news for New York's secondary this week.",
-      "link": "https://www.fantasypros.com/nfl/news/624331/jevon-holland-groin-logs-full-practice-thursday.php",
-      "player_id": 22690,
-      "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "Jevon Holland (groin) logs full practice Thursday"
-    },
-    {
-      "author": "Leo Sells",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-03 22:00:10",
-      "created_formated": "Thu, Dec 3rd 10:00pm UTC",
-      "desc": "Malik Nabers (heel) did not take part in practice again on Thursday.",
-      "id": 624330,
-      "impact": "Nabers missed a second-straight practice on Thursday. He's still managing a heel issue, and it looks like a real threat to his availability for Week 13. Fantasy managers should expect Malachi Fields and Isaiah Likely to see a lot of work if the star wideout is sidelined this week.",
-      "link": "https://www.fantasypros.com/nfl/news/624330/malik-nabers-heel-doesnt-practice-again-thursday.php",
-      "player_id": 25409,
-      "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "Malik Nabers (heel) doesn't practice again Thursday"
-    },
-    {
-      "author": "Leo Sells",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-03 21:58:14",
-      "created_formated": "Thu, Dec 3rd 9:58pm UTC",
-      "desc": "Jameis Winston (hamstring) was a limited participant at practice on Thursday.",
-      "id": 624329,
-      "impact": "Winston is still managing a hamstring injury and was limited for another practice on Thursday as a result. He's currently the backup for the Giants, however, so his absence this week wouldn't have a big impact for fantasy purposes.",
-      "link": "https://www.fantasypros.com/nfl/news/624329/jameis-winston-hamstring-limited-participant-thursday.php",
-      "player_id": 13891,
-      "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "Jameis Winston (hamstring) limited participant Thursday"
-    },
-    {
-      "author": "Leo Sells",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-03 21:56:07",
-      "created_formated": "Thu, Dec 3rd 9:56pm UTC",
-      "desc": "Cam Skattebo (calf) was a non-participant at practice again on Thursday.",
-      "id": 624328,
-      "impact": "Skattebo was a non-participant for a second-straight practice on Thursday, making it rather unlikely that he will be cleared to play in time for Sunday's game. We will have a clearer idea of his status after practice on Friday, but for now, fantasy managers should be preparing for him to be sidelined in Week 13.",
-      "link": "https://www.fantasypros.com/nfl/news/624328/cam-skattebo-calf-non-participant-again-thursday.php",
-      "player_id": 27166,
-      "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "Cam Skattebo (calf) a non-participant again Thursday"
-    },
-    {
-      "author": "Leo Sells",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-03 21:53:44",
-      "created_formated": "Thu, Dec 3rd 9:53pm UTC",
-      "desc": "Chimere Dike (shoulder) missed another practice session on Thursday.",
-      "id": 624327,
-      "impact": "Dike wasn't able to take part in another practice on Thursday. His shoulder injury is still bothering him, so it seems that he will have an uphill battle to play in Week 13. Look for Elic Ayomanor to see more work if Dike is sidelined this week.",
-      "link": "https://www.fantasypros.com/nfl/news/624327/chimere-dike-shoulder-misses-another-practice-thursday.php",
-      "player_id": 27315,
-      "sport_id": "NFL",
-      "team_id": "TEN",
-      "title": "Chimere Dike (shoulder) misses another practice Thursday"
-    },
-    {
-      "author": "Leo Sells",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-03 21:51:38",
-      "created_formated": "Thu, Dec 3rd 9:51pm UTC",
-      "desc": "Carnell Tate (shoulder/neck) was limited at practice again on Thursday.",
-      "id": 624326,
-      "impact": "Tate was limited for a second-straight practice on Thursday as he continues to nurse a pair of injuries that he's managing. It's unclear what his status for Week 13 will end up being, so fantasy managers should keep close tabs on updates about his status over the next day or two.",
-      "link": "https://www.fantasypros.com/nfl/news/624326/carnell-tate-shoulderneck-limited-again-thursday.php",
-      "player_id": 26009,
-      "sport_id": "NFL",
-      "team_id": "TEN",
-      "title": "Carnell Tate (shoulder/neck) limited again Thursday"
-    },
-    {
-      "author": "Leo Sells",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-03 21:47:38",
-      "created_formated": "Thu, Dec 3rd 9:47pm UTC",
-      "desc": "Sam Cosmi (knee) returned to Washington's practice on Thursday.",
-      "id": 624325,
-      "impact": "Cosmi's knee injury left him sidelined on Wednesday, but he was back at practice and participated in a full capacity on Thursday. He seems set to play in Week 13, which is good news for the entirety of Washington's offense this week.",
-      "link": "https://www.fantasypros.com/nfl/news/624325/sam-cosmi-knee-returns-to-practice-thursday.php",
-      "player_id": 19283,
-      "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Sam Cosmi (knee) returns to practice Thursday"
-    },
-    {
-      "author": "Leo Sells",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-03 21:45:34",
-      "created_formated": "Thu, Dec 3rd 9:45pm UTC",
-      "desc": "Lucas Patrick (back) was officially limited at practice on Thursday.",
-      "id": 624324,
-      "impact": "Patrick was not able to participate at Wednesday's practice due to a back issue, but he was able to make his return on Thursday and was officially a limited participant. That's a step in the right direction for Week 13, and his presence would be great news for Washington's offensive front ahead of a matchup against the Tennessee Titans.",
-      "link": "https://www.fantasypros.com/nfl/news/624324/lucas-patrick-back-officially-limited-thursday.php",
-      "player_id": 16205,
-      "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Lucas Patrick (back) officially limited Thursday"
-    },
-    {
-      "author": "Leo Sells",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-03 21:42:57",
-      "created_formated": "Thu, Dec 3rd 9:42pm UTC",
-      "desc": "Austin Ekeler (knee/ankle) was downgraded to a non-participant at practice on Thursday.",
-      "id": 624323,
-      "impact": "Ekeler was limited at the team's first practice of the week on Wednesday, but he was downgraded to a non-participant on Thursday and seems to be trending the wrong way for Week 13. We should get an official injury designation for him sometime after practice on Friday.",
-      "link": "https://www.fantasypros.com/nfl/news/624323/austin-ekeler-kneeankle-downgraded-to-non-participant-thursday.php",
-      "player_id": 16483,
-      "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Austin Ekeler (knee/ankle) downgraded to non-participant Thursday"
-    },
-    {
-      "author": "Leo Sells",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-03 21:40:46",
-      "created_formated": "Thu, Dec 3rd 9:40pm UTC",
-      "desc": "Treylon Burks (hip/foot) was listed as a limited participant on Thursday.",
-      "id": 624322,
-      "impact": "Burks was able to practice in a limited fashion again on Thursday. There's optimism that he will be available to play in Week 13, and if that's the case, he will see more work than usual with Antonio Williams (knee) almost certainly set to be sidelined this week.",
-      "link": "https://www.fantasypros.com/nfl/news/624322/treylon-burks-hipfoot-listed-limited-thursday.php",
-      "player_id": 22905,
-      "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Treylon Burks (hip/foot) listed as limited Thursday"
+      "team_id": "ATL",
+      "title": "Zachariah Branch (hamstring) listed questionable for Week 13"
     }
   ],
   "public_api": true,

@@ -23,10 +23,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Raw Team Score Inputs, Not Static Rankings
 - championship_lineup_c_avi_sum: 585.5
 - championship_lineup_c_avi_avg: 73.19
-- offensive_roster_c_avi_sum: 691.1
-- offensive_roster_c_avi_avg: 53.16
-- offensive_roster_d_avi_sum: 990.6
-- offensive_roster_d_avi_avg: 76.20
+- offensive_roster_c_avi_sum: 692.1
+- offensive_roster_c_avi_avg: 53.24
+- offensive_roster_d_avi_sum: 990.5
+- offensive_roster_d_avi_avg: 76.19
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -36,7 +36,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: Amon-Ra St. Brown | C-AVI: 94.7 | D-AVI: 98.4
 - WR: Tee Higgins | C-AVI: 87.9 | D-AVI: 91.8
 - TE: Tucker Kraft | C-AVI: 50.3 | D-AVI: 82.2
-- FLEX: Justin Jefferson | C-AVI: 75.6 | D-AVI: 94.0
+- FLEX: Justin Jefferson | C-AVI: 75.6 | D-AVI: 93.7
 - FLEX: Dallas Goedert | C-AVI: 44.8 | D-AVI: 74.8
 
 ## Current Roster — All Player Cards
@@ -138,7 +138,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 25.0
-- Championship AVI (C-AVI, 0-100): 15.3
+- Championship AVI (C-AVI, 0-100): 14.8
 - Dynasty AVI (D-AVI, 0-100): 60.0
 - Projected PPR points: 60.0
 - Category: offense
@@ -207,7 +207,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 27.0
 - Championship AVI (C-AVI, 0-100): 75.6
-- Dynasty AVI (D-AVI, 0-100): 94.0
+- Dynasty AVI (D-AVI, 0-100): 93.7
 - Projected PPR points: 250.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -274,8 +274,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 34.0
-- Championship AVI (C-AVI, 0-100): 27.4
-- Dynasty AVI (D-AVI, 0-100): 57.3
+- Championship AVI (C-AVI, 0-100): 28.9
+- Dynasty AVI (D-AVI, 0-100): 57.5
 - Projected PPR points: 122.6
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
