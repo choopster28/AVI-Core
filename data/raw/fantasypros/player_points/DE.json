@@ -127,18 +127,19 @@
       }
     },
     {
-      "average": 4,
+      "average": 3.8,
       "filename": "josaiah-stewart.php",
-      "games": 11,
+      "games": 12,
       "player_id": 27034,
       "player_name": "Josaiah Stewart",
-      "points": 44.25,
+      "points": 45.75,
       "position_id": "DE",
       "team_id": "LAR",
       "weeks": {
         "1": 5.3,
         "10": 0.8,
         "12": 2.3,
+        "13": 1.5,
         "2": 0.8,
         "3": 1.5,
         "4": 0.8,
@@ -150,18 +151,19 @@
       }
     },
     {
-      "average": 9.5,
+      "average": 9.4,
       "filename": "byron-young-edge.php",
-      "games": 11,
+      "games": 12,
       "player_id": 25449,
       "player_name": "Byron Young",
-      "points": 104.5,
+      "points": 112.5,
       "position_id": "DE",
       "team_id": "LAR",
       "weeks": {
         "1": 0.8,
         "10": 13.5,
         "12": 12.8,
+        "13": 8,
         "2": 12.5,
         "3": 3,
         "4": 26.5,
@@ -173,18 +175,19 @@
       }
     },
     {
-      "average": 8.8,
+      "average": 7.3,
       "filename": "myles-garrett.php",
-      "games": 4,
+      "games": 5,
       "player_id": 16370,
       "player_name": "Myles Garrett",
-      "points": 35,
+      "points": 36.5,
       "position_id": "DE",
       "team_id": "LAR",
       "weeks": {
         "1": 0,
         "10": 0,
         "12": 7,
+        "13": 1.5,
         "9": 28
       }
     },
@@ -2031,10 +2034,10 @@
     {
       "average": 3.6,
       "filename": "felix-anudike-uzomah.php",
-      "games": 11,
+      "games": 12,
       "player_id": 25244,
       "player_name": "Felix Anudike-Uzomah",
-      "points": 39.5,
+      "points": 43.5,
       "position_id": "DE",
       "team_id": "KC",
       "weeks": {
@@ -2042,6 +2045,7 @@
         "10": 4,
         "11": 0.8,
         "12": 5.3,
+        "13": 4,
         "2": 0,
         "3": 0.8,
         "4": 6.3,
@@ -2077,10 +2081,10 @@
     {
       "average": 12.5,
       "filename": "george-karlaftis-iii.php",
-      "games": 11,
+      "games": 12,
       "player_id": 23501,
       "player_name": "George Karlaftis III",
-      "points": 137.25,
+      "points": 150,
       "position_id": "DE",
       "team_id": "KC",
       "weeks": {
@@ -2088,6 +2092,7 @@
         "10": 12.3,
         "11": 24.3,
         "12": 3.8,
+        "13": 12.8,
         "2": 5.3,
         "3": 11.3,
         "4": 9.3,

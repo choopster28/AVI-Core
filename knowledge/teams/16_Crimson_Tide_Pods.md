@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 471824466389757952
 - Division: 1
 - Waiver position: 2
-- Last updated from Sleeper exports: 2026-12-03
+- Last updated from Sleeper exports: 2026-12-04
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,23 +21,23 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 214.7
-- championship_lineup_c_avi_avg: 26.84
-- offensive_roster_c_avi_sum: 328.2
-- offensive_roster_c_avi_avg: 21.88
-- offensive_roster_d_avi_sum: 974.5
-- offensive_roster_d_avi_avg: 64.97
+- championship_lineup_c_avi_sum: 210.2
+- championship_lineup_c_avi_avg: 26.27
+- offensive_roster_c_avi_sum: 320.7
+- offensive_roster_c_avi_avg: 21.38
+- offensive_roster_d_avi_sum: 973.3
+- offensive_roster_d_avi_avg: 64.89
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Justin Herbert | C-AVI: 17.5 | D-AVI: 69.2
 - RB: Chris Rodriguez Jr. | C-AVI: 24.6 | D-AVI: 66.9
-- RB: Jadarian Price | C-AVI: 22.0 | D-AVI: 76.3
+- RB: Dylan Sampson | C-AVI: 21.6 | D-AVI: 66.0
 - WR: Germie Bernard | C-AVI: 26.5 | D-AVI: 70.2
 - WR: Brian Thomas Jr. | C-AVI: 24.3 | D-AVI: 72.2
 - TE: Dalton Kincaid | C-AVI: 56.9 | D-AVI: 81.9
-- FLEX: Dylan Sampson | C-AVI: 21.6 | D-AVI: 66.0
 - FLEX: Michael Pittman Jr. | C-AVI: 21.3 | D-AVI: 67.1
+- FLEX: Oronde Gadsden | C-AVI: 17.5 | D-AVI: 68.1
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -93,23 +93,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Jadarian Price
-- Player name: Jadarian Price
-- Player ID: 13286
-- Current owner team: Crimson Tide Pods
-- Current owner roster ID: 16
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: SEA
-- Active: True
-- Status: Active
-- Age: 23.0
-- Championship AVI (C-AVI, 0-100): 22.0
-- Dynasty AVI (D-AVI, 0-100): 76.3
-- Projected PPR points: 170.0
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
 ### PLAYER: Dylan Sampson
 - Player name: Dylan Sampson
 - Player ID: 12469
@@ -124,6 +107,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 21.6
 - Dynasty AVI (D-AVI, 0-100): 66.0
 - Projected PPR points: 88.7
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Jadarian Price
+- Player name: Jadarian Price
+- Player ID: 13286
+- Current owner team: Crimson Tide Pods
+- Current owner roster ID: 16
+- Position: RB
+- Fantasy positions: ['RB']
+- NFL team: SEA
+- Active: True
+- Status: Active
+- Age: 23.0
+- Championship AVI (C-AVI, 0-100): 14.5
+- Dynasty AVI (D-AVI, 0-100): 75.1
+- Projected PPR points: 170.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 

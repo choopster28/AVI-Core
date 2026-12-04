@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 736992907139158016
 - Division: 4
 - Waiver position: 3
-- Last updated from Sleeper exports: 2026-12-03
+- Last updated from Sleeper exports: 2026-12-04
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,16 +21,16 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 505.6
-- championship_lineup_c_avi_avg: 63.20
-- offensive_roster_c_avi_sum: 685.3
-- offensive_roster_c_avi_avg: 42.83
-- offensive_roster_d_avi_sum: 1180.0
-- offensive_roster_d_avi_avg: 73.75
+- championship_lineup_c_avi_sum: 504.1
+- championship_lineup_c_avi_avg: 63.01
+- offensive_roster_c_avi_sum: 683.8
+- offensive_roster_c_avi_avg: 42.74
+- offensive_roster_d_avi_sum: 1179.7
+- offensive_roster_d_avi_avg: 73.73
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
-- QB: Matthew Stafford | C-AVI: 35.1 | D-AVI: 63.6
+- QB: Matthew Stafford | C-AVI: 33.6 | D-AVI: 63.3
 - RB: Jahmyr Gibbs | C-AVI: 99.0 | D-AVI: 98.4
 - RB: Jonah Coleman | C-AVI: 69.1 | D-AVI: 85.1
 - WR: Drake London | C-AVI: 80.7 | D-AVI: 94.5
@@ -53,8 +53,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 38.0
-- Championship AVI (C-AVI, 0-100): 35.1
-- Dynasty AVI (D-AVI, 0-100): 63.6
+- Championship AVI (C-AVI, 0-100): 33.6
+- Dynasty AVI (D-AVI, 0-100): 63.3
 - Projected PPR points: 280.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
