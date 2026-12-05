@@ -3,6 +3,81 @@
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
     {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury",
+        "Breaking"
+      ],
+      "created": "2026-12-05 20:11:41",
+      "created_formated": "Sat, Dec 5th 8:11pm UTC",
+      "desc": "Seahawks RB Jadarian Price is out for the season with a torn ACL. ",
+      "id": 624578,
+      "impact": "Pelissero notes that it was a non-contact injury for Price during practice on Thursday. Zach Charbonnet will figure to take over the workhorse role the rest of the season in the Seahawks backfield. ",
+      "link": "https://www.fantasypros.com/nfl/news/624578/jadarian-price-out-season-with-torn-acl.php",
+      "player_id": 27329,
+      "sport_id": "NFL",
+      "team_id": "SEA",
+      "title": "Jadarian Price out for season with torn ACL"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-05 19:11:49",
+      "created_formated": "Sat, Dec 5th 7:11pm UTC",
+      "desc": "Harold Fannin Jr. (concussion) has been cleared and will play in Week 13 for the Cleveland Browns against the Cincinnati Bengals according to Daniel Oyefusi.",
+      "id": 624576,
+      "impact": "Fannin Jr. progressed throughout concussion protocol without any issues, offering head coach Todd Monken another impactful pass-catching option for quarterback Shadeur Sanders against the Bengals Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/624576/harold-fannin-jr-concussion-cleared-week-13.php",
+      "player_id": 27050,
+      "sport_id": "NFL",
+      "team_id": "CLE",
+      "title": "Harold Fannin Jr. (concussion) cleared for Week 13"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury",
+        "Breaking"
+      ],
+      "created": "2026-12-05 19:08:23",
+      "created_formated": "Sat, Dec 5th 7:08pm UTC",
+      "desc": "Christian Watson (concussion) has been cleared and will play in Week 13 for the Green Bay Packers according to Tom Pelissero.",
+      "id": 624575,
+      "impact": "Watson is good to go after suffering the concussion in Week 12, boosting a Green Bay passing attack against the Saints Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/624575/christian-watson-concussion-cleared-week-13.php",
+      "player_id": 23886,
+      "sport_id": "NFL",
+      "team_id": "GB",
+      "title": "Christian Watson (concussion) cleared for Week 13"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury",
+        "Breaking"
+      ],
+      "created": "2026-12-05 18:18:37",
+      "created_formated": "Sat, Dec 5th 6:18pm UTC",
+      "desc": "Justin Herbert (concussion) will return to start at quarterback in Week 13 for the Los Angeles Chargers against the Tampa Bay Buccaneers according to Adam Schefter.",
+      "id": 624574,
+      "impact": "",
+      "link": "https://www.fantasypros.com/nfl/news/624574/justin-herbert-concussion-will-start-quarterback-week-13.php",
+      "player_id": 18635,
+      "sport_id": "NFL",
+      "team_id": "LAC",
+      "title": "Justin Herbert (concussion) will start at quarterback in Week 13"
+    },
+    {
       "author": "Chris Schommer",
       "categories": [
         "Commentary",
@@ -379,78 +454,6 @@
       "sport_id": "NFL",
       "team_id": "HOU",
       "title": "Will Anderson Jr. (eye) off injury report for Week 13"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-04 22:00:58",
-      "created_formated": "Fri, Dec 4th 10:00pm UTC",
-      "desc": "David Montgomery is off the injury report for Sunday's game against the Steelers. ",
-      "id": 624489,
-      "impact": "Montgomery will remain a touchdown dependent RB2/flex play for fantasy managers. ",
-      "link": "https://www.fantasypros.com/nfl/news/624489/david-montgomery-foot-off-injury-report-week-13.php",
-      "player_id": 18239,
-      "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "David Montgomery (foot) off injury report for Week 13"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-04 21:59:09",
-      "created_formated": "Fri, Dec 4th 9:59pm UTC",
-      "desc": "Marvin Harrison Jr. is listed as questionable for Sunday's game against the Steelers. ",
-      "id": 624488,
-      "impact": "Harrison returned to a full practice on Friday. He should be on the favorable side of questionable heading into Sunday. ",
-      "link": "https://www.fantasypros.com/nfl/news/624488/marvin-harrison-jr-hamstring-listed-questionable-week-13.php",
-      "player_id": 23064,
-      "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "Marvin Harrison Jr. (hamstring) listed questionable for Week 13"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-04 21:56:57",
-      "created_formated": "Fri, Dec 4th 9:56pm UTC",
-      "desc": "RJ Harvey is listed as questionable for Sunday's game against the Dolphins. ",
-      "id": 624487,
-      "impact": "Harvey had his practice window opened this week. He was able to practice in full all week and should be activated by Sunday. ",
-      "link": "https://www.fantasypros.com/nfl/news/624487/rj-harvey-knee-listed-questionable-week-13.php",
-      "player_id": 27142,
-      "sport_id": "NFL",
-      "team_id": "DEN",
-      "title": "RJ Harvey (knee) listed questionable for Week 13"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-04 21:47:40",
-      "created_formated": "Fri, Dec 4th 9:47pm UTC",
-      "desc": "DeVonta Smith is listed as questionable for Sunday's game against the Cardinals. ",
-      "id": 624486,
-      "impact": "Smith was limited in practice on Thursday and Friday. He should be on the favorable side of questionable heading into the weekend. ",
-      "link": "https://www.fantasypros.com/nfl/news/624486/devonta-smith-gluteelbow-listed-questionable-week-13.php",
-      "player_id": 19222,
-      "sport_id": "NFL",
-      "team_id": "PHI",
-      "title": "DeVonta Smith (glute/elbow) listed questionable for Week 13"
     }
   ],
   "public_api": true,

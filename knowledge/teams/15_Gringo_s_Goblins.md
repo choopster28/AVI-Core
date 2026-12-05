@@ -238,7 +238,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Fantasy positions: ['WR']
 - NFL team: NE
 - Active: True
-- Status: Inactive
+- Status: Active
 - Age: 26.0
 - Championship AVI (C-AVI, 0-100): 20.0
 - Dynasty AVI (D-AVI, 0-100): 66.7

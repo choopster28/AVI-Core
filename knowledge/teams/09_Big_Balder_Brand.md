@@ -21,17 +21,17 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 1
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 540.3
-- championship_lineup_c_avi_avg: 67.54
-- offensive_roster_c_avi_sum: 821.6
-- offensive_roster_c_avi_avg: 45.64
+- championship_lineup_c_avi_sum: 540.2
+- championship_lineup_c_avi_avg: 67.53
+- offensive_roster_c_avi_sum: 821.7
+- offensive_roster_c_avi_avg: 45.65
 - offensive_roster_d_avi_sum: 1338.4
 - offensive_roster_d_avi_avg: 74.36
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: C.J. Stroud | C-AVI: 74.3 | D-AVI: 79.2
-- RB: Chuba Hubbard | C-AVI: 87.3 | D-AVI: 87.5
+- RB: Chuba Hubbard | C-AVI: 87.2 | D-AVI: 87.5
 - RB: Omarion Hampton | C-AVI: 50.1 | D-AVI: 85.3
 - WR: Nico Collins | C-AVI: 85.4 | D-AVI: 94.0
 - WR: DeVonta Smith | C-AVI: 82.6 | D-AVI: 90.1
@@ -87,7 +87,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 26.0
-- Championship AVI (C-AVI, 0-100): 30.3
+- Championship AVI (C-AVI, 0-100): 30.5
 - Dynasty AVI (D-AVI, 0-100): 48.8
 - Projected PPR points: 12.4
 - Category: offense
@@ -104,7 +104,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 27.0
-- Championship AVI (C-AVI, 0-100): 87.3
+- Championship AVI (C-AVI, 0-100): 87.2
 - Dynasty AVI (D-AVI, 0-100): 87.5
 - Projected PPR points: 147.9
 - Category: offense
