@@ -15907,7 +15907,7 @@
       "genius_id": "1077896",
       "rookie_year": "2023"
     },
-    "news_updated": 1788309024564,
+    "news_updated": 1796508034579,
     "number": 4,
     "oddsjam_id": "A009D1DD1FC9",
     "opta_id": null,
@@ -116053,7 +116053,7 @@
       "rookie_year": "2025",
       "source_id": "94c3c50f-def5-4f33-9fca-807558d19c6e"
     },
-    "news_updated": 1796506534629,
+    "news_updated": 1796508634486,
     "number": 12,
     "oddsjam_id": "946284FA139C8D43",
     "opta_id": null,
@@ -116730,7 +116730,7 @@
       "rookie_year": "2025",
       "source_id": "518e2210-8949-11ec-b2b8-adecafc94fa4"
     },
-    "news_updated": 1796505334102,
+    "news_updated": 1796508634489,
     "number": 5,
     "oddsjam_id": "29F5CB23C3B9DBA7",
     "opta_id": null,
@@ -118389,7 +118389,7 @@
       "rookie_year": "2025",
       "source_id": "a824f56b-2134-4034-beba-c066d62cb700"
     },
-    "news_updated": 1796135450459,
+    "news_updated": 1796508034446,
     "number": 1,
     "oddsjam_id": "27E0F43D907A37B9",
     "opta_id": null,
@@ -169228,7 +169228,7 @@
       "rookie_year": "2026",
       "source_id": "9f49c9b0-9d24-11ed-83ea-ab152886418a"
     },
-    "news_updated": 1796420410824,
+    "news_updated": 1796509234514,
     "number": 14,
     "oddsjam_id": null,
     "opta_id": null,
@@ -393652,7 +393652,7 @@
       "injury_override_regular_2024_3": "Out",
       "rookie_year": "2017"
     },
-    "news_updated": 1796437212522,
+    "news_updated": 1796508634794,
     "number": 10,
     "oddsjam_id": "2AC02BEBA7DF",
     "opta_id": null,
@@ -455193,7 +455193,7 @@
       "genius_id": "1014922",
       "rookie_year": "2018"
     },
-    "news_updated": 1796417710840,
+    "news_updated": 1796509834639,
     "number": 0,
     "oddsjam_id": "97685B564C58",
     "opta_id": null,
@@ -520116,7 +520116,7 @@
       "genius_id": "1005525",
       "rookie_year": "2019"
     },
-    "news_updated": 1796310055518,
+    "news_updated": 1796509834641,
     "number": 20,
     "oddsjam_id": "792747EDCE23",
     "opta_id": null,
@@ -571214,7 +571214,7 @@
       "injury_override_regular_2025_3": "IR",
       "rookie_year": "2020"
     },
-    "news_updated": 1796416810588,
+    "news_updated": 1796508334492,
     "number": 9,
     "oddsjam_id": "26DF8843FD11",
     "opta_id": null,
@@ -674753,7 +674753,7 @@
     "injury_body_part": "Ankle",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": "IR",
     "kalshi_id": "3c624987-a410-4202-ad73-9e7ee6135916",
     "last_name": "Rodriguez",
     "metadata": {
