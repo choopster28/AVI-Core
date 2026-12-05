@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 872509429436829696
 - Division: 2
 - Waiver position: 11
-- Last updated from Sleeper exports: 2026-12-04
+- Last updated from Sleeper exports: 2026-12-05
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,20 +21,20 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 476.1
-- championship_lineup_c_avi_avg: 59.51
-- offensive_roster_c_avi_sum: 640.7
-- offensive_roster_c_avi_avg: 40.04
-- offensive_roster_d_avi_sum: 1121.4
-- offensive_roster_d_avi_avg: 70.09
+- championship_lineup_c_avi_sum: 430.2
+- championship_lineup_c_avi_avg: 53.77
+- offensive_roster_c_avi_sum: 639.2
+- offensive_roster_c_avi_avg: 39.95
+- offensive_roster_d_avi_sum: 1121.1
+- offensive_roster_d_avi_avg: 70.07
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Dak Prescott | C-AVI: 83.1 | D-AVI: 82.8
 - RB: Javonte Williams | C-AVI: 83.7 | D-AVI: 89.8
 - RB: Chase Brown | C-AVI: 67.9 | D-AVI: 88.8
-- WR: Parker Washington | C-AVI: 77.4 | D-AVI: 90.8
 - WR: Ladd McConkey | C-AVI: 48.4 | D-AVI: 83.1
+- WR: Josh Downs | C-AVI: 31.5 | D-AVI: 75.8
 - TE: Mike Gesicki | C-AVI: 45.1 | D-AVI: 62.8
 - FLEX: Travis Etienne Jr. | C-AVI: 38.2 | D-AVI: 77.8
 - FLEX: Kyle Pitts Sr. | C-AVI: 32.3 | D-AVI: 76.4
@@ -138,8 +138,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 24.0
-- Championship AVI (C-AVI, 0-100): 77.4
-- Dynasty AVI (D-AVI, 0-100): 90.8
+- Championship AVI (C-AVI, 0-100): 75.9
+- Dynasty AVI (D-AVI, 0-100): 90.5
 - Projected PPR points: 212.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

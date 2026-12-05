@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 1002040303710224384
 - Division: 4
 - Waiver position: 9
-- Last updated from Sleeper exports: 2026-12-04
+- Last updated from Sleeper exports: 2026-12-05
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 247.2
-- championship_lineup_c_avi_avg: 30.90
-- offensive_roster_c_avi_sum: 356.7
-- offensive_roster_c_avi_avg: 25.48
-- offensive_roster_d_avi_sum: 888.7
-- offensive_roster_d_avi_avg: 63.48
+- championship_lineup_c_avi_sum: 222.9
+- championship_lineup_c_avi_avg: 27.86
+- offensive_roster_c_avi_sum: 355.2
+- offensive_roster_c_avi_avg: 25.37
+- offensive_roster_d_avi_sum: 888.4
+- offensive_roster_d_avi_avg: 63.46
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -35,9 +35,9 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Rachaad White | C-AVI: 21.9 | D-AVI: 66.8
 - WR: Jalen Coker | C-AVI: 61.7 | D-AVI: 81.3
 - WR: Jauan Jennings | C-AVI: 18.6 | D-AVI: 51.0
-- TE: Brenton Strange | C-AVI: 42.1 | D-AVI: 77.2
-- FLEX: Chig Okonkwo | C-AVI: 23.8 | D-AVI: 70.3
+- TE: Chig Okonkwo | C-AVI: 23.8 | D-AVI: 70.3
 - FLEX: Keaton Mitchell | C-AVI: 18.3 | D-AVI: 62.2
+- FLEX: Isaac TeSlaa | C-AVI: 17.8 | D-AVI: 59.6
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -257,8 +257,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 25.0
-- Championship AVI (C-AVI, 0-100): 42.1
-- Dynasty AVI (D-AVI, 0-100): 77.2
+- Championship AVI (C-AVI, 0-100): 40.6
+- Dynasty AVI (D-AVI, 0-100): 76.9
 - Projected PPR points: 161.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

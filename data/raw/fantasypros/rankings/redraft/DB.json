@@ -5126,7 +5126,7 @@
     },
     {
       "cbs_player_id": "2865671",
-      "player_bye_week": null,
+      "player_bye_week": "11",
       "player_ecr_delta": null,
       "player_eligibility": "S",
       "player_filename": "jason-pinnock.php",
@@ -5139,7 +5139,7 @@
       "player_position_id": "S",
       "player_positions": "S",
       "player_short_name": "J. Pinnock",
-      "player_team_id": "FA",
+      "player_team_id": "GB",
       "player_yahoo_id": "33563",
       "player_yahoo_positions": "S",
       "pos_rank": "S95",

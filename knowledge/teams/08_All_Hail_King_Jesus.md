@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 736994691492519936
 - Division: 4
 - Waiver position: 7
-- Last updated from Sleeper exports: 2026-12-04
+- Last updated from Sleeper exports: 2026-12-05
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 1
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 585.5
-- championship_lineup_c_avi_avg: 73.19
-- offensive_roster_c_avi_sum: 692.1
-- offensive_roster_c_avi_avg: 53.24
-- offensive_roster_d_avi_sum: 990.5
-- offensive_roster_d_avi_avg: 76.19
+- championship_lineup_c_avi_sum: 574.6
+- championship_lineup_c_avi_avg: 71.83
+- offensive_roster_c_avi_sum: 691.6
+- offensive_roster_c_avi_avg: 53.20
+- offensive_roster_d_avi_sum: 990.4
+- offensive_roster_d_avi_avg: 76.18
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -37,7 +37,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: Tee Higgins | C-AVI: 87.9 | D-AVI: 91.8
 - TE: Tucker Kraft | C-AVI: 50.3 | D-AVI: 82.2
 - FLEX: Justin Jefferson | C-AVI: 75.6 | D-AVI: 93.7
-- FLEX: Dallas Goedert | C-AVI: 44.8 | D-AVI: 74.8
+- FLEX: Keenan Allen | C-AVI: 33.9 | D-AVI: 58.9
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -257,8 +257,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 31.0
-- Championship AVI (C-AVI, 0-100): 44.8
-- Dynasty AVI (D-AVI, 0-100): 74.8
+- Championship AVI (C-AVI, 0-100): 44.3
+- Dynasty AVI (D-AVI, 0-100): 74.7
 - Projected PPR points: 136.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
