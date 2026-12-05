@@ -754,7 +754,7 @@
       "player_name": "Chimere Dike",
       "position": "WR",
       "sleeper_id": "12540",
-      "status": "Active"
+      "status": "Inactive"
     },
     {
       "active": true,
@@ -1402,7 +1402,7 @@
       "player_name": "Brenen Thompson",
       "position": "WR",
       "sleeper_id": "13380",
-      "status": "Active"
+      "status": "Inactive"
     },
     {
       "active": true,
@@ -2014,7 +2014,7 @@
       "player_name": "Dyami Brown",
       "position": "WR",
       "sleeper_id": "7587",
-      "status": "Inactive"
+      "status": "Active"
     },
     {
       "active": true,
@@ -5846,7 +5846,7 @@
       "position": "RB",
       "roster_id": 5,
       "sleeper_id": "12489",
-      "status": "Inactive",
+      "status": "Active",
       "team_file": "05_Northside_Kings.md",
       "team_name": "Northside Kings "
     },
