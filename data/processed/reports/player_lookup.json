@@ -1251,6 +1251,18 @@
     {
       "active": true,
       "availability": "available",
+      "avi_id": "AVI-00013424",
+      "c_avi": 12.3,
+      "d_avi": 60.4,
+      "nfl_team": "IND",
+      "player_name": "Seth McGowan",
+      "position": "RB",
+      "sleeper_id": "13424",
+      "status": "Active"
+    },
+    {
+      "active": true,
+      "availability": "available",
       "avi_id": "AVI-00006427",
       "c_avi": 12.1,
       "d_avi": 27.5,
@@ -2702,8 +2714,8 @@
     }
   ],
   "counts": {
-    "available_players": 225,
-    "rostered_players": 253
+    "available_players": 226,
+    "rostered_players": 252
   },
   "rostered_players": [
     {
@@ -6110,22 +6122,6 @@
       "position": "RB",
       "roster_id": 1,
       "sleeper_id": "9506",
-      "status": "Active",
-      "team_file": "01_Conquistadors.md",
-      "team_name": "Conquistadors"
-    },
-    {
-      "active": true,
-      "availability": "rostered",
-      "avi_id": "AVI-00013424",
-      "c_avi": 12.3,
-      "d_avi": 60.4,
-      "nfl_team": "IND",
-      "owner_id": "736993578450030592",
-      "player_name": "Seth McGowan",
-      "position": "RB",
-      "roster_id": 1,
-      "sleeper_id": "13424",
       "status": "Active",
       "team_file": "01_Conquistadors.md",
       "team_name": "Conquistadors"
