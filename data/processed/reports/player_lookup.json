@@ -735,18 +735,6 @@
     {
       "active": true,
       "availability": "available",
-      "avi_id": "AVI-00011562",
-      "c_avi": 14.7,
-      "d_avi": 39.8,
-      "nfl_team": "NO",
-      "player_name": "Spencer Rattler",
-      "position": "QB",
-      "sleeper_id": "11562",
-      "status": "Active"
-    },
-    {
-      "active": true,
-      "availability": "available",
       "avi_id": "AVI-00011168",
       "c_avi": 14.7,
       "d_avi": 51.8,
@@ -2726,8 +2714,8 @@
     }
   ],
   "counts": {
-    "available_players": 227,
-    "rostered_players": 251
+    "available_players": 226,
+    "rostered_players": 252
   },
   "rostered_players": [
     {
@@ -6137,6 +6125,22 @@
       "status": "Active",
       "team_file": "12_tylerthersham.md",
       "team_name": "tylerthersham"
+    },
+    {
+      "active": true,
+      "availability": "rostered",
+      "avi_id": "AVI-00011562",
+      "c_avi": 14.7,
+      "d_avi": 39.8,
+      "nfl_team": "NO",
+      "owner_id": "737531831641128960",
+      "player_name": "Spencer Rattler",
+      "position": "QB",
+      "roster_id": 7,
+      "sleeper_id": "11562",
+      "status": "Active",
+      "team_file": "07_Badland_Banditos.md",
+      "team_name": "Badland Banditos "
     },
     {
       "active": true,
