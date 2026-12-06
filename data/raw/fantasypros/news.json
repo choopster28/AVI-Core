@@ -1,5 +1,5 @@
 {
-  "count": 23,
+  "count": 17,
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
     {
@@ -10,35 +10,16 @@
         "Injury",
         "Breaking"
       ],
-      "created": "2026-12-06 00:12:32",
-      "created_formated": "Sun, Dec 6th 12:12am UTC",
-      "desc": "Brock Purdy (personal) will return behind center to start at quarterback in Week 13 for the San Francisco 49ers against the New York Giants according to Mike Garafolo.",
-      "id": 624610,
-      "impact": "Purdy originally stayed back in San Francisco for the birth of his second child, and will now rejoin a dominant San Francisco team for head coach Kyle Shanahan to direct a productive 49ers offense against the Giants Sunday.",
-      "link": "https://www.fantasypros.com/nfl/news/624610/brock-purdy-personal-will-play-week-13.php",
-      "player_id": 19797,
+      "created": "2026-12-06 20:13:50",
+      "created_formated": "Sun, Dec 6th 8:13pm UTC",
+      "desc": "RJ Harvey (knee) is officially active for Week 13 for the Denver Broncos against the Miami Dolphins according to Mike Klis.",
+      "id": 624722,
+      "impact": "Harvey is back after missing the previous four games with the knee injury, offering head coach Sean Payton another impactful backfield option behind RB1 Jonah Coleman against the Dolphins Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/624722/rj-harvey-knee-active-week-13.php",
+      "player_id": 27142,
       "sport_id": "NFL",
-      "team_id": "SF",
-      "title": "Brock Purdy (personal) will play in Week 13"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury",
-        "Breaking"
-      ],
-      "created": "2026-12-05 20:11:41",
-      "created_formated": "Sat, Dec 5th 8:11pm UTC",
-      "desc": "Seahawks RB Jadarian Price is out for the season with a torn ACL. ",
-      "id": 624578,
-      "impact": "Pelissero notes that it was a non-contact injury for Price during practice on Thursday. Zach Charbonnet will figure to take over the workhorse role the rest of the season in the Seahawks backfield. ",
-      "link": "https://www.fantasypros.com/nfl/news/624578/jadarian-price-out-season-with-torn-acl.php",
-      "player_id": 27329,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Jadarian Price out for season with torn ACL"
+      "team_id": "DEN",
+      "title": "RJ Harvey (knee) active for Week 13"
     },
     {
       "author": "Chris Schommer",
@@ -47,16 +28,70 @@
         "News",
         "Injury"
       ],
-      "created": "2026-12-05 19:11:49",
-      "created_formated": "Sat, Dec 5th 7:11pm UTC",
-      "desc": "Harold Fannin Jr. (concussion) has been cleared and will play in Week 13 for the Cleveland Browns against the Cincinnati Bengals according to Daniel Oyefusi.",
-      "id": 624576,
-      "impact": "Fannin Jr. progressed throughout concussion protocol without any issues, offering head coach Todd Monken another impactful pass-catching option for quarterback Shadeur Sanders against the Bengals Sunday.",
-      "link": "https://www.fantasypros.com/nfl/news/624576/harold-fannin-jr-concussion-cleared-week-13.php",
-      "player_id": 27050,
+      "created": "2026-12-06 20:09:53",
+      "created_formated": "Sun, Dec 6th 8:09pm UTC",
+      "desc": "Christian Darrisaw (shoulder) is active for Week 13 for the Minnesota Vikings against the Carolina Panthers.",
+      "id": 624721,
+      "impact": "Darrisaw is good to go after passing through pregame testing without any issues, shedding the questionable designation and boosting a Minnesota offensive line against the Panthers Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/624721/christian-darrisaw-shoulder-active-week-13.php",
+      "player_id": 22688,
       "sport_id": "NFL",
-      "team_id": "CLE",
-      "title": "Harold Fannin Jr. (concussion) cleared for Week 13"
+      "team_id": "MIN",
+      "title": "Christian Darrisaw (shoulder) active for Week 13"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-06 20:07:45",
+      "created_formated": "Sun, Dec 6th 8:07pm UTC",
+      "desc": "Myles Price (groin) is inactive for Week 13 for the Minnesota Vikings against the Carolina Panthers.",
+      "id": 624720,
+      "impact": "Price will not suit up after being unable to pass through pregame tests, leaving the Minnesota special teams without its return man against the Panthers Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/624720/myles-price-groin-inactive-week-13.php",
+      "player_id": 27805,
+      "sport_id": "NFL",
+      "team_id": "MIN",
+      "title": "Myles Price (groin) inactive for Week 13"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-06 20:04:36",
+      "created_formated": "Sun, Dec 6th 8:04pm UTC",
+      "desc": "Will Campbell (ankle) is active for Week 13 for the New England Patriots against the Buffalo Bills.",
+      "id": 624719,
+      "impact": "Campbell will take the field after passing through pregame tests on his ankle without any issues, boosting a New England offensive line tasked with slowing down an aggressive Buffalo front seven Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/624719/will-campbell-ankle-active-week-13.php",
+      "player_id": 27011,
+      "sport_id": "NFL",
+      "team_id": "NE",
+      "title": "Will Campbell (ankle) active for Week 13"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-06 20:01:36",
+      "created_formated": "Sun, Dec 6th 8:01pm UTC",
+      "desc": "Romeo Doubs (shoulder) is officially active for Week 13 for the New England Patriots against the Buffalo Bills.",
+      "id": 624718,
+      "impact": "Doubs will take the field after being activated from injured reserve, boosting a New England pass-catching group tasked with finding success against an aggressive Buffalo defense Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/624718/romeo-doubs-shoulder-active-week-13.php",
+      "player_id": 23794,
+      "sport_id": "NFL",
+      "team_id": "NE",
+      "title": "Romeo Doubs (shoulder) active for Week 13"
     },
     {
       "author": "Chris Schommer",
@@ -66,359 +101,217 @@
         "Injury",
         "Breaking"
       ],
-      "created": "2026-12-05 19:08:23",
-      "created_formated": "Sat, Dec 5th 7:08pm UTC",
-      "desc": "Christian Watson (concussion) has been cleared and will play in Week 13 for the Green Bay Packers according to Tom Pelissero.",
-      "id": 624575,
-      "impact": "Watson is good to go after suffering the concussion in Week 12, boosting a Green Bay passing attack against the Saints Sunday.",
-      "link": "https://www.fantasypros.com/nfl/news/624575/christian-watson-concussion-cleared-week-13.php",
-      "player_id": 23886,
-      "sport_id": "NFL",
-      "team_id": "GB",
-      "title": "Christian Watson (concussion) cleared for Week 13"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury",
-        "Breaking"
-      ],
-      "created": "2026-12-05 18:18:37",
-      "created_formated": "Sat, Dec 5th 6:18pm UTC",
-      "desc": "Justin Herbert (concussion) will return to start at quarterback in Week 13 for the Los Angeles Chargers against the Tampa Bay Buccaneers according to Adam Schefter.",
-      "id": 624574,
+      "created": "2026-12-06 19:58:06",
+      "created_formated": "Sun, Dec 6th 7:58pm UTC",
+      "desc": "Jordan Addison (thumb) is officially active for Week 13 for the Minnesota Vikings against the Carolina Panthers according to Tom Pelissero.",
+      "id": 624717,
       "impact": "",
-      "link": "https://www.fantasypros.com/nfl/news/624574/justin-herbert-concussion-will-start-quarterback-week-13.php",
-      "player_id": 18635,
+      "link": "https://www.fantasypros.com/nfl/news/624717/jordan-addison-thumb-active-week-13.php",
+      "player_id": 23107,
       "sport_id": "NFL",
-      "team_id": "LAC",
-      "title": "Justin Herbert (concussion) will start at quarterback in Week 13"
+      "team_id": "MIN",
+      "title": "Jordan Addison (thumb) active for Week 13"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Injury"
+        "Injury",
+        "Breaking"
       ],
-      "created": "2026-12-04 22:37:35",
-      "created_formated": "Fri, Dec 4th 10:37pm UTC",
-      "desc": "Dyami Brown is listed as questionable for Sunday's game against the Titans. ",
-      "id": 624511,
-      "impact": "Brown had his practice window opened earliet this week. He practiced all week and will have a chance to be activated from injured reserve for Sunday. ",
-      "link": "https://www.fantasypros.com/nfl/news/624511/dyami-brown-calf-listed-questionable-week-13.php",
-      "player_id": 20113,
-      "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Dyami Brown (calf) listed questionable for Week 13"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-04 22:36:37",
-      "created_formated": "Fri, Dec 4th 10:36pm UTC",
-      "desc": "Treylon Burks is off the injury report for Sunday's game against the Titans. ",
-      "id": 624510,
-      "impact": "Burks will be an upside WR4 play for fantasy managers. ",
-      "link": "https://www.fantasypros.com/nfl/news/624510/treylon-burks-hipfoot-off-injury-report-week-13.php",
-      "player_id": 22905,
+      "created": "2026-12-06 19:41:51",
+      "created_formated": "Sun, Dec 6th 7:41pm UTC",
+      "desc": "Jayden Daniels (ankle) has been ruled out for the remainder of Sunday's matchup between the Washington Commanders and Tennessee Titans according to Mike Garafolo.",
+      "id": 624712,
+      "impact": "",
+      "link": "https://www.fantasypros.com/nfl/news/624712/jayden-daniels-ankle-ruled-out-sunday.php",
+      "player_id": 22902,
       "sport_id": "NFL",
       "team_id": "WAS",
-      "title": "Treylon Burks (hip/foot) off injury report for Week 13"
+      "title": "Jayden Daniels (ankle) ruled out Sunday"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Injury"
+        "Injury",
+        "Breaking"
       ],
-      "created": "2026-12-04 22:35:56",
-      "created_formated": "Fri, Dec 4th 10:35pm UTC",
-      "desc": "Austin Ekeler is off the injury report for Sunday's game against the Titans. ",
-      "id": 624509,
-      "impact": "Ekeler will remain an RB3 play for fantasy managers in a tricky Commanders backfield. ",
-      "link": "https://www.fantasypros.com/nfl/news/624509/austin-ekeler-ankleknee-off-injury-report-week-13.php",
-      "player_id": 16483,
-      "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Austin Ekeler (ankle/knee) off injury report for Week 13"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-04 22:34:49",
-      "created_formated": "Fri, Dec 4th 10:34pm UTC",
-      "desc": "Matthew Stafford did not have any tests done on his throwing arm.",
-      "id": 624508,
-      "impact": "Stafford reportedly felt better on Friday. He struggled in Thursday's loss against the Chiefs and looked to be banged up. He should be good to go heading into Week 14 against the 49ers, but he will still need to be monitored in practice. ",
-      "link": "https://www.fantasypros.com/nfl/news/624508/matthew-stafford-did-not-have-tests-on-throwing-arm.php",
-      "player_id": 9451,
-      "sport_id": "NFL",
-      "team_id": "LAR",
-      "title": "Matthew Stafford did not have tests on throwing arm"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-04 22:19:03",
-      "created_formated": "Fri, Dec 4th 10:19pm UTC",
-      "desc": "Tank Bigsby is listed as doubtful for Sunday's game against the Cardinals. ",
-      "id": 624505,
-      "impact": "Bigsby is on track to remain sidelined at least one more week. ",
-      "link": "https://www.fantasypros.com/nfl/news/624505/tank-bigsby-core-listed-doubtful-week-13.php",
-      "player_id": 22908,
+      "created": "2026-12-06 19:38:11",
+      "created_formated": "Sun, Dec 6th 7:38pm UTC",
+      "desc": "DeVonta Smith (glute/elbow) is officially active for Week 13 for the Philadelphia Eagles against the Arizona Cardinals according to Ian Rapoport.",
+      "id": 624711,
+      "impact": "",
+      "link": "https://www.fantasypros.com/nfl/news/624711/devonta-smith-gluteelbow-active-week-13.php",
+      "player_id": 19222,
       "sport_id": "NFL",
       "team_id": "PHI",
-      "title": "Tank Bigsby (core) listed doubtful for Week 13"
+      "title": "DeVonta Smith (glute/elbow) active for Week 13"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-04 22:18:27",
-      "created_formated": "Fri, Dec 4th 10:18pm UTC",
-      "desc": "Will Shipley is off the injury report for Sunday's game against the Cardinals. ",
-      "id": 624504,
-      "impact": "Shipley should remain the backup behind Saquon Barkley, who is also off the injury report. ",
-      "link": "https://www.fantasypros.com/nfl/news/624504/will-shipley-foot-off-injury-report-week-13.php",
-      "player_id": 22930,
+      "created": "2026-12-06 19:06:06",
+      "created_formated": "Sun, Dec 6th 7:06pm UTC",
+      "desc": "Penei Sewell (knee) has been ruled out for the remainder of Sunday's matchup between the Detroit Lions and Atlanta Falcons according to Adam Schefter.",
+      "id": 624708,
+      "impact": "Sewell was carted to the locker room after appearing to suffer a significant knee injury in the first quarter Sunday, with Larry Borom taking over at left tackle in place of the perennial Pro Bowler.",
+      "link": "https://www.fantasypros.com/nfl/news/624708/penei-sewell-knee-ruled-out-sunday.php",
+      "player_id": 19782,
       "sport_id": "NFL",
-      "team_id": "PHI",
-      "title": "Will Shipley (foot) off injury report for Week 13"
+      "team_id": "DET",
+      "title": "Penei Sewell (knee) ruled out Sunday"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Injury"
+        "Injury",
+        "Breaking"
       ],
-      "created": "2026-12-04 22:17:35",
-      "created_formated": "Fri, Dec 4th 10:17pm UTC",
-      "desc": "Saquon Barkley is off the injury report for Sunday's game against the Cardinals. ",
-      "id": 624503,
-      "impact": "Barkley should be an RB2 play for fantasy managers in a favorable matchup. ",
-      "link": "https://www.fantasypros.com/nfl/news/624503/saquon-barkley-neck-off-injury-report-week-13.php",
-      "player_id": 17240,
+      "created": "2026-12-06 18:52:19",
+      "created_formated": "Sun, Dec 6th 6:52pm UTC",
+      "desc": "Michael Penix Jr. (shoulder) has been ruled out for the remainder of Sunday's matchup between the Atlanta Falcons and Detroit Lions.",
+      "id": 624706,
+      "impact": "Penix Jr. exited early in the first quarter after being sacked, missing on his lone pass attempt for the Falcons. Veteran Andy Dalton will remain behind center against the Lions for head coach Kevin Stefanski.",
+      "link": "https://www.fantasypros.com/nfl/news/624706/michael-penix-jr-shoulder-ruled-out-sunday.php",
+      "player_id": 22973,
       "sport_id": "NFL",
-      "team_id": "PHI",
-      "title": "Saquon Barkley (neck) off injury report for Week 13"
+      "team_id": "ATL",
+      "title": "Michael Penix Jr. (shoulder) ruled out Sunday"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-04 22:16:23",
-      "created_formated": "Fri, Dec 4th 10:16pm UTC",
-      "desc": "Deebo Samuel Sr. has been ruled out for Sunday's game against the Giants. ",
-      "id": 624502,
-      "impact": "Samuel will miss at least one game after he injured his shoulder last week. ",
-      "link": "https://www.fantasypros.com/nfl/news/624502/deebo-samuel-sr-shoulder-ruled-out-week-13.php",
-      "player_id": 18244,
+      "created": "2026-12-06 18:41:38",
+      "created_formated": "Sun, Dec 6th 6:41pm UTC",
+      "desc": "Drake London (arm) is headed to the locker room for the Atlanta Falcons Sunday according to Darius Hayes.",
+      "id": 624705,
+      "impact": "London suffered the apparent injury late in the first quarter, hauling in one of his two targets for 17 yards before exiting. The wideout will undergo further testing to determine his status for the remainder of Sunday's contest.",
+      "link": "https://www.fantasypros.com/nfl/news/624705/drake-london-arm-headed-to-locker-room-sunday.php",
+      "player_id": 23163,
       "sport_id": "NFL",
-      "team_id": "SF",
-      "title": "Deebo Samuel Sr. (shoulder) ruled out for Week 13"
+      "team_id": "ATL",
+      "title": "Drake London (arm) headed to locker room Sunday"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-04 22:15:29",
-      "created_formated": "Fri, Dec 4th 10:15pm UTC",
-      "desc": "Mac Jones is listed as questionable for Sunday's game against the Giants. ",
-      "id": 624501,
-      "impact": "Brock Purdy is off the injury report and will return to his starting role. ",
-      "link": "https://www.fantasypros.com/nfl/news/624501/mac-jones-ankle-listed-questionable-week-13.php",
-      "player_id": 20156,
-      "sport_id": "NFL",
-      "team_id": "SF",
-      "title": "Mac Jones (ankle) listed questionable for Week 13"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-04 22:14:39",
-      "created_formated": "Fri, Dec 4th 10:14pm UTC",
-      "desc": "DeForest Buckner is listed as questionable for Sunday's game against the Giants. ",
-      "id": 624500,
-      "impact": "Buckner suffered the injury last week against the Seahawks. His status will need to be monitored closer to kickoff. ",
-      "link": "https://www.fantasypros.com/nfl/news/624500/deforest-buckner-stinger-listed-questionable-week-13.php",
+      "created": "2026-12-06 17:59:50",
+      "created_formated": "Sun, Dec 6th 5:59pm UTC",
+      "desc": "DeForest Buckner (stinger) is active for Week 13 for the San Francisco 49ers against the New York Giants.",
+      "id": 624699,
+      "impact": "Buckner is good to go after passing through pregame tests without any issues, offering head coach Kyle Shanahan with another impactful option against the Giants Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/624699/deforest-buckner-stinger-active-week-13.php",
       "player_id": 15494,
       "sport_id": "NFL",
       "team_id": "SF",
-      "title": "DeForest Buckner (stinger) listed questionable for Week 13"
+      "title": "DeForest Buckner (stinger) active for Week 13 "
     },
     {
-      "author": "Ari Koslow",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-04 22:13:40",
-      "created_formated": "Fri, Dec 4th 10:13pm UTC",
-      "desc": "Jameis Winston is off the injury report for Sunday's game against the 49ers. ",
-      "id": 624499,
-      "impact": "Winston will remain in his short-yardage role for the Giants. ",
-      "link": "https://www.fantasypros.com/nfl/news/624499/jameis-winston-hamstring-off-injury-report-week-13.php",
-      "player_id": 13891,
+      "created": "2026-12-06 17:56:27",
+      "created_formated": "Sun, Dec 6th 5:56pm UTC",
+      "desc": "DJ Wonnum (back) is active for Week 13 for the Detroit Lions against the Atlanta Falcons according to Nolan Bianchi.",
+      "id": 624698,
+      "impact": "Wonnum is good to go after entering the weekend carrying a questionable designation, boosting a Detroit front seven that will be without impactful edge Derrick Moore (ankle) against the Falcons Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/624698/dj-wonnum-back-active-week-13.php",
+      "player_id": 19355,
       "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "Jameis Winston (hamstring) off injury report for Week 13"
+      "team_id": "DET",
+      "title": "DJ Wonnum (back) active for Week 13"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-04 22:12:23",
-      "created_formated": "Fri, Dec 4th 10:12pm UTC",
-      "desc": "Bam Knight has been ruled out for Sunday's game against the Eagles. ",
-      "id": 624498,
-      "impact": "Knight will be sidelined as expected. Tyler Allgeier will be an RB2 play as the lead back in the Cardinals backfield. ",
-      "link": "https://www.fantasypros.com/nfl/news/624498/bam-knight-back-ruled-out-week-13.php",
-      "player_id": 24901,
+      "created": "2026-12-06 17:52:36",
+      "created_formated": "Sun, Dec 6th 5:52pm UTC",
+      "desc": "Brian Branch (shoulder) is active for Week 13 for the Detroit Lions against the Atlanta Falcons according to Nolan Bianchi.",
+      "id": 624697,
+      "impact": "Branch will take the field after passing through pregame checks on his injured shoulder without any issues, providing head coach Dan Campbell with a difference-making secondary option against the Falcons Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/624697/brian-branch-shoulder-active-week-13.php",
+      "player_id": 25235,
       "sport_id": "NFL",
-      "team_id": "ARI",
-      "title": "Bam Knight (back) ruled out for Week 13"
+      "team_id": "DET",
+      "title": "Brian Branch (shoulder) active for Week 13"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-04 22:11:30",
-      "created_formated": "Fri, Dec 4th 10:11pm UTC",
-      "desc": "Jeremiyah Love has been ruled out for Sunday's game against the Eagles. ",
-      "id": 624497,
-      "impact": "Love had his practice window opened this week. He will have a chance to return in Week 15 following the Cardinals bye. ",
-      "link": "https://www.fantasypros.com/nfl/news/624497/jeremiyah-love-ankle-ruled-out-week-13.php",
-      "player_id": 25403,
+      "created": "2026-12-06 17:49:48",
+      "created_formated": "Sun, Dec 6th 5:49pm UTC",
+      "desc": "Tate Ratledge (knee) is active for Week 13 for the Detroit Lions against the Atlanta Falcons according to Nolan Bianchi.",
+      "id": 624696,
+      "impact": "Ratledge is good to go after passing through pregame tests on his injured knee without any issues, boosting a Detroit offensive line that will look to establish an electric ground attack against the Falcons Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/624696/tate-ratledge-knee-active-week-13.php",
+      "player_id": 26165,
       "sport_id": "NFL",
-      "team_id": "ARI",
-      "title": "Jeremiyah Love (ankle) ruled out for Week 13"
+      "team_id": "DET",
+      "title": "Tate Ratledge (knee) active for Week 13"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-04 22:10:39",
-      "created_formated": "Fri, Dec 4th 10:10pm UTC",
-      "desc": "Harrison Wallace III is off the injury report for Sunday's game against the Eagles. ",
-      "id": 624496,
-      "impact": "Wallace remains a WR4 play for fantasy managers on a bad offense. ",
-      "link": "https://www.fantasypros.com/nfl/news/624496/harrison-wallace-iii-quad-off-injury-report-week-13.php",
-      "player_id": 28143,
+      "created": "2026-12-06 17:38:16",
+      "created_formated": "Sun, Dec 6th 5:38pm UTC",
+      "desc": "Derrick Moore (ankle) is inactive for Week 13 for the Detroit Lions against the Atlanta Falcons according to Nolan Bianchi.",
+      "id": 624695,
+      "impact": "Moore will not suit up after failing to practice throughout the despite testing the injured ankle during pregame activities, leaving the Detroit front seven without another impactful pass-rushing option against the Falcons Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/624695/derrick-moore-ankle-inactive-week-13.php",
+      "player_id": 27977,
       "sport_id": "NFL",
-      "team_id": "ARI",
-      "title": "Harrison Wallace III (quad) off injury report for Week 13"
+      "team_id": "DET",
+      "title": "Derrick Moore (ankle) inactive for Week 13"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-04 22:09:50",
-      "created_formated": "Fri, Dec 4th 10:09pm UTC",
-      "desc": "Greg Dulcich is off the injury report for Sunday's game against the Broncos. ",
-      "id": 624495,
-      "impact": "Dulcich will remain a TE2 play for fantasy managers. He could be a deep streamer with Malik Washington sidelined for Miami. ",
-      "link": "https://www.fantasypros.com/nfl/news/624495/greg-dulcich-knee-off-injury-report-week-13.php",
-      "player_id": 23153,
+      "created": "2026-12-06 17:13:34",
+      "created_formated": "Sun, Dec 6th 5:13pm UTC",
+      "desc": "Kyler Gordon (shoulder) is inactive for Week 13 for the Chicago Bears against the Jacksonville Jaguars.",
+      "id": 624694,
+      "impact": "Gordon will not suit up after testing the injured shoulder during pregame warmups for head coach Ben Johnson, leaving the Chicago secondary without a key playmaker against the Jaguars Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/624694/kyler-gordon-shoulder-inactive-week-13.php",
+      "player_id": 23765,
       "sport_id": "NFL",
-      "team_id": "MIA",
-      "title": "Greg Dulcich (knee) off injury report for Week 13"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-04 22:08:41",
-      "created_formated": "Fri, Dec 4th 10:08pm UTC",
-      "desc": "Ollie Gordon II is off the injury report for Sunday's game against the Broncos. ",
-      "id": 624494,
-      "impact": "Gordon will remain an RB2 play for fantasy managers. ",
-      "link": "https://www.fantasypros.com/nfl/news/624494/ollie-gordon-ii-ankle-off-injury-report-week-13.php",
-      "player_id": 25984,
-      "sport_id": "NFL",
-      "team_id": "MIA",
-      "title": "Ollie Gordon II (ankle) off injury report for Week 13"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-04 22:06:52",
-      "created_formated": "Fri, Dec 4th 10:06pm UTC",
-      "desc": "The Rams say Myles Garrett is week-to-week with a hamstring strain. ",
-      "id": 624493,
-      "impact": "Garrett was reported to have injured both of his hamstrings in Thursday's loss against the Chiefs. His status will be up in the air for Week 14 against the 49ers. ",
-      "link": "https://www.fantasypros.com/nfl/news/624493/myles-garrett-week-to-week-with-hamstring-strain.php",
-      "player_id": 16370,
-      "sport_id": "NFL",
-      "team_id": "LAR",
-      "title": "Myles Garrett week-to-week with hamstring strain"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-04 22:04:03",
-      "created_formated": "Fri, Dec 4th 10:04pm UTC",
-      "desc": "Tank Dell is listed as questionable for Sunday's game against the Steelers. ",
-      "id": 624492,
-      "impact": "Dell was a late addition to the injury report with a shoulder issue. He is a risky flex/WR4 play when he is healthy. ",
-      "link": "https://www.fantasypros.com/nfl/news/624492/tank-dell-shoulder-listed-questionable-week-13.php",
-      "player_id": 25361,
-      "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "Tank Dell (shoulder) listed questionable for Week 13"
+      "team_id": "CHI",
+      "title": "Kyler Gordon (shoulder) inactive for Week 13 "
     }
   ],
   "public_api": true,

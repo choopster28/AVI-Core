@@ -14,30 +14,30 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 
 ## Roster Counts
 - total_players: 22
-- offense: 17
+- offense: 18
 - kickers: 1
-- idp: 4
+- idp: 3
 - other: 0
 - keepers: 4
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 565.4
-- championship_lineup_c_avi_avg: 70.67
-- offensive_roster_c_avi_sum: 823.9
-- offensive_roster_c_avi_avg: 51.49
-- offensive_roster_d_avi_sum: 1195.9
-- offensive_roster_d_avi_avg: 74.74
+- championship_lineup_c_avi_sum: 572.9
+- championship_lineup_c_avi_avg: 71.61
+- offensive_roster_c_avi_sum: 848.8
+- offensive_roster_c_avi_avg: 49.93
+- offensive_roster_d_avi_sum: 1236.6
+- offensive_roster_d_avi_avg: 72.74
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
-- QB: Joe Burrow | C-AVI: 92.2 | D-AVI: 89.4
+- QB: Joe Burrow | C-AVI: 93.7 | D-AVI: 89.7
 - RB: Kenneth Walker III | C-AVI: 93.5 | D-AVI: 96.4
 - RB: Bucky Irving | C-AVI: 84.3 | D-AVI: 92.1
 - WR: Ja'Marr Chase | C-AVI: 94.0 | D-AVI: 98.7
-- WR: Mike Evans | C-AVI: 68.9 | D-AVI: 81.1
+- WR: Mike Evans | C-AVI: 74.9 | D-AVI: 81.7
 - TE: Cade Otton | C-AVI: 16.8 | D-AVI: 62.5
 - FLEX: Stefon Diggs | C-AVI: 60.0 | D-AVI: 68.5
-- FLEX: Emmett Johnson | C-AVI: 55.7 | D-AVI: 79.0
+- FLEX: Emmett Johnson | C-AVI: 55.7 | D-AVI: 78.3
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -53,9 +53,26 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 29.0
-- Championship AVI (C-AVI, 0-100): 92.2
-- Dynasty AVI (D-AVI, 0-100): 89.4
+- Championship AVI (C-AVI, 0-100): 93.7
+- Dynasty AVI (D-AVI, 0-100): 89.7
 - Projected PPR points: 306.1
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Joe Flacco
+- Player name: Joe Flacco
+- Player ID: 19
+- Current owner team: Badland Banditos 
+- Current owner roster ID: 7
+- Position: QB
+- Fantasy positions: ['QB']
+- NFL team: CIN
+- Active: True
+- Status: Active
+- Age: 41.0
+- Championship AVI (C-AVI, 0-100): 17.5
+- Dynasty AVI (D-AVI, 0-100): 40.0
+- Projected PPR points: 28.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -122,7 +139,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 23.0
 - Championship AVI (C-AVI, 0-100): 55.7
-- Dynasty AVI (D-AVI, 0-100): 79.0
+- Dynasty AVI (D-AVI, 0-100): 78.3
 - Projected PPR points: 65.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -138,7 +155,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 29.0
-- Championship AVI (C-AVI, 0-100): 14.8
+- Championship AVI (C-AVI, 0-100): 14.7
 - Dynasty AVI (D-AVI, 0-100): 56.1
 - Projected PPR points: 30.6
 - Category: offense
@@ -172,8 +189,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 33.0
-- Championship AVI (C-AVI, 0-100): 68.9
-- Dynasty AVI (D-AVI, 0-100): 81.1
+- Championship AVI (C-AVI, 0-100): 74.9
+- Dynasty AVI (D-AVI, 0-100): 81.7
 - Projected PPR points: 222.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -207,7 +224,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 25.0
 - Championship AVI (C-AVI, 0-100): 50.7
-- Dynasty AVI (D-AVI, 0-100): 67.2
+- Dynasty AVI (D-AVI, 0-100): 68.1
 - Projected PPR points: 125.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -224,7 +241,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 23.0
 - Championship AVI (C-AVI, 0-100): 45.4
-- Dynasty AVI (D-AVI, 0-100): 74.3
+- Dynasty AVI (D-AVI, 0-100): 73.6
 - Projected PPR points: 94.8
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -241,7 +258,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Inactive
 - Age: 31.0
 - Championship AVI (C-AVI, 0-100): 20.0
-- Dynasty AVI (D-AVI, 0-100): 70.9
+- Dynasty AVI (D-AVI, 0-100): 71.2
 - Projected PPR points: 213.8
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -348,34 +365,17 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: kicker
 - Valuation status: EXCLUDED_FROM_AVI
 
-### PLAYER: Blake Cashman
-- Player name: Blake Cashman
-- Player ID: 6217
+### PLAYER: Anthony Hill Jr.
+- Player name: Anthony Hill Jr.
+- Player ID: 13365
 - Current owner team: Badland Banditos 
 - Current owner roster ID: 7
 - Position: LB
 - Fantasy positions: ['LB']
-- NFL team: MIN
+- NFL team: TEN
 - Active: True
 - Status: Active
-- Age: 30.0
-- Championship AVI (C-AVI, 0-100): None
-- Dynasty AVI (D-AVI, 0-100): None
-- Projected PPR points: None
-- Category: idp
-- Valuation status: EXCLUDED_FROM_AVI
-
-### PLAYER: Devin Lloyd
-- Player name: Devin Lloyd
-- Player ID: 8329
-- Current owner team: Badland Banditos 
-- Current owner roster ID: 7
-- Position: LB
-- Fantasy positions: ['LB']
-- NFL team: CAR
-- Active: True
-- Status: Active
-- Age: 28.0
+- Age: 21.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None
