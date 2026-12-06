@@ -1,7 +1,26 @@
 {
-  "count": 25,
+  "count": 23,
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury",
+        "Breaking"
+      ],
+      "created": "2026-12-06 00:12:32",
+      "created_formated": "Sun, Dec 6th 12:12am UTC",
+      "desc": "Brock Purdy (personal) will return behind center to start at quarterback in Week 13 for the San Francisco 49ers against the New York Giants according to Mike Garafolo.",
+      "id": 624610,
+      "impact": "Purdy originally stayed back in San Francisco for the birth of his second child, and will now rejoin a dominant San Francisco team for head coach Kyle Shanahan to direct a productive 49ers offense against the Giants Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/624610/brock-purdy-personal-will-play-week-13.php",
+      "player_id": 19797,
+      "sport_id": "NFL",
+      "team_id": "SF",
+      "title": "Brock Purdy (personal) will play in Week 13"
+    },
     {
       "author": "Ari Koslow",
       "categories": [
@@ -76,24 +95,6 @@
       "sport_id": "NFL",
       "team_id": "LAC",
       "title": "Justin Herbert (concussion) will start at quarterback in Week 13"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-05 00:06:37",
-      "created_formated": "Sat, Dec 5th 12:06am UTC",
-      "desc": "Brock Purdy (personal) is not traveling and is now questionable for Week 13 for the San Francisco 49ers according to Adam Schefter.",
-      "id": 624512,
-      "impact": "Purdy is now trending in the wrong direction for head coach Kyle Shanahan after progressing throughout the practice week, with backup Mac Jones in line for a second consecutive start behind center if Purdy is not active Sunday against the Giants.",
-      "link": "https://www.fantasypros.com/nfl/news/624512/brock-purdy-personal-questionable-week-13.php",
-      "player_id": 19797,
-      "sport_id": "NFL",
-      "team_id": "SF",
-      "title": "Brock Purdy (personal) questionable for Week 13"
     },
     {
       "author": "Ari Koslow",
@@ -418,42 +419,6 @@
       "sport_id": "NFL",
       "team_id": "HOU",
       "title": "Tank Dell (shoulder) listed questionable for Week 13"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-04 22:02:50",
-      "created_formated": "Fri, Dec 4th 10:02pm UTC",
-      "desc": "Kayshon Boutte has been ruled out for Sunday's game against the Steelers. ",
-      "id": 624491,
-      "impact": "Boutte did not practice all week. He remains off the fantasy radar when he is healthy. ",
-      "link": "https://www.fantasypros.com/nfl/news/624491/kayshon-boutte-hip-ruled-out-week-13.php",
-      "player_id": 22989,
-      "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "Kayshon Boutte (hip) ruled out for Week 13"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-04 22:02:01",
-      "created_formated": "Fri, Dec 4th 10:02pm UTC",
-      "desc": "Will Anderson Jr. is off the injury report for Sunday's game against the Steelers. ",
-      "id": 624490,
-      "impact": "Anderson was able to log a full practice on Thursday. He will be a full-go for the Texans. ",
-      "link": "https://www.fantasypros.com/nfl/news/624490/will-anderson-jr-eye-off-injury-report-week-13.php",
-      "player_id": 24717,
-      "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "Will Anderson Jr. (eye) off injury report for Week 13"
     }
   ],
   "public_api": true,

@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 736993578450030592
 - Division: 1
 - Waiver position: 13
-- Last updated from Sleeper exports: 2026-12-05
+- Last updated from Sleeper exports: 2026-12-06
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -23,10 +23,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Raw Team Score Inputs, Not Static Rankings
 - championship_lineup_c_avi_sum: 655.3
 - championship_lineup_c_avi_avg: 81.91
-- offensive_roster_c_avi_sum: 821.8
-- offensive_roster_c_avi_avg: 48.34
-- offensive_roster_d_avi_sum: 1319.7
-- offensive_roster_d_avi_avg: 77.63
+- offensive_roster_c_avi_sum: 823.3
+- offensive_roster_c_avi_avg: 48.43
+- offensive_roster_d_avi_sum: 1312.2
+- offensive_roster_d_avi_avg: 77.19
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -35,8 +35,8 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Jonathan Taylor | C-AVI: 83.0 | D-AVI: 93.1
 - WR: George Pickens | C-AVI: 89.6 | D-AVI: 93.8
 - WR: Matthew Golden | C-AVI: 77.5 | D-AVI: 89.7
-- TE: Isaiah Likely | C-AVI: 85.5 | D-AVI: 88.0
-- FLEX: Harold Fannin Jr. | C-AVI: 77.8 | D-AVI: 88.0
+- TE: Isaiah Likely | C-AVI: 85.5 | D-AVI: 88.6
+- FLEX: Harold Fannin Jr. | C-AVI: 77.8 | D-AVI: 87.5
 - FLEX: Breece Hall | C-AVI: 61.3 | D-AVI: 87.8
 
 ## Current Roster — All Player Cards
@@ -141,23 +141,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 16.1
 - Dynasty AVI (D-AVI, 0-100): 58.3
 - Projected PPR points: 52.5
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Isiah Pacheco
-- Player name: Isiah Pacheco
-- Player ID: 8205
-- Current owner team: Conquistadors
-- Current owner roster ID: 1
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: DET
-- Active: True
-- Status: Inactive
-- Age: 27.0
-- Championship AVI (C-AVI, 0-100): 15.8
-- Dynasty AVI (D-AVI, 0-100): 57.9
-- Projected PPR points: 53.6
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -280,6 +263,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
+### PLAYER: Calvin Ridley
+- Player name: Calvin Ridley
+- Player ID: 4981
+- Current owner team: Conquistadors
+- Current owner roster ID: 1
+- Position: WR
+- Fantasy positions: ['WR']
+- NFL team: TEN
+- Active: True
+- Status: Active
+- Age: 31.0
+- Championship AVI (C-AVI, 0-100): 17.3
+- Dynasty AVI (D-AVI, 0-100): 50.3
+- Projected PPR points: 77.3
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
 ### PLAYER: Konata Mumpfield
 - Player name: Konata Mumpfield
 - Player ID: 12718
@@ -326,7 +326,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 26.0
 - Championship AVI (C-AVI, 0-100): 85.5
-- Dynasty AVI (D-AVI, 0-100): 88.0
+- Dynasty AVI (D-AVI, 0-100): 88.6
 - Projected PPR points: 157.3
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -343,7 +343,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 22.0
 - Championship AVI (C-AVI, 0-100): 77.8
-- Dynasty AVI (D-AVI, 0-100): 88.0
+- Dynasty AVI (D-AVI, 0-100): 87.5
 - Projected PPR points: 180.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 1178861684281753600
 - Division: 2
 - Waiver position: 5
-- Last updated from Sleeper exports: 2026-12-05
+- Last updated from Sleeper exports: 2026-12-06
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -23,7 +23,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Raw Team Score Inputs, Not Static Rankings
 - championship_lineup_c_avi_sum: 302.8
 - championship_lineup_c_avi_avg: 37.85
-- offensive_roster_c_avi_sum: 478.1
+- offensive_roster_c_avi_sum: 478.0
 - offensive_roster_c_avi_avg: 29.88
 - offensive_roster_d_avi_sum: 1096.9
 - offensive_roster_d_avi_avg: 68.56
@@ -31,13 +31,13 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Caleb Williams | C-AVI: 70.8 | D-AVI: 86.2
-- RB: Quinshon Judkins | C-AVI: 55.2 | D-AVI: 84.3
+- RB: Quinshon Judkins | C-AVI: 55.2 | D-AVI: 84.0
 - RB: J.K. Dobbins | C-AVI: 22.1 | D-AVI: 65.5
 - WR: Denzel Boston | C-AVI: 46.8 | D-AVI: 80.7
 - WR: Adonai Mitchell | C-AVI: 45.1 | D-AVI: 73.0
 - TE: Eli Stowers | C-AVI: 19.8 | D-AVI: 70.9
 - FLEX: Ted Hurst III | C-AVI: 22.1 | D-AVI: 60.7
-- FLEX: Quentin Johnston | C-AVI: 20.9 | D-AVI: 64.7
+- FLEX: Quentin Johnston | C-AVI: 20.9 | D-AVI: 65.0
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -71,7 +71,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 23.0
 - Championship AVI (C-AVI, 0-100): 55.2
-- Dynasty AVI (D-AVI, 0-100): 84.3
+- Dynasty AVI (D-AVI, 0-100): 84.0
 - Projected PPR points: 196.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -120,7 +120,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - NFL team: CLE
 - Active: True
 - Status: Active
-- Age: 22.0
+- Age: 23.0
 - Championship AVI (C-AVI, 0-100): 46.8
 - Dynasty AVI (D-AVI, 0-100): 80.7
 - Projected PPR points: 134.7
@@ -190,7 +190,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 25.0
 - Championship AVI (C-AVI, 0-100): 20.9
-- Dynasty AVI (D-AVI, 0-100): 64.7
+- Dynasty AVI (D-AVI, 0-100): 65.0
 - Projected PPR points: 163.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -257,7 +257,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 25.0
-- Championship AVI (C-AVI, 0-100): 13.7
+- Championship AVI (C-AVI, 0-100): 13.6
 - Dynasty AVI (D-AVI, 0-100): 50.0
 - Projected PPR points: 26.8
 - Category: offense

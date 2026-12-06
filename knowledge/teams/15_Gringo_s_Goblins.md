@@ -9,24 +9,24 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 990097041671892992
 - Division: 4
 - Waiver position: 4
-- Last updated from Sleeper exports: 2026-12-05
+- Last updated from Sleeper exports: 2026-12-06
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
-- total_players: 21
+- total_players: 20
 - offense: 15
 - kickers: 1
-- idp: 5
+- idp: 4
 - other: 0
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 441.6
-- championship_lineup_c_avi_avg: 55.20
-- offensive_roster_c_avi_sum: 612.0
-- offensive_roster_c_avi_avg: 40.80
-- offensive_roster_d_avi_sum: 1075.3
-- offensive_roster_d_avi_avg: 71.69
+- championship_lineup_c_avi_sum: 441.7
+- championship_lineup_c_avi_avg: 55.21
+- offensive_roster_c_avi_sum: 627.0
+- offensive_roster_c_avi_avg: 41.80
+- offensive_roster_d_avi_sum: 1077.8
+- offensive_roster_d_avi_avg: 71.85
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -35,7 +35,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Aaron Jones Sr. | C-AVI: 46.6 | D-AVI: 69.9
 - WR: Christian Watson | C-AVI: 84.1 | D-AVI: 90.2
 - WR: Jameson Williams | C-AVI: 73.9 | D-AVI: 87.2
-- TE: Juwan Johnson | C-AVI: 32.3 | D-AVI: 69.5
+- TE: Juwan Johnson | C-AVI: 32.4 | D-AVI: 70.6
 - FLEX: Emeka Egbuka | C-AVI: 60.1 | D-AVI: 86.9
 - FLEX: Braelon Allen | C-AVI: 42.8 | D-AVI: 74.5
 
@@ -240,8 +240,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 26.0
-- Championship AVI (C-AVI, 0-100): 20.0
-- Dynasty AVI (D-AVI, 0-100): 66.7
+- Championship AVI (C-AVI, 0-100): 36.4
+- Dynasty AVI (D-AVI, 0-100): 69.4
 - Projected PPR points: 161.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -257,8 +257,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 30.0
-- Championship AVI (C-AVI, 0-100): 32.3
-- Dynasty AVI (D-AVI, 0-100): 69.5
+- Championship AVI (C-AVI, 0-100): 32.4
+- Dynasty AVI (D-AVI, 0-100): 70.6
 - Projected PPR points: 140.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -275,7 +275,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 22.0
 - Championship AVI (C-AVI, 0-100): 24.5
-- Dynasty AVI (D-AVI, 0-100): 62.0
+- Dynasty AVI (D-AVI, 0-100): 60.9
 - Projected PPR points: 96.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -291,8 +291,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 27.0
-- Championship AVI (C-AVI, 0-100): 17.8
-- Dynasty AVI (D-AVI, 0-100): 68.2
+- Championship AVI (C-AVI, 0-100): 16.3
+- Dynasty AVI (D-AVI, 0-100): 68.0
 - Projected PPR points: 159.8
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -325,23 +325,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 28.0
-- Championship AVI (C-AVI, 0-100): None
-- Dynasty AVI (D-AVI, 0-100): None
-- Projected PPR points: None
-- Category: idp
-- Valuation status: EXCLUDED_FROM_AVI
-
-### PLAYER: Jared Verse
-- Player name: Jared Verse
-- Player ID: 11665
-- Current owner team: Gringo’s Goblins 
-- Current owner roster ID: 15
-- Position: DL
-- Fantasy positions: ['DL']
-- NFL team: CLE
-- Active: True
-- Status: Active
-- Age: 26.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None

@@ -4240,7 +4240,7 @@
       "player_name": "Timmy Horne",
       "points": 12.75,
       "position_id": "DT",
-      "team_id": "TEN",
+      "team_id": "FA",
       "weeks": {
         "10": 0.8,
         "11": 3.8,
@@ -4406,7 +4406,7 @@
       "player_name": "Ricky Barber",
       "points": 2.25,
       "position_id": "DT",
-      "team_id": "WAS",
+      "team_id": "FA",
       "weeks": {
         "9": 2.3
       }

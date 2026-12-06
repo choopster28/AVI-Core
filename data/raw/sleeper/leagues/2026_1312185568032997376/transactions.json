@@ -18062,6 +18062,60 @@
     "_avi_season": 2026,
     "_avi_transaction_week": 13,
     "adds": {
+      "4981": 1
+    },
+    "consenter_ids": [
+      1
+    ],
+    "created": 1796518198487,
+    "creator": "736993578450030592",
+    "draft_picks": [],
+    "drops": {
+      "8205": 1
+    },
+    "leg": 13,
+    "metadata": null,
+    "roster_ids": [
+      1
+    ],
+    "settings": null,
+    "status": "complete",
+    "status_updated": 1796518198487,
+    "transaction_id": "1435104975775604736",
+    "type": "free_agent",
+    "waiver_budget": []
+  },
+  {
+    "_avi_league_id": "1312185568032997376",
+    "_avi_season": 2026,
+    "_avi_transaction_week": 13,
+    "adds": null,
+    "consenter_ids": [
+      15
+    ],
+    "created": 1796517967064,
+    "creator": "990097041671892992",
+    "draft_picks": [],
+    "drops": {
+      "11665": 15
+    },
+    "leg": 13,
+    "metadata": null,
+    "roster_ids": [
+      15
+    ],
+    "settings": null,
+    "status": "complete",
+    "status_updated": 1796517967064,
+    "transaction_id": "1435104005117181952",
+    "type": "free_agent",
+    "waiver_budget": []
+  },
+  {
+    "_avi_league_id": "1312185568032997376",
+    "_avi_season": 2026,
+    "_avi_transaction_week": 13,
+    "adds": {
       "7812": 1
     },
     "consenter_ids": [

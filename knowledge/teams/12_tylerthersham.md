@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 1002040303710224384
 - Division: 4
 - Waiver position: 9
-- Last updated from Sleeper exports: 2026-12-05
+- Last updated from Sleeper exports: 2026-12-06
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,16 +21,16 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 222.9
-- championship_lineup_c_avi_avg: 27.86
-- offensive_roster_c_avi_sum: 355.2
-- offensive_roster_c_avi_avg: 25.37
-- offensive_roster_d_avi_sum: 888.4
-- offensive_roster_d_avi_avg: 63.46
+- championship_lineup_c_avi_sum: 223.0
+- championship_lineup_c_avi_avg: 27.88
+- offensive_roster_c_avi_sum: 355.3
+- offensive_roster_c_avi_avg: 25.38
+- offensive_roster_d_avi_sum: 890.2
+- offensive_roster_d_avi_avg: 63.59
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
-- QB: Shedeur Sanders | C-AVI: 18.1 | D-AVI: 53.8
+- QB: Shedeur Sanders | C-AVI: 18.2 | D-AVI: 54.5
 - RB: Jacory Croskey-Merritt | C-AVI: 42.7 | D-AVI: 73.1
 - RB: Rachaad White | C-AVI: 21.9 | D-AVI: 66.8
 - WR: Jalen Coker | C-AVI: 61.7 | D-AVI: 81.3
@@ -70,8 +70,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 24.0
-- Championship AVI (C-AVI, 0-100): 18.1
-- Dynasty AVI (D-AVI, 0-100): 53.8
+- Championship AVI (C-AVI, 0-100): 18.2
+- Dynasty AVI (D-AVI, 0-100): 54.5
 - Projected PPR points: 97.1
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -292,7 +292,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 33.0
 - Championship AVI (C-AVI, 0-100): 13.8
-- Dynasty AVI (D-AVI, 0-100): 51.5
+- Dynasty AVI (D-AVI, 0-100): 52.6
 - Projected PPR points: 32.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

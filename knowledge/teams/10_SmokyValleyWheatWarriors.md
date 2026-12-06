@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 308805697879937024
 - Division: 2
 - Waiver position: 16
-- Last updated from Sleeper exports: 2026-12-05
+- Last updated from Sleeper exports: 2026-12-06
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -25,8 +25,8 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - championship_lineup_c_avi_avg: 76.76
 - offensive_roster_c_avi_sum: 735.5
 - offensive_roster_c_avi_avg: 45.97
-- offensive_roster_d_avi_sum: 1121.5
-- offensive_roster_d_avi_avg: 70.09
+- offensive_roster_d_avi_sum: 1122.3
+- offensive_roster_d_avi_avg: 70.14
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -36,7 +36,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: CeeDee Lamb | C-AVI: 97.2 | D-AVI: 98.5
 - WR: Chris Olave | C-AVI: 87.3 | D-AVI: 94.8
 - TE: George Kittle | C-AVI: 83.6 | D-AVI: 86.5
-- FLEX: Rhamondre Stevenson | C-AVI: 69.6 | D-AVI: 81.0
+- FLEX: Rhamondre Stevenson | C-AVI: 69.6 | D-AVI: 80.7
 - FLEX: DeMario Douglas | C-AVI: 33.9 | D-AVI: 60.0
 
 ## Current Roster — All Player Cards
@@ -122,7 +122,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 28.0
 - Championship AVI (C-AVI, 0-100): 69.6
-- Dynasty AVI (D-AVI, 0-100): 81.0
+- Dynasty AVI (D-AVI, 0-100): 80.7
 - Projected PPR points: 169.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -343,7 +343,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 31.0
 - Championship AVI (C-AVI, 0-100): 21.8
-- Dynasty AVI (D-AVI, 0-100): 66.8
+- Dynasty AVI (D-AVI, 0-100): 67.9
 - Projected PPR points: 162.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
