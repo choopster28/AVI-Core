@@ -279,18 +279,6 @@
     {
       "active": true,
       "availability": "available",
-      "avi_id": "AVI-00000019",
-      "c_avi": 17.5,
-      "d_avi": 40.0,
-      "nfl_team": "CIN",
-      "player_name": "Joe Flacco",
-      "position": "QB",
-      "sleeper_id": "19",
-      "status": "Active"
-    },
-    {
-      "active": true,
-      "availability": "available",
       "avi_id": "AVI-00003634",
       "c_avi": 17.3,
       "d_avi": 39.3,
@@ -730,6 +718,18 @@
       "player_name": "Noah Gray",
       "position": "TE",
       "sleeper_id": "7828",
+      "status": "Active"
+    },
+    {
+      "active": true,
+      "availability": "available",
+      "avi_id": "AVI-00011562",
+      "c_avi": 14.7,
+      "d_avi": 39.8,
+      "nfl_team": "NO",
+      "player_name": "Spencer Rattler",
+      "position": "QB",
+      "sleeper_id": "11562",
       "status": "Active"
     },
     {
@@ -1743,6 +1743,18 @@
     {
       "active": true,
       "availability": "available",
+      "avi_id": "AVI-00012048",
+      "c_avi": 9.0,
+      "d_avi": 47.5,
+      "nfl_team": "SEA",
+      "player_name": "George Holani",
+      "position": "RB",
+      "sleeper_id": "12048",
+      "status": "Inactive"
+    },
+    {
+      "active": true,
+      "availability": "available",
       "avi_id": "AVI-00011651",
       "c_avi": 9.0,
       "d_avi": 48.3,
@@ -2074,18 +2086,6 @@
       "player_name": "Antonio Williams",
       "position": "RB",
       "sleeper_id": "7203",
-      "status": "Active"
-    },
-    {
-      "active": true,
-      "availability": "available",
-      "avi_id": "AVI-00004663",
-      "c_avi": 0.0,
-      "d_avi": 31.0,
-      "nfl_team": "WAS",
-      "player_name": "Austin Ekeler",
-      "position": "RB",
-      "sleeper_id": "4663",
       "status": "Active"
     },
     {
@@ -2893,6 +2893,22 @@
       "status": "Active",
       "team_file": "14_Phalhala_or_Bust.md",
       "team_name": "Phalhala or Bust"
+    },
+    {
+      "active": true,
+      "availability": "rostered",
+      "avi_id": "AVI-00004663",
+      "c_avi": 0.0,
+      "d_avi": 31.0,
+      "nfl_team": "WAS",
+      "owner_id": "736994691492519936",
+      "player_name": "Austin Ekeler",
+      "position": "RB",
+      "roster_id": 8,
+      "sleeper_id": "4663",
+      "status": "Active",
+      "team_file": "08_All_Hail_King_Jesus.md",
+      "team_name": "All Hail King Jesus"
     },
     {
       "active": true,
@@ -4129,22 +4145,6 @@
     {
       "active": true,
       "availability": "rostered",
-      "avi_id": "AVI-00012048",
-      "c_avi": 9.0,
-      "d_avi": 47.5,
-      "nfl_team": "SEA",
-      "owner_id": "736994691492519936",
-      "player_name": "George Holani",
-      "position": "RB",
-      "roster_id": 8,
-      "sleeper_id": "12048",
-      "status": "Inactive",
-      "team_file": "08_All_Hail_King_Jesus.md",
-      "team_name": "All Hail King Jesus"
-    },
-    {
-      "active": true,
-      "availability": "rostered",
       "avi_id": "AVI-00004217",
       "c_avi": 83.6,
       "d_avi": 86.5,
@@ -4746,6 +4746,22 @@
       "position": "QB",
       "roster_id": 7,
       "sleeper_id": "6770",
+      "status": "Active",
+      "team_file": "07_Badland_Banditos.md",
+      "team_name": "Badland Banditos "
+    },
+    {
+      "active": true,
+      "availability": "rostered",
+      "avi_id": "AVI-00000019",
+      "c_avi": 17.5,
+      "d_avi": 40.0,
+      "nfl_team": "CIN",
+      "owner_id": "737531831641128960",
+      "player_name": "Joe Flacco",
+      "position": "QB",
+      "roster_id": 7,
+      "sleeper_id": "19",
       "status": "Active",
       "team_file": "07_Badland_Banditos.md",
       "team_name": "Badland Banditos "
@@ -6125,22 +6141,6 @@
       "status": "Active",
       "team_file": "12_tylerthersham.md",
       "team_name": "tylerthersham"
-    },
-    {
-      "active": true,
-      "availability": "rostered",
-      "avi_id": "AVI-00011562",
-      "c_avi": 14.7,
-      "d_avi": 39.8,
-      "nfl_team": "NO",
-      "owner_id": "737531831641128960",
-      "player_name": "Spencer Rattler",
-      "position": "QB",
-      "roster_id": 7,
-      "sleeper_id": "11562",
-      "status": "Active",
-      "team_file": "07_Badland_Banditos.md",
-      "team_name": "Badland Banditos "
     },
     {
       "active": true,
