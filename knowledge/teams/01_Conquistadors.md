@@ -9,24 +9,24 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 736993578450030592
 - Division: 1
 - Waiver position: 13
-- Last updated from Sleeper exports: 2026-12-06
+- Last updated from Sleeper exports: 2026-12-07
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
 - total_players: 22
-- offense: 18
+- offense: 17
 - kickers: 1
-- idp: 3
+- idp: 4
 - other: 0
 - keepers: 1
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 656.8
-- championship_lineup_c_avi_avg: 82.10
-- offensive_roster_c_avi_sum: 824.7
-- offensive_roster_c_avi_avg: 48.51
-- offensive_roster_d_avi_sum: 1311.2
-- offensive_roster_d_avi_avg: 77.13
+- championship_lineup_c_avi_sum: 655.3
+- championship_lineup_c_avi_avg: 81.91
+- offensive_roster_c_avi_sum: 810.9
+- offensive_roster_c_avi_avg: 50.68
+- offensive_roster_d_avi_sum: 1250.6
+- offensive_roster_d_avi_avg: 78.16
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -34,7 +34,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Bijan Robinson | C-AVI: 91.3 | D-AVI: 96.7
 - RB: Jonathan Taylor | C-AVI: 83.0 | D-AVI: 93.5
 - WR: George Pickens | C-AVI: 89.6 | D-AVI: 94.1
-- WR: Matthew Golden | C-AVI: 79.0 | D-AVI: 89.9
+- WR: Matthew Golden | C-AVI: 77.5 | D-AVI: 89.7
 - TE: Isaiah Likely | C-AVI: 85.5 | D-AVI: 88.6
 - FLEX: Harold Fannin Jr. | C-AVI: 77.8 | D-AVI: 87.5
 - FLEX: Breece Hall | C-AVI: 61.3 | D-AVI: 87.8
@@ -144,23 +144,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Seth McGowan
-- Player name: Seth McGowan
-- Player ID: 13424
-- Current owner team: Conquistadors
-- Current owner roster ID: 1
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: IND
-- Active: True
-- Status: Active
-- Age: 25.0
-- Championship AVI (C-AVI, 0-100): 12.3
-- Dynasty AVI (D-AVI, 0-100): 60.4
-- Projected PPR points: 36.3
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
 ### PLAYER: De'Von Achane
 - Player name: De'Von Achane
 - Player ID: 9226
@@ -206,8 +189,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 23.0
-- Championship AVI (C-AVI, 0-100): 79.0
-- Dynasty AVI (D-AVI, 0-100): 89.9
+- Championship AVI (C-AVI, 0-100): 77.5
+- Dynasty AVI (D-AVI, 0-100): 89.7
 - Projected PPR points: 170.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -382,6 +365,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: idp
 - Valuation status: EXCLUDED_FROM_AVI
 
+### PLAYER: Bobby Okereke
+- Player name: Bobby Okereke
+- Player ID: 5944
+- Current owner team: Conquistadors
+- Current owner roster ID: 1
+- Position: LB
+- Fantasy positions: ['LB']
+- NFL team: CAR
+- Active: True
+- Status: Active
+- Age: 30.0
+- Championship AVI (C-AVI, 0-100): None
+- Dynasty AVI (D-AVI, 0-100): None
+- Projected PPR points: None
+- Category: idp
+- Valuation status: EXCLUDED_FROM_AVI
+
 ### PLAYER: Nakobe Dean
 - Player name: Nakobe Dean
 - Player ID: 8267
@@ -399,17 +399,17 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: idp
 - Valuation status: EXCLUDED_FROM_AVI
 
-### PLAYER: Jeremy Chinn
-- Player name: Jeremy Chinn
-- Player ID: 7016
+### PLAYER: Devon Witherspoon
+- Player name: Devon Witherspoon
+- Player ID: 10891
 - Current owner team: Conquistadors
 - Current owner roster ID: 1
 - Position: DB
-- Fantasy positions: ['DB', 'LB']
-- NFL team: LV
+- Fantasy positions: ['DB']
+- NFL team: SEA
 - Active: True
 - Status: Active
-- Age: 28.0
+- Age: 25.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None

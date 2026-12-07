@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 986498458162970624
 - Division: 3
 - Waiver position: 15
-- Last updated from Sleeper exports: 2026-12-06
+- Last updated from Sleeper exports: 2026-12-07
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,18 +21,18 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 545.4
-- championship_lineup_c_avi_avg: 68.17
-- offensive_roster_c_avi_sum: 775.2
-- offensive_roster_c_avi_avg: 48.45
-- offensive_roster_d_avi_sum: 1203.9
-- offensive_roster_d_avi_avg: 75.24
+- championship_lineup_c_avi_sum: 543.9
+- championship_lineup_c_avi_avg: 67.99
+- offensive_roster_c_avi_sum: 773.7
+- offensive_roster_c_avi_avg: 48.36
+- offensive_roster_d_avi_sum: 1203.7
+- offensive_roster_d_avi_avg: 75.23
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Patrick Mahomes | C-AVI: 67.8 | D-AVI: 80.7
 - RB: Josh Jacobs | C-AVI: 60.0 | D-AVI: 80.0
-- RB: Ollie Gordon II | C-AVI: 45.0 | D-AVI: 73.1
+- RB: Ollie Gordon II | C-AVI: 43.5 | D-AVI: 72.9
 - WR: Jaxon Smith-Njigba | C-AVI: 99.2 | D-AVI: 99.8
 - WR: Malik Nabers | C-AVI: 83.4 | D-AVI: 95.4
 - TE: Trey McBride | C-AVI: 93.5 | D-AVI: 92.7
@@ -121,8 +121,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 22.0
-- Championship AVI (C-AVI, 0-100): 45.0
-- Dynasty AVI (D-AVI, 0-100): 73.1
+- Championship AVI (C-AVI, 0-100): 43.5
+- Dynasty AVI (D-AVI, 0-100): 72.9
 - Projected PPR points: 23.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

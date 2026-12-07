@@ -1,5 +1,5 @@
 {
-  "count": 17,
+  "count": 25,
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
     {
@@ -7,311 +7,450 @@
       "categories": [
         "Commentary",
         "News",
-        "Injury",
-        "Breaking"
+        "Results"
       ],
-      "created": "2026-12-06 20:13:50",
-      "created_formated": "Sun, Dec 6th 8:13pm UTC",
-      "desc": "RJ Harvey (knee) is officially active for Week 13 for the Denver Broncos against the Miami Dolphins according to Mike Klis.",
-      "id": 624722,
-      "impact": "Harvey is back after missing the previous four games with the knee injury, offering head coach Sean Payton another impactful backfield option behind RB1 Jonah Coleman against the Dolphins Sunday.",
-      "link": "https://www.fantasypros.com/nfl/news/624722/rj-harvey-knee-active-week-13.php",
-      "player_id": 27142,
+      "created": "2026-12-07 03:30:12",
+      "created_formated": "Mon, Dec 7th 3:30am UTC",
+      "desc": "Malik Nabers caught two of his six targets for 27 yards in the Giants' 33-23 Week 13 loss to the 49ers.",
+      "id": 624817,
+      "impact": "Nabers has underwhelmed in the New York offense of late, finishing with under 60 receiving yards in four of his last five contests. The electric wideout remains a risky WR1 option in all formats ahead of a Week 14 contest against the Seattle Seahawks.",
+      "link": "https://www.fantasypros.com/nfl/news/624817/malik-nabers-disappoints-week-13.php",
+      "player_id": 25409,
       "sport_id": "NFL",
-      "team_id": "DEN",
-      "title": "RJ Harvey (knee) active for Week 13"
+      "team_id": "NYG",
+      "title": "Malik Nabers disappoints in Week 13"
+    },
+    {
+      "author": "Matthew Adam",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-07 03:29:09",
+      "created_formated": "Mon, Dec 7th 3:29am UTC",
+      "desc": "Jordan Love completed 19 of his 31 passes for 344 yards, three touchdowns, and one interception in a 33-20 win over the Saints in Week 13. ",
+      "id": 624815,
+      "impact": "Love and the Packers were hitting on the big plays in the win, with the quarterback completing passes of 57, 53, and 29 yards. His touchdown passes went to Christian Watson, Matthew Golden, and Bo Melton. Love has now thrown 24 touchdowns and 10 interceptions on the year. He will be a solid QB1 in fantasy in Week 14 vs. the Bills on Sunday Night Football. ",
+      "link": "https://www.fantasypros.com/nfl/news/624815/jordan-love-tosses-three-tds-week-13.php",
+      "player_id": 19246,
+      "sport_id": "NFL",
+      "team_id": "GB",
+      "title": "Jordan Love tosses three TDs in Week 13"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-07 03:29:38",
+      "created_formated": "Mon, Dec 7th 3:29am UTC",
+      "desc": "The Cincinnati Bengals D/ST managed two sacks and a fumble recovery against the Browns in the team's 27-10 loss.",
+      "id": 624816,
+      "impact": "The Bengals defensive unit had looked improved in recent weeks, holding back their opponents just enough so their offense could do the heavy lifting. But that was not the case on Sunday. They'll have a chance to rebound against Kansas City next weekend.",
+      "link": "https://www.fantasypros.com/nfl/news/624816/cincinnati-bengals-dst-run-over-by-browns.php",
+      "player_id": 8060,
+      "sport_id": "NFL",
+      "team_id": "CIN",
+      "title": "Cincinnati Bengals D/ST run over by Browns"
     },
     {
       "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Injury"
+        "Results"
       ],
-      "created": "2026-12-06 20:09:53",
-      "created_formated": "Sun, Dec 6th 8:09pm UTC",
-      "desc": "Christian Darrisaw (shoulder) is active for Week 13 for the Minnesota Vikings against the Carolina Panthers.",
-      "id": 624721,
-      "impact": "Darrisaw is good to go after passing through pregame testing without any issues, shedding the questionable designation and boosting a Minnesota offensive line against the Panthers Sunday.",
-      "link": "https://www.fantasypros.com/nfl/news/624721/christian-darrisaw-shoulder-active-week-13.php",
-      "player_id": 22688,
+      "created": "2026-12-07 03:27:18",
+      "created_formated": "Mon, Dec 7th 3:27am UTC",
+      "desc": "Devin Singletary rushed eight times for 21 yards while also catching both of his targets for 11 yards and one touchdown in the Giants' 33-23 Week 13 loss to the 49ers.",
+      "id": 624814,
+      "impact": "Singletary has struggled out of the backfield of late, finishing with under 40 offensive yards in each of his last five contests. The running back remains difficult to trust out of the backfield in all formats ahead of a Week 14 contest against the Seattle Seahawks.",
+      "link": "https://www.fantasypros.com/nfl/news/624814/devin-singletary-reaches-end-zone-week-13-loss.php",
+      "player_id": 18280,
       "sport_id": "NFL",
-      "team_id": "MIN",
-      "title": "Christian Darrisaw (shoulder) active for Week 13"
+      "team_id": "NYG",
+      "title": "Devin Singletary reaches end zone in Week 13 loss"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-07 03:26:51",
+      "created_formated": "Mon, Dec 7th 3:26am UTC",
+      "desc": "Evan McPherson made his only field goal and PAT attempts in the Bengals' 27-10 loss to the Browns on Sunday.",
+      "id": 624813,
+      "impact": "McPherson had a quiet day in the blowout loss to the Browns, with the offense largely stifled thanks to little run game and only Ja'Marr Chase able to make any plays. McPherson will have a chance to rebound in a possible high-scoring shootout against Kansas City next week.",
+      "link": "https://www.fantasypros.com/nfl/news/624813/evan-mcpherson-has-quiet-day-loss.php",
+      "player_id": 23297,
+      "sport_id": "NFL",
+      "team_id": "CIN",
+      "title": "Evan McPherson has quiet day in loss"
     },
     {
       "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Injury"
+        "Results"
       ],
-      "created": "2026-12-06 20:07:45",
-      "created_formated": "Sun, Dec 6th 8:07pm UTC",
-      "desc": "Myles Price (groin) is inactive for Week 13 for the Minnesota Vikings against the Carolina Panthers.",
-      "id": 624720,
-      "impact": "Price will not suit up after being unable to pass through pregame tests, leaving the Minnesota special teams without its return man against the Panthers Sunday.",
-      "link": "https://www.fantasypros.com/nfl/news/624720/myles-price-groin-inactive-week-13.php",
-      "player_id": 27805,
+      "created": "2026-12-07 03:23:33",
+      "created_formated": "Mon, Dec 7th 3:23am UTC",
+      "desc": "Isaiah Likely hauled in seven of his team-high 11 targets for 57 yards and one touchdown in the Giants' 33-23 Week 13 loss to the 49ers.",
+      "id": 624812,
+      "impact": "Likely has had a nose for the end zone, catching one or more touchdowns in five of his last eight contests. The tight end remains one of the more explosive pass-catching options entering a Week 14 contest against the Seattle Seahawks.",
+      "link": "https://www.fantasypros.com/nfl/news/624812/isaiah-likely-finds-end-zone-week-13-loss-to-49ers.php",
+      "player_id": 23781,
       "sport_id": "NFL",
-      "team_id": "MIN",
-      "title": "Myles Price (groin) inactive for Week 13"
+      "team_id": "NYG",
+      "title": "Isaiah Likely finds end zone in Week 13 loss to 49ers"
     },
     {
       "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Injury"
+        "Results"
       ],
-      "created": "2026-12-06 20:04:36",
-      "created_formated": "Sun, Dec 6th 8:04pm UTC",
-      "desc": "Will Campbell (ankle) is active for Week 13 for the New England Patriots against the Buffalo Bills.",
-      "id": 624719,
-      "impact": "Campbell will take the field after passing through pregame tests on his ankle without any issues, boosting a New England offensive line tasked with slowing down an aggressive Buffalo front seven Sunday.",
-      "link": "https://www.fantasypros.com/nfl/news/624719/will-campbell-ankle-active-week-13.php",
-      "player_id": 27011,
+      "created": "2026-12-07 03:20:37",
+      "created_formated": "Mon, Dec 7th 3:20am UTC",
+      "desc": "Malachi Fields caught two of his seven targets for 27 yards in the Giants' 33-23 Week 13 loss to the 49ers.",
+      "id": 624811,
+      "impact": "Fields has struggled to make an impact in the New York offense of late, finishing with under 30 receiving yards in two of his last three contests. The wideout remains one of the more streaky pass-catching options in the Giants offense to this point, with a Week 14 contest against the Seattle Seahawks up next.",
+      "link": "https://www.fantasypros.com/nfl/news/624811/malachi-fields-quiet-week-13.php",
+      "player_id": 27994,
       "sport_id": "NFL",
-      "team_id": "NE",
-      "title": "Will Campbell (ankle) active for Week 13"
+      "team_id": "NYG",
+      "title": "Malachi Fields quiet in Week 13"
     },
     {
       "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Injury"
+        "Results"
       ],
-      "created": "2026-12-06 20:01:36",
-      "created_formated": "Sun, Dec 6th 8:01pm UTC",
-      "desc": "Romeo Doubs (shoulder) is officially active for Week 13 for the New England Patriots against the Buffalo Bills.",
-      "id": 624718,
-      "impact": "Doubs will take the field after being activated from injured reserve, boosting a New England pass-catching group tasked with finding success against an aggressive Buffalo defense Sunday.",
-      "link": "https://www.fantasypros.com/nfl/news/624718/romeo-doubs-shoulder-active-week-13.php",
-      "player_id": 23794,
+      "created": "2026-12-07 03:09:35",
+      "created_formated": "Mon, Dec 7th 3:09am UTC",
+      "desc": "Darnell Mooney caught three of his five targets for 106 yards in the Giants' 33-23 loss to the 49ers in Week 13.",
+      "id": 624810,
+      "impact": "Mooney has struggled to make an impact in the New York offense, recording less than 50 receiving yards in five of his last seven contests. The wideout remains difficult to trust in all formats ahead of a Week 14 contest against the Seattle Seahawks.",
+      "link": "https://www.fantasypros.com/nfl/news/624810/darnell-mooney-leads-pass-catchers-week-13-loss.php",
+      "player_id": 19810,
       "sport_id": "NFL",
-      "team_id": "NE",
-      "title": "Romeo Doubs (shoulder) active for Week 13"
+      "team_id": "NYG",
+      "title": "Darnell Mooney leads pass-catchers in Week 13 loss"
     },
     {
       "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Injury",
-        "Breaking"
+        "Results"
       ],
-      "created": "2026-12-06 19:58:06",
-      "created_formated": "Sun, Dec 6th 7:58pm UTC",
-      "desc": "Jordan Addison (thumb) is officially active for Week 13 for the Minnesota Vikings against the Carolina Panthers according to Tom Pelissero.",
-      "id": 624717,
-      "impact": "",
-      "link": "https://www.fantasypros.com/nfl/news/624717/jordan-addison-thumb-active-week-13.php",
-      "player_id": 23107,
+      "created": "2026-12-07 02:47:43",
+      "created_formated": "Mon, Dec 7th 2:47am UTC",
+      "desc": "Xavier Gipson rushed once for seven yards while also catching his only target for five yards in the Giants' 33-23 loss to the 49ers in Week 13.",
+      "id": 624809,
+      "impact": "Gipson has made minimal impact in the New York offense, finishing with under 15 offensive yards in two of his three contests. The wideout can be left off rosters in all formats ahead of a Week 14 contest against the Seattle Seahawks.",
+      "link": "https://www.fantasypros.com/nfl/news/624809/xavier-gipson-quiet-week-13.php",
+      "player_id": 25758,
       "sport_id": "NFL",
-      "team_id": "MIN",
-      "title": "Jordan Addison (thumb) active for Week 13"
+      "team_id": "NYG",
+      "title": "Xavier Gipson quiet in Week 13"
     },
     {
       "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Injury",
-        "Breaking"
+        "Results"
       ],
-      "created": "2026-12-06 19:41:51",
-      "created_formated": "Sun, Dec 6th 7:41pm UTC",
-      "desc": "Jayden Daniels (ankle) has been ruled out for the remainder of Sunday's matchup between the Washington Commanders and Tennessee Titans according to Mike Garafolo.",
-      "id": 624712,
-      "impact": "",
-      "link": "https://www.fantasypros.com/nfl/news/624712/jayden-daniels-ankle-ruled-out-sunday.php",
-      "player_id": 22902,
+      "created": "2026-12-07 02:43:47",
+      "created_formated": "Mon, Dec 7th 2:43am UTC",
+      "desc": "Gregory Derosiers Jr. rushed twice for four yards while also catching his only target for three yards in the Giants' 33-23 loss to the 49ers in Week 13.",
+      "id": 624808,
+      "impact": "Derosiers Jr. has struggled to make an impact on limited touches of late, finishing with 20 offensive yards or less in each of his four games. The running back can remain off rosters in all formats ahead of a Week 14 contest against the Seattle Seahawks.",
+      "link": "https://www.fantasypros.com/nfl/news/624808/gregory-desrosiers-jr-logs-three-touches-week-13.php",
+      "player_id": 28510,
       "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Jayden Daniels (ankle) ruled out Sunday"
+      "team_id": "NYG",
+      "title": "Gregory Desrosiers Jr. logs three touches in Week 13"
     },
     {
       "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Injury",
-        "Breaking"
+        "Results"
       ],
-      "created": "2026-12-06 19:38:11",
-      "created_formated": "Sun, Dec 6th 7:38pm UTC",
-      "desc": "DeVonta Smith (glute/elbow) is officially active for Week 13 for the Philadelphia Eagles against the Arizona Cardinals according to Ian Rapoport.",
-      "id": 624711,
-      "impact": "",
-      "link": "https://www.fantasypros.com/nfl/news/624711/devonta-smith-gluteelbow-active-week-13.php",
-      "player_id": 19222,
+      "created": "2026-12-07 02:40:10",
+      "created_formated": "Mon, Dec 7th 2:40am UTC",
+      "desc": "Jameis Winston rushed twice for three yards and one touchdown in the Giants' 33-23 loss to the 49ers in Week 13.",
+      "id": 624807,
+      "impact": "Winston has had a nose for the end zone on minimal touches of late, rushing for a touchdown in each of the last three games. The veteran remains little more than a change of pace option in the New York offense for head coach John Harbaugh ahead of a Week 14 contest against the Seattle Seahawks.",
+      "link": "https://www.fantasypros.com/nfl/news/624807/jameis-winston-rushes-touchdown-week-13-loss.php",
+      "player_id": 13891,
       "sport_id": "NFL",
-      "team_id": "PHI",
-      "title": "DeVonta Smith (glute/elbow) active for Week 13"
+      "team_id": "NYG",
+      "title": "Jameis Winston rushes for touchdown in Week 13 loss"
     },
     {
       "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Injury"
+        "Results"
       ],
-      "created": "2026-12-06 19:06:06",
-      "created_formated": "Sun, Dec 6th 7:06pm UTC",
-      "desc": "Penei Sewell (knee) has been ruled out for the remainder of Sunday's matchup between the Detroit Lions and Atlanta Falcons according to Adam Schefter.",
-      "id": 624708,
-      "impact": "Sewell was carted to the locker room after appearing to suffer a significant knee injury in the first quarter Sunday, with Larry Borom taking over at left tackle in place of the perennial Pro Bowler.",
-      "link": "https://www.fantasypros.com/nfl/news/624708/penei-sewell-knee-ruled-out-sunday.php",
-      "player_id": 19782,
+      "created": "2026-12-07 02:36:42",
+      "created_formated": "Mon, Dec 7th 2:36am UTC",
+      "desc": "Phil Mafah rushed six times for 21 yards in the Giants' 33-23 loss to the 49ers in Week 13.",
+      "id": 624806,
+      "impact": "Mafah made the most of his snaps out of a shorthanded Giants backfield, recording carries for the first time in his three games Sunday. The running back remains best left off rosters in all formats ahead of a Week 14 contest against the Seattle Seahawks.",
+      "link": "https://www.fantasypros.com/nfl/news/624806/phil-mafah-logs-six-carries-week-13.php",
+      "player_id": 22928,
       "sport_id": "NFL",
-      "team_id": "DET",
-      "title": "Penei Sewell (knee) ruled out Sunday"
+      "team_id": "NYG",
+      "title": "Phil Mafah logs six carries in Week 13"
     },
     {
       "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Injury",
-        "Breaking"
+        "Results"
       ],
-      "created": "2026-12-06 18:52:19",
-      "created_formated": "Sun, Dec 6th 6:52pm UTC",
-      "desc": "Michael Penix Jr. (shoulder) has been ruled out for the remainder of Sunday's matchup between the Atlanta Falcons and Detroit Lions.",
-      "id": 624706,
-      "impact": "Penix Jr. exited early in the first quarter after being sacked, missing on his lone pass attempt for the Falcons. Veteran Andy Dalton will remain behind center against the Lions for head coach Kevin Stefanski.",
-      "link": "https://www.fantasypros.com/nfl/news/624706/michael-penix-jr-shoulder-ruled-out-sunday.php",
-      "player_id": 22973,
+      "created": "2026-12-07 02:33:46",
+      "created_formated": "Mon, Dec 7th 2:33am UTC",
+      "desc": "Patrick Ricard caught his only target for five yards in the Giants' 33-23 loss to the 49ers in Week 13.",
+      "id": 624805,
+      "impact": "Ricard has been non-existent in the New York offense, recording one touch or less in each of his 12 games. The fullback can remain off rosters in all formats ahead of a Week 14 contest against the Seattle Seahawks.",
+      "link": "https://www.fantasypros.com/nfl/news/624805/patrick-ricard-catches-pass-week-13.php",
+      "player_id": 17145,
       "sport_id": "NFL",
-      "team_id": "ATL",
-      "title": "Michael Penix Jr. (shoulder) ruled out Sunday"
+      "team_id": "NYG",
+      "title": "Patrick Ricard catches pass in Week 13"
     },
     {
       "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Injury"
+        "Results"
       ],
-      "created": "2026-12-06 18:41:38",
-      "created_formated": "Sun, Dec 6th 6:41pm UTC",
-      "desc": "Drake London (arm) is headed to the locker room for the Atlanta Falcons Sunday according to Darius Hayes.",
-      "id": 624705,
-      "impact": "London suffered the apparent injury late in the first quarter, hauling in one of his two targets for 17 yards before exiting. The wideout will undergo further testing to determine his status for the remainder of Sunday's contest.",
-      "link": "https://www.fantasypros.com/nfl/news/624705/drake-london-arm-headed-to-locker-room-sunday.php",
-      "player_id": 23163,
+      "created": "2026-12-07 02:29:59",
+      "created_formated": "Mon, Dec 7th 2:29am UTC",
+      "desc": "The Giants D/ST registered three sacks in a 33-23 loss to the 49ers in Week 13.",
+      "id": 624804,
+      "impact": "The defense struggled to slow down a high-powered San Francisco offense, allowing 436 offensive yards in a losing effort. The unit will look to get back on track in Week 14 against the Seattle Seahawks.",
+      "link": "https://www.fantasypros.com/nfl/news/624804/giants-dst-struggles-week-13.php",
+      "player_id": 8200,
       "sport_id": "NFL",
-      "team_id": "ATL",
-      "title": "Drake London (arm) headed to locker room Sunday"
+      "team_id": "NYG",
+      "title": "Giants D/ST struggles in Week 13"
     },
     {
       "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Injury"
+        "Results"
       ],
-      "created": "2026-12-06 17:59:50",
-      "created_formated": "Sun, Dec 6th 5:59pm UTC",
-      "desc": "DeForest Buckner (stinger) is active for Week 13 for the San Francisco 49ers against the New York Giants.",
-      "id": 624699,
-      "impact": "Buckner is good to go after passing through pregame tests without any issues, offering head coach Kyle Shanahan with another impactful option against the Giants Sunday.",
-      "link": "https://www.fantasypros.com/nfl/news/624699/deforest-buckner-stinger-active-week-13.php",
-      "player_id": 15494,
+      "created": "2026-12-07 02:27:57",
+      "created_formated": "Mon, Dec 7th 2:27am UTC",
+      "desc": "Dominic Zvada converted his only field goal attempt while also making two of his three extra point attempts to finish with five points in the Giants' 33-23 loss to the 49ers in Week 13.",
+      "id": 624803,
+      "impact": "Zvada has provided mixed results of late, finishing with five points or less in three of his last six contests. The kicker will look to get back on track against the Seattle Seahawks in Week 14.",
+      "link": "https://www.fantasypros.com/nfl/news/624803/dominic-zvada-misses-extra-point-week-13.php",
+      "player_id": 28176,
+      "sport_id": "NFL",
+      "team_id": "NYG",
+      "title": "Dominic Zvada misses extra point in Week 13"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-07 02:10:52",
+      "created_formated": "Mon, Dec 7th 2:10am UTC",
+      "desc": "Brock Purdy completed 25-of-34 pass attempts for 308 yards and four touchdowns while also rushing five times for 10 yards in the 49ers' 33-23 Week 13 win over the Giants.",
+      "id": 624802,
+      "impact": "Purdy has been dynamic behind center of late, passing for three or more touchdowns in each of his last three games. The athletic signal-caller offers fantasy managers one of the more impactful dual-threat QB1 options ahead of a Week 14 matchup against the Los Angeles Rams.",
+      "link": "https://www.fantasypros.com/nfl/news/624802/brock-purdy-tosses-four-touchdowns-week-13-win-over-giants.php",
+      "player_id": 19797,
       "sport_id": "NFL",
       "team_id": "SF",
-      "title": "DeForest Buckner (stinger) active for Week 13 "
+      "title": "Brock Purdy tosses four touchdowns in Week 13 win over Giants"
     },
     {
       "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Injury"
+        "Results"
       ],
-      "created": "2026-12-06 17:56:27",
-      "created_formated": "Sun, Dec 6th 5:56pm UTC",
-      "desc": "DJ Wonnum (back) is active for Week 13 for the Detroit Lions against the Atlanta Falcons according to Nolan Bianchi.",
-      "id": 624698,
-      "impact": "Wonnum is good to go after entering the weekend carrying a questionable designation, boosting a Detroit front seven that will be without impactful edge Derrick Moore (ankle) against the Falcons Sunday.",
-      "link": "https://www.fantasypros.com/nfl/news/624698/dj-wonnum-back-active-week-13.php",
-      "player_id": 19355,
+      "created": "2026-12-07 02:08:14",
+      "created_formated": "Mon, Dec 7th 2:08am UTC",
+      "desc": "Christian McCaffrey carried the ball 15 times for 95 yards while also hauling in five of his eight targets for 43 yards and one touchdown in the 49ers' 33-23 Week 13 win over the Giants.",
+      "id": 624801,
+      "impact": "McCaffrey continues a dynamic stretch out of the backfield, recording over 60 offensive yards in all 12 contests. The running back remains a reliable RB1 option in all formats ahead of a Week 14 matchup against the Los Angeles Rams.",
+      "link": "https://www.fantasypros.com/nfl/news/624801/christian-mccaffrey-impactful-week-13-win-over-giants.php",
+      "player_id": 16393,
       "sport_id": "NFL",
-      "team_id": "DET",
-      "title": "DJ Wonnum (back) active for Week 13"
+      "team_id": "SF",
+      "title": "Christian McCaffrey impactful in Week 13 win over Giants"
     },
     {
       "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Injury"
+        "Results"
       ],
-      "created": "2026-12-06 17:52:36",
-      "created_formated": "Sun, Dec 6th 5:52pm UTC",
-      "desc": "Brian Branch (shoulder) is active for Week 13 for the Detroit Lions against the Atlanta Falcons according to Nolan Bianchi.",
-      "id": 624697,
-      "impact": "Branch will take the field after passing through pregame checks on his injured shoulder without any issues, providing head coach Dan Campbell with a difference-making secondary option against the Falcons Sunday.",
-      "link": "https://www.fantasypros.com/nfl/news/624697/brian-branch-shoulder-active-week-13.php",
-      "player_id": 25235,
+      "created": "2026-12-07 02:05:19",
+      "created_formated": "Mon, Dec 7th 2:05am UTC",
+      "desc": "Keenan Allen hauled in each of his seven targets for 99 yards and one touchdown in the 49ers' 33-23 Week 13 win over the Giants.",
+      "id": 624800,
+      "impact": "Allen has offered mixed results in the San Francisco offense, logging five or more receptions and over 60 receiving yards in two of his last four contests. The veteran has offered head coach Kyle Shanahan one of the more reliable pass-catching options since arriving in San Francisco ahead of a Week 14 matchup against the Los Angeles Rams.",
+      "link": "https://www.fantasypros.com/nfl/news/624800/keenan-allen-leads-pass-catchers-week-13-win-over-giants.php",
+      "player_id": 11616,
       "sport_id": "NFL",
-      "team_id": "DET",
-      "title": "Brian Branch (shoulder) active for Week 13"
+      "team_id": "SF",
+      "title": "Keenan Allen leads pass-catchers in Week 13 win over Giants"
     },
     {
       "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Injury"
+        "Results"
       ],
-      "created": "2026-12-06 17:49:48",
-      "created_formated": "Sun, Dec 6th 5:49pm UTC",
-      "desc": "Tate Ratledge (knee) is active for Week 13 for the Detroit Lions against the Atlanta Falcons according to Nolan Bianchi.",
-      "id": 624696,
-      "impact": "Ratledge is good to go after passing through pregame tests on his injured knee without any issues, boosting a Detroit offensive line that will look to establish an electric ground attack against the Falcons Sunday.",
-      "link": "https://www.fantasypros.com/nfl/news/624696/tate-ratledge-knee-active-week-13.php",
-      "player_id": 26165,
+      "created": "2026-12-07 02:02:09",
+      "created_formated": "Mon, Dec 7th 2:02am UTC",
+      "desc": "George Kittle caught three of his five targets for 58 yards and one touchdown in the 49ers' 33-23 Week 13 win over the Giants.",
+      "id": 624799,
+      "impact": "Kittle has been dynamic in the San Francisco passing attack of late, hauling in one or more touchdowns in each of his last three contests. The tight end remains a primary pass-catching option for quarterback Brock Purdy entering a Week 14 matchup against the Los Angeles Rams.",
+      "link": "https://www.fantasypros.com/nfl/news/624799/george-kittle-finds-end-zone-week-13-win-over-giants.php",
+      "player_id": 16499,
       "sport_id": "NFL",
-      "team_id": "DET",
-      "title": "Tate Ratledge (knee) active for Week 13"
+      "team_id": "SF",
+      "title": "George Kittle finds end zone in Week 13 win over Giants"
     },
     {
       "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Injury"
+        "Results"
       ],
-      "created": "2026-12-06 17:38:16",
-      "created_formated": "Sun, Dec 6th 5:38pm UTC",
-      "desc": "Derrick Moore (ankle) is inactive for Week 13 for the Detroit Lions against the Atlanta Falcons according to Nolan Bianchi.",
-      "id": 624695,
-      "impact": "Moore will not suit up after failing to practice throughout the despite testing the injured ankle during pregame activities, leaving the Detroit front seven without another impactful pass-rushing option against the Falcons Sunday.",
-      "link": "https://www.fantasypros.com/nfl/news/624695/derrick-moore-ankle-inactive-week-13.php",
-      "player_id": 27977,
+      "created": "2026-12-07 01:59:33",
+      "created_formated": "Mon, Dec 7th 1:59am UTC",
+      "desc": "Mike Evans caught four of his six targets for 54 yards in the 49ers' 33-23 Week 13 win over the Giants.",
+      "id": 624798,
+      "impact": "Evans has cooled off in the San Francisco offense of late, finishing with less than 55 receiving yards in each of his last two contests. The veteran will look to get back on track against a shorthanded Los Angeles Rams team in Week 14.",
+      "link": "https://www.fantasypros.com/nfl/news/624798/mike-evans-caught-four-passes-week-13-win.php",
+      "player_id": 12119,
       "sport_id": "NFL",
-      "team_id": "DET",
-      "title": "Derrick Moore (ankle) inactive for Week 13"
+      "team_id": "SF",
+      "title": "Mike Evans caught four passes in Week 13 win"
     },
     {
       "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Injury"
+        "Results"
       ],
-      "created": "2026-12-06 17:13:34",
-      "created_formated": "Sun, Dec 6th 5:13pm UTC",
-      "desc": "Kyler Gordon (shoulder) is inactive for Week 13 for the Chicago Bears against the Jacksonville Jaguars.",
-      "id": 624694,
-      "impact": "Gordon will not suit up after testing the injured shoulder during pregame warmups for head coach Ben Johnson, leaving the Chicago secondary without a key playmaker against the Jaguars Sunday.",
-      "link": "https://www.fantasypros.com/nfl/news/624694/kyler-gordon-shoulder-inactive-week-13.php",
-      "player_id": 23765,
+      "created": "2026-12-07 01:56:41",
+      "created_formated": "Mon, Dec 7th 1:56am UTC",
+      "desc": "Kaelon Black rushed six times for 25 yards while also catching his only target for six yards in the 49ers' 33-23 win over the Giants in Week 13.",
+      "id": 624797,
+      "impact": "Black has made minimal impact in the San Francisco backfield of late, recording less than 35 offensive yards in each of his last three contests. The running back remains difficult to trust as anything more than a handcuff to RB1 Christian McCaffrey ahead of a Week 14 matchup against the Los Angeles Rams.",
+      "link": "https://www.fantasypros.com/nfl/news/624797/kaelon-black-logs-seven-touches-week-13-win.php",
+      "player_id": 28401,
       "sport_id": "NFL",
-      "team_id": "CHI",
-      "title": "Kyler Gordon (shoulder) inactive for Week 13 "
+      "team_id": "SF",
+      "title": "Kaelon Black logs seven touches in Week 13 win"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-07 01:52:44",
+      "created_formated": "Mon, Dec 7th 1:52am UTC",
+      "desc": "Kyle Juszcyzk failed to catch his only target in the 49ers' 33-23 win over the Giants in Week 13.",
+      "id": 624796,
+      "impact": "Juszcyzk has made minimal impact in the San Francisco offense of late, recording two touches or less in each of his last five contests. The fullback can remain off rosters in all formats ahead of a Week 14 contest against the Los Angeles Rams.",
+      "link": "https://www.fantasypros.com/nfl/news/624796/kyle-juszcyzk-sees-one-target-week-13.php",
+      "player_id": 11798,
+      "sport_id": "NFL",
+      "team_id": "SF",
+      "title": "Kyle Juszcyzk sees one target in Week 13"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-07 01:49:43",
+      "created_formated": "Mon, Dec 7th 1:49am UTC",
+      "desc": "Jordan Watkins caught all three of his targets for 30 yards while also rushing once for nine yards in the 49ers' 33-23 win over the Giants in Week 13.",
+      "id": 624795,
+      "impact": "Watkins has struggled to make an impact in the San Francisco passing attack of late, recording under 50 receiving yards in each of his last three contests. The wideout remains difficult to trust in all formats ahead of a Week 14 contest against the Los Angeles Rams.",
+      "link": "https://www.fantasypros.com/nfl/news/624795/jordan-watkins-sees-four-touches-week-13.php",
+      "player_id": 27486,
+      "sport_id": "NFL",
+      "team_id": "SF",
+      "title": "Jordan Watkins sees four touches in Week 13"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-07 01:10:36",
+      "created_formated": "Mon, Dec 7th 1:10am UTC",
+      "desc": "Luke Farrell caught both of his targets for 18 yards and one touchdown in the 49ers' 33-23 win over the Giants in Week 13.",
+      "id": 624794,
+      "impact": "Farrell made up for an otherwise underwhelming performance reaching the end zone for the first time this season despite finishing with under 20 receiving yards in all 12 contests. The tight end can remain off rosters in all formats ahead of a Week 14 contest against the Los Angeles Rams.",
+      "link": "https://www.fantasypros.com/nfl/news/624794/luke-farrell-catches-touchdown-week-13.php",
+      "player_id": 19501,
+      "sport_id": "NFL",
+      "team_id": "SF",
+      "title": "Luke Farrell catches touchdown in Week 13"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-07 01:07:18",
+      "created_formated": "Mon, Dec 7th 1:07am UTC",
+      "desc": "The 49ers D/ST registered one sack while also forcing two turnovers (two interceptions) in a 33-23 win over the Giants in Week 13.",
+      "id": 624793,
+      "impact": "The defense came up with stops when it mattered, allowing 287 offensive yards in the win. The unit will look for more impactful results against an injury-ravaged Los Angeles Rams offense in Week 14.",
+      "link": "https://www.fantasypros.com/nfl/news/624793/49ers-dst-forces-two-turnovers-week-13.php",
+      "player_id": 8270,
+      "sport_id": "NFL",
+      "team_id": "SF",
+      "title": "49ers D/ST forces two turnovers in Week 13"
     }
   ],
   "public_api": true,

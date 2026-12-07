@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 1178861684281753600
 - Division: 2
 - Waiver position: 5
-- Last updated from Sleeper exports: 2026-12-06
+- Last updated from Sleeper exports: 2026-12-07
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,17 +21,17 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 305.8
-- championship_lineup_c_avi_avg: 38.23
-- offensive_roster_c_avi_sum: 484.0
-- offensive_roster_c_avi_avg: 30.25
-- offensive_roster_d_avi_sum: 1095.8
-- offensive_roster_d_avi_avg: 68.49
+- championship_lineup_c_avi_sum: 296.8
+- championship_lineup_c_avi_avg: 37.10
+- offensive_roster_c_avi_sum: 475.0
+- offensive_roster_c_avi_avg: 29.69
+- offensive_roster_d_avi_sum: 1094.3
+- offensive_roster_d_avi_avg: 68.39
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
-- QB: Caleb Williams | C-AVI: 70.8 | D-AVI: 86.2
-- RB: Quinshon Judkins | C-AVI: 55.2 | D-AVI: 84.0
+- QB: Caleb Williams | C-AVI: 64.8 | D-AVI: 85.2
+- RB: Quinshon Judkins | C-AVI: 52.2 | D-AVI: 83.5
 - RB: J.K. Dobbins | C-AVI: 22.1 | D-AVI: 65.8
 - WR: Denzel Boston | C-AVI: 49.8 | D-AVI: 80.9
 - WR: Adonai Mitchell | C-AVI: 45.1 | D-AVI: 72.4
@@ -53,8 +53,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 25.0
-- Championship AVI (C-AVI, 0-100): 70.8
-- Dynasty AVI (D-AVI, 0-100): 86.2
+- Championship AVI (C-AVI, 0-100): 64.8
+- Dynasty AVI (D-AVI, 0-100): 85.2
 - Projected PPR points: 299.3
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -70,8 +70,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 23.0
-- Championship AVI (C-AVI, 0-100): 55.2
-- Dynasty AVI (D-AVI, 0-100): 84.0
+- Championship AVI (C-AVI, 0-100): 52.2
+- Dynasty AVI (D-AVI, 0-100): 83.5
 - Projected PPR points: 196.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

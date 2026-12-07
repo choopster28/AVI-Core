@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 736992907139158016
 - Division: 4
 - Waiver position: 3
-- Last updated from Sleeper exports: 2026-12-06
+- Last updated from Sleeper exports: 2026-12-07
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,17 +21,17 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 482.4
-- championship_lineup_c_avi_avg: 60.30
-- offensive_roster_c_avi_sum: 676.3
-- offensive_roster_c_avi_avg: 42.27
-- offensive_roster_d_avi_sum: 1174.3
-- offensive_roster_d_avi_avg: 73.39
+- championship_lineup_c_avi_sum: 480.9
+- championship_lineup_c_avi_avg: 60.11
+- offensive_roster_c_avi_sum: 680.8
+- offensive_roster_c_avi_avg: 42.55
+- offensive_roster_d_avi_sum: 1175.0
+- offensive_roster_d_avi_avg: 73.44
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Matthew Stafford | C-AVI: 33.6 | D-AVI: 63.3
-- RB: Jahmyr Gibbs | C-AVI: 99.0 | D-AVI: 98.4
+- RB: Jahmyr Gibbs | C-AVI: 97.5 | D-AVI: 98.1
 - RB: Jonah Coleman | C-AVI: 69.1 | D-AVI: 85.5
 - WR: Drake London | C-AVI: 79.2 | D-AVI: 94.6
 - WR: Garrett Wilson | C-AVI: 72.8 | D-AVI: 89.6
@@ -104,8 +104,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 24.0
-- Championship AVI (C-AVI, 0-100): 99.0
-- Dynasty AVI (D-AVI, 0-100): 98.4
+- Championship AVI (C-AVI, 0-100): 97.5
+- Dynasty AVI (D-AVI, 0-100): 98.1
 - Projected PPR points: 331.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -229,6 +229,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
+### PLAYER: Marvin Harrison Jr.
+- Player name: Marvin Harrison Jr.
+- Player ID: 11628
+- Current owner team: Mile High Royal Lions
+- Current owner roster ID: 4
+- Position: WR
+- Fantasy positions: ['WR']
+- NFL team: HOU
+- Active: True
+- Status: Active
+- Age: 24.0
+- Championship AVI (C-AVI, 0-100): 24.1
+- Dynasty AVI (D-AVI, 0-100): 74.5
+- Projected PPR points: 186.2
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
 ### PLAYER: Courtland Sutton
 - Player name: Courtland Sutton
 - Player ID: 5045
@@ -277,23 +294,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 19.6
 - Dynasty AVI (D-AVI, 0-100): 44.6
 - Projected PPR points: 36.7
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Marvin Harrison Jr.
-- Player name: Marvin Harrison Jr.
-- Player ID: 11628
-- Current owner team: Mile High Royal Lions
-- Current owner roster ID: 4
-- Position: WR
-- Fantasy positions: ['WR']
-- NFL team: HOU
-- Active: True
-- Status: Active
-- Age: 24.0
-- Championship AVI (C-AVI, 0-100): 18.1
-- Dynasty AVI (D-AVI, 0-100): 73.5
-- Projected PPR points: 186.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 

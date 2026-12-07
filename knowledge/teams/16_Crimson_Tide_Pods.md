@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 471824466389757952
 - Division: 1
 - Waiver position: 2
-- Last updated from Sleeper exports: 2026-12-06
+- Last updated from Sleeper exports: 2026-12-07
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,22 +21,22 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 213.2
-- championship_lineup_c_avi_avg: 26.65
-- offensive_roster_c_avi_sum: 326.7
-- offensive_roster_c_avi_avg: 21.78
-- offensive_roster_d_avi_sum: 969.1
-- offensive_roster_d_avi_avg: 64.61
+- championship_lineup_c_avi_sum: 220.7
+- championship_lineup_c_avi_avg: 27.59
+- offensive_roster_c_avi_sum: 334.2
+- offensive_roster_c_avi_avg: 22.28
+- offensive_roster_d_avi_sum: 970.4
+- offensive_roster_d_avi_avg: 64.69
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Justin Herbert | C-AVI: 20.5 | D-AVI: 69.7
 - RB: Chris Rodriguez Jr. | C-AVI: 24.6 | D-AVI: 66.9
 - RB: Dylan Sampson | C-AVI: 21.6 | D-AVI: 65.6
+- WR: Michael Pittman Jr. | C-AVI: 28.8 | D-AVI: 68.1
 - WR: Germie Bernard | C-AVI: 26.5 | D-AVI: 70.2
-- WR: Brian Thomas Jr. | C-AVI: 24.3 | D-AVI: 72.2
 - TE: Dalton Kincaid | C-AVI: 56.9 | D-AVI: 81.3
-- FLEX: Michael Pittman Jr. | C-AVI: 21.3 | D-AVI: 66.8
+- FLEX: Brian Thomas Jr. | C-AVI: 24.3 | D-AVI: 72.2
 - FLEX: Oronde Gadsden | C-AVI: 17.5 | D-AVI: 67.0
 
 ## Current Roster — All Player Cards
@@ -127,6 +127,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
+### PLAYER: Michael Pittman Jr.
+- Player name: Michael Pittman Jr.
+- Player ID: 6819
+- Current owner team: Crimson Tide Pods
+- Current owner roster ID: 16
+- Position: WR
+- Fantasy positions: ['WR']
+- NFL team: PIT
+- Active: True
+- Status: Active
+- Age: 29.0
+- Championship AVI (C-AVI, 0-100): 28.8
+- Dynasty AVI (D-AVI, 0-100): 68.1
+- Projected PPR points: 170.9
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
 ### PLAYER: Germie Bernard
 - Player name: Germie Bernard
 - Player ID: 13274
@@ -158,23 +175,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 24.3
 - Dynasty AVI (D-AVI, 0-100): 72.2
 - Projected PPR points: 195.4
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Michael Pittman Jr.
-- Player name: Michael Pittman Jr.
-- Player ID: 6819
-- Current owner team: Crimson Tide Pods
-- Current owner roster ID: 16
-- Position: WR
-- Fantasy positions: ['WR']
-- NFL team: PIT
-- Active: True
-- Status: Active
-- Age: 29.0
-- Championship AVI (C-AVI, 0-100): 21.3
-- Dynasty AVI (D-AVI, 0-100): 66.8
-- Projected PPR points: 170.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 

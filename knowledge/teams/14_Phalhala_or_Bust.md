@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 1132141719354535936
 - Division: 3
 - Waiver position: 1
-- Last updated from Sleeper exports: 2026-12-06
+- Last updated from Sleeper exports: 2026-12-07
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -23,9 +23,9 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Raw Team Score Inputs, Not Static Rankings
 - championship_lineup_c_avi_sum: 411.2
 - championship_lineup_c_avi_avg: 51.40
-- offensive_roster_c_avi_sum: 520.4
-- offensive_roster_c_avi_avg: 37.17
-- offensive_roster_d_avi_sum: 956.3
+- offensive_roster_c_avi_sum: 520.5
+- offensive_roster_c_avi_avg: 37.18
+- offensive_roster_d_avi_sum: 956.4
 - offensive_roster_d_avi_avg: 68.31
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
@@ -206,8 +206,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 33.0
-- Championship AVI (C-AVI, 0-100): 19.4
-- Dynasty AVI (D-AVI, 0-100): 49.7
+- Championship AVI (C-AVI, 0-100): 19.5
+- Dynasty AVI (D-AVI, 0-100): 49.8
 - Projected PPR points: 86.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -273,7 +273,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - NFL team: NE
 - Active: True
 - Status: Active
-- Age: 31.0
+- Age: 32.0
 - Championship AVI (C-AVI, 0-100): 34.9
 - Dynasty AVI (D-AVI, 0-100): 68.1
 - Projected PPR points: 153.5

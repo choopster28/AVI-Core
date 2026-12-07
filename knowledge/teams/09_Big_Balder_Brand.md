@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 863881053000011776
 - Division: 1
 - Waiver position: 6
-- Last updated from Sleeper exports: 2026-12-06
+- Last updated from Sleeper exports: 2026-12-07
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -23,8 +23,8 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Raw Team Score Inputs, Not Static Rankings
 - championship_lineup_c_avi_sum: 547.9
 - championship_lineup_c_avi_avg: 68.49
-- offensive_roster_c_avi_sum: 830.3
-- offensive_roster_c_avi_avg: 46.13
+- offensive_roster_c_avi_sum: 830.2
+- offensive_roster_c_avi_avg: 46.12
 - offensive_roster_d_avi_sum: 1343.1
 - offensive_roster_d_avi_avg: 74.62
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
@@ -87,7 +87,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 26.0
-- Championship AVI (C-AVI, 0-100): 30.4
+- Championship AVI (C-AVI, 0-100): 30.3
 - Dynasty AVI (D-AVI, 0-100): 46.6
 - Projected PPR points: 12.4
 - Category: offense
@@ -392,7 +392,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - NFL team: DEN
 - Active: True
 - Status: Active
-- Age: 32.0
+- Age: 33.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None

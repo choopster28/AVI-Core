@@ -1,6 +1,6 @@
 {
-  "avi_generated_at_utc": "2026-12-06T20:24:46.450142+00:00",
-  "checked_at_utc": "2026-12-06T20:24:47.463654+00:00",
+  "avi_generated_at_utc": "2026-12-07T03:35:52.003137+00:00",
+  "checked_at_utc": "2026-12-07T03:35:53.258761+00:00",
   "counts": {
     "avi_players": 478,
     "player_lookup": 478,
@@ -17,7 +17,7 @@
     ],
     "current_week_schedule_complete": false,
     "fantasypros_max_observed_week": 13,
-    "mapped_player_point_records": 434,
+    "mapped_player_point_records": 435,
     "nfl_season": "2026",
     "nfl_season_type": "regular",
     "nfl_week": 13,
