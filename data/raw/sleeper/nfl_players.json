@@ -2612,7 +2612,7 @@
       "genius_id": "1399256",
       "rookie_year": "2023"
     },
-    "news_updated": 1796138750716,
+    "news_updated": 1796605544862,
     "number": 80,
     "oddsjam_id": "9128D6883711",
     "opta_id": null,
@@ -3280,7 +3280,7 @@
       "genius_id": "1398598",
       "rookie_year": "2023"
     },
-    "news_updated": 1796494533147,
+    "news_updated": 1796605544875,
     "number": 86,
     "oddsjam_id": "6209487DAAAC",
     "opta_id": null,
@@ -7538,7 +7538,7 @@
       "genius_id": "1398964",
       "rookie_year": "2023"
     },
-    "news_updated": 1796488832679,
+    "news_updated": 1796599545318,
     "number": 87,
     "oddsjam_id": "7E1BB2772255",
     "opta_id": null,
@@ -12813,7 +12813,7 @@
       "genius_id": "1080636",
       "rookie_year": "2023"
     },
-    "news_updated": 1796091347539,
+    "news_updated": 1796600745481,
     "number": 39,
     "oddsjam_id": "BD626BCAE9A0",
     "opta_id": null,
@@ -52565,7 +52565,7 @@
       "genius_id": "1420041",
       "rookie_year": "2023"
     },
-    "news_updated": 1796489432520,
+    "news_updated": 1796597445317,
     "number": 39,
     "oddsjam_id": "015D0D75A8B5",
     "opta_id": null,
@@ -53984,10 +53984,10 @@
     "hashtag": "#calebwilliams-NFL-CHI-18",
     "height": "73",
     "high_school": "Gonzaga College (DC)",
-    "injury_body_part": null,
+    "injury_body_part": "Finger",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "e4099653-fd6e-4060-9ce9-6300823ee168",
     "last_name": "Williams",
     "metadata": {
@@ -53995,7 +53995,7 @@
       "genius_id": "1463673",
       "rookie_year": "2024"
     },
-    "news_updated": 1796525735918,
+    "news_updated": 1796598343486,
     "number": 18,
     "oddsjam_id": "7A8774F69B72",
     "opta_id": null,
@@ -54299,7 +54299,7 @@
       "genius_id": "1463681",
       "rookie_year": "2024"
     },
-    "news_updated": 1796485532268,
+    "news_updated": 1796596843874,
     "number": 18,
     "oddsjam_id": "D30AA87736CF",
     "opta_id": null,
@@ -54362,7 +54362,7 @@
       "injury_override_regular_2025_8": "Out",
       "rookie_year": "2024"
     },
-    "news_updated": 1796594443498,
+    "news_updated": 1796594743143,
     "number": 5,
     "oddsjam_id": "321C90994B10",
     "opta_id": null,
@@ -55570,7 +55570,7 @@
       "injury_override_regular_2025_9": "Out",
       "rookie_year": "2024"
     },
-    "news_updated": 1796416510634,
+    "news_updated": 1796598643891,
     "number": 7,
     "oddsjam_id": "A45A1C03F17B",
     "opta_id": null,
@@ -57807,7 +57807,7 @@
   },
   "11618": {
     "active": true,
-    "age": 24,
+    "age": 25,
     "birth_city": null,
     "birth_country": null,
     "birth_date": "2001-12-07",
@@ -58018,7 +58018,7 @@
       "genius_id": "1463680",
       "rookie_year": "2024"
     },
-    "news_updated": 1796485532300,
+    "news_updated": 1796601943873,
     "number": 15,
     "oddsjam_id": "3549D00B532B",
     "opta_id": null,
@@ -58491,10 +58491,10 @@
     "hashtag": "#marvinharrisonjr-NFL-HOU-18",
     "height": "75",
     "high_school": "St. Joseph's Prep (PA)",
-    "injury_body_part": "Hamstring",
+    "injury_body_part": null,
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Questionable",
+    "injury_status": null,
     "kalshi_id": "6bfc1cd5-d5c8-41c4-be41-13039c8ae9f0",
     "last_name": "Harrison Jr.",
     "metadata": {
@@ -58502,7 +58502,7 @@
       "genius_id": "1463674",
       "rookie_year": "2024"
     },
-    "news_updated": 1796565339886,
+    "news_updated": 1796601943873,
     "number": 18,
     "oddsjam_id": "5144824EE2E1",
     "opta_id": null,
@@ -58742,7 +58742,7 @@
       "genius_id": "1463696",
       "rookie_year": "2024"
     },
-    "news_updated": 1796138150606,
+    "news_updated": 1796601644301,
     "number": 7,
     "oddsjam_id": "8542FBE776C7",
     "opta_id": null,
@@ -58803,7 +58803,7 @@
       "genius_id": "1463675",
       "rookie_year": "2024"
     },
-    "news_updated": 1796575542308,
+    "news_updated": 1796596243672,
     "number": 1,
     "oddsjam_id": "8838562B2670",
     "opta_id": null,
@@ -58982,7 +58982,7 @@
       "genius_id": "1463651",
       "rookie_year": "2024"
     },
-    "news_updated": 1796594143110,
+    "news_updated": 1796597743887,
     "number": 15,
     "oddsjam_id": "756F5E81CF21",
     "opta_id": null,
@@ -60618,7 +60618,7 @@
       "genius_id": "719231",
       "rookie_year": "2012"
     },
-    "news_updated": 1796419510714,
+    "news_updated": 1796605244957,
     "number": 8,
     "oddsjam_id": "4A910E9C644A",
     "opta_id": null,
@@ -62248,10 +62248,10 @@
     "hashtag": "#blakefisher-NFL-HOU-57",
     "height": "78",
     "high_school": "Avon (IN)",
-    "injury_body_part": null,
+    "injury_body_part": "Coach's Decision",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Out",
     "kalshi_id": "eaab4971-603d-4a4b-97ba-67f2b9ef6c75",
     "last_name": "Fisher",
     "metadata": {
@@ -65294,7 +65294,7 @@
       "genius_id": "1463981",
       "rookie_year": "2024"
     },
-    "news_updated": 1796142051226,
+    "news_updated": 1796599545333,
     "number": 33,
     "oddsjam_id": "D074211D7313",
     "opta_id": null,
@@ -66871,7 +66871,7 @@
       "genius_id": "1464004",
       "rookie_year": "2024"
     },
-    "news_updated": 1795976142239,
+    "news_updated": 1796594743781,
     "number": 54,
     "oddsjam_id": "E9312E7C7BB7",
     "opta_id": null,
@@ -72385,7 +72385,7 @@
       "genius_id": "1464191",
       "rookie_year": "2024"
     },
-    "news_updated": 1796453714320,
+    "news_updated": 1796599544091,
     "number": 14,
     "oddsjam_id": "970DF4A52761",
     "opta_id": null,
@@ -114698,7 +114698,7 @@
       "rookie_year": "2025",
       "source_id": "85e2aed0-863f-11ec-8b4f-bfdcdbacd7ed"
     },
-    "news_updated": 1796503834019,
+    "news_updated": 1796599844106,
     "number": 22,
     "oddsjam_id": "636C1E9B510528E0",
     "opta_id": null,
@@ -116482,7 +116482,7 @@
       "rookie_year": "2025",
       "source_id": "b25ba780-89c0-11ec-9eae-b94e7e2a33e8"
     },
-    "news_updated": 1796594443482,
+    "news_updated": 1796595343087,
     "number": 0,
     "oddsjam_id": "6FD40ABCB29E289F",
     "opta_id": null,
@@ -116730,7 +116730,7 @@
       "rookie_year": "2025",
       "source_id": "518e2210-8949-11ec-b2b8-adecafc94fa4"
     },
-    "news_updated": 1796508634489,
+    "news_updated": 1796600744416,
     "number": 5,
     "oddsjam_id": "29F5CB23C3B9DBA7",
     "opta_id": null,
@@ -116973,7 +116973,7 @@
       "rookie_year": "2025",
       "source_id": "86a2c680-902f-11ec-8556-6fa97bcffaf0"
     },
-    "news_updated": 1796591143491,
+    "news_updated": 1796599843805,
     "number": 0,
     "oddsjam_id": "FFBC25A69F16ACD4",
     "opta_id": null,
@@ -117283,7 +117283,7 @@
       "rookie_year": "2025",
       "source_id": "ff1d2af0-fc69-11ec-b4dc-4165c73b7166"
     },
-    "news_updated": 1796498134904,
+    "news_updated": 1796605844752,
     "number": 44,
     "oddsjam_id": "CECF3D1A0B00DE88",
     "opta_id": null,
@@ -117347,7 +117347,7 @@
       "rookie_year": "2025",
       "source_id": "655f27c0-91f6-11ec-9587-0f8fa2cff168"
     },
-    "news_updated": 1796481931843,
+    "news_updated": 1796597443845,
     "number": 8,
     "oddsjam_id": "E3451FFC31D3D886",
     "opta_id": null,
@@ -117717,7 +117717,7 @@
       "rookie_year": "2025",
       "source_id": "b0c3a640-863a-11ec-ac3f-2f01cb0af5e4"
     },
-    "news_updated": 1796592043045,
+    "news_updated": 1796602244697,
     "number": 10,
     "oddsjam_id": "EFD3A435BF24E96E",
     "opta_id": null,
@@ -117836,7 +117836,7 @@
       "rookie_year": "2025",
       "source_id": "d7f54546-46ed-45c6-9ecc-b23c65ee6679"
     },
-    "news_updated": 1796417410631,
+    "news_updated": 1796601644274,
     "number": 2,
     "oddsjam_id": "93527AC8024DA07C",
     "opta_id": null,
@@ -118146,7 +118146,7 @@
       "rookie_year": "2025",
       "source_id": "1d31d310-9428-11ec-a0a0-bfb4bc95dfd2"
     },
-    "news_updated": 1796484932179,
+    "news_updated": 1796599543584,
     "number": 10,
     "oddsjam_id": "18A47096F84B1326",
     "opta_id": null,
@@ -118265,7 +118265,7 @@
       "rookie_year": "2025",
       "source_id": "1e5af5f6-e423-4787-9981-06fef3d6ad8c"
     },
-    "news_updated": 1796545838000,
+    "news_updated": 1796596243672,
     "number": 87,
     "oddsjam_id": "740AA7B465D446F4",
     "opta_id": null,
@@ -118389,7 +118389,7 @@
       "rookie_year": "2025",
       "source_id": "a824f56b-2134-4034-beba-c066d62cb700"
     },
-    "news_updated": 1796593242974,
+    "news_updated": 1796595943847,
     "number": 1,
     "oddsjam_id": "27E0F43D907A37B9",
     "opta_id": null,
@@ -118513,7 +118513,7 @@
       "rookie_year": "2025",
       "source_id": "fb6e8603-08da-40e5-9757-c0343e44f2cd"
     },
-    "news_updated": 1796547938193,
+    "news_updated": 1796601344438,
     "number": 2,
     "oddsjam_id": "267CBB90CAC44C1E",
     "opta_id": null,
@@ -118632,7 +118632,7 @@
       "rookie_year": "2025",
       "source_id": "ba5ed4e0-91e8-11ec-9587-0f8fa2cff168"
     },
-    "news_updated": 1796441712977,
+    "news_updated": 1796605544870,
     "number": 4,
     "oddsjam_id": "B0EA7EB5D41D39B0",
     "opta_id": null,
@@ -119186,7 +119186,7 @@
       "rookie_year": "2025",
       "source_id": "e43e0e4c-c870-4b7e-879a-bebdac64de54"
     },
-    "news_updated": 1796485832360,
+    "news_updated": 1796598344033,
     "number": 25,
     "oddsjam_id": "179317EA833D6E22",
     "opta_id": null,
@@ -119248,7 +119248,7 @@
       "rookie_year": "2025",
       "source_id": "11ee2210-a502-11ed-a01a-11e1dd6caf1d"
     },
-    "news_updated": 1796399406088,
+    "news_updated": 1796599844107,
     "number": 18,
     "oddsjam_id": "F66FF1523BCC63B8",
     "opta_id": null,
@@ -122143,7 +122143,7 @@
       "rookie_year": "2025",
       "source_id": "7f9a6679-3289-427b-abcb-817689dee163"
     },
-    "news_updated": 1796594443481,
+    "news_updated": 1796600444045,
     "number": 49,
     "oddsjam_id": "4F5AA6785277368E",
     "opta_id": null,
@@ -123953,7 +123953,7 @@
   },
   "12604": {
     "active": true,
-    "age": 23,
+    "age": 24,
     "birth_city": null,
     "birth_country": null,
     "birth_date": "2002-12-07",
@@ -143079,7 +143079,7 @@
       "genius_id": "1499956",
       "rookie_year": "2025"
     },
-    "news_updated": 1796587242913,
+    "news_updated": 1796603446187,
     "number": 88,
     "oddsjam_id": "CC8F84DDD96D8681",
     "opta_id": null,
@@ -165996,7 +165996,7 @@
   },
   "13230": {
     "active": true,
-    "age": 24,
+    "age": 25,
     "birth_city": null,
     "birth_country": null,
     "birth_date": "2001-12-07",
@@ -169228,7 +169228,7 @@
       "rookie_year": "2026",
       "source_id": "9f49c9b0-9d24-11ed-83ea-ab152886418a"
     },
-    "news_updated": 1796592043022,
+    "news_updated": 1796595343540,
     "number": 14,
     "oddsjam_id": null,
     "opta_id": null,
@@ -169410,7 +169410,7 @@
       "rookie_year": "2026",
       "source_id": "574f8140-85f6-11ec-b637-a5ab0010ea3e"
     },
-    "news_updated": 1796453114184,
+    "news_updated": 1796604344834,
     "number": 0,
     "oddsjam_id": null,
     "opta_id": null,
@@ -169889,10 +169889,10 @@
     "hashtag": "#drewallar-NFL-PIT-16",
     "height": "77",
     "high_school": "Medina (OH)",
-    "injury_body_part": null,
+    "injury_body_part": "Coach's Decision",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Out",
     "kalshi_id": "311de6fd-7226-4ec6-9df5-405da85c7d29",
     "last_name": "Allar",
     "metadata": {
@@ -169901,7 +169901,7 @@
       "rookie_year": "2026",
       "source_id": "419f44c0-851f-11ec-b344-83aa305ae234"
     },
-    "news_updated": 1795806626594,
+    "news_updated": 1796602244677,
     "number": 16,
     "oddsjam_id": null,
     "opta_id": null,
@@ -170515,7 +170515,7 @@
       "rookie_year": "2026",
       "source_id": "4620b030-9dcc-11ed-9ec1-d7898d8b70ab"
     },
-    "news_updated": 1796478631519,
+    "news_updated": 1796601644284,
     "number": 1,
     "oddsjam_id": null,
     "opta_id": null,
@@ -172102,7 +172102,7 @@
       "rookie_year": "2026",
       "source_id": "b046fff0-f4e3-11ed-a667-83ab30160903"
     },
-    "news_updated": 1796576441312,
+    "news_updated": 1796604045463,
     "number": 17,
     "oddsjam_id": null,
     "opta_id": null,
@@ -177080,7 +177080,7 @@
       "rookie_year": "2026",
       "source_id": "6123a59b-11f8-4b51-b164-090cfc47b1fc"
     },
-    "news_updated": 1796491232808,
+    "news_updated": 1796596543215,
     "number": 19,
     "oddsjam_id": null,
     "opta_id": null,
@@ -177757,7 +177757,7 @@
       "rookie_year": "2026",
       "source_id": "d108cab0-8e8d-11ec-8d02-85ead82574a9"
     },
-    "news_updated": 1796545539761,
+    "news_updated": 1796603746533,
     "number": 38,
     "oddsjam_id": null,
     "opta_id": null,
@@ -178309,7 +178309,7 @@
       "rookie_year": "2026",
       "source_id": "59489b00-84aa-11ec-a2e6-affc80bcd2fc"
     },
-    "news_updated": 1795484421272,
+    "news_updated": 1796599243973,
     "number": 13,
     "oddsjam_id": null,
     "opta_id": null,
@@ -179098,10 +179098,10 @@
     "hashtag": "#eliheidenreich-NFL-PIT-29",
     "height": "72",
     "high_school": "Mount Lebanon (PA)",
-    "injury_body_part": null,
+    "injury_body_part": "Coach's Decision",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Out",
     "kalshi_id": "72e79fa2-baaa-419e-9ece-89918e0a0d6d",
     "last_name": "Heidenreich",
     "metadata": {
@@ -179469,10 +179469,10 @@
     "hashtag": "#seydoutraore-NFL-MIA-83",
     "height": "76",
     "high_school": "Clearwater Academy International (FL)",
-    "injury_body_part": null,
+    "injury_body_part": "Calf",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "186a1dfe-6bc5-490b-ad09-f5460d254d2f",
     "last_name": "Traore",
     "metadata": {
@@ -179481,7 +179481,7 @@
       "rookie_year": "2026",
       "source_id": "2f4467f4-299b-4f99-9f61-818e8915d1fe"
     },
-    "news_updated": 1794843936819,
+    "news_updated": 1796597443860,
     "number": 83,
     "oddsjam_id": null,
     "opta_id": null,
@@ -183669,10 +183669,10 @@
     "hashtag": "#kadenwetjen-NFL-PIT-10",
     "height": "69",
     "high_school": "Williamsburg (IA)",
-    "injury_body_part": null,
+    "injury_body_part": "Coach's Decision",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Out",
     "kalshi_id": "7b4c3cd4-8b89-4c85-bdae-c3d51ac508f6",
     "last_name": "Wetjen",
     "metadata": {
@@ -213365,10 +213365,10 @@
     "hashtag": "#rodneymcgraw-NFL-MIA-59",
     "height": "76",
     "high_school": "Elkhart (IL)",
-    "injury_body_part": null,
+    "injury_body_part": "Ankle",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "8b2a8729-dc2b-4e1f-9b0f-e538ad6a1019",
     "last_name": "McGraw",
     "metadata": {
@@ -213376,7 +213376,7 @@
       "genius_id": "1651104",
       "rookie_year": "2026"
     },
-    "news_updated": 1792520439224,
+    "news_updated": 1796601044376,
     "number": 59,
     "oddsjam_id": null,
     "opta_id": null,
@@ -228208,7 +228208,7 @@
       "genius_id": "757965",
       "rookie_year": "2013"
     },
-    "news_updated": 1796585142116,
+    "news_updated": 1796596243658,
     "number": 3,
     "oddsjam_id": "513D9C7D0AE0",
     "opta_id": null,
@@ -275779,7 +275779,7 @@
       "injury_override_regular_2025_4": "Out",
       "rookie_year": "2014"
     },
-    "news_updated": 1796575241042,
+    "news_updated": 1796596843844,
     "number": 5,
     "oddsjam_id": "4CE26B1D3BB5",
     "opta_id": null,
@@ -301763,7 +301763,7 @@
   },
   "2617": {
     "active": true,
-    "age": 32,
+    "age": 33,
     "birth_city": null,
     "birth_country": null,
     "birth_date": "1993-12-07",
@@ -336878,7 +336878,7 @@
       "genius_id": "941508",
       "rookie_year": "2016"
     },
-    "news_updated": 1796487332350,
+    "news_updated": 1796600145824,
     "number": 16,
     "oddsjam_id": "5E6B582A3879",
     "opta_id": null,
@@ -339488,7 +339488,7 @@
       "genius_id": "940741",
       "rookie_year": "2016"
     },
-    "news_updated": 1796585442350,
+    "news_updated": 1796603145912,
     "number": 81,
     "oddsjam_id": "9D777F662D0A",
     "opta_id": null,
@@ -340218,7 +340218,7 @@
   },
   "3214": {
     "active": true,
-    "age": 31,
+    "age": 32,
     "birth_city": null,
     "birth_country": null,
     "birth_date": "1994-12-07",
@@ -393530,7 +393530,7 @@
       "injury_override_regular_2025_9": "Out",
       "rookie_year": "2017"
     },
-    "news_updated": 1796584842023,
+    "news_updated": 1796602244672,
     "number": 14,
     "oddsjam_id": "A6A6245E3719",
     "opta_id": null,
@@ -400815,7 +400815,7 @@
       "genius_id": "999821",
       "rookie_year": "2017"
     },
-    "news_updated": 1796483131971,
+    "news_updated": 1796603744521,
     "number": 34,
     "oddsjam_id": "192F6515EE16",
     "opta_id": null,
@@ -405456,7 +405456,7 @@
       "genius_id": "999472",
       "rookie_year": "2017"
     },
-    "news_updated": 1796463015345,
+    "news_updated": 1796596843862,
     "number": 85,
     "oddsjam_id": "42D0413964E3",
     "opta_id": null,
@@ -449328,7 +449328,7 @@
       "genius_id": "1013868",
       "rookie_year": "2018"
     },
-    "news_updated": 1796415910497,
+    "news_updated": 1796601344431,
     "number": 6,
     "oddsjam_id": "2F8FF2DF2E69",
     "opta_id": null,
@@ -455376,7 +455376,7 @@
       "genius_id": "1007075",
       "rookie_year": "2018"
     },
-    "news_updated": 1796490032815,
+    "news_updated": 1796604044715,
     "number": 17,
     "oddsjam_id": "A13BA3AB33EE",
     "opta_id": null,
@@ -455981,7 +455981,7 @@
       "genius_id": "1008019",
       "rookie_year": "2018"
     },
-    "news_updated": 1796500833795,
+    "news_updated": 1796602844327,
     "number": 88,
     "oddsjam_id": "4D872F6FD72B",
     "opta_id": null,
@@ -460544,10 +460544,10 @@
     "hashtag": "#bradensmith-NFL-HOU-71",
     "height": "78",
     "high_school": "Olathe South (KS)",
-    "injury_body_part": null,
+    "injury_body_part": "Coach's Decision",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Out",
     "kalshi_id": "035025b4-30c3-4781-8b70-25adaca2aee5",
     "last_name": "Smith",
     "metadata": {
@@ -462942,10 +462942,10 @@
     "hashtag": "#wyattteller-NFL-HOU-75",
     "height": "76",
     "high_school": "Liberty (VA)",
-    "injury_body_part": null,
+    "injury_body_part": "Coach's Decision",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Out",
     "kalshi_id": "98e94ecf-513f-4682-baef-3b9684ca778d",
     "last_name": "Teller",
     "metadata": {
@@ -465380,7 +465380,7 @@
       "genius_id": "1009667",
       "rookie_year": "2018"
     },
-    "news_updated": 1795841429624,
+    "news_updated": 1796598345246,
     "number": 83,
     "oddsjam_id": "23FC37CD70DE",
     "opta_id": null,
@@ -468984,7 +468984,7 @@
       "genius_id": "1007473",
       "rookie_year": "2018"
     },
-    "news_updated": 1796463015355,
+    "news_updated": 1796605846173,
     "number": 18,
     "oddsjam_id": "565DCFEF7659",
     "opta_id": null,
@@ -512356,7 +512356,7 @@
       "injury_override_regular_2025_12": "Out",
       "rookie_year": "2019"
     },
-    "news_updated": 1796576741065,
+    "news_updated": 1796601343843,
     "number": 8,
     "oddsjam_id": "0614F08B6121",
     "opta_id": null,
@@ -512778,7 +512778,7 @@
       "genius_id": "1007047",
       "rookie_year": "2019"
     },
-    "news_updated": 1796421611322,
+    "news_updated": 1796600444046,
     "number": 87,
     "oddsjam_id": "5DBEF40572D3",
     "opta_id": null,
@@ -520116,7 +520116,7 @@
       "genius_id": "1005525",
       "rookie_year": "2019"
     },
-    "news_updated": 1796509834641,
+    "news_updated": 1796595043547,
     "number": 20,
     "oddsjam_id": "792747EDCE23",
     "opta_id": null,
@@ -531019,7 +531019,7 @@
       "genius_id": "1005272",
       "rookie_year": "2019"
     },
-    "news_updated": 1796579141823,
+    "news_updated": 1796597743398,
     "number": 26,
     "oddsjam_id": "DDCECFDCCA3D",
     "opta_id": null,
@@ -534465,10 +534465,10 @@
     "hashtag": "#andrewvanginkel-NFL-MIN-43",
     "height": "76",
     "high_school": "Rock Valley (IA)",
-    "injury_body_part": null,
+    "injury_body_part": "Shoulder",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "7070abc3-0f39-40e8-b277-67537aa5baab",
     "last_name": "Van Ginkel",
     "metadata": {
@@ -534476,7 +534476,7 @@
       "genius_id": "1017478",
       "rookie_year": "2019"
     },
-    "news_updated": 1795213850242,
+    "news_updated": 1796600144344,
     "number": 43,
     "oddsjam_id": "05ACBED8BE68",
     "opta_id": null,
@@ -571214,7 +571214,7 @@
       "injury_override_regular_2025_3": "IR",
       "rookie_year": "2020"
     },
-    "news_updated": 1796576140924,
+    "news_updated": 1796598345203,
     "number": 9,
     "oddsjam_id": "26DF8843FD11",
     "opta_id": null,
@@ -572033,7 +572033,7 @@
       "genius_id": "1014925",
       "rookie_year": "2020"
     },
-    "news_updated": 1796479531639,
+    "news_updated": 1796600144352,
     "number": 3,
     "oddsjam_id": "74F257A6F220",
     "opta_id": null,
@@ -572518,7 +572518,7 @@
       "genius_id": "1014522",
       "rookie_year": "2020"
     },
-    "news_updated": 1796568340244,
+    "news_updated": 1796598344016,
     "number": 4,
     "oddsjam_id": "8FC377188DC7",
     "opta_id": null,
@@ -572763,7 +572763,7 @@
       "genius_id": "1080267",
       "rookie_year": "2020"
     },
-    "news_updated": 1796419810768,
+    "news_updated": 1796604944704,
     "number": 18,
     "oddsjam_id": "450F0163A86E",
     "opta_id": null,
@@ -572947,7 +572947,7 @@
       "genius_id": "1012460",
       "rookie_year": "2020"
     },
-    "news_updated": 1796576441320,
+    "news_updated": 1796598344017,
     "number": 10,
     "oddsjam_id": "8959F596AE5D",
     "opta_id": null,
@@ -573491,7 +573491,7 @@
       "genius_id": "1005917",
       "rookie_year": "2020"
     },
-    "news_updated": 1796421010935,
+    "news_updated": 1796602844328,
     "number": 10,
     "oddsjam_id": "E7BCA7FF5B4A",
     "opta_id": null,
@@ -574455,10 +574455,10 @@
     "hashtag": "#michaelpittmanjr-NFL-PIT-11",
     "height": "76",
     "high_school": "Oaks Christian (CA)",
-    "injury_body_part": "Foot",
+    "injury_body_part": null,
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Questionable",
+    "injury_status": null,
     "kalshi_id": "c2e3cdbe-f918-4ad7-aa40-4dbac188cb6a",
     "last_name": "Pittman Jr.",
     "metadata": {
@@ -574467,7 +574467,7 @@
       "injury_override_regular_2024_6": "Active",
       "rookie_year": "2020"
     },
-    "news_updated": 1796567441370,
+    "news_updated": 1796602843864,
     "number": 11,
     "oddsjam_id": "F9DF4252F1E4",
     "opta_id": null,
@@ -586762,7 +586762,7 @@
       "genius_id": "1008015",
       "rookie_year": "2020"
     },
-    "news_updated": 1796450414610,
+    "news_updated": 1796603144507,
     "number": 83,
     "oddsjam_id": "EF80F08FBD39",
     "opta_id": null,
@@ -592545,7 +592545,7 @@
       "injury_override_regular_2025_6": "Out",
       "rookie_year": "2020"
     },
-    "news_updated": 1796094647695,
+    "news_updated": 1796598944112,
     "number": 17,
     "oddsjam_id": "92C83622BC0E",
     "opta_id": null,
@@ -620926,7 +620926,7 @@
       "genius_id": "1077017",
       "rookie_year": "2021"
     },
-    "news_updated": 1794789633131,
+    "news_updated": 1796603746547,
     "number": 19,
     "oddsjam_id": "36D104191B46",
     "opta_id": null,
@@ -621046,7 +621046,7 @@
       "genius_id": "1072633",
       "rookie_year": "2021"
     },
-    "news_updated": 1796489132699,
+    "news_updated": 1796599844125,
     "number": 16,
     "oddsjam_id": "29F2D38EB99F",
     "opta_id": null,
@@ -622552,7 +622552,7 @@
       "genius_id": "1078519",
       "rookie_year": "2021"
     },
-    "news_updated": 1796593843719,
+    "news_updated": 1796600443714,
     "number": 14,
     "oddsjam_id": "D8CD5325EF95",
     "opta_id": null,
@@ -622971,7 +622971,7 @@
       "genius_id": "1079616",
       "rookie_year": "2021"
     },
-    "news_updated": 1796488532492,
+    "news_updated": 1796604646027,
     "number": 8,
     "oddsjam_id": "BD527CDCA6B3",
     "opta_id": null,
@@ -623693,7 +623693,7 @@
       "genius_id": "1080256",
       "rookie_year": "2021"
     },
-    "news_updated": 1796594443508,
+    "news_updated": 1796598345190,
     "number": 1,
     "oddsjam_id": "6062BDCD0B61",
     "opta_id": null,
@@ -625845,10 +625845,10 @@
     "hashtag": "#patfreiermuth-NFL-PIT-88",
     "height": "77",
     "high_school": "Brooks School (MA)",
-    "injury_body_part": "Illness",
+    "injury_body_part": null,
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Questionable",
+    "injury_status": null,
     "kalshi_id": "ae9dfc4d-a5f7-4147-ac72-ce7a52c277b4",
     "last_name": "Freiermuth",
     "metadata": {
@@ -625856,7 +625856,7 @@
       "genius_id": "1077902",
       "rookie_year": "2021"
     },
-    "news_updated": 1796567441359,
+    "news_updated": 1796603444068,
     "number": 88,
     "oddsjam_id": "81427E8B8D7A",
     "opta_id": null,
@@ -626584,7 +626584,7 @@
       "injury_override_regular_2024_6": "Out",
       "rookie_year": "2021"
     },
-    "news_updated": 1796460915086,
+    "news_updated": 1796605244944,
     "number": 38,
     "oddsjam_id": "A0E1810E494A",
     "opta_id": null,
@@ -628704,7 +628704,7 @@
       "genius_id": "1079835",
       "rookie_year": "2021"
     },
-    "news_updated": 1796583942332,
+    "news_updated": 1796594743763,
     "number": 58,
     "oddsjam_id": "AD688868672A",
     "opta_id": null,
@@ -642044,7 +642044,7 @@
       "genius_id": "1005449",
       "rookie_year": "2021"
     },
-    "news_updated": 1795625708674,
+    "news_updated": 1796605846431,
     "number": 89,
     "oddsjam_id": "541D37FD2884",
     "opta_id": null,
@@ -645262,7 +645262,7 @@
       "genius_id": "1009903",
       "rookie_year": "2021"
     },
-    "news_updated": 1795841129623,
+    "news_updated": 1796598345233,
     "number": 89,
     "oddsjam_id": "690812C22418",
     "opta_id": null,
@@ -659857,7 +659857,7 @@
       "genius_id": "1005785",
       "rookie_year": "2022"
     },
-    "news_updated": 1796419510716,
+    "news_updated": 1796602244714,
     "number": 88,
     "oddsjam_id": "ADB06F248814",
     "opta_id": null,
@@ -659918,7 +659918,7 @@
       "genius_id": "1343211",
       "rookie_year": "2022"
     },
-    "news_updated": 1796593243308,
+    "news_updated": 1796605246122,
     "number": 5,
     "oddsjam_id": "F0721E946355",
     "opta_id": null,
@@ -661181,7 +661181,7 @@
       "genius_id": "1076713",
       "rookie_year": "2022"
     },
-    "news_updated": 1796486132289,
+    "news_updated": 1796596243657,
     "number": 9,
     "oddsjam_id": "52ED3346AB9C",
     "opta_id": null,
@@ -661360,7 +661360,7 @@
       "genius_id": "1084036",
       "rookie_year": "2022"
     },
-    "news_updated": 1796493633075,
+    "news_updated": 1796605244956,
     "number": 10,
     "oddsjam_id": "889707CDEC24",
     "opta_id": null,
@@ -661605,7 +661605,7 @@
       "injury_override_regular_2024_6": "Out",
       "rookie_year": "2022"
     },
-    "news_updated": 1796491532783,
+    "news_updated": 1796604644835,
     "number": 4,
     "oddsjam_id": "7DB0E4BED07E",
     "opta_id": null,
@@ -662267,7 +662267,7 @@
       "genius_id": "1343228",
       "rookie_year": "2022"
     },
-    "news_updated": 1796586342179,
+    "news_updated": 1796599545582,
     "number": 1,
     "oddsjam_id": "CD981F59AB0B",
     "opta_id": null,
@@ -663171,7 +663171,7 @@
       "genius_id": "1015283",
       "rookie_year": "2022"
     },
-    "news_updated": 1796408709909,
+    "news_updated": 1796604944353,
     "number": 2,
     "oddsjam_id": "BB802A531515",
     "opta_id": null,
@@ -663533,7 +663533,7 @@
       "injury_override_pre_2025_0": "IR",
       "rookie_year": "2022"
     },
-    "news_updated": 1796576441197,
+    "news_updated": 1796603144509,
     "number": 9,
     "oddsjam_id": "AE6FD0191907",
     "opta_id": null,
@@ -664620,7 +664620,7 @@
       "injury_override_regular_2025_9": "Out",
       "rookie_year": "2022"
     },
-    "news_updated": 1796594143358,
+    "news_updated": 1796599843797,
     "number": 13,
     "oddsjam_id": "337418C8A92F",
     "opta_id": null,
@@ -666067,7 +666067,7 @@
       "genius_id": "1028477",
       "rookie_year": "2022"
     },
-    "news_updated": 1795709716865,
+    "news_updated": 1796601344448,
     "number": 16,
     "oddsjam_id": "3AB447FA015F",
     "opta_id": null,
@@ -666493,7 +666493,7 @@
       "genius_id": "1075524",
       "rookie_year": "2022"
     },
-    "news_updated": 1796247003487,
+    "news_updated": 1796594743762,
     "number": 85,
     "oddsjam_id": "06307AE899D5",
     "opta_id": null,
@@ -671744,7 +671744,7 @@
       "genius_id": "577806",
       "rookie_year": "2011"
     },
-    "news_updated": 1796594143340,
+    "news_updated": 1796603145926,
     "number": 13,
     "oddsjam_id": "0A6134E0E378",
     "opta_id": null,
@@ -673238,10 +673238,10 @@
     "hashtag": "#terrelbernard-NFL-BUF-8",
     "height": "73",
     "high_school": "La Porte (TX)",
-    "injury_body_part": null,
+    "injury_body_part": "Hip",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "6993112d-c8c3-4fae-9830-0a2d8a666656",
     "last_name": "Bernard",
     "metadata": {
@@ -673249,7 +673249,7 @@
       "genius_id": "1016660",
       "rookie_year": "2022"
     },
-    "news_updated": 1795491621868,
+    "news_updated": 1796601344463,
     "number": 8,
     "oddsjam_id": "4DBBDF4018AD",
     "opta_id": null,
@@ -675293,10 +675293,10 @@
     "hashtag": "#eseziotomewo-NFL-PIT-93",
     "height": "77",
     "high_school": "Ben Davis (IN)",
-    "injury_body_part": null,
+    "injury_body_part": "Coach's Decision",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Out",
     "kalshi_id": "9df1c761-3c51-4378-989d-b58058edf64c",
     "last_name": "Otomewo",
     "metadata": {
@@ -678788,7 +678788,7 @@
   },
   "8395": {
     "active": true,
-    "age": 25,
+    "age": 26,
     "birth_city": null,
     "birth_country": null,
     "birth_date": "2000-12-07",
@@ -716116,7 +716116,7 @@
       "genius_id": "1398586",
       "rookie_year": "2023"
     },
-    "news_updated": 1796592043221,
+    "news_updated": 1796604044110,
     "number": 0,
     "oddsjam_id": "DA5A17B9EDF4",
     "opta_id": null,
@@ -716297,7 +716297,7 @@
       "genius_id": "1014223",
       "rookie_year": "2023"
     },
-    "news_updated": 1796571940499,
+    "news_updated": 1796600744423,
     "number": 30,
     "oddsjam_id": "584E3945E8BF",
     "opta_id": null,
@@ -719950,10 +719950,10 @@
     "hashtag": "#tankdell-NFL-HOU-1",
     "height": "70",
     "high_school": "Mainland (FL)",
-    "injury_body_part": "Shoulder",
+    "injury_body_part": null,
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Questionable",
+    "injury_status": null,
     "kalshi_id": "51d6c370-fcc1-4fbc-882f-708819962019",
     "last_name": "Dell",
     "metadata": {
@@ -719962,7 +719962,7 @@
       "injury_override_pre_2025_0": "IR",
       "rookie_year": "2023"
     },
-    "news_updated": 1796565639839,
+    "news_updated": 1796602243899,
     "number": 1,
     "oddsjam_id": "D2BEC2F1C55E",
     "opta_id": null,
@@ -720388,7 +720388,7 @@
       "genius_id": "1398582",
       "rookie_year": "2023"
     },
-    "news_updated": 1796592943314,
+    "news_updated": 1796605246138,
     "number": 7,
     "oddsjam_id": "61B0E77E8EAA",
     "opta_id": null,
@@ -722266,7 +722266,7 @@
       "genius_id": "1398594",
       "rookie_year": "2023"
     },
-    "news_updated": 1796482531905,
+    "news_updated": 1796601644302,
     "number": 1,
     "oddsjam_id": "4756EE52951F",
     "opta_id": null,
