@@ -24,9 +24,9 @@
       }
     },
     {
-      "average": 1.8,
+      "average": 1.7,
       "filename": "rodney-thomas-ii.php",
-      "games": 11,
+      "games": 12,
       "player_id": 24583,
       "player_name": "Rodney Thomas II",
       "points": 20.25,
@@ -36,6 +36,7 @@
         "1": 6.8,
         "10": 0,
         "12": 0,
+        "13": 0,
         "2": 1.5,
         "3": 3,
         "4": 9,
@@ -109,9 +110,9 @@
       }
     },
     {
-      "average": 1.8,
+      "average": 1.7,
       "filename": "jaylen-reed.php",
-      "games": 11,
+      "games": 12,
       "player_id": 27481,
       "player_name": "Jaylen Reed",
       "points": 20,
@@ -121,6 +122,7 @@
         "1": 0,
         "10": 0,
         "12": 3.8,
+        "13": 0,
         "2": 2.3,
         "3": 3.8,
         "4": 0,
@@ -179,9 +181,9 @@
       }
     },
     {
-      "average": 3.2,
+      "average": 2.9,
       "filename": "jaylen-mccollough.php",
-      "games": 11,
+      "games": 12,
       "player_id": 26733,
       "player_name": "Jaylen McCollough",
       "points": 35.25,
@@ -191,6 +193,7 @@
         "1": 5.3,
         "10": 0.8,
         "12": 6.5,
+        "13": 0,
         "2": 0.8,
         "3": 1.5,
         "4": 0,
@@ -517,9 +520,9 @@
       }
     },
     {
-      "average": 0.5,
+      "average": 0.4,
       "filename": "pj-jules.php",
-      "games": 11,
+      "games": 12,
       "player_id": 26664,
       "player_name": "PJ Jules",
       "points": 5.25,
@@ -530,6 +533,7 @@
         "10": 0,
         "11": 0,
         "12": 0,
+        "13": 0,
         "2": 0,
         "3": 0,
         "4": 5.3,
@@ -806,7 +810,7 @@
     {
       "average": 0.8,
       "filename": "kamari-ramsey.php",
-      "games": 11,
+      "games": 12,
       "player_id": 27127,
       "player_name": "Kamari Ramsey",
       "points": 9.25,
@@ -817,6 +821,7 @@
         "10": 0,
         "11": 0,
         "12": 0,
+        "13": 0,
         "2": 0,
         "3": 0,
         "4": 5.5,
@@ -2141,9 +2146,9 @@
       }
     },
     {
-      "average": 1.6,
+      "average": 1.5,
       "filename": "percy-butler.php",
-      "games": 11,
+      "games": 12,
       "player_id": 24199,
       "player_name": "Percy Butler",
       "points": 17.5,
@@ -2154,6 +2159,7 @@
         "10": 9.3,
         "11": 0,
         "12": 3,
+        "13": 0,
         "2": 0,
         "3": 3.8,
         "4": 1.5,
@@ -2250,7 +2256,7 @@
     {
       "average": 0,
       "filename": "elijah-campbell.php",
-      "games": 10,
+      "games": 11,
       "player_id": 17673,
       "player_name": "Elijah Campbell",
       "points": 0,
@@ -2260,6 +2266,7 @@
         "1": 0,
         "10": 0,
         "11": 0,
+        "13": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -2376,9 +2383,9 @@
       }
     },
     {
-      "average": 0.9,
+      "average": 0.8,
       "filename": "alijah-clark.php",
-      "games": 11,
+      "games": 12,
       "player_id": 27080,
       "player_name": "Alijah Clark",
       "points": 9.75,
@@ -2389,6 +2396,7 @@
         "10": 0,
         "11": 0.8,
         "12": 0,
+        "13": 0,
         "2": 0,
         "3": 4.5,
         "4": 0,
@@ -2399,9 +2407,9 @@
       }
     },
     {
-      "average": 4.8,
+      "average": 4.4,
       "filename": "markquese-ball.php",
-      "games": 12,
+      "games": 13,
       "player_id": 24864,
       "player_name": "Markquese Bell",
       "points": 57.5,
@@ -2412,6 +2420,7 @@
         "10": 8.3,
         "11": 9.3,
         "12": 0,
+        "13": 0,
         "2": 7.5,
         "3": 9.8,
         "4": 0,
@@ -2585,9 +2594,9 @@
       }
     },
     {
-      "average": 4.7,
+      "average": 4.3,
       "filename": "christian-izien.php",
-      "games": 10,
+      "games": 11,
       "player_id": 25867,
       "player_name": "Christian Izien",
       "points": 47,
@@ -2597,6 +2606,7 @@
         "10": 0,
         "11": 1.5,
         "12": 0.8,
+        "13": 0,
         "2": 2.3,
         "3": 24,
         "4": 18.5,
@@ -2799,7 +2809,7 @@
     {
       "average": 0.1,
       "filename": "julius-wood.php",
-      "games": 11,
+      "games": 12,
       "player_id": 26696,
       "player_name": "Julius Wood",
       "points": 0.75,
@@ -2810,6 +2820,7 @@
         "10": 0,
         "11": 0,
         "12": 0,
+        "13": 0,
         "2": 0.8,
         "3": 0,
         "4": 0,
@@ -2859,9 +2870,9 @@
       }
     },
     {
-      "average": 0.6,
+      "average": 0.5,
       "filename": "mike-brown-s-2.php",
-      "games": 9,
+      "games": 10,
       "player_id": 24585,
       "player_name": "Mike Brown",
       "points": 5.25,
@@ -2870,6 +2881,7 @@
       "weeks": {
         "10": 0,
         "12": 0,
+        "13": 0,
         "3": 0.8,
         "4": 0,
         "5": 4.5,
@@ -3149,7 +3161,7 @@
     {
       "average": 0,
       "filename": "lorenzo-styles.php",
-      "games": 7,
+      "games": 8,
       "player_id": 25412,
       "player_name": "Lorenzo Styles Jr.",
       "points": 0,
@@ -3159,6 +3171,7 @@
         "10": 0,
         "11": 0,
         "12": 0,
+        "13": 0,
         "5": 0,
         "6": 0,
         "7": 0,
@@ -3406,6 +3419,32 @@
       "team_id": "ATL",
       "weeks": {
         "12": 0
+      }
+    },
+    {
+      "average": 0,
+      "filename": "camron-silmon-craig.php",
+      "games": 1,
+      "player_id": 27681,
+      "player_name": "Cam'Ron Silmon-Craig",
+      "points": 0,
+      "position_id": "S",
+      "team_id": "JAC",
+      "weeks": {
+        "13": 0
+      }
+    },
+    {
+      "average": 0,
+      "filename": "tucker-large.php",
+      "games": 1,
+      "player_id": 28687,
+      "player_name": "Tucker Large",
+      "points": 0,
+      "position_id": "S",
+      "team_id": "PHI",
+      "weeks": {
+        "13": 0
       }
     }
   ],

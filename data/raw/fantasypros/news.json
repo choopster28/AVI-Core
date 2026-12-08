@@ -3,290 +3,21 @@
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
     {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-08 04:16:20",
-      "created_formated": "Tue, Dec 8th 4:16am UTC",
-      "desc": "The Tampa Bay Buccaneers D/ST held the Chargers to just 12 points in the team's 20-12 win on Sunday, racking up two sacks and two picks in the process.",
-      "id": 625058,
-      "impact": "The Bucs defense stepped up after a bad loss to the Panthers last time out, showcasing their run defense that has largely been a strength this season. They'll have a tougher test against the Ravens next week.",
-      "link": "https://www.fantasypros.com/nfl/news/625058/tampa-bay-buccaneers-dst-shuts-down-chargers-win.php",
-      "player_id": 8290,
-      "sport_id": "NFL",
-      "team_id": "TB",
-      "title": "Tampa Bay Buccaneers D/ST shuts down Chargers in win"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-08 04:13:53",
-      "created_formated": "Tue, Dec 8th 4:13am UTC",
-      "desc": "Chase McLaughlin made both of his PATs and both of his field goal attempts in the Bucs' 20-12 win over the Chargers on Sunday.",
-      "id": 625057,
-      "impact": "McLaughlin had been limited in his previous two games, with a combined five kicking points in those contests. Before that awful stretch, he had four straight games of 10+ kicking points. This Week 13 performance reflects more along those lines of production.",
-      "link": "https://www.fantasypros.com/nfl/news/625057/chase-mclaughlin-goes-eight-kicking-points-win.php",
-      "player_id": 19058,
-      "sport_id": "NFL",
-      "team_id": "TB",
-      "title": "Chase McLaughlin goes for eight kicking points in win"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-08 04:11:20",
-      "created_formated": "Tue, Dec 8th 4:11am UTC",
-      "desc": " Cade Otton caught all four targets for 58 yards in the Bucs' 20-12 win over the Bucs on Sunday.",
-      "id": 625056,
-      "impact": "Otton led the way for the Bucs in receiving yards by one over Emeka Egbuka on one fewer catch. Otton now has 60 and 58 yards in his last two games after having a combined 37 yards over his previous five. He's a risky bet at tight end, but with the position as thin as it is, he could be a viable option.",
-      "link": "https://www.fantasypros.com/nfl/news/625056/cade-otton-goes-58-yards-win-over-chargers.php",
-      "player_id": 23181,
-      "sport_id": "NFL",
-      "team_id": "TB",
-      "title": "Cade Otton goes for 58 yards in win over Chargers"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-08 04:06:25",
-      "created_formated": "Tue, Dec 8th 4:06am UTC",
-      "desc": "Chris Godwin Jr. caught four of five targets for 34 yards in the Bucs' 20-12 win over the Chargers on Sunday.",
-      "id": 625055,
-      "impact": "Godwin was tied for second on the team in receptions with Cade Otton, but was limited to some shorter gains. He simply doesn't have a ceiling at this point in his career, and his floor is incredibly low despite his PPR-friendly style of play.",
-      "link": "https://www.fantasypros.com/nfl/news/625055/chris-godwin-jr-catches-four-passes-win-over-lac.php",
-      "player_id": 16406,
-      "sport_id": "NFL",
-      "team_id": "TB",
-      "title": "Chris Godwin Jr. catches four passes in win over LAC"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-08 04:03:05",
-      "created_formated": "Tue, Dec 8th 4:03am UTC",
-      "desc": " Ted Hurst III caught two of three targets for 37 yards in the Bucs' 20-12 win over the Chargers on Sunday.",
-      "id": 625054,
-      "impact": "Hurst had his signature downfield catches on Sunday, but not much else. He's a touchdown-or-bust play at this point, and should be left on the bench or waivers in most formats.",
-      "link": "https://www.fantasypros.com/nfl/news/625054/ted-hurst-iii-snags-two-passes-win.php",
-      "player_id": 28130,
-      "sport_id": "NFL",
-      "team_id": "TB",
-      "title": "Ted Hurst III snags two passes in win"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-08 04:01:36",
-      "created_formated": "Tue, Dec 8th 4:01am UTC",
-      "desc": "Emeka Egbuka caught five of seven targets for 57 yards in the Bucs' 20-12 win over the Chargers on Sunday.",
-      "id": 625053,
-      "impact": "It was a decent game for Egbuka, who has yet to really hit the highs he had in the first half of his rookie season. He's only had more than 63 yards once all season, highlighting his low ceiling. He is a WR3 at best at this point.",
-      "link": "https://www.fantasypros.com/nfl/news/625053/emeka-egbuka-snags-five-passes-win-over-chargers.php",
-      "player_id": 23062,
-      "sport_id": "NFL",
-      "team_id": "TB",
-      "title": "Emeka Egbuka snags five passes in win over Chargers"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-08 03:57:56",
-      "created_formated": "Tue, Dec 8th 3:57am UTC",
-      "desc": "Baker Mayfield completed 19 of 27 passes for 234 yards with a touchdown and a pick in the Bucs' 20-12 win over the Chargers. He also ran seven times for 20 yards and a touchdown.",
-      "id": 625052,
-      "impact": "Mayfield had one of his better games of the season against the Chargers defense, which seemed to be on an upward trajectory and even contained the Bucs run game on Sunday. But it was still not enough, with Baker managing to find his receivers for nice gains to keep drives going. He will get a tougher test against the Ravens next week.",
-      "link": "https://www.fantasypros.com/nfl/news/625052/baker-mayfield-throws-234-yards-win-over-lac.php",
-      "player_id": 17237,
-      "sport_id": "NFL",
-      "team_id": "TB",
-      "title": "Baker Mayfield throws for 234 yards in win over LAC"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-08 03:45:26",
-      "created_formated": "Tue, Dec 8th 3:45am UTC",
-      "desc": "Bucky Irving ran for 85 yards on 30 carries and caught all three of his targets for 33 yards and a touchdown in the Bucs' 20-12 win over the Chargers.",
-      "id": 625051,
-      "impact": "Irving wasn't the most efficient in this nice win for the team, but he made his hay in the receiving game, scoring on a nice 16-yard reception. He should continue to be the bellcow back with Kenny Gainwell now on IR.",
-      "link": "https://www.fantasypros.com/nfl/news/625051/bucky-irving-racks-up-30-carries-win-over-chargers.php",
-      "player_id": 25981,
-      "sport_id": "NFL",
-      "team_id": "TB",
-      "title": "Bucky Irving racks up 30 carries in win over Chargers"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-08 03:42:42",
-      "created_formated": "Tue, Dec 8th 3:42am UTC",
-      "desc": "Cameron Dicker hit all four of his field goal attempts in the Chargers' 20-12 loss to the Bucs on Sunday.",
-      "id": 625050,
-      "impact": "Dicker bounced back from two games of five or fewer points, largely thanks to a stalled offense, which of course was to the chagrin of every other fantasy manager. He will have an interesting matchup against the Raiders next week.",
-      "link": "https://www.fantasypros.com/nfl/news/625050/cameron-dicker-hits-four-field-goals-loss.php",
-      "player_id": 23901,
-      "sport_id": "NFL",
-      "team_id": "LAC",
-      "title": "Cameron Dicker hits four field goals in loss"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-08 03:37:22",
-      "created_formated": "Tue, Dec 8th 3:37am UTC",
-      "desc": "David Njoku caught all five of his targets for 38 yards in the Chargers' 20-12 loss to the Tampa Bay Bucs on Sunday.",
-      "id": 625049,
-      "impact": "Njoku was second on the team in targets, receptions, and yards behind only Ladd McConkey. He could be an interesting tight end option given the lack of depth at the position.",
-      "link": "https://www.fantasypros.com/nfl/news/625049/david-njoku-goes-38-yards-loss.php",
-      "player_id": 16399,
-      "sport_id": "NFL",
-      "team_id": "LAC",
-      "title": "David Njoku goes for 38 yards in loss"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-08 03:33:48",
-      "created_formated": "Tue, Dec 8th 3:33am UTC",
-      "desc": "Quentin Johnston caught two of four targets for 19 yards in the Chargers' 20-12 loss to the Bucs on Sunday.",
-      "id": 625048,
-      "impact": "Johnston was held in check in this game, managing only 19 yards in the tough loss. It's tough to take away much of anything from this performance. But what is for sure is that he cannot be started in almost any format at this time.",
-      "link": "https://www.fantasypros.com/nfl/news/625048/quentin-johnston-goes-19-yards-loss.php",
-      "player_id": 23123,
-      "sport_id": "NFL",
-      "team_id": "LAC",
-      "title": "Quentin Johnston goes for 19 yards in loss"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-08 03:31:10",
-      "created_formated": "Tue, Dec 8th 3:31am UTC",
-      "desc": "Tre' Harris caught two of three targets for nine yards in the Chargers' 20-12 loss to the Bucs on Sunday.",
-      "id": 625047,
-      "impact": "Harris was held quiet in this game, along with pretty much every Charger not named Ladd McConkey; it's tough to take much of anything from this game. But what we do know is that he is off the fantasy radar.",
-      "link": "https://www.fantasypros.com/nfl/news/625047/tre-harris-catches-two-passes-week-13-loss.php",
-      "player_id": 26215,
-      "sport_id": "NFL",
-      "team_id": "LAC",
-      "title": "Tre' Harris catches two passes in Week 13 loss"
-    },
-    {
       "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News"
       ],
-      "created": "2026-12-07 22:38:22",
-      "created_formated": "Mon, Dec 7th 10:38pm UTC",
-      "desc": "The Ravens signed All-Pro WR/returner Devin Duvernay.",
-      "id": 625018,
-      "impact": "Duvernay returns to the team that drafted him. ",
-      "link": "https://www.fantasypros.com/nfl/news/625018/devin-duvernay-signs-with-ravens.php",
-      "player_id": 19270,
-      "sport_id": "NFL",
-      "team_id": "BAL",
-      "title": "Devin Duvernay signs with Ravens "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-07 22:37:17",
-      "created_formated": "Mon, Dec 7th 10:37pm UTC",
-      "desc": "Steelers head coach Mike McCarthy said Rico Dowdle is in good spirts on Monday after being entered into the concussion protocol. ",
-      "id": 625017,
-      "impact": "Dowdle suffered the injury during Sunday's win over the Texans. His status will need to be monitored in practice during the week. ",
-      "link": "https://www.fantasypros.com/nfl/news/625017/rico-dowdle-remains-concussion-protocol.php",
-      "player_id": 19647,
-      "sport_id": "NFL",
-      "team_id": "PIT",
-      "title": "Rico Dowdle remains in concussion protocol "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-07 22:35:45",
-      "created_formated": "Mon, Dec 7th 10:35pm UTC",
-      "desc": "Josh Blackwell underwent an MRI on his injured left ankle on Monday. ",
-      "id": 625016,
-      "impact": "Bears head coach Ben Johnson said the team is still seeking additional opinions on the injury. He will miss some time. ",
-      "link": "https://www.fantasypros.com/nfl/news/625016/josh-blackwell-ankle-undergoes-mri.php",
-      "player_id": 24780,
-      "sport_id": "NFL",
-      "team_id": "CHI",
-      "title": "Josh Blackwell (ankle) undergoes MRI"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-07 22:33:45",
-      "created_formated": "Mon, Dec 7th 10:33pm UTC",
-      "desc": "The Saints waived OL Easton Kilty. ",
-      "id": 625015,
-      "impact": "Kilty will seek another opportunity. ",
-      "link": "https://www.fantasypros.com/nfl/news/625015/easton-kilty-waived-by-saints.php",
-      "player_id": 27776,
+      "created": "2026-12-08 22:28:33",
+      "created_formated": "Tue, Dec 8th 10:28pm UTC",
+      "desc": "The Seahawks worked out RB Elijah Mitchell.",
+      "id": 625221,
+      "impact": "Seattle looks to add depth to its backfield after losing Jadarian Price for the season. ",
+      "link": "https://www.fantasypros.com/nfl/news/625221/elijah-mitchell-works-out-seahawks.php",
+      "player_id": 22813,
       "sport_id": "NFL",
       "team_id": "FA",
-      "title": "Easton Kilty waived by Saints"
+      "title": "Elijah Mitchell works out for Seahawks "
     },
     {
       "author": "Ari Koslow",
@@ -294,16 +25,16 @@
         "Commentary",
         "News"
       ],
-      "created": "2026-12-07 22:32:48",
-      "created_formated": "Mon, Dec 7th 10:32pm UTC",
-      "desc": "The Saints signed DB Christian Braswell.",
-      "id": 625014,
-      "impact": "Braswell will add depth in the secondary for New Orleans. ",
-      "link": "https://www.fantasypros.com/nfl/news/625014/christian-braswell-signs-with-saints.php",
-      "player_id": 25502,
+      "created": "2026-12-08 22:26:52",
+      "created_formated": "Tue, Dec 8th 10:26pm UTC",
+      "desc": "The Saints released DT Jay'Viar Suggs. ",
+      "id": 625220,
+      "impact": "Suggs will figure to seek another opportunity. ",
+      "link": "https://www.fantasypros.com/nfl/news/625220/jayviar-suggs-released-by-saints.php",
+      "player_id": 28516,
       "sport_id": "NFL",
       "team_id": "NO",
-      "title": "Christian Braswell signs with Saints"
+      "title": "Jay'Viar Suggs released by Saints"
     },
     {
       "author": "Ari Koslow",
@@ -311,16 +42,16 @@
         "Commentary",
         "News"
       ],
-      "created": "2026-12-07 22:30:56",
-      "created_formated": "Mon, Dec 7th 10:30pm UTC",
-      "desc": "The Seahawks elevated LS Jacob Bobenmoyer for Monday's game against the Cowboys. ",
-      "id": 625013,
-      "impact": "Bobenmoyer will be available for Seattle. ",
-      "link": "https://www.fantasypros.com/nfl/news/625013/jacob-bobenmoyer-elevated-by-seahawks.php",
-      "player_id": 18812,
+      "created": "2026-12-08 22:26:09",
+      "created_formated": "Tue, Dec 8th 10:26pm UTC",
+      "desc": "The Saints released OL Colby Sorsdal. ",
+      "id": 625219,
+      "impact": "Sorsdal will figure to seek another opportunity. ",
+      "link": "https://www.fantasypros.com/nfl/news/625219/colby-sorsdal-released-by-saints.php",
+      "player_id": 25490,
       "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Jacob Bobenmoyer elevated by Seahawks "
+      "team_id": "NO",
+      "title": "Colby Sorsdal released by Saints "
     },
     {
       "author": "Ari Koslow",
@@ -328,33 +59,34 @@
         "Commentary",
         "News"
       ],
-      "created": "2026-12-07 22:28:09",
-      "created_formated": "Mon, Dec 7th 10:28pm UTC",
-      "desc": "The Eagles released RB Jaydon Blue from their practice squad. ",
-      "id": 625012,
-      "impact": "Blue will seek another opportunity. ",
-      "link": "https://www.fantasypros.com/nfl/news/625012/jaydon-blue-released-by-eagles.php",
-      "player_id": 24344,
+      "created": "2026-12-08 22:25:29",
+      "created_formated": "Tue, Dec 8th 10:25pm UTC",
+      "desc": "The Saints released TE Matt Lauter. ",
+      "id": 625218,
+      "impact": "Lauter will figure to seek another opportunity. ",
+      "link": "https://www.fantasypros.com/nfl/news/625218/matt-lauter-released-by-saints.php",
+      "player_id": 28172,
       "sport_id": "NFL",
-      "team_id": "FA",
-      "title": "Jaydon Blue released by Eagles "
+      "team_id": "NO",
+      "title": "Matt Lauter released by Saints"
     },
     {
       "author": "Ari Koslow",
       "categories": [
         "Commentary",
-        "News"
+        "News",
+        "Injury"
       ],
-      "created": "2026-12-07 22:27:27",
-      "created_formated": "Mon, Dec 7th 10:27pm UTC",
-      "desc": "The Ravens signed QB Austin Reed to their practice squad. ",
-      "id": 625011,
-      "impact": "Reed will return to a depth role in the quarterback room for Baltimore. ",
-      "link": "https://www.fantasypros.com/nfl/news/625011/austin-reed-signs-with-ravens.php",
-      "player_id": 26383,
+      "created": "2026-12-08 22:24:16",
+      "created_formated": "Tue, Dec 8th 10:24pm UTC",
+      "desc": "The 49ers placed DB Malik Mustapha on injured reserve. ",
+      "id": 625217,
+      "impact": "Mustapha will miss at least the next four weeks for San Francisco. ",
+      "link": "https://www.fantasypros.com/nfl/news/625217/malik-mustapha-placed-on-ir.php",
+      "player_id": 26326,
       "sport_id": "NFL",
-      "team_id": "BAL",
-      "title": "Austin Reed signs with Ravens "
+      "team_id": "SF",
+      "title": "Malik Mustapha placed on IR"
     },
     {
       "author": "Ari Koslow",
@@ -362,16 +94,16 @@
         "Commentary",
         "News"
       ],
-      "created": "2026-12-07 22:26:15",
-      "created_formated": "Mon, Dec 7th 10:26pm UTC",
-      "desc": "The Buccaneers waived DB JJ Roberts. ",
-      "id": 625010,
-      "impact": "Roberts will seek another opportunity. ",
-      "link": "https://www.fantasypros.com/nfl/news/625010/jj-roberts-waived-by-bucs.php",
+      "created": "2026-12-08 22:23:25",
+      "created_formated": "Tue, Dec 8th 10:23pm UTC",
+      "desc": "The Buccaneers signed S JJ Roberts to their practice squad. ",
+      "id": 625216,
+      "impact": "Roberts had been waived by Tampa Bay. He returns to its practice squad after clearing waivers. ",
+      "link": "https://www.fantasypros.com/nfl/news/625216/jj-roberts-signs-with-bucs.php",
       "player_id": 27846,
       "sport_id": "NFL",
       "team_id": "FA",
-      "title": "JJ Roberts waived by Bucs"
+      "title": "JJ Roberts signs with Bucs "
     },
     {
       "author": "Ari Koslow",
@@ -380,70 +112,325 @@
         "News",
         "Injury"
       ],
-      "created": "2026-12-07 22:25:22",
-      "created_formated": "Mon, Dec 7th 10:25pm UTC",
-      "desc": "The Buccaneers activated Josh Hayes from injured reserve. ",
-      "id": 625009,
-      "impact": "Hayes had to be activated by Wednesday or else he would have been out for the season. ",
-      "link": "https://www.fantasypros.com/nfl/news/625009/josh-hayes-activated-from-ir.php",
+      "created": "2026-12-08 22:21:25",
+      "created_formated": "Tue, Dec 8th 10:21pm UTC",
+      "desc": "The Chiefs designated DB L'Jarius Sneed to return from injured reserve. ",
+      "id": 625215,
+      "impact": "Sneed will have 21 days to officially be activated. ",
+      "link": "https://www.fantasypros.com/nfl/news/625215/ljarius-sneed-knee-designated-to-return-from-ir.php",
+      "player_id": 19671,
+      "sport_id": "NFL",
+      "team_id": "KC",
+      "title": "L'Jarius Sneed (knee) designated to return from IR"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-08 22:19:21",
+      "created_formated": "Tue, Dec 8th 10:19pm UTC",
+      "desc": "The Saints signed TE Evan Svoboda to their practice squad. ",
+      "id": 625214,
+      "impact": "Svoboda will add depth in the tight end room for New Orleans. ",
+      "link": "https://www.fantasypros.com/nfl/news/625214/evan-svoboda-signs-with-saints.php",
+      "player_id": 28528,
+      "sport_id": "NFL",
+      "team_id": "FA",
+      "title": "Evan Svoboda signs with Saints "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-08 22:18:32",
+      "created_formated": "Tue, Dec 8th 10:18pm UTC",
+      "desc": "The Saints signed WR Kyrese Rowan to their practice squad. ",
+      "id": 625213,
+      "impact": "Rowan will add depth in the wide receiver room for New Orleans. ",
+      "link": "https://www.fantasypros.com/nfl/news/625213/kyrese-rowan-signs-with-saints.php",
+      "player_id": 27921,
+      "sport_id": "NFL",
+      "team_id": "FA",
+      "title": "Kyrese Rowan signs with Saints"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-08 22:17:46",
+      "created_formated": "Tue, Dec 8th 10:17pm UTC",
+      "desc": "The Saints signed DT Jalen Hunt to their practice squad. ",
+      "id": 625212,
+      "impact": "Hunt will add depth on the defensive line for New Orleans. ",
+      "link": "https://www.fantasypros.com/nfl/news/625212/jalen-hunt-signs-with-saints.php",
+      "player_id": 28564,
+      "sport_id": "NFL",
+      "team_id": "FA",
+      "title": "Jalen Hunt signs with Saints"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-08 21:49:47",
+      "created_formated": "Tue, Dec 8th 9:49pm UTC",
+      "desc": "The Bears released veteran CB Tyrique Stevenson. ",
+      "id": 625211,
+      "impact": "Stevenson hadn't played on defense the last two games. He will seek another opportunity. ",
+      "link": "https://www.fantasypros.com/nfl/news/625211/tyrique-stevenson-sr-released-by-bears.php",
+      "player_id": 25263,
+      "sport_id": "NFL",
+      "team_id": "CHI",
+      "title": "Tyrique Stevenson Sr. released by Bears"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-08 21:47:56",
+      "created_formated": "Tue, Dec 8th 9:47pm UTC",
+      "desc": "The Seahawks worked out free agent RB Joe Mixon. ",
+      "id": 625210,
+      "impact": "Mixon previously signed with Seattle before he failed his physical. The Seahawks are looking for depth in their backfield after losing Jadarian Price for the season. ",
+      "link": "https://www.fantasypros.com/nfl/news/625210/joe-mixon-works-out-seahawks.php",
+      "player_id": 16420,
+      "sport_id": "NFL",
+      "team_id": "FA",
+      "title": "Joe Mixon works out for Seahawks "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-08 21:42:55",
+      "created_formated": "Tue, Dec 8th 9:42pm UTC",
+      "desc": "The Dolphins signed EDGE Max Llewellyn to their active roster",
+      "id": 625209,
+      "impact": "Llewellyn will add depth to the EDGE group for Miami with Rodney McGraw placed on injured reserve. ",
+      "link": "https://www.fantasypros.com/nfl/news/625209/max-llewellyn-signs-with-dolphins-active-roster.php",
+      "player_id": 28211,
+      "sport_id": "NFL",
+      "team_id": "MIA",
+      "title": "Max Llewellyn signs with Dolphins' active roster "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-08 21:41:42",
+      "created_formated": "Tue, Dec 8th 9:41pm UTC",
+      "desc": "The Dolphins signed LB Liam Anderson to their active roster. ",
+      "id": 625208,
+      "impact": "Anderson will add depth in the linebacker room for Miami with Rodney McGraw placed on injured reserve. ",
+      "link": "https://www.fantasypros.com/nfl/news/625208/liam-anderson-signs-with-dolphins-active-roster.php",
+      "player_id": 25732,
+      "sport_id": "NFL",
+      "team_id": "MIA",
+      "title": "Liam Anderson signs with Dolphins active roster "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-08 21:40:48",
+      "created_formated": "Tue, Dec 8th 9:40pm UTC",
+      "desc": "The Dolphins placed P Bradley Pinion on injured reserve. ",
+      "id": 625207,
+      "impact": "Pinion will likely be done for the season. ",
+      "link": "https://www.fantasypros.com/nfl/news/625207/bradley-pinion-placed-on-ir.php",
+      "player_id": 15440,
+      "sport_id": "NFL",
+      "team_id": "MIA",
+      "title": "Bradley Pinion placed on IR"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-08 21:40:13",
+      "created_formated": "Tue, Dec 8th 9:40pm UTC",
+      "desc": "The Dolphins placed TE Seydou Traore on injured reserve.",
+      "id": 625206,
+      "impact": "Traore had already been ruled out for Week 14. He will likely be done for the season.",
+      "link": "https://www.fantasypros.com/nfl/news/625206/seydou-traore-calf-placed-on-ir.php",
+      "player_id": 28163,
+      "sport_id": "NFL",
+      "team_id": "MIA",
+      "title": "Seydou Traore (calf) placed on IR"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-08 21:39:26",
+      "created_formated": "Tue, Dec 8th 9:39pm UTC",
+      "desc": "The Dolphins placed EDGE Rodney McGraw on injured reserve. ",
+      "id": 625205,
+      "impact": "McGraw had already been ruled out for Week 14. He will likely be done for the season. ",
+      "link": "https://www.fantasypros.com/nfl/news/625205/rodney-mcgraw-ankle-placed-on-ir.php",
+      "player_id": 28800,
+      "sport_id": "NFL",
+      "team_id": "MIA",
+      "title": "Rodney McGraw (ankle) placed on IR"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-08 21:37:25",
+      "created_formated": "Tue, Dec 8th 9:37pm UTC",
+      "desc": "The Ravens signed WR Ihmir Smith-Marsette to their practice squad. ",
+      "id": 625204,
+      "impact": "Smith-Marsette was recently released by the Panthers. He will add depth in the wide receiver room for Baltimore. ",
+      "link": "https://www.fantasypros.com/nfl/news/625204/ihmir-smith-marsette-signs-with-ravens.php",
+      "player_id": 20116,
+      "sport_id": "NFL",
+      "team_id": "FA",
+      "title": "Ihmir Smith-Marsette signs with Ravens "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-08 21:35:54",
+      "created_formated": "Tue, Dec 8th 9:35pm UTC",
+      "desc": "The Buccaneers released OL Henry Lutovsky from their practice squad. ",
+      "id": 625203,
+      "impact": "Tampa Bay signed OL Trevor Keegan to their practice squad as the corresponding move. ",
+      "link": "https://www.fantasypros.com/nfl/news/625203/henry-lutovsky-released-by-bucs.php",
+      "player_id": 28815,
+      "sport_id": "NFL",
+      "team_id": "TB",
+      "title": "Henry Lutovsky released by Bucs"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-08 21:34:56",
+      "created_formated": "Tue, Dec 8th 9:34pm UTC",
+      "desc": "The Buccaneers signed OL Trevor Keegan to their practice squad. ",
+      "id": 625202,
+      "impact": "Tampa Bay released OL Henry Lutovsky from their practice squad as the corresponding move. ",
+      "link": "https://www.fantasypros.com/nfl/news/625202/trevor-keegan-signs-with-bucs.php",
+      "player_id": 26331,
+      "sport_id": "NFL",
+      "team_id": "FA",
+      "title": "Trevor Keegan signs with Bucs"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-08 21:34:00",
+      "created_formated": "Tue, Dec 8th 9:34pm UTC",
+      "desc": "The Buccaneers waived CB Josh Hayes. ",
+      "id": 625201,
+      "impact": "Hayes had just been activated from injured reserve on Monday. He will be placed on waivers. ",
+      "link": "https://www.fantasypros.com/nfl/news/625201/josh-hayes-waived-by-bucs.php",
       "player_id": 25585,
       "sport_id": "NFL",
       "team_id": "TB",
-      "title": "Josh Hayes activated from IR"
+      "title": "Josh Hayes waived by Bucs"
     },
     {
       "author": "Ari Koslow",
       "categories": [
         "Commentary",
-        "News",
-        "Injury"
+        "News"
       ],
-      "created": "2026-12-07 22:24:09",
-      "created_formated": "Mon, Dec 7th 10:24pm UTC",
-      "desc": "Saints returner Barion Brown is going to miss some time after suffering a knee injury in Sunday's loss against the Packers. ",
-      "id": 625008,
-      "impact": "It is unclear if injured reserve is a possibility for Brown. ",
-      "link": "https://www.fantasypros.com/nfl/news/625008/barion-brown-to-miss-time-with-knee-injury.php",
-      "player_id": 25416,
+      "created": "2026-12-08 21:32:08",
+      "created_formated": "Tue, Dec 8th 9:32pm UTC",
+      "desc": "The Steelers waived LB KJ Henry. ",
+      "id": 625200,
+      "impact": "Henry will be placed on waivers. ",
+      "link": "https://www.fantasypros.com/nfl/news/625200/kj-henry-waived-by-steelers.php",
+      "player_id": 25300,
       "sport_id": "NFL",
-      "team_id": "NO",
-      "title": "Barion Brown to miss time with knee injury"
+      "team_id": "PIT",
+      "title": "KJ Henry waived by Steelers "
     },
     {
       "author": "Ari Koslow",
       "categories": [
         "Commentary",
-        "News",
-        "Injury"
+        "News"
       ],
-      "created": "2026-12-07 22:22:55",
-      "created_formated": "Mon, Dec 7th 10:22pm UTC",
-      "desc": "Christian Barmore is practicing on Monday. ",
-      "id": 625007,
-      "impact": "Barmore did not play in Sunday's win over the Bills. He will have a chance to return for Thursday's game against the Vikings. ",
-      "link": "https://www.fantasypros.com/nfl/news/625007/christian-barmore-knee-practicing-monday.php",
-      "player_id": 22691,
+      "created": "2026-12-08 21:30:43",
+      "created_formated": "Tue, Dec 8th 9:30pm UTC",
+      "desc": "The Lions waived DB Nick Whiteside II. ",
+      "id": 625199,
+      "impact": "Whiteside will be placed on waivers. ",
+      "link": "https://www.fantasypros.com/nfl/news/625199/nick-whiteside-ii-waived-by-lions.php",
+      "player_id": 25636,
       "sport_id": "NFL",
-      "team_id": "NE",
-      "title": "Christian Barmore (knee) practicing Monday"
+      "team_id": "DET",
+      "title": "Nick Whiteside II waived by Lions "
     },
     {
       "author": "Ari Koslow",
       "categories": [
         "Commentary",
-        "News",
-        "Injury"
+        "News"
       ],
-      "created": "2026-12-07 22:22:19",
-      "created_formated": "Mon, Dec 7th 10:22pm UTC",
-      "desc": "Carlton Davis III is practicing on Monday. ",
-      "id": 625006,
-      "impact": "Davis did not play in Sunday's win over the Bills. He will have a chance to return for Thursday's game against the Vikings. ",
-      "link": "https://www.fantasypros.com/nfl/news/625006/carlton-davis-iii-knee-practicing-monday.php",
-      "player_id": 17318,
+      "created": "2026-12-08 21:29:24",
+      "created_formated": "Tue, Dec 8th 9:29pm UTC",
+      "desc": "The Eagles waived DT Gabe Hall. ",
+      "id": 625198,
+      "impact": "Hall will be placed on waivers. ",
+      "link": "https://www.fantasypros.com/nfl/news/625198/gabe-hall-waived-by-eagles.php",
+      "player_id": 26338,
       "sport_id": "NFL",
-      "team_id": "NE",
-      "title": "Carlton Davis III (knee) practicing Monday "
+      "team_id": "PHI",
+      "title": "Gabe Hall waived by Eagles "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-08 21:28:48",
+      "created_formated": "Tue, Dec 8th 9:28pm UTC",
+      "desc": "The Eagles released WR Justin Shorter from their practice squad. ",
+      "id": 625197,
+      "impact": "Shorter will figure to seek another opportunity. ",
+      "link": "https://www.fantasypros.com/nfl/news/625197/justin-shorter-released-by-eagles.php",
+      "player_id": 24083,
+      "sport_id": "NFL",
+      "team_id": "PHI",
+      "title": "Justin Shorter released by Eagles "
     }
   ],
   "public_api": true,

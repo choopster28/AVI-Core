@@ -129,9 +129,9 @@
       }
     },
     {
-      "average": 0.5,
+      "average": 0.4,
       "filename": "reggie-gilliam.php",
-      "games": 6,
+      "games": 7,
       "player_id": 19844,
       "player_name": "Reggie Gilliam",
       "points": 3,
@@ -141,6 +141,7 @@
         "1": 0,
         "10": 1.6,
         "12": 0,
+        "13": 0,
         "2": 1.4,
         "3": 0,
         "4": 0
@@ -195,9 +196,9 @@
       }
     },
     {
-      "average": 2.3,
+      "average": 1.9,
       "filename": "ronnie-rivers.php",
-      "games": 5,
+      "games": 6,
       "player_id": 23986,
       "player_name": "Ronnie Rivers",
       "points": 11.5,
@@ -207,6 +208,7 @@
         "1": 3.4,
         "10": 8.1,
         "12": 0,
+        "13": 0,
         "2": 0,
         "9": 0
       }
@@ -647,9 +649,9 @@
       }
     },
     {
-      "average": 1.9,
+      "average": 1.6,
       "filename": "cj-donaldson.php",
-      "games": 8,
+      "games": 9,
       "player_id": 25396,
       "player_name": "CJ Donaldson",
       "points": 14.8,
@@ -658,6 +660,7 @@
       "weeks": {
         "1": 1.2,
         "11": 3.7,
+        "13": 0,
         "2": 0.2,
         "3": 0.5,
         "4": 4.3,
@@ -979,7 +982,7 @@
     {
       "average": 0.6,
       "filename": "lequint-allen-jr.php",
-      "games": 11,
+      "games": 12,
       "player_id": 27285,
       "player_name": "LeQuint Allen Jr.",
       "points": 7,
@@ -990,6 +993,7 @@
         "10": 0,
         "11": 0.9,
         "12": 3.1,
+        "13": 0,
         "2": 0,
         "3": 2.9,
         "4": 0,
@@ -1658,7 +1662,7 @@
     {
       "average": 0,
       "filename": "max-bredeson.php",
-      "games": 11,
+      "games": 12,
       "player_id": 28434,
       "player_name": "Max Bredeson",
       "points": 0,
@@ -1669,6 +1673,7 @@
         "10": 0,
         "11": 0,
         "12": 0,
+        "13": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -2002,9 +2007,9 @@
       }
     },
     {
-      "average": 2.1,
+      "average": 1.8,
       "filename": "emari-demercado.php",
-      "games": 6,
+      "games": 7,
       "player_id": 25654,
       "player_name": "Emari Demercado",
       "points": 12.3,
@@ -2015,6 +2020,7 @@
         "10": 2.5,
         "11": 4.9,
         "12": 0,
+        "13": 0,
         "2": 0.8,
         "9": 3.4
       }
@@ -2224,9 +2230,9 @@
       }
     },
     {
-      "average": 0.2,
+      "average": 0.1,
       "filename": "travis-homer.php",
-      "games": 10,
+      "games": 11,
       "player_id": 18616,
       "player_name": "Travis Homer",
       "points": 1.5,
@@ -2236,6 +2242,7 @@
         "10": 0,
         "11": 0,
         "12": 0,
+        "13": 0,
         "2": 1.6,
         "3": 0,
         "4": -0.1,
@@ -2639,7 +2646,7 @@
       "player_name": "Carson Steele",
       "points": 1.4,
       "position_id": "RB",
-      "team_id": "FA",
+      "team_id": "PHI",
       "weeks": {
         "5": 0,
         "6": 1.4
@@ -2848,9 +2855,9 @@
       }
     },
     {
-      "average": 0.6,
+      "average": 0.5,
       "filename": "jaydn-ott.php",
-      "games": 5,
+      "games": 6,
       "player_id": 25394,
       "player_name": "Jaydn Ott",
       "points": 3.0999999999999996,
@@ -2859,6 +2866,7 @@
       "weeks": {
         "11": 1.2,
         "12": 0,
+        "13": 0,
         "7": 0,
         "8": 0,
         "9": 1.9
@@ -2984,15 +2992,16 @@
       }
     },
     {
-      "average": 0.5,
+      "average": 0.3,
       "filename": "zamir-white.php",
-      "games": 1,
+      "games": 2,
       "player_id": 20095,
       "player_name": "Zamir White",
       "points": 0.5,
       "position_id": "RB",
       "team_id": "NO",
       "weeks": {
+        "13": 0,
         "9": 0.5
       }
     },
@@ -3028,9 +3037,9 @@
       }
     },
     {
-      "average": 4.8,
+      "average": 3.6,
       "filename": "salvon-ahmed.php",
-      "games": 3,
+      "games": 4,
       "player_id": 19449,
       "player_name": "Salvon Ahmed",
       "points": 14.5,
@@ -3039,6 +3048,7 @@
       "weeks": {
         "11": 3.3,
         "12": 8.7,
+        "13": 0,
         "9": 2.5
       }
     },
@@ -3135,6 +3145,19 @@
       "team_id": "ARI",
       "weeks": {
         "13": 0.9
+      }
+    },
+    {
+      "average": 0,
+      "filename": "jaret-patterson.php",
+      "games": 1,
+      "player_id": 20155,
+      "player_name": "Jaret Patterson",
+      "points": 0,
+      "position_id": "RB",
+      "team_id": "DEN",
+      "weeks": {
+        "13": 0
       }
     }
   ],

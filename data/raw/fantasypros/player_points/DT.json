@@ -319,7 +319,7 @@
     {
       "average": 0.8,
       "filename": "ty-hamilton.php",
-      "games": 11,
+      "games": 12,
       "player_id": 27153,
       "player_name": "Ty Hamilton",
       "points": 9,
@@ -329,6 +329,7 @@
         "1": 0.8,
         "10": 1.5,
         "12": 0,
+        "13": 0,
         "2": 0,
         "3": 3,
         "4": 0,
@@ -548,9 +549,9 @@
       }
     },
     {
-      "average": 1.2,
+      "average": 1.1,
       "filename": "bobby-brown.php",
-      "games": 9,
+      "games": 10,
       "player_id": 22768,
       "player_name": "Bobby Brown III",
       "points": 10.5,
@@ -561,6 +562,7 @@
         "10": 1.5,
         "11": 0,
         "12": 0,
+        "13": 0,
         "3": 0.8,
         "4": 1.5,
         "6": 0.8,
@@ -592,9 +594,9 @@
       }
     },
     {
-      "average": 4.2,
+      "average": 3.8,
       "filename": "james-lynch.php",
-      "games": 10,
+      "games": 11,
       "player_id": 19290,
       "player_name": "James Lynch",
       "points": 41.75,
@@ -604,6 +606,7 @@
         "1": 3.8,
         "11": 0.8,
         "12": 11.8,
+        "13": 0,
         "2": 6.8,
         "3": 0.8,
         "5": 6.3,
@@ -638,9 +641,9 @@
       }
     },
     {
-      "average": 1.5,
+      "average": 1.3,
       "filename": "neville-gallimore.php",
-      "games": 11,
+      "games": 12,
       "player_id": 19227,
       "player_name": "Neville Gallimore",
       "points": 16,
@@ -650,6 +653,7 @@
         "1": 0.8,
         "11": 0,
         "12": 0,
+        "13": 0,
         "2": 3,
         "3": 1.5,
         "4": 1.5,
@@ -661,9 +665,9 @@
       }
     },
     {
-      "average": 0.4,
+      "average": 0.3,
       "filename": "jordan-van-den-berg.php",
-      "games": 10,
+      "games": 11,
       "player_id": 28506,
       "player_name": "Jordan van den Berg",
       "points": 3.75,
@@ -673,6 +677,7 @@
         "1": 0,
         "11": 2.3,
         "12": 0,
+        "13": 0,
         "2": 1.5,
         "3": 0,
         "4": 0,
@@ -1118,9 +1123,9 @@
       }
     },
     {
-      "average": 4.5,
+      "average": 4.1,
       "filename": "logan-hall.php",
-      "games": 11,
+      "games": 12,
       "player_id": 23716,
       "player_name": "Logan Hall",
       "points": 49.5,
@@ -1131,6 +1136,7 @@
         "10": 16,
         "11": 4,
         "12": 2.3,
+        "13": 0,
         "2": 10.3,
         "3": 3,
         "4": 1.5,
@@ -1535,9 +1541,9 @@
       }
     },
     {
-      "average": 3,
+      "average": 2.8,
       "filename": "arik-armstead.php",
-      "games": 11,
+      "games": 12,
       "player_id": 13918,
       "player_name": "Arik Armstead",
       "points": 33.5,
@@ -1548,6 +1554,7 @@
         "10": 0,
         "11": 3,
         "12": 3,
+        "13": 0,
         "2": 4,
         "3": 2.3,
         "4": 9.5,
@@ -1558,9 +1565,9 @@
       }
     },
     {
-      "average": 2.9,
+      "average": 2.7,
       "filename": "danny-striggow.php",
-      "games": 9,
+      "games": 10,
       "player_id": 27671,
       "player_name": "Danny Striggow",
       "points": 26.5,
@@ -1569,6 +1576,7 @@
       "weeks": {
         "1": 2.3,
         "10": 0,
+        "13": 0,
         "2": 0.8,
         "3": 1.5,
         "4": 9.5,
@@ -1598,9 +1606,9 @@
       }
     },
     {
-      "average": 2.3,
+      "average": 2.1,
       "filename": "ruke-orhorhoro.php",
-      "games": 11,
+      "games": 12,
       "player_id": 26236,
       "player_name": "Ruke Orhorhoro",
       "points": 25.25,
@@ -1611,6 +1619,7 @@
         "10": 5.5,
         "11": 2.3,
         "12": 3,
+        "13": 0,
         "2": 0,
         "3": 10,
         "4": 2.3,
@@ -1659,9 +1668,9 @@
       }
     },
     {
-      "average": 4.8,
+      "average": 4.4,
       "filename": "adin-huntington.php",
-      "games": 11,
+      "games": 12,
       "player_id": 27588,
       "player_name": "Adin Huntington",
       "points": 53,
@@ -1671,6 +1680,7 @@
         "1": 1.5,
         "10": 0.8,
         "12": 12.8,
+        "13": 0,
         "2": 0.8,
         "3": 0.8,
         "4": 9.5,
@@ -1863,7 +1873,7 @@
     {
       "average": 0,
       "filename": "dylan-cook.php",
-      "games": 11,
+      "games": 12,
       "player_id": 24907,
       "player_name": "Dylan Cook",
       "points": 0,
@@ -1874,6 +1884,7 @@
         "10": 0,
         "11": 0,
         "12": 0,
+        "13": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -2311,9 +2322,9 @@
       }
     },
     {
-      "average": 2.5,
+      "average": 2.3,
       "filename": "nick-barrett.php",
-      "games": 11,
+      "games": 12,
       "player_id": 28284,
       "player_name": "Nick Barrett",
       "points": 28,
@@ -2324,6 +2335,7 @@
         "10": 1.5,
         "11": 6.3,
         "12": 1.5,
+        "13": 0,
         "2": 1.5,
         "3": 5,
         "4": 3,
@@ -2356,9 +2368,9 @@
       }
     },
     {
-      "average": 4.2,
+      "average": 3.9,
       "filename": "dante-stills.php",
-      "games": 12,
+      "games": 13,
       "player_id": 22751,
       "player_name": "Dante Stills",
       "points": 50.75,
@@ -2369,6 +2381,7 @@
         "10": 7,
         "11": 5.3,
         "12": 0,
+        "13": 0,
         "2": 6.8,
         "3": 0.8,
         "4": 1.5,
@@ -2380,9 +2393,9 @@
       }
     },
     {
-      "average": 4.8,
+      "average": 4.4,
       "filename": "roy-lopez.php",
-      "games": 12,
+      "games": 13,
       "player_id": 22874,
       "player_name": "Roy Lopez",
       "points": 57,
@@ -2393,6 +2406,7 @@
         "10": 7,
         "11": 5.3,
         "12": 3.8,
+        "13": 0,
         "2": 3.8,
         "3": 0,
         "4": 8.5,
@@ -2587,9 +2601,9 @@
       }
     },
     {
-      "average": 1.6,
+      "average": 1.5,
       "filename": "domonique-orange.php",
-      "games": 11,
+      "games": 12,
       "player_id": 28055,
       "player_name": "Domonique Orange",
       "points": 17.5,
@@ -2600,6 +2614,7 @@
         "10": 2.3,
         "11": 3.8,
         "12": 0.8,
+        "13": 0,
         "2": 1.5,
         "3": 0,
         "4": 0,
@@ -2633,9 +2648,9 @@
       }
     },
     {
-      "average": 1.8,
+      "average": 1.6,
       "filename": "caleb-banks.php",
-      "games": 10,
+      "games": 11,
       "player_id": 27965,
       "player_name": "Caleb Banks",
       "points": 17.5,
@@ -2646,6 +2661,7 @@
         "10": 2.3,
         "11": 0,
         "12": 0,
+        "13": 0,
         "2": 9.3,
         "3": 0.8,
         "4": 0.8,
@@ -3043,9 +3059,9 @@
       }
     },
     {
-      "average": 2,
+      "average": 1.8,
       "filename": "basil-chijioke-okoye.php",
-      "games": 8,
+      "games": 9,
       "player_id": 25699,
       "player_name": "C.J. Okoye",
       "points": 15.75,
@@ -3055,6 +3071,7 @@
         "1": 0.8,
         "11": 0.8,
         "12": 0.8,
+        "13": 0,
         "2": 0.8,
         "3": 0,
         "4": 8.8,
@@ -3444,7 +3461,7 @@
     {
       "average": 0,
       "filename": "alex-palczewski.php",
-      "games": 11,
+      "games": 12,
       "player_id": 25887,
       "player_name": "Alex Palczewski",
       "points": 0,
@@ -3454,6 +3471,7 @@
         "1": 0,
         "11": 0,
         "12": 0,
+        "13": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -3585,9 +3603,9 @@
       }
     },
     {
-      "average": 4.4,
+      "average": 3.9,
       "filename": "anthony-campbell.php",
-      "games": 7,
+      "games": 8,
       "player_id": 27938,
       "player_name": "Anthony Campbell",
       "points": 31,
@@ -3596,6 +3614,7 @@
       "weeks": {
         "10": 3,
         "12": 3,
+        "13": 0,
         "2": 1.5,
         "6": 1.5,
         "7": 19,
@@ -3919,9 +3938,9 @@
       }
     },
     {
-      "average": 1.5,
+      "average": 1.3,
       "filename": "elijah-simmons.php",
-      "games": 9,
+      "games": 10,
       "player_id": 27688,
       "player_name": "Elijah Simmons",
       "points": 13.25,
@@ -3930,6 +3949,7 @@
       "weeks": {
         "11": 0,
         "12": 1.5,
+        "13": 0,
         "3": 5.5,
         "4": 0,
         "5": 0,
@@ -4175,9 +4195,9 @@
       }
     },
     {
-      "average": 1.1,
+      "average": 0.9,
       "filename": "gabriel-rubio.php",
-      "games": 5,
+      "games": 6,
       "player_id": 28486,
       "player_name": "Gabriel Rubio",
       "points": 5.25,
@@ -4185,6 +4205,7 @@
       "team_id": "PIT",
       "weeks": {
         "10": 0,
+        "13": 0,
         "5": 2.3,
         "6": 0.8,
         "7": 1.5,
@@ -4228,7 +4249,7 @@
     {
       "average": 0,
       "filename": "scott-matlock.php",
-      "games": 7,
+      "games": 8,
       "player_id": 25567,
       "player_name": "Scott Matlock",
       "points": 0,
@@ -4238,6 +4259,7 @@
         "10": 0,
         "11": 0,
         "12": 0,
+        "13": 0,
         "5": 0,
         "6": 0,
         "8": 0,
@@ -4296,9 +4318,9 @@
       }
     },
     {
-      "average": 2.1,
+      "average": 1.8,
       "filename": "shemar-turner.php",
-      "games": 6,
+      "games": 7,
       "player_id": 27163,
       "player_name": "Shemar Turner",
       "points": 12.5,
@@ -4307,6 +4329,7 @@
       "weeks": {
         "11": 0,
         "12": 0,
+        "13": 0,
         "6": 0.8,
         "7": 1.5,
         "8": 0.8,
@@ -4401,9 +4424,9 @@
       }
     },
     {
-      "average": 1.3,
+      "average": 1.1,
       "filename": "jared-harrison-hunte.php",
-      "games": 4,
+      "games": 5,
       "player_id": 23750,
       "player_name": "Jared Harrison-Hunte",
       "points": 5.25,
@@ -4412,6 +4435,7 @@
       "weeks": {
         "11": 0.8,
         "12": 0,
+        "13": 0,
         "7": 0.8,
         "8": 3.8
       }
@@ -4507,7 +4531,7 @@
       "player_name": "Ricky Barber",
       "points": 2.25,
       "position_id": "DT",
-      "team_id": "FA",
+      "team_id": "WAS",
       "weeks": {
         "9": 2.3
       }
@@ -4587,17 +4611,18 @@
       }
     },
     {
-      "average": 4,
+      "average": 2.7,
       "filename": "gabe-hall.php",
-      "games": 2,
+      "games": 3,
       "player_id": 26338,
       "player_name": "Gabe Hall",
       "points": 8,
       "position_id": "DT",
-      "team_id": "PHI",
+      "team_id": "FA",
       "weeks": {
         "11": 8,
-        "12": 0
+        "12": 0,
+        "13": 0
       }
     },
     {
@@ -4614,9 +4639,9 @@
       }
     },
     {
-      "average": 3.1,
+      "average": 2.1,
       "filename": "wesley-williams.php",
-      "games": 2,
+      "games": 3,
       "player_id": 28292,
       "player_name": "Wesley Williams",
       "points": 6.25,
@@ -4624,7 +4649,8 @@
       "team_id": "JAC",
       "weeks": {
         "11": 0,
-        "12": 6.3
+        "12": 6.3,
+        "13": 0
       }
     },
     {

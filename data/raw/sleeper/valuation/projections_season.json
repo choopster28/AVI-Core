@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-08T07:48:32.235717+00:00",
+  "fetched_at_utc": "2026-12-08T23:31:33.683003+00:00",
   "players": {
     "1000": {
       "adp_2qb": 999.0,
@@ -32185,16 +32185,14 @@
       "adp_rookie": 999.0,
       "adp_std": 999.0,
       "gp": 18.0,
-      "idp_ff": 4.0,
-      "idp_fum_rec": 1.0,
-      "idp_int": 1.0,
-      "idp_sack": 4.5,
-      "idp_tkl": 155.0,
-      "idp_tkl_ast": 78.0,
-      "idp_tkl_solo": 77.0,
-      "pts_half_ppr": 12.5,
-      "pts_ppr": 12.5,
-      "pts_std": 12.5
+      "idp_ff": 3.0,
+      "idp_sack": 5.0,
+      "idp_tkl": 120.0,
+      "idp_tkl_ast": 63.0,
+      "idp_tkl_solo": 57.0,
+      "pts_half_ppr": 8.0,
+      "pts_ppr": 8.0,
+      "pts_std": 8.0
     },
     "12579": {
       "adp_2qb": 999.0,
@@ -57807,7 +57805,10 @@
       "adp_ppr": 999.0,
       "adp_rookie": 999.0,
       "adp_std": 999.0,
-      "gp": 18.0
+      "gp": 18.0,
+      "idp_tkl": 12.0,
+      "idp_tkl_ast": 6.0,
+      "idp_tkl_solo": 6.0
     },
     "13971": {
       "adp_2qb": 999.0,
@@ -110968,13 +110969,14 @@
       "adp_rookie": 999.0,
       "adp_std": 999.0,
       "gp": 18.0,
+      "idp_int": 1.0,
       "idp_sack": 1.0,
-      "idp_tkl": 50.0,
-      "idp_tkl_ast": 25.0,
-      "idp_tkl_solo": 25.0,
-      "pts_half_ppr": 1.0,
-      "pts_ppr": 1.0,
-      "pts_std": 1.0
+      "idp_tkl": 55.0,
+      "idp_tkl_ast": 23.0,
+      "idp_tkl_solo": 32.0,
+      "pts_half_ppr": 3.0,
+      "pts_ppr": 3.0,
+      "pts_std": 3.0
     },
     "6120": {
       "adp_2qb": 999.0,
@@ -112443,13 +112445,13 @@
       "gp": 18.0,
       "idp_ff": 5.0,
       "idp_fum_rec": 2.0,
-      "idp_sack": 2.0,
-      "idp_tkl": 108.0,
-      "idp_tkl_ast": 43.0,
-      "idp_tkl_solo": 65.0,
-      "pts_half_ppr": 11.0,
-      "pts_ppr": 11.0,
-      "pts_std": 11.0
+      "idp_sack": 3.5,
+      "idp_tkl": 115.0,
+      "idp_tkl_ast": 45.0,
+      "idp_tkl_solo": 70.0,
+      "pts_half_ppr": 12.5,
+      "pts_ppr": 12.5,
+      "pts_std": 12.5
     },
     "6215": {
       "adp_2qb": 999.0,
