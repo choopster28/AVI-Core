@@ -42,16 +42,17 @@
       }
     },
     {
-      "average": 9.4,
+      "average": 9.6,
       "filename": "emanuel-wilson.php",
-      "games": 8,
+      "games": 9,
       "player_id": 25885,
       "player_name": "Emanuel Wilson",
-      "points": 74.8,
+      "points": 86,
       "position_id": "RB",
       "team_id": "SEA",
       "weeks": {
         "1": 0.3,
+        "13": 11.2,
         "2": 9.2,
         "3": 1.4,
         "4": 27,
@@ -627,16 +628,17 @@
       }
     },
     {
-      "average": 6.4,
+      "average": 5.8,
       "filename": "kendre-miller.php",
-      "games": 6,
+      "games": 7,
       "player_id": 24360,
       "player_name": "Kendre Miller",
-      "points": 38.599999999999994,
+      "points": 40.39999999999999,
       "position_id": "RB",
       "team_id": "DAL",
       "weeks": {
         "1": 9,
+        "13": 1.8,
         "3": 3.9,
         "4": 1.9,
         "5": 9,
@@ -1950,12 +1952,12 @@
       }
     },
     {
-      "average": 18.7,
+      "average": 17.9,
       "filename": "javonte-williams.php",
-      "games": 12,
+      "games": 13,
       "player_id": 22739,
       "player_name": "Javonte Williams",
-      "points": 224.7,
+      "points": 232.29999999999998,
       "position_id": "RB",
       "team_id": "DAL",
       "weeks": {
@@ -1963,6 +1965,7 @@
         "10": 7.7,
         "11": 24.1,
         "12": 33.3,
+        "13": 7.6,
         "2": 8,
         "3": 18.3,
         "4": 31.3,
@@ -1974,12 +1977,12 @@
       }
     },
     {
-      "average": 0.9,
+      "average": 0.8,
       "filename": "hunter-luepke.php",
-      "games": 12,
+      "games": 13,
       "player_id": 25941,
       "player_name": "Hunter Luepke",
-      "points": 10.5,
+      "points": 10.9,
       "position_id": "RB",
       "team_id": "DAL",
       "weeks": {
@@ -1987,6 +1990,7 @@
         "10": 2.5,
         "11": 0,
         "12": 1.3,
+        "13": 0.4,
         "2": 0.1,
         "3": 0,
         "4": 1.2,
@@ -2937,17 +2941,18 @@
       }
     },
     {
-      "average": 8.7,
+      "average": 12.3,
       "filename": "zach-charbonnet.php",
-      "games": 4,
+      "games": 5,
       "player_id": 23152,
       "player_name": "Zach Charbonnet",
-      "points": 34.9,
+      "points": 61.4,
       "position_id": "RB",
       "team_id": "SEA",
       "weeks": {
         "10": 9.4,
         "12": 10,
+        "13": 26.5,
         "8": 5.9,
         "9": 9.6
       }

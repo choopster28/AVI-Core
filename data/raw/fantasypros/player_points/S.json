@@ -1,18 +1,19 @@
 {
   "players": [
     {
-      "average": 9.4,
+      "average": 8.9,
       "filename": "julian-love.php",
-      "games": 10,
+      "games": 11,
       "player_id": 18243,
       "player_name": "Julian Love",
-      "points": 94,
+      "points": 97.75,
       "position_id": "S",
       "team_id": "SEA",
       "weeks": {
         "1": 19,
         "10": 4.5,
         "12": 14.5,
+        "13": 3.8,
         "2": 12.5,
         "4": 7.5,
         "5": 8.3,
@@ -2294,10 +2295,10 @@
     {
       "average": 8.6,
       "filename": "caleb-downs.php",
-      "games": 12,
+      "games": 13,
       "player_id": 27950,
       "player_name": "Caleb Downs",
-      "points": 103.75,
+      "points": 112,
       "position_id": "S",
       "team_id": "DAL",
       "weeks": {
@@ -2305,6 +2306,7 @@
         "10": 9.8,
         "11": 7,
         "12": 5.3,
+        "13": 8.3,
         "2": 9.8,
         "3": 3.8,
         "4": 6.8,
@@ -2316,45 +2318,47 @@
       }
     },
     {
-      "average": 5.6,
+      "average": 5.3,
       "filename": "jalen-thompson.php",
-      "games": 5,
+      "games": 6,
       "player_id": 19108,
       "player_name": "Jalen Thompson",
-      "points": 28,
+      "points": 31.75,
       "position_id": "S",
       "team_id": "DAL",
       "weeks": {
         "1": 9,
         "12": 9.3,
+        "13": 3.8,
         "2": 6,
         "3": 3.8,
         "7": 0
       }
     },
     {
-      "average": 5.1,
+      "average": 4.7,
       "filename": "pj-locke.php",
-      "games": 4,
+      "games": 5,
       "player_id": 18781,
       "player_name": "P.J. Locke",
-      "points": 20.25,
+      "points": 23.25,
       "position_id": "S",
       "team_id": "DAL",
       "weeks": {
         "1": 2.3,
+        "13": 3,
         "2": 1.5,
         "8": 9,
         "9": 7.5
       }
     },
     {
-      "average": 5.8,
+      "average": 5.4,
       "filename": "malik-hooker.php",
-      "games": 10,
+      "games": 11,
       "player_id": 16373,
       "player_name": "Malik Hooker",
-      "points": 58,
+      "points": 59.5,
       "position_id": "S",
       "team_id": "DAL",
       "weeks": {
@@ -2362,6 +2366,7 @@
         "10": 8.5,
         "11": 6.8,
         "12": 1.5,
+        "13": 1.5,
         "4": 12,
         "5": 6,
         "6": 3.8,
@@ -2707,17 +2712,18 @@
       }
     },
     {
-      "average": 8.1,
+      "average": 7.8,
       "filename": "nick-emmanwori.php",
-      "games": 10,
+      "games": 11,
       "player_id": 27053,
       "player_name": "Nick Emmanwori",
-      "points": 80.5,
+      "points": 85.75,
       "position_id": "S",
       "team_id": "SEA",
       "weeks": {
         "10": 13,
         "12": 6.3,
+        "13": 5.3,
         "2": 1.5,
         "3": 3,
         "4": 23.3,
@@ -3160,17 +3166,18 @@
       }
     },
     {
-      "average": 6.1,
+      "average": 5.9,
       "filename": "ty-okada.php",
-      "games": 7,
+      "games": 8,
       "player_id": 25688,
       "player_name": "Ty Okada",
-      "points": 42.75,
+      "points": 47.25,
       "position_id": "S",
       "team_id": "SEA",
       "weeks": {
         "10": 3,
         "12": 6.8,
+        "13": 4.5,
         "5": 7,
         "6": 6,
         "7": 11.8,

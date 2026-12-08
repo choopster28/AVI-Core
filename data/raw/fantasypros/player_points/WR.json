@@ -1,18 +1,19 @@
 {
   "players": [
     {
-      "average": 26.4,
+      "average": 24.6,
       "filename": "jaxon-smith-njigba.php",
-      "games": 11,
+      "games": 12,
       "player_id": 23070,
       "player_name": "Jaxon Smith-Njigba",
-      "points": 289.96000000000004,
+      "points": 295.16,
       "position_id": "WR",
       "team_id": "SEA",
       "weeks": {
         "1": 26.2,
         "10": 31.1,
         "12": 26.8,
+        "13": 5.2,
         "2": 42.5,
         "3": 35.4,
         "4": 12.6,
@@ -24,18 +25,19 @@
       }
     },
     {
-      "average": 7.5,
+      "average": 7,
       "filename": "cooper-kupp.php",
-      "games": 11,
+      "games": 12,
       "player_id": 16433,
       "player_name": "Cooper Kupp",
-      "points": 82.00000000000001,
+      "points": 84.20000000000002,
       "position_id": "WR",
       "team_id": "SEA",
       "weeks": {
         "1": 5.5,
         "10": 10.4,
         "12": 13.8,
+        "13": 2.2,
         "2": 4,
         "3": 14.6,
         "4": 2.3,
@@ -47,18 +49,19 @@
       }
     },
     {
-      "average": 4.9,
+      "average": 4.8,
       "filename": "rashid-shaheed.php",
-      "games": 9,
+      "games": 10,
       "player_id": 24687,
       "player_name": "Rashid Shaheed",
-      "points": 44,
+      "points": 48.2,
       "position_id": "WR",
       "team_id": "SEA",
       "weeks": {
         "1": 1.4,
         "10": 1.8,
         "12": 0,
+        "13": 4.2,
         "2": 6.9,
         "3": 3.4,
         "4": 12.3,
@@ -83,17 +86,18 @@
       }
     },
     {
-      "average": 0.5,
+      "average": 0.7,
       "filename": "velus-jonesjr.php",
-      "games": 7,
+      "games": 8,
       "player_id": 24214,
       "player_name": "Velus Jones Jr.",
-      "points": 3.7,
+      "points": 5.5,
       "position_id": "WR",
       "team_id": "SEA",
       "weeks": {
         "1": 0,
         "12": 0,
+        "13": 1.8,
         "3": 0,
         "4": 0,
         "5": 0,
@@ -3224,12 +3228,12 @@
       }
     },
     {
-      "average": 22.7,
+      "average": 22.6,
       "filename": "ceedee-lamb.php",
-      "games": 12,
+      "games": 13,
       "player_id": 19202,
       "player_name": "CeeDee Lamb",
-      "points": 272.59999999999997,
+      "points": 293.49999999999994,
       "position_id": "WR",
       "team_id": "DAL",
       "weeks": {
@@ -3237,6 +3241,7 @@
         "10": 20.2,
         "11": 30.2,
         "12": 20.4,
+        "13": 20.9,
         "2": 35.3,
         "3": 20.2,
         "4": 41.3,
@@ -3248,12 +3253,12 @@
       }
     },
     {
-      "average": 16.7,
+      "average": 15.7,
       "filename": "george-pickens.php",
-      "games": 11,
+      "games": 12,
       "player_id": 22963,
       "player_name": "George Pickens",
-      "points": 183.3,
+      "points": 188.60000000000002,
       "position_id": "WR",
       "team_id": "DAL",
       "weeks": {
@@ -3261,6 +3266,7 @@
         "10": 43.5,
         "11": 23.8,
         "12": 11.7,
+        "13": 5.3,
         "2": 10,
         "3": 15.2,
         "4": 9.5,
@@ -3271,12 +3277,12 @@
       }
     },
     {
-      "average": 8.8,
+      "average": 8.6,
       "filename": "ryan-flournoy.php",
-      "games": 12,
+      "games": 13,
       "player_id": 26398,
       "player_name": "Ryan Flournoy",
-      "points": 105,
+      "points": 112.3,
       "position_id": "WR",
       "team_id": "DAL",
       "weeks": {
@@ -3284,6 +3290,7 @@
         "10": 19.1,
         "11": 2.1,
         "12": 0,
+        "13": 7.3,
         "2": 7.3,
         "3": 4.2,
         "4": 7.7,
@@ -4701,9 +4708,9 @@
       }
     },
     {
-      "average": 0.5,
+      "average": 0.4,
       "filename": "camden-brown.php",
-      "games": 6,
+      "games": 7,
       "player_id": 26025,
       "player_name": "Camden Brown",
       "points": 2.9,
@@ -4713,6 +4720,7 @@
         "10": 0,
         "11": 0,
         "12": 2.9,
+        "13": 0,
         "7": 0,
         "8": 0,
         "9": 0

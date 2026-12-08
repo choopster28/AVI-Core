@@ -3,6 +3,222 @@
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
     {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-08 04:16:20",
+      "created_formated": "Tue, Dec 8th 4:16am UTC",
+      "desc": "The Tampa Bay Buccaneers D/ST held the Chargers to just 12 points in the team's 20-12 win on Sunday, racking up two sacks and two picks in the process.",
+      "id": 625058,
+      "impact": "The Bucs defense stepped up after a bad loss to the Panthers last time out, showcasing their run defense that has largely been a strength this season. They'll have a tougher test against the Ravens next week.",
+      "link": "https://www.fantasypros.com/nfl/news/625058/tampa-bay-buccaneers-dst-shuts-down-chargers-win.php",
+      "player_id": 8290,
+      "sport_id": "NFL",
+      "team_id": "TB",
+      "title": "Tampa Bay Buccaneers D/ST shuts down Chargers in win"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-08 04:13:53",
+      "created_formated": "Tue, Dec 8th 4:13am UTC",
+      "desc": "Chase McLaughlin made both of his PATs and both of his field goal attempts in the Bucs' 20-12 win over the Chargers on Sunday.",
+      "id": 625057,
+      "impact": "McLaughlin had been limited in his previous two games, with a combined five kicking points in those contests. Before that awful stretch, he had four straight games of 10+ kicking points. This Week 13 performance reflects more along those lines of production.",
+      "link": "https://www.fantasypros.com/nfl/news/625057/chase-mclaughlin-goes-eight-kicking-points-win.php",
+      "player_id": 19058,
+      "sport_id": "NFL",
+      "team_id": "TB",
+      "title": "Chase McLaughlin goes for eight kicking points in win"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-08 04:11:20",
+      "created_formated": "Tue, Dec 8th 4:11am UTC",
+      "desc": " Cade Otton caught all four targets for 58 yards in the Bucs' 20-12 win over the Bucs on Sunday.",
+      "id": 625056,
+      "impact": "Otton led the way for the Bucs in receiving yards by one over Emeka Egbuka on one fewer catch. Otton now has 60 and 58 yards in his last two games after having a combined 37 yards over his previous five. He's a risky bet at tight end, but with the position as thin as it is, he could be a viable option.",
+      "link": "https://www.fantasypros.com/nfl/news/625056/cade-otton-goes-58-yards-win-over-chargers.php",
+      "player_id": 23181,
+      "sport_id": "NFL",
+      "team_id": "TB",
+      "title": "Cade Otton goes for 58 yards in win over Chargers"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-08 04:06:25",
+      "created_formated": "Tue, Dec 8th 4:06am UTC",
+      "desc": "Chris Godwin Jr. caught four of five targets for 34 yards in the Bucs' 20-12 win over the Chargers on Sunday.",
+      "id": 625055,
+      "impact": "Godwin was tied for second on the team in receptions with Cade Otton, but was limited to some shorter gains. He simply doesn't have a ceiling at this point in his career, and his floor is incredibly low despite his PPR-friendly style of play.",
+      "link": "https://www.fantasypros.com/nfl/news/625055/chris-godwin-jr-catches-four-passes-win-over-lac.php",
+      "player_id": 16406,
+      "sport_id": "NFL",
+      "team_id": "TB",
+      "title": "Chris Godwin Jr. catches four passes in win over LAC"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-08 04:03:05",
+      "created_formated": "Tue, Dec 8th 4:03am UTC",
+      "desc": " Ted Hurst III caught two of three targets for 37 yards in the Bucs' 20-12 win over the Chargers on Sunday.",
+      "id": 625054,
+      "impact": "Hurst had his signature downfield catches on Sunday, but not much else. He's a touchdown-or-bust play at this point, and should be left on the bench or waivers in most formats.",
+      "link": "https://www.fantasypros.com/nfl/news/625054/ted-hurst-iii-snags-two-passes-win.php",
+      "player_id": 28130,
+      "sport_id": "NFL",
+      "team_id": "TB",
+      "title": "Ted Hurst III snags two passes in win"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-08 04:01:36",
+      "created_formated": "Tue, Dec 8th 4:01am UTC",
+      "desc": "Emeka Egbuka caught five of seven targets for 57 yards in the Bucs' 20-12 win over the Chargers on Sunday.",
+      "id": 625053,
+      "impact": "It was a decent game for Egbuka, who has yet to really hit the highs he had in the first half of his rookie season. He's only had more than 63 yards once all season, highlighting his low ceiling. He is a WR3 at best at this point.",
+      "link": "https://www.fantasypros.com/nfl/news/625053/emeka-egbuka-snags-five-passes-win-over-chargers.php",
+      "player_id": 23062,
+      "sport_id": "NFL",
+      "team_id": "TB",
+      "title": "Emeka Egbuka snags five passes in win over Chargers"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-08 03:57:56",
+      "created_formated": "Tue, Dec 8th 3:57am UTC",
+      "desc": "Baker Mayfield completed 19 of 27 passes for 234 yards with a touchdown and a pick in the Bucs' 20-12 win over the Chargers. He also ran seven times for 20 yards and a touchdown.",
+      "id": 625052,
+      "impact": "Mayfield had one of his better games of the season against the Chargers defense, which seemed to be on an upward trajectory and even contained the Bucs run game on Sunday. But it was still not enough, with Baker managing to find his receivers for nice gains to keep drives going. He will get a tougher test against the Ravens next week.",
+      "link": "https://www.fantasypros.com/nfl/news/625052/baker-mayfield-throws-234-yards-win-over-lac.php",
+      "player_id": 17237,
+      "sport_id": "NFL",
+      "team_id": "TB",
+      "title": "Baker Mayfield throws for 234 yards in win over LAC"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-08 03:45:26",
+      "created_formated": "Tue, Dec 8th 3:45am UTC",
+      "desc": "Bucky Irving ran for 85 yards on 30 carries and caught all three of his targets for 33 yards and a touchdown in the Bucs' 20-12 win over the Chargers.",
+      "id": 625051,
+      "impact": "Irving wasn't the most efficient in this nice win for the team, but he made his hay in the receiving game, scoring on a nice 16-yard reception. He should continue to be the bellcow back with Kenny Gainwell now on IR.",
+      "link": "https://www.fantasypros.com/nfl/news/625051/bucky-irving-racks-up-30-carries-win-over-chargers.php",
+      "player_id": 25981,
+      "sport_id": "NFL",
+      "team_id": "TB",
+      "title": "Bucky Irving racks up 30 carries in win over Chargers"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-08 03:42:42",
+      "created_formated": "Tue, Dec 8th 3:42am UTC",
+      "desc": "Cameron Dicker hit all four of his field goal attempts in the Chargers' 20-12 loss to the Bucs on Sunday.",
+      "id": 625050,
+      "impact": "Dicker bounced back from two games of five or fewer points, largely thanks to a stalled offense, which of course was to the chagrin of every other fantasy manager. He will have an interesting matchup against the Raiders next week.",
+      "link": "https://www.fantasypros.com/nfl/news/625050/cameron-dicker-hits-four-field-goals-loss.php",
+      "player_id": 23901,
+      "sport_id": "NFL",
+      "team_id": "LAC",
+      "title": "Cameron Dicker hits four field goals in loss"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-08 03:37:22",
+      "created_formated": "Tue, Dec 8th 3:37am UTC",
+      "desc": "David Njoku caught all five of his targets for 38 yards in the Chargers' 20-12 loss to the Tampa Bay Bucs on Sunday.",
+      "id": 625049,
+      "impact": "Njoku was second on the team in targets, receptions, and yards behind only Ladd McConkey. He could be an interesting tight end option given the lack of depth at the position.",
+      "link": "https://www.fantasypros.com/nfl/news/625049/david-njoku-goes-38-yards-loss.php",
+      "player_id": 16399,
+      "sport_id": "NFL",
+      "team_id": "LAC",
+      "title": "David Njoku goes for 38 yards in loss"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-08 03:33:48",
+      "created_formated": "Tue, Dec 8th 3:33am UTC",
+      "desc": "Quentin Johnston caught two of four targets for 19 yards in the Chargers' 20-12 loss to the Bucs on Sunday.",
+      "id": 625048,
+      "impact": "Johnston was held in check in this game, managing only 19 yards in the tough loss. It's tough to take away much of anything from this performance. But what is for sure is that he cannot be started in almost any format at this time.",
+      "link": "https://www.fantasypros.com/nfl/news/625048/quentin-johnston-goes-19-yards-loss.php",
+      "player_id": 23123,
+      "sport_id": "NFL",
+      "team_id": "LAC",
+      "title": "Quentin Johnston goes for 19 yards in loss"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-08 03:31:10",
+      "created_formated": "Tue, Dec 8th 3:31am UTC",
+      "desc": "Tre' Harris caught two of three targets for nine yards in the Chargers' 20-12 loss to the Bucs on Sunday.",
+      "id": 625047,
+      "impact": "Harris was held quiet in this game, along with pretty much every Charger not named Ladd McConkey; it's tough to take much of anything from this game. But what we do know is that he is off the fantasy radar.",
+      "link": "https://www.fantasypros.com/nfl/news/625047/tre-harris-catches-two-passes-week-13-loss.php",
+      "player_id": 26215,
+      "sport_id": "NFL",
+      "team_id": "LAC",
+      "title": "Tre' Harris catches two passes in Week 13 loss"
+    },
+    {
       "author": "Ari Koslow",
       "categories": [
         "Commentary",
@@ -228,221 +444,6 @@
       "sport_id": "NFL",
       "team_id": "NE",
       "title": "Carlton Davis III (knee) practicing Monday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-07 21:55:39",
-      "created_formated": "Mon, Dec 7th 9:55pm UTC",
-      "desc": "Cardinals coach Mike LaFleur said he expects Jeremiyah Love to be healthy and available heading into the Jets game after the bye. ",
-      "id": 625005,
-      "impact": "Love had his practice window opened last week. It is unclear if he will return to his clear lead role or if Tyler Allgeier will remain in a big role alongside him in the backfield. ",
-      "link": "https://www.fantasypros.com/nfl/news/625005/jeremiyah-love-ankle-expected-to-be-healthy-week-15-after-bye.php",
-      "player_id": 25403,
-      "sport_id": "NFL",
-      "team_id": "ARI",
-      "title": "Jeremiyah Love (ankle) expected to be healthy for Week 15 after bye"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-07 21:54:22",
-      "created_formated": "Mon, Dec 7th 9:54pm UTC",
-      "desc": "Cardinals coach Mike LaFleur said he expects Carson Beck to be healthy and available heading into the Jets game after the bye. ",
-      "id": 625004,
-      "impact": "LaFleur was not ready to name a starting quarterback with Kedon Slovis coming off his big performance in Sunday's win over the Eagles. ",
-      "link": "https://www.fantasypros.com/nfl/news/625004/carson-beck-back-expected-to-be-healthy-week-15-after-bye.php",
-      "player_id": 22953,
-      "sport_id": "NFL",
-      "team_id": "ARI",
-      "title": "Carson Beck (back) expected to be healthy for Week 15 after bye"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-07 21:50:14",
-      "created_formated": "Mon, Dec 7th 9:50pm UTC",
-      "desc": "Nicole Lynn, the agent of Jalen Hurts, tweeted out a statement that said Hurts underwent testing last week that showed positive recovery in his recovery. ",
-      "id": 625003,
-      "impact": "Lynn noted that some blood clots remain, but testing confirmed that they have decreased. Hurts remains without a clear timetable to return, but he is making notable progress. ",
-      "link": "https://www.fantasypros.com/nfl/news/625003/jalen-hurts-blood-clot-undergoes-testing-shows-progress.php",
-      "player_id": 19275,
-      "sport_id": "NFL",
-      "team_id": "PHI",
-      "title": "Jalen Hurts (blood clot) undergoes testing that shows progress"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-07 21:35:34",
-      "created_formated": "Mon, Dec 7th 9:35pm UTC",
-      "desc": "Jets coach Aaron Glenn confirmed that Geno Smith will remain the team's starting quarterback. ",
-      "id": 625002,
-      "impact": "Glenn was asked about rookie Cade Klubnik getting some evaluation snaps at the end of the season. \"I think that's an unfair question when we have a starter in Geno (Smith),\" Glenn said. \"We're not in the business of just playing guys. We're in the business of trying to win games. So, listen, if it happens to where he has to go in and play, we're confident he's going to go in and do a good job. But right now, Geno's our starter and, if he's ready to play, he's going.\"",
-      "link": "https://www.fantasypros.com/nfl/news/625002/geno-smith-to-remain-jets-starter.php",
-      "player_id": 11687,
-      "sport_id": "NFL",
-      "team_id": "NYJ",
-      "title": "Geno Smith to remain Jets starter"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-07 21:33:56",
-      "created_formated": "Mon, Dec 7th 9:33pm UTC",
-      "desc": "Rams coach Sean McVay said Kyren Williams' toe injury has \"limited the overall workload.\"",
-      "id": 625001,
-      "impact": "Williams had just five touches in last Thursday's loss against the Chiefs. Blake Corum should continue to lead the Rams backfield moving forward. ",
-      "link": "https://www.fantasypros.com/nfl/news/625001/kyren-williams-has-had-role-limited-due-to-toe-injury.php",
-      "player_id": 23059,
-      "sport_id": "NFL",
-      "team_id": "LAR",
-      "title": "Kyren Williams has had role limited due to toe injury"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-07 21:32:26",
-      "created_formated": "Mon, Dec 7th 9:32pm UTC",
-      "desc": "Saints coach Kellen Moore said CJ Donaldson will miss some time. ",
-      "id": 625000,
-      "impact": "Alvin Kamara should see some more snaps on passing downs for New Orleans. ",
-      "link": "https://www.fantasypros.com/nfl/news/625000/cj-donaldson-knee-to-miss-some-time.php",
-      "player_id": 25396,
-      "sport_id": "NFL",
-      "team_id": "NO",
-      "title": "CJ Donaldson (knee) to miss some time"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-07 21:31:23",
-      "created_formated": "Mon, Dec 7th 9:31pm UTC",
-      "desc": "Bengals coach Zac Taylor said \"We'll see\" when asked about Tee Higgins playing in Week 14.",
-      "id": 624999,
-      "impact": "Higgins appeared to be close to playing on Sunday, but he was ruled out right before kickoff. His status will need to be monitored throughout the week in practice. ",
-      "link": "https://www.fantasypros.com/nfl/news/624999/tee-higgins-hamstring-status-uncertain-week-14.php",
-      "player_id": 19211,
-      "sport_id": "NFL",
-      "team_id": "CIN",
-      "title": "Tee Higgins (hamstring) status uncertain for Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-07 21:27:52",
-      "created_formated": "Mon, Dec 7th 9:27pm UTC",
-      "desc": "Giants head coach John Harbaugh said Abdul Carter is not expected to be sidelined long-term. ",
-      "id": 624998,
-      "impact": "Carter is dealing with a neck injury/stinger. He appears to be week-to-week for now. ",
-      "link": "https://www.fantasypros.com/nfl/news/624998/abdul-carter-neck-not-expected-to-be-out-long-term.php",
-      "player_id": 27022,
-      "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "Abdul Carter (neck) not expected to be out long-term "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-07 21:24:05",
-      "created_formated": "Mon, Dec 7th 9:24pm UTC",
-      "desc": "Giants head coach John Harbaugh said Tyrone Tracy Jr. could be activated ahead of Week 14 against the Giants. ",
-      "id": 624997,
-      "impact": "Tracy had his practice window opened last week. He hasn't played since Week 7 against the Texans. His role when healthy will be dependent on the status of Cam Skattebo. ",
-      "link": "https://www.fantasypros.com/nfl/news/624997/tyrone-tracy-jr-hamstring-could-be-activated-ahead-week-14.php",
-      "player_id": 22980,
-      "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "Tyrone Tracy Jr. (hamstring) could be activated ahead of Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-07 21:22:26",
-      "created_formated": "Mon, Dec 7th 9:22pm UTC",
-      "desc": "Giants coach John Harbaugh said Cam Skattebo could possibly return in Week 14 against the Seahawks.",
-      "id": 624996,
-      "impact": "Skattebo missed Week 13's game against the 49ers due to a calf injury. His status will need to be monitored in practice this week. ",
-      "link": "https://www.fantasypros.com/nfl/news/624996/cam-skattebo-calf-could-return-week-14.php",
-      "player_id": 27166,
-      "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "Cam Skattebo (calf) could return in Week 14"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-07 20:57:41",
-      "created_formated": "Mon, Dec 7th 8:57pm UTC",
-      "desc": "Malachi Lawrence (ankle) has been activated from injured reserve by the Dallas Cowboys according to Ian Rapoport.",
-      "id": 624988,
-      "impact": "Lawrence is set to rejoin an underwhelming Dallas front seven that will look to disrupt Seattle quarterback Sam Darnold and the Seahawks offense Monday night.",
-      "link": "https://www.fantasypros.com/nfl/news/624988/malachi-lawrence-ankle-activated-from-injured-reserve.php",
-      "player_id": 28203,
-      "sport_id": "NFL",
-      "team_id": "DAL",
-      "title": "Malachi Lawrence (ankle) activated from injured reserve"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-07 20:53:00",
-      "created_formated": "Mon, Dec 7th 8:53pm UTC",
-      "desc": "T. J. Bass (knee) has been placed on injured reserve by the Dallas Cowboys according to Ian Rapoport.",
-      "id": 624987,
-      "impact": "Bass is scheduled to undergo surgery and is likely to miss the remainder of the regular season, leaving a hole on the starting offensive line while Tyler Booker looks to make up for his loss moving forward.",
-      "link": "https://www.fantasypros.com/nfl/news/624987/tj-bass-knee-placed-on-injured-reserve.php",
-      "player_id": 25297,
-      "sport_id": "NFL",
-      "team_id": "DAL",
-      "title": "T.J. Bass (knee) placed on injured reserve "
     }
   ],
   "public_api": true,

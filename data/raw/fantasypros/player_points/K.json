@@ -1,18 +1,19 @@
 {
   "players": [
     {
-      "average": 7.8,
+      "average": 8.3,
       "filename": "jason-myers.php",
-      "games": 11,
+      "games": 12,
       "player_id": 14003,
       "player_name": "Jason Myers",
-      "points": 86,
+      "points": 99,
       "position_id": "K",
       "team_id": "SEA",
       "weeks": {
         "1": 7,
         "10": 3,
         "12": 6,
+        "13": 13,
         "2": 7,
         "3": 9,
         "4": 6,
@@ -657,12 +658,12 @@
       }
     },
     {
-      "average": 9.7,
+      "average": 9.2,
       "filename": "brandon-aubrey.php",
-      "games": 12,
+      "games": 13,
       "player_id": 26068,
       "player_name": "Brandon Aubrey",
-      "points": 116,
+      "points": 120,
       "position_id": "K",
       "team_id": "DAL",
       "weeks": {
@@ -670,6 +671,7 @@
         "10": 12,
         "11": 10,
         "12": 10,
+        "13": 4,
         "2": 16,
         "3": 11,
         "4": 12,
