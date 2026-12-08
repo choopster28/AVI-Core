@@ -737,10 +737,10 @@
     {
       "average": 8,
       "filename": "calen-bullock.php",
-      "games": 11,
+      "games": 12,
       "player_id": 26111,
       "player_name": "Calen Bullock",
-      "points": 87.75,
+      "points": 96,
       "position_id": "S",
       "team_id": "HOU",
       "weeks": {
@@ -748,6 +748,7 @@
         "10": 13.3,
         "11": 3,
         "12": 7.5,
+        "13": 8.3,
         "2": 0,
         "3": 11.5,
         "4": 9,
@@ -758,12 +759,12 @@
       }
     },
     {
-      "average": 8.7,
+      "average": 9,
       "filename": "jalen-pitre.php",
-      "games": 9,
+      "games": 10,
       "player_id": 23721,
       "player_name": "Jalen Pitre",
-      "points": 78.5,
+      "points": 90.25,
       "position_id": "S",
       "team_id": "HOU",
       "weeks": {
@@ -771,6 +772,7 @@
         "10": 12.3,
         "11": 3,
         "12": 7.5,
+        "13": 11.8,
         "2": 5.3,
         "3": 4.5,
         "4": 14.5,
@@ -779,12 +781,12 @@
       }
     },
     {
-      "average": 8.9,
+      "average": 8.7,
       "filename": "reed-blankenship.php",
-      "games": 9,
+      "games": 10,
       "player_id": 22754,
       "player_name": "Reed Blankenship",
-      "points": 79.75,
+      "points": 86.75,
       "position_id": "S",
       "team_id": "HOU",
       "weeks": {
@@ -792,6 +794,7 @@
         "10": 0,
         "11": 4.5,
         "12": 12.3,
+        "13": 7,
         "2": 6,
         "3": 18.5,
         "4": 11.3,
@@ -1255,12 +1258,12 @@
       }
     },
     {
-      "average": 7.9,
+      "average": 7.8,
       "filename": "jaquan-brisker.php",
-      "games": 11,
+      "games": 12,
       "player_id": 23719,
       "player_name": "Jaquan Brisker",
-      "points": 86.75,
+      "points": 93.5,
       "position_id": "S",
       "team_id": "PIT",
       "weeks": {
@@ -1268,6 +1271,7 @@
         "10": 9,
         "11": 3.8,
         "12": 7.5,
+        "13": 6.8,
         "2": 5.3,
         "3": 8.3,
         "4": 8.3,
@@ -1297,12 +1301,12 @@
       }
     },
     {
-      "average": 4.4,
+      "average": 4.5,
       "filename": "robert-spearsjennings.php",
-      "games": 11,
+      "games": 12,
       "player_id": 28443,
       "player_name": "Robert Spears-Jennings",
-      "points": 48.75,
+      "points": 54,
       "position_id": "S",
       "team_id": "PIT",
       "weeks": {
@@ -1310,6 +1314,7 @@
         "10": 6,
         "11": 2.3,
         "12": 9.3,
+        "13": 5.3,
         "2": 0,
         "3": 0,
         "4": 17.8,
@@ -3059,7 +3064,7 @@
       "player_name": "JJ Roberts",
       "points": 0,
       "position_id": "S",
-      "team_id": "TB",
+      "team_id": "FA",
       "weeks": {
         "11": 0,
         "12": 0,

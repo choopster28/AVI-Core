@@ -823,12 +823,12 @@
       }
     },
     {
-      "average": 8,
+      "average": 7.8,
       "filename": "jadeveon-clowney.php",
-      "games": 9,
+      "games": 10,
       "player_id": 12154,
       "player_name": "Jadeveon Clowney",
-      "points": 72,
+      "points": 77.5,
       "position_id": "DE",
       "team_id": "HOU",
       "weeks": {
@@ -836,6 +836,7 @@
         "10": 10.3,
         "11": 14.3,
         "12": 7.8,
+        "13": 5.5,
         "4": 9,
         "5": 1.5,
         "6": 0,
@@ -844,12 +845,12 @@
       }
     },
     {
-      "average": 13.4,
+      "average": 12.7,
       "filename": "will-anderson.php",
-      "games": 11,
+      "games": 12,
       "player_id": 24717,
       "player_name": "Will Anderson Jr.",
-      "points": 147.25,
+      "points": 152.75,
       "position_id": "DE",
       "team_id": "HOU",
       "weeks": {
@@ -857,6 +858,7 @@
         "10": 15,
         "11": 14.3,
         "12": 0,
+        "13": 5.5,
         "2": 22,
         "3": 34.5,
         "4": 10.5,

@@ -231,12 +231,12 @@
       }
     },
     {
-      "average": 11.3,
+      "average": 10.7,
       "filename": "kaimi-fairbairn.php",
-      "games": 11,
+      "games": 12,
       "player_id": 15756,
       "player_name": "Ka'imi Fairbairn",
-      "points": 124,
+      "points": 128,
       "position_id": "K",
       "team_id": "HOU",
       "weeks": {
@@ -244,6 +244,7 @@
         "10": 7,
         "11": 6,
         "12": 18,
+        "13": 4,
         "2": 7,
         "3": 5,
         "4": 16,
@@ -370,12 +371,12 @@
       }
     },
     {
-      "average": 10,
+      "average": 9.8,
       "filename": "chris-boswell.php",
-      "games": 11,
+      "games": 12,
       "player_id": 13029,
       "player_name": "Chris Boswell",
-      "points": 110,
+      "points": 117,
       "position_id": "K",
       "team_id": "PIT",
       "weeks": {
@@ -383,6 +384,7 @@
         "10": 5,
         "11": 13,
         "12": 10,
+        "13": 7,
         "2": 5,
         "3": 13,
         "4": 4,

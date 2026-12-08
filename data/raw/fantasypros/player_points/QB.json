@@ -288,12 +288,12 @@
       }
     },
     {
-      "average": 21.2,
+      "average": 20.5,
       "filename": "cj-stroud.php",
-      "games": 11,
+      "games": 12,
       "player_id": 23071,
       "player_name": "C.J. Stroud",
-      "points": 233.48000000000002,
+      "points": 246.3,
       "position_id": "QB",
       "team_id": "HOU",
       "weeks": {
@@ -301,6 +301,7 @@
         "10": 21.4,
         "11": 21.5,
         "12": 24.5,
+        "13": 12.8,
         "2": 17,
         "3": 11.7,
         "4": 23.1,
@@ -835,17 +836,18 @@
       }
     },
     {
-      "average": 2.2,
+      "average": 4.2,
       "filename": "mason-rudolph.php",
-      "games": 5,
+      "games": 6,
       "player_id": 17234,
       "player_name": "Mason Rudolph",
-      "points": 10.76,
+      "points": 25.4,
       "position_id": "QB",
       "team_id": "PIT",
       "weeks": {
         "10": 1,
         "12": 9.7,
+        "13": 14.6,
         "2": 0.3,
         "5": -0.2,
         "8": 0

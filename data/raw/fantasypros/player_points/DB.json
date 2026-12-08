@@ -279,7 +279,7 @@
       "player_name": "Christian Braswell",
       "points": 0,
       "position_id": "CB",
-      "team_id": "PHI",
+      "team_id": "NO",
       "weeks": {
         "1": 0,
         "2": 0,
@@ -488,12 +488,12 @@
       }
     },
     {
-      "average": 8.8,
+      "average": 9.3,
       "filename": "jamel-dean.php",
-      "games": 10,
+      "games": 11,
       "player_id": 18583,
       "player_name": "Jamel Dean",
-      "points": 88.25,
+      "points": 102.25,
       "position_id": "CB",
       "team_id": "PIT",
       "weeks": {
@@ -501,6 +501,7 @@
         "10": 4.5,
         "11": 9,
         "12": 9,
+        "13": 14,
         "2": 7.8,
         "3": 7.5,
         "4": 2.3,
@@ -1791,10 +1792,10 @@
     {
       "average": 5.7,
       "filename": "derek-stingley-jr.php",
-      "games": 11,
+      "games": 12,
       "player_id": 23498,
       "player_name": "Derek Stingley Jr.",
-      "points": 62.25,
+      "points": 68.25,
       "position_id": "CB",
       "team_id": "HOU",
       "weeks": {
@@ -1802,6 +1803,7 @@
         "10": 4.5,
         "11": 3.8,
         "12": 6.8,
+        "13": 6,
         "2": 5.3,
         "3": 1.5,
         "4": 3,
@@ -2550,7 +2552,7 @@
     {
       "average": 0.8,
       "filename": "tremon-smith.php",
-      "games": 11,
+      "games": 12,
       "player_id": 17573,
       "player_name": "Tremon Smith",
       "points": 9,
@@ -2561,6 +2563,7 @@
         "10": 0,
         "11": 0,
         "12": 0,
+        "13": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -2682,12 +2685,12 @@
       }
     },
     {
-      "average": 10.5,
+      "average": 10.9,
       "filename": "kamari-lassiter.php",
-      "games": 11,
+      "games": 12,
       "player_id": 26118,
       "player_name": "Kamari Lassiter",
-      "points": 115.5,
+      "points": 130.25,
       "position_id": "CB",
       "team_id": "HOU",
       "weeks": {
@@ -2695,6 +2698,7 @@
         "10": 10.8,
         "11": 8,
         "12": 6.8,
+        "13": 14.8,
         "2": 9.3,
         "3": 13.8,
         "4": 14.3,
@@ -2930,12 +2934,12 @@
       }
     },
     {
-      "average": 6.3,
+      "average": 6.5,
       "filename": "daylen-everette.php",
-      "games": 11,
+      "games": 12,
       "player_id": 27092,
       "player_name": "Daylen Everette",
-      "points": 69,
+      "points": 78,
       "position_id": "CB",
       "team_id": "PIT",
       "weeks": {
@@ -2943,6 +2947,7 @@
         "10": 3.8,
         "11": 8.3,
         "12": 14.8,
+        "13": 9,
         "2": 0,
         "3": 3,
         "4": 6,
@@ -3020,12 +3025,12 @@
       }
     },
     {
-      "average": 10.2,
+      "average": 9.8,
       "filename": "jalen-ramsey.php",
-      "games": 11,
+      "games": 12,
       "player_id": 15491,
       "player_name": "Jalen Ramsey",
-      "points": 112.5,
+      "points": 117.75,
       "position_id": "CB",
       "team_id": "PIT",
       "weeks": {
@@ -3033,6 +3038,7 @@
         "10": 7.8,
         "11": 5.5,
         "12": 14,
+        "13": 5.3,
         "2": 5.3,
         "3": 11.5,
         "4": 1.5,
@@ -4811,12 +4817,12 @@
       }
     },
     {
-      "average": 4.4,
+      "average": 4.5,
       "filename": "robert-spearsjennings.php",
-      "games": 11,
+      "games": 12,
       "player_id": 28443,
       "player_name": "Robert Spears-Jennings",
-      "points": 48.75,
+      "points": 54,
       "position_id": "S",
       "team_id": "PIT",
       "weeks": {
@@ -4824,6 +4830,7 @@
         "10": 6,
         "11": 2.3,
         "12": 9.3,
+        "13": 5.3,
         "2": 0,
         "3": 0,
         "4": 17.8,
@@ -5032,12 +5039,12 @@
       }
     },
     {
-      "average": 8.7,
+      "average": 9,
       "filename": "jalen-pitre.php",
-      "games": 9,
+      "games": 10,
       "player_id": 23721,
       "player_name": "Jalen Pitre",
-      "points": 78.5,
+      "points": 90.25,
       "position_id": "S",
       "team_id": "HOU",
       "weeks": {
@@ -5045,6 +5052,7 @@
         "10": 12.3,
         "11": 3,
         "12": 7.5,
+        "13": 11.8,
         "2": 5.3,
         "3": 4.5,
         "4": 14.5,
@@ -5244,12 +5252,12 @@
       }
     },
     {
-      "average": 7.9,
+      "average": 7.8,
       "filename": "jaquan-brisker.php",
-      "games": 11,
+      "games": 12,
       "player_id": 23719,
       "player_name": "Jaquan Brisker",
-      "points": 86.75,
+      "points": 93.5,
       "position_id": "S",
       "team_id": "PIT",
       "weeks": {
@@ -5257,6 +5265,7 @@
         "10": 9,
         "11": 3.8,
         "12": 7.5,
+        "13": 6.8,
         "2": 5.3,
         "3": 8.3,
         "4": 8.3,
@@ -6204,10 +6213,10 @@
     {
       "average": 8,
       "filename": "calen-bullock.php",
-      "games": 11,
+      "games": 12,
       "player_id": 26111,
       "player_name": "Calen Bullock",
-      "points": 87.75,
+      "points": 96,
       "position_id": "S",
       "team_id": "HOU",
       "weeks": {
@@ -6215,6 +6224,7 @@
         "10": 13.3,
         "11": 3,
         "12": 7.5,
+        "13": 8.3,
         "2": 0,
         "3": 11.5,
         "4": 9,
@@ -6225,12 +6235,12 @@
       }
     },
     {
-      "average": 8.9,
+      "average": 8.7,
       "filename": "reed-blankenship.php",
-      "games": 9,
+      "games": 10,
       "player_id": 22754,
       "player_name": "Reed Blankenship",
-      "points": 79.75,
+      "points": 86.75,
       "position_id": "S",
       "team_id": "HOU",
       "weeks": {
@@ -6238,6 +6248,7 @@
         "10": 0,
         "11": 4.5,
         "12": 12.3,
+        "13": 7,
         "2": 6,
         "3": 18.5,
         "4": 11.3,
@@ -7453,7 +7464,7 @@
       "player_name": "JJ Roberts",
       "points": 0,
       "position_id": "S",
-      "team_id": "TB",
+      "team_id": "FA",
       "weeks": {
         "11": 0,
         "12": 0,

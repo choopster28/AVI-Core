@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 1178861684281753600
 - Division: 2
 - Waiver position: 5
-- Last updated from Sleeper exports: 2026-12-07
+- Last updated from Sleeper exports: 2026-12-08
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -83,7 +83,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Current owner roster ID: 2
 - Position: RB
 - Fantasy positions: ['RB']
-- NFL team: None
+- NFL team: JAX
 - Active: True
 - Status: Active
 - Age: 27.0

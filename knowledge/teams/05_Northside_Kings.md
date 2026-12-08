@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 872351659366539264
 - Division: 1
 - Waiver position: 12
-- Last updated from Sleeper exports: 2026-12-07
+- Last updated from Sleeper exports: 2026-12-08
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 311.5
-- championship_lineup_c_avi_avg: 38.94
-- offensive_roster_c_avi_sum: 458.1
-- offensive_roster_c_avi_avg: 28.63
-- offensive_roster_d_avi_sum: 1050.2
-- offensive_roster_d_avi_avg: 65.64
+- championship_lineup_c_avi_sum: 307.8
+- championship_lineup_c_avi_avg: 38.48
+- offensive_roster_c_avi_sum: 450.6
+- offensive_roster_c_avi_avg: 28.16
+- offensive_roster_d_avi_sum: 1048.9
+- offensive_roster_d_avi_avg: 65.56
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -34,10 +34,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: RJ Harvey | C-AVI: 47.8 | D-AVI: 75.5
 - RB: Chris Brooks | C-AVI: 17.4 | D-AVI: 50.3
 - WR: Khalil Shakir | C-AVI: 42.1 | D-AVI: 72.2
-- WR: Jordan Addison | C-AVI: 23.5 | D-AVI: 73.2
+- WR: Xavier Worthy | C-AVI: 21.8 | D-AVI: 67.9
 - TE: T.J. Hockenson | C-AVI: 70.8 | D-AVI: 81.2
 - FLEX: Kenyon Sadiq | C-AVI: 22.2 | D-AVI: 74.0
-- FLEX: Xavier Worthy | C-AVI: 21.8 | D-AVI: 67.9
+- FLEX: Rashid Shaheed | C-AVI: 19.8 | D-AVI: 59.0
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -212,23 +212,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Jordan Addison
-- Player name: Jordan Addison
-- Player ID: 9756
-- Current owner team: Northside Kings 
-- Current owner roster ID: 5
-- Position: WR
-- Fantasy positions: ['WR']
-- NFL team: MIN
-- Active: True
-- Status: Active
-- Age: 24.0
-- Championship AVI (C-AVI, 0-100): 23.5
-- Dynasty AVI (D-AVI, 0-100): 73.2
-- Projected PPR points: 171.7
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
 ### PLAYER: Xavier Worthy
 - Player name: Xavier Worthy
 - Player ID: 11624
@@ -277,6 +260,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 19.8
 - Dynasty AVI (D-AVI, 0-100): 59.0
 - Projected PPR points: 138.1
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Jordan Addison
+- Player name: Jordan Addison
+- Player ID: 9756
+- Current owner team: Northside Kings 
+- Current owner roster ID: 5
+- Position: WR
+- Fantasy positions: ['WR']
+- NFL team: MIN
+- Active: True
+- Status: Active
+- Age: 24.0
+- Championship AVI (C-AVI, 0-100): 16.0
+- Dynasty AVI (D-AVI, 0-100): 71.9
+- Projected PPR points: 171.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 

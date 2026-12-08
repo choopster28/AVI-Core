@@ -812,12 +812,12 @@
       }
     },
     {
-      "average": 8.5,
+      "average": 7.9,
       "filename": "dalton-schultz.php",
-      "games": 11,
+      "games": 12,
       "player_id": 17349,
       "player_name": "Dalton Schultz",
-      "points": 93.19999999999997,
+      "points": 94.69999999999997,
       "position_id": "TE",
       "team_id": "HOU",
       "weeks": {
@@ -825,6 +825,7 @@
         "10": 8.1,
         "11": 2.1,
         "12": 11.6,
+        "13": 1.5,
         "2": 26,
         "3": 6,
         "4": 2.9,
@@ -835,9 +836,9 @@
       }
     },
     {
-      "average": 3.5,
+      "average": 3.2,
       "filename": "foster-moreau.php",
-      "games": 11,
+      "games": 12,
       "player_id": 18397,
       "player_name": "Foster Moreau",
       "points": 38,
@@ -848,6 +849,7 @@
         "10": 0,
         "11": 1.8,
         "12": 0,
+        "13": 0,
         "2": 5.4,
         "3": 8.7,
         "4": 1.1,
@@ -858,12 +860,12 @@
       }
     },
     {
-      "average": 2.7,
+      "average": 3.5,
       "filename": "marlin-klein.php",
-      "games": 7,
+      "games": 8,
       "player_id": 28157,
       "player_name": "Marlin Klein",
-      "points": 18.9,
+      "points": 28.099999999999998,
       "position_id": "TE",
       "team_id": "HOU",
       "weeks": {
@@ -871,6 +873,7 @@
         "10": 0,
         "11": 12.4,
         "12": 3.9,
+        "13": 9.2,
         "2": 0,
         "3": 0,
         "9": 0
@@ -879,7 +882,7 @@
     {
       "average": 0.7,
       "filename": "cade-stover.php",
-      "games": 10,
+      "games": 11,
       "player_id": 25269,
       "player_name": "Cade Stover",
       "points": 7.199999999999999,
@@ -890,6 +893,7 @@
         "10": 0,
         "11": 0,
         "12": 0,
+        "13": 0,
         "2": 0,
         "3": 0,
         "4": 3,
@@ -1307,12 +1311,12 @@
       }
     },
     {
-      "average": 9.1,
+      "average": 9.5,
       "filename": "pat-freiermuth.php",
-      "games": 11,
+      "games": 12,
       "player_id": 20163,
       "player_name": "Pat Freiermuth",
-      "points": 100.6,
+      "points": 113.39999999999999,
       "position_id": "TE",
       "team_id": "PIT",
       "weeks": {
@@ -1320,6 +1324,7 @@
         "10": 11.5,
         "11": 9,
         "12": 1.1,
+        "13": 12.8,
         "2": 7.4,
         "3": 5.1,
         "4": 10.7,
@@ -1332,10 +1337,10 @@
     {
       "average": 6.3,
       "filename": "darnell-washington.php",
-      "games": 11,
+      "games": 12,
       "player_id": 22967,
       "player_name": "Darnell Washington",
-      "points": 69.1,
+      "points": 75.5,
       "position_id": "TE",
       "team_id": "PIT",
       "weeks": {
@@ -1343,6 +1348,7 @@
         "10": 1.5,
         "11": 5.2,
         "12": 0,
+        "13": 6.4,
         "2": 1.7,
         "3": 9.7,
         "4": 11.7,
@@ -1376,12 +1382,12 @@
       }
     },
     {
-      "average": 0.1,
+      "average": 0.2,
       "filename": "robert-tonyan.php",
-      "games": 11,
+      "games": 12,
       "player_id": 16502,
       "player_name": "Robert Tonyan",
-      "points": 1.2,
+      "points": 2.7,
       "position_id": "TE",
       "team_id": "PIT",
       "weeks": {
@@ -1389,6 +1395,7 @@
         "10": 0,
         "11": 0,
         "12": 0,
+        "13": 1.5,
         "2": 0,
         "3": 1.2,
         "4": 0,
