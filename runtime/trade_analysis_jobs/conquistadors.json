@@ -20,9 +20,182 @@
       "maxResults": 3
     },
     "createdAt": 1796752490035,
-    "updatedAt": 1796752491630,
+    "updatedAt": 1796752510420,
     "expiresAt": 1797184490035,
-    "status": "running"
+    "status": "completed",
+    "response": {
+      "ok": true,
+      "mode": "shop_assets",
+      "analysis": {
+        "verification": {
+          "userTeamVerified": true,
+          "goalVerified": true,
+          "requiredFilesRetrieved": true,
+          "officialAviRetrieved": true,
+          "readyForAnalysis": true,
+          "missingInformation": []
+        },
+        "executiveSummary": "No refined offer passed ownership, franchise-goal and Market Reality checks.",
+        "teamDiagnosis": {
+          "competitiveWindow": "Win Championship",
+          "strengths": [
+            "Elite QB leadership anchored by Josh Allen (C-AVI: 88.7, D-AVI: 91.4)",
+            "Premier starting RB tandem in Bijan Robinson (C-AVI: 91.6, D-AVI: 96.8) and Jonathan Taylor (C-AVI: 84.0, D-AVI: 93.7)",
+            "High-upside receiving core featuring George Pickens (D-AVI: 94.0) and Puka Nacua (D-AVI: 82.4)"
+          ],
+          "priorityNeeds": [
+            "Future premium draft capital accumulation to sustain long-term roster liquidity",
+            "Capitalizing on RB depth surplus before age curves impact dynasty market value"
+          ],
+          "tradeableSurplus": [
+            "Breece Hall (RB, D-AVI: 87.9) serving as a high-value third RB"
+          ],
+          "constraintsApplied": [
+            "Offseason trading period execution constraint applied",
+            "Explicit user request to target draft capital in return with willingness to take a hit",
+            "Mandatory two-organization goal alignment: Conquistadors (Win Championship) and Crimson Tide Pods (Rebuild)"
+          ]
+        },
+        "marketRealitySummary": {
+          "managersEvaluated": 1,
+          "managersEliminated": 0,
+          "eliminationReasons": []
+        },
+        "opportunities": [],
+        "noDealExplanation": {
+          "summary": "No refined offer passed ownership, franchise-goal and Market Reality checks.",
+          "primaryObstacles": [
+            "Conquistadors would lose 3.1 projected offensive starter points and get weaker in 1 of 1 remaining weeks."
+          ],
+          "userConstraintImpact": "Personal preferences do not authorize incorrect player ownership.",
+          "closestPathToDeal": "Re-run Trade Intelligence with the latest verified rosters."
+        },
+        "personalContext": {
+          "provided": true,
+          "applied": true,
+          "summary": "User requested to focus on gaining draft capital during the offseason trading period and explicitly noted willingness to take a value hit. Refined the opportunity structure to target Crimson Tide Pods' acquired draft capital for Breece Hall."
+        },
+        "organizationGoals": [
+          {
+            "team": "Conquistadors",
+            "goal": "Win Championship",
+            "source": "playoff picture",
+            "reason": "Currently in the top six of the verified eight-team bracket.",
+            "status": "Champion Favorite"
+          },
+          {
+            "team": "Crimson Tide Pods",
+            "goal": "Rebuild",
+            "source": "playoff picture",
+            "reason": "Eliminated by the verified league record.",
+            "status": "Rebuilder"
+          }
+        ]
+      },
+      "metadata": {
+        "provider": "gemini",
+        "model": "gemini-3.6-flash",
+        "discoveryModel": "gemini-3.5-flash-lite",
+        "groundingAvailable": true,
+        "groundingModel": "gemini-3.5-flash-lite",
+        "groundingQueries": [
+          "Dalton Kincaid stats NFL 2025 2026",
+          "Dalton Kincaid news 2026",
+          "Breece Hall news 2026",
+          "Breece Hall stats NFL 2025 2026"
+        ],
+        "groundingCitations": [
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGdkejXPV1vTo0dh9sOEVIw928n7ZkRqCAi4Wch9b2CxOmaHzYSz0JUso7tDfeoKa_nHgKWofulQ9ekp35ksYcYK_Vpw5RV9PbotZvPHuNyz5oxWwR8SWA8qoyCEvEGjT3UU1TpEzC8dtMc2VbKTkQGIOx98IbKMLdotgSiquyX40Wu_OaDRo23rwweuEKsv8ZoGJzqU05W7yn65LiAGcSVgsBrsoy2mE4QWg=",
+            "title": "si.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPKG9j6znRQYZZ2lwvh_ab4Keab__ZrTnm7Mmd9quVP9TU4VFizgJy_P5ROovm6L41yOeojqo4Pve9K9BmvjLeVBUz1FZijEGFEl75Dfm4Ub8sUZgy5OcSv5nlIsHE_hsyzG3ZBC75dlfich2klrti9L1tr_qbYeCgp_ysSCjCDfZrT7jx4hxbmpzha64aM_qievb4FV1dOPOQ76tpLZ4bAgF-",
+            "title": "thejetpress.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZ9E-tiwtYBl8QkydAEj_N7ge2j9lwAUvK8PH7bAQPD3iUGCAoAk_euyxla71FZIkL76u4suQsh0hGydihC44ywvCt0ocBWXYJZ8rNa5dk2zPDAEJHWLvCL80VNoDI758WLmI1qrK8kx_3tcfpcf-oohFdcVjz8yPn8maGvRns0DdKtWhSGXDvlO3AisF0YGkx6EE=",
+            "title": "newyorkjets.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWSaxGo_8_bKTrNuH1yVEmb6AZLdMDl8kOD0f3IGKNs9QE6LTga3u7BZyiOJfjjxMiSl9QpeJfE-tn77b0nJ5d5l5RqPNLtgdyutZ4TKw4_r81GBH5V-9HKZmnnu36AOVGSQaiCSCKqtmPWSXdhyJvYr0ukNqMqR1eKo5hvTTGAE1njHf-729A",
+            "title": "statmuse.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEL2dUwILZsyfVLkLqQEt1_CZfoIaSd8fjV0G3nUQkGSJZvWDUDfPfEXbvPUiV_yZHZVluugBXRNJo10KCMFdD0RnRYSsuU57AgwvPsCORE9K-QW9Buy1GStSejuLyB6A8pbll711q_wspmuQ==",
+            "title": "fantasypros.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyI7QvYn0eCge3VDoPauEayHNow-NZGcOgzS_6fd7navHB_Uxp_eG8rvFjJi6OGOdW5essHCZegLvbMXk7SlbuUuAkyRd78weI8u1TYVSMJ1segVmIBB1uf9AxGLJsALYUuuy59YotxYZj",
+            "title": "sumersports.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOh6nvHkCx5DZw64lLTYizGsJoSALTMVqdu5I7TIaXhmz8dTnxbb41IjU7D9097W0oKYDTyU5OtArBmzASylX9JQkVGtEj4_UJ6vOr-NoJZAEnMqX-AE3qtuvGogans3QyAKLY80AtgzklPcjLkZ78cxgS2lkRDdu_c606UrV_CFqOsQWu6OcscEyTm4Y4sbRKvKxlqPvUlMU2uKJMxjrrOgidpbduIDOA-ZDR0g==",
+            "title": "si.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTuQTc6WkZKWbUCn_IYN2emA2OOOLeUEzuF8Ncz9qWncWVj2lBNKEkCrdS1EHP9gpcAGAqBpxbJZWo0QJel5e-NqyYghaxlPUlHVMyGVGKv-Iu7JSA3CbOnDDQcP2H_d0CNxfYJMA4U3U=",
+            "title": "foxsports.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoU2DscQ4i4YC-lWCm-yJG02ehR-LlRYSXyYRjJdRJM8RlO9CzWnvbqjkM-IsgrRBPewTRHacq-AexsllHVhJIe0WxkgsGMopgu9UdDe4qbXVdbkgbq2cpiTRd9Gsq4hGB5f6SWxhZPBppjaT0jq0DOLPLoQIr_xUyd7v8pBqfO8GYZR4nGOiwpq0iOp8FLR3UBFZ0aPx7PrpYibtk069n9pU4QvvygH5F",
+            "title": "nbcsports.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwAdPBflIoXh6sqweh9rI4a4Jx5sekvZPr-6hIJWtgOayup46NZ0uYBv9KUcUidkjo-3TqvDnKrIPEKd3kDOwh6WGQWS7kEM6hafSrXTP_v-WETVXWu5coKlY3bCOQqkAtMYfpD7gN",
+            "title": "nfl.com"
+          }
+        ],
+        "groundingError": null,
+        "researchedPlayers": [
+          "Dalton Kincaid",
+          "Breece Hall"
+        ],
+        "aviCoreCommitSha": "135ce81c31a489463d75d543e26aa952fbf4b914",
+        "aviCoreCommittedAt": "2026-12-08T17:27:58Z",
+        "sourcesUsed": [
+          "derived/late-season-playoff-push",
+          "derived/keeper-contracts",
+          "derived/organizational-goals",
+          "knowledge/AVI_GPT_Instructions.md",
+          "knowledge/AVI_Methodology_Revision_Market_Reality_v2.md",
+          "knowledge/trade_block.json",
+          "knowledge/01_AVI_Draft_Pick_Values_0_100.md",
+          "knowledge/02_AVI_Historical_Trades.md",
+          "knowledge/teams/01_Conquistadors.md",
+          "knowledge/teams/02_Rapid_Valley_Annihilation.md",
+          "knowledge/teams/03_Ravens_Regime.md",
+          "knowledge/teams/04_Mile_High_Royal_Lions.md",
+          "knowledge/teams/05_Northside_Kings.md",
+          "knowledge/teams/06_Lightskin_Legends.md",
+          "knowledge/teams/07_Badland_Banditos.md",
+          "knowledge/teams/08_All_Hail_King_Jesus.md",
+          "knowledge/teams/09_Big_Balder_Brand.md",
+          "knowledge/teams/10_SmokyValleyWheatWarriors.md",
+          "knowledge/teams/11_Corgi_Loaf_Baking_Co.md",
+          "knowledge/teams/12_DMV_Fantasy.md",
+          "knowledge/teams/12_tylerthersham.md",
+          "knowledge/teams/13_Southside_Savages.md",
+          "knowledge/teams/14_Phalhala_or_Bust.md",
+          "knowledge/teams/15_Gringo_s_Goblins.md",
+          "knowledge/teams/16_Crimson_Tide_Pods.md"
+        ],
+        "contextChars": 585419,
+        "personalContextProvided": true,
+        "starterCalibration": {
+          "method": "league-relative",
+          "leagueFormat": "16-team · 1QB · 2RB · 2WR · 1TE · 2FLEX",
+          "playerPoolSize": 252,
+          "starterCaliberPoolSize": 128
+        },
+        "refinementModel": "gemini-3.5-flash-lite",
+        "finalAnalysisMethod": "supplemental-personal-context",
+        "reusedInitialAnalysis": true,
+        "initialJobId": "mxezvnt3-239942e8",
+        "verifiedCandidateContext": true,
+        "refinementDataVersion": "135ce81c31a489463d75d543e26aa952fbf4b914"
+      }
+    }
   },
   {
     "id": "mxezvnt3-239942e8",
