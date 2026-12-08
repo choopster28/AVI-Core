@@ -1,5 +1,30 @@
 [
   {
+    "id": "mxf01i1h-df4114db",
+    "phase": "final",
+    "mode": "shop_assets",
+    "endpoint": "/api/trade-intelligence/refine",
+    "request": {
+      "mode": "shop_assets",
+      "userTeam": "Conquistadors",
+      "perspectiveMode": "franchise",
+      "personalContext": "Looking to gain draft capital. This trade will not happen until the start of the offseason during the trading period\n\nAdditional context: I am fine taking a hit",
+      "goal": "",
+      "targetTeam": "Crimson Tide Pods",
+      "assetsToShop": [
+        {
+          "name": "Breece Hall",
+          "assetType": "player"
+        }
+      ],
+      "maxResults": 3
+    },
+    "createdAt": 1796752490035,
+    "updatedAt": 1796752490035,
+    "expiresAt": 1797184490035,
+    "status": "queued"
+  },
+  {
     "id": "mxezvnt3-239942e8",
     "phase": "initial",
     "mode": "shop_assets",
