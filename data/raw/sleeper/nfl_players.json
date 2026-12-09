@@ -65473,7 +65473,7 @@
       "genius_id": "1463974",
       "rookie_year": "2024"
     },
-    "news_updated": 1796768737888,
+    "news_updated": 1796772337091,
     "number": 6,
     "oddsjam_id": "5D28A18E59AF",
     "opta_id": null,
@@ -67538,7 +67538,7 @@
       "genius_id": "1463991",
       "rookie_year": "2024"
     },
-    "news_updated": 1796092247946,
+    "news_updated": 1796772336968,
     "number": 6,
     "oddsjam_id": "6A241803B996",
     "opta_id": null,
@@ -164524,7 +164524,7 @@
       "genius_id": "1506169",
       "rookie_year": "2025"
     },
-    "news_updated": 1796768437633,
+    "news_updated": 1796773537137,
     "number": 86,
     "oddsjam_id": "21E2A8FE488C9EAE",
     "opta_id": null,
@@ -178681,7 +178681,7 @@
       "rookie_year": "2026",
       "source_id": "f0f9f984-0feb-4e43-9881-f075ca2b64e4"
     },
-    "news_updated": 1796325056991,
+    "news_updated": 1796774137070,
     "number": 7,
     "oddsjam_id": null,
     "opta_id": null,
@@ -193041,7 +193041,7 @@
       "genius_id": "1507996",
       "rookie_year": "2026"
     },
-    "news_updated": 1796768437620,
+    "news_updated": 1796774737258,
     "number": 49,
     "oddsjam_id": null,
     "opta_id": null,
@@ -393652,7 +393652,7 @@
       "injury_override_regular_2024_3": "Out",
       "rookie_year": "2017"
     },
-    "news_updated": 1796745634094,
+    "news_updated": 1796774737259,
     "number": 10,
     "oddsjam_id": "2AC02BEBA7DF",
     "opta_id": null,
@@ -572205,10 +572205,10 @@
     "hashtag": "#ceedeelamb-NFL-DAL-88",
     "height": "74",
     "high_school": "Foster (TX)",
-    "injury_body_part": null,
+    "injury_body_part": "Ankle",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "7263bc21-1155-4723-954a-7ed5ee22bc0a",
     "last_name": "Lamb",
     "metadata": {
@@ -572218,7 +572218,7 @@
       "injury_override_regular_2025_6": "Out",
       "rookie_year": "2020"
     },
-    "news_updated": 1796735134504,
+    "news_updated": 1796773237047,
     "number": 88,
     "oddsjam_id": "85450367222D",
     "opta_id": null,
@@ -619236,7 +619236,7 @@
       "genius_id": "1005016",
       "rookie_year": "2020"
     },
-    "news_updated": 1794354020096,
+    "news_updated": 1796772937017,
     "number": 12,
     "oddsjam_id": "DBB1F671DFEE",
     "opta_id": null,
@@ -625123,10 +625123,10 @@
     "hashtag": "#javontewilliams-NFL-DAL-33",
     "height": "70",
     "high_school": "Wallace-Rose Hill (NC)",
-    "injury_body_part": null,
+    "injury_body_part": "Ankle",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "51cb139e-15c6-4ef7-83f0-382f82d34079",
     "last_name": "Williams",
     "metadata": {
@@ -625134,7 +625134,7 @@
       "genius_id": "1073610",
       "rookie_year": "2021"
     },
-    "news_updated": 1796733934141,
+    "news_updated": 1796773537120,
     "number": 33,
     "oddsjam_id": "98ABA7982917",
     "opta_id": null,
@@ -722384,7 +722384,7 @@
       "genius_id": "1398596",
       "rookie_year": "2023"
     },
-    "news_updated": 1796687716970,
+    "news_updated": 1796774737179,
     "number": 3,
     "oddsjam_id": "645BE77276B1",
     "opta_id": null,
