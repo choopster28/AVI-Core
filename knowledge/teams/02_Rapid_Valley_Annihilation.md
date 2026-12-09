@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 1178861684281753600
 - Division: 2
 - Waiver position: 5
-- Last updated from Sleeper exports: 2026-12-08
+- Last updated from Sleeper exports: 2026-12-09
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -33,10 +33,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - QB: Caleb Williams | C-AVI: 64.2 | D-AVI: 84.4
 - RB: Quinshon Judkins | C-AVI: 49.2 | D-AVI: 83.0
 - RB: J.K. Dobbins | C-AVI: 21.4 | D-AVI: 64.5
-- WR: Adonai Mitchell | C-AVI: 40.2 | D-AVI: 72.8
+- WR: Adonai Mitchell | C-AVI: 40.2 | D-AVI: 72.5
 - WR: Denzel Boston | C-AVI: 38.2 | D-AVI: 79.0
 - TE: AJ Barner | C-AVI: 21.1 | D-AVI: 66.6
-- FLEX: Ted Hurst III | C-AVI: 21.5 | D-AVI: 59.3
+- FLEX: Ted Hurst III | C-AVI: 21.5 | D-AVI: 59.6
 - FLEX: Quentin Johnston | C-AVI: 20.9 | D-AVI: 64.7
 
 ## Current Roster — All Player Cards
@@ -122,7 +122,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 24.0
 - Championship AVI (C-AVI, 0-100): 40.2
-- Dynasty AVI (D-AVI, 0-100): 72.8
+- Dynasty AVI (D-AVI, 0-100): 72.5
 - Projected PPR points: 98.3
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -173,7 +173,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 22.0
 - Championship AVI (C-AVI, 0-100): 21.5
-- Dynasty AVI (D-AVI, 0-100): 59.3
+- Dynasty AVI (D-AVI, 0-100): 59.6
 - Projected PPR points: 97.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

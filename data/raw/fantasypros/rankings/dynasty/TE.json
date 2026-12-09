@@ -1,8 +1,8 @@
 {
   "count": 119,
   "filters": "1204,1139,22,2373,552,7652,7774",
-  "last_updated": "12/08",
-  "last_updated_ts": 1796749570,
+  "last_updated": "12/09",
+  "last_updated_ts": 1796790274,
   "players": [
     {
       "cbs_player_id": "26693971",
@@ -164,11 +164,11 @@
       "player_yahoo_id": "34095",
       "player_yahoo_positions": "TE",
       "pos_rank": "TE6",
-      "rank_ave": "6.40",
+      "rank_ave": "6.20",
       "rank_ecr": 6,
-      "rank_max": "8",
+      "rank_max": "7",
       "rank_min": "5",
-      "rank_std": "1.02",
+      "rank_std": "0.75",
       "sportsdata_id": "f9279edb-cfa7-4f7d-91df-b81cbf3e133e",
       "tier": 2
     },

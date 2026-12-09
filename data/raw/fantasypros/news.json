@@ -1,7 +1,24 @@
 {
-  "count": 25,
+  "count": 24,
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-09 00:50:30",
+      "created_formated": "Wed, Dec 9th 12:50am UTC",
+      "desc": "The Seahawks signed RB Joe Mixon. ",
+      "id": 625222,
+      "impact": "Mixon worked out earlier on Tuesday with Seattle. He'll add depth in the backfield for the Seahawks. He is unlikely to be fantasy relevant in the fantasy playoffs after missing this much time. ",
+      "link": "https://www.fantasypros.com/nfl/news/625222/joe-mixon-signs-with-seahawks.php",
+      "player_id": 16420,
+      "sport_id": "NFL",
+      "team_id": "FA",
+      "title": "Joe Mixon signs with Seahawks "
+    },
     {
       "author": "Ari Koslow",
       "categories": [
@@ -190,23 +207,6 @@
       "sport_id": "NFL",
       "team_id": "CHI",
       "title": "Tyrique Stevenson Sr. released by Bears"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-08 21:47:56",
-      "created_formated": "Tue, Dec 8th 9:47pm UTC",
-      "desc": "The Seahawks worked out free agent RB Joe Mixon. ",
-      "id": 625210,
-      "impact": "Mixon previously signed with Seattle before he failed his physical. The Seahawks are looking for depth in their backfield after losing Jadarian Price for the season. ",
-      "link": "https://www.fantasypros.com/nfl/news/625210/joe-mixon-works-out-seahawks.php",
-      "player_id": 16420,
-      "sport_id": "NFL",
-      "team_id": "FA",
-      "title": "Joe Mixon works out for Seahawks "
     },
     {
       "author": "Ari Koslow",
@@ -414,23 +414,6 @@
       "sport_id": "NFL",
       "team_id": "PHI",
       "title": "Gabe Hall waived by Eagles "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-08 21:28:48",
-      "created_formated": "Tue, Dec 8th 9:28pm UTC",
-      "desc": "The Eagles released WR Justin Shorter from their practice squad. ",
-      "id": 625197,
-      "impact": "Shorter will figure to seek another opportunity. ",
-      "link": "https://www.fantasypros.com/nfl/news/625197/justin-shorter-released-by-eagles.php",
-      "player_id": 24083,
-      "sport_id": "NFL",
-      "team_id": "PHI",
-      "title": "Justin Shorter released by Eagles "
     }
   ],
   "public_api": true,

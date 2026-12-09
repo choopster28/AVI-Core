@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 986498458162970624
 - Division: 3
 - Waiver position: 15
-- Last updated from Sleeper exports: 2026-12-08
+- Last updated from Sleeper exports: 2026-12-09
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -23,16 +23,16 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Raw Team Score Inputs, Not Static Rankings
 - championship_lineup_c_avi_sum: 532.0
 - championship_lineup_c_avi_avg: 66.50
-- offensive_roster_c_avi_sum: 748.4
-- offensive_roster_c_avi_avg: 46.77
-- offensive_roster_d_avi_sum: 1201.2
-- offensive_roster_d_avi_avg: 75.08
+- offensive_roster_c_avi_sum: 748.5
+- offensive_roster_c_avi_avg: 46.78
+- offensive_roster_d_avi_sum: 1201.6
+- offensive_roster_d_avi_avg: 75.10
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Patrick Mahomes | C-AVI: 62.7 | D-AVI: 79.9
 - RB: Josh Jacobs | C-AVI: 54.8 | D-AVI: 78.8
-- RB: Saquon Barkley | C-AVI: 46.3 | D-AVI: 82.5
+- RB: Saquon Barkley | C-AVI: 46.3 | D-AVI: 82.2
 - WR: Jaxon Smith-Njigba | C-AVI: 98.5 | D-AVI: 99.7
 - WR: Malik Nabers | C-AVI: 78.1 | D-AVI: 94.9
 - TE: Trey McBride | C-AVI: 92.9 | D-AVI: 92.6
@@ -105,7 +105,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 29.0
 - Championship AVI (C-AVI, 0-100): 46.3
-- Dynasty AVI (D-AVI, 0-100): 82.5
+- Dynasty AVI (D-AVI, 0-100): 82.2
 - Projected PPR points: 246.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -224,7 +224,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 27.0
 - Championship AVI (C-AVI, 0-100): 27.6
-- Dynasty AVI (D-AVI, 0-100): 63.6
+- Dynasty AVI (D-AVI, 0-100): 63.9
 - Projected PPR points: 121.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -257,8 +257,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 27.0
-- Championship AVI (C-AVI, 0-100): 16.3
-- Dynasty AVI (D-AVI, 0-100): 61.4
+- Championship AVI (C-AVI, 0-100): 16.4
+- Dynasty AVI (D-AVI, 0-100): 61.8
 - Projected PPR points: 51.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

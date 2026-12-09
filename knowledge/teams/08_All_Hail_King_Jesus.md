@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 736994691492519936
 - Division: 4
 - Waiver position: 7
-- Last updated from Sleeper exports: 2026-12-08
+- Last updated from Sleeper exports: 2026-12-09
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -25,16 +25,16 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - championship_lineup_c_avi_avg: 66.62
 - offensive_roster_c_avi_sum: 663.6
 - offensive_roster_c_avi_avg: 51.05
-- offensive_roster_d_avi_sum: 958.6
-- offensive_roster_d_avi_avg: 73.74
+- offensive_roster_d_avi_sum: 959.3
+- offensive_roster_d_avi_avg: 73.79
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Brock Purdy | C-AVI: 82.9 | D-AVI: 86.2
-- RB: D'Andre Swift | C-AVI: 80.4 | D-AVI: 87.3
+- RB: D'Andre Swift | C-AVI: 80.4 | D-AVI: 87.7
 - RB: Tony Pollard | C-AVI: 70.6 | D-AVI: 80.2
 - WR: Amon-Ra St. Brown | C-AVI: 93.4 | D-AVI: 98.2
-- WR: Justin Jefferson | C-AVI: 84.8 | D-AVI: 95.2
+- WR: Justin Jefferson | C-AVI: 84.8 | D-AVI: 95.5
 - TE: Darren Waller | C-AVI: 38.9 | D-AVI: 53.8
 - FLEX: Keenan Allen | C-AVI: 43.6 | D-AVI: 59.3
 - FLEX: Tucker Kraft | C-AVI: 38.4 | D-AVI: 80.2
@@ -88,7 +88,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 27.0
 - Championship AVI (C-AVI, 0-100): 80.4
-- Dynasty AVI (D-AVI, 0-100): 87.3
+- Dynasty AVI (D-AVI, 0-100): 87.7
 - Projected PPR points: 208.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -190,7 +190,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 27.0
 - Championship AVI (C-AVI, 0-100): 84.8
-- Dynasty AVI (D-AVI, 0-100): 95.2
+- Dynasty AVI (D-AVI, 0-100): 95.5
 - Projected PPR points: 250.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

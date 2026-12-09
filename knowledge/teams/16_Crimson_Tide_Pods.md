@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 471824466389757952
 - Division: 1
 - Waiver position: 2
-- Last updated from Sleeper exports: 2026-12-08
+- Last updated from Sleeper exports: 2026-12-09
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -25,8 +25,8 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - championship_lineup_c_avi_avg: 27.23
 - offensive_roster_c_avi_sum: 309.5
 - offensive_roster_c_avi_avg: 20.63
-- offensive_roster_d_avi_sum: 965.9
-- offensive_roster_d_avi_avg: 64.39
+- offensive_roster_d_avi_sum: 965.6
+- offensive_roster_d_avi_avg: 64.37
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -34,7 +34,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Chris Rodriguez Jr. | C-AVI: 23.6 | D-AVI: 67.0
 - RB: Dylan Sampson | C-AVI: 20.3 | D-AVI: 65.3
 - WR: Michael Pittman Jr. | C-AVI: 26.6 | D-AVI: 67.7
-- WR: Germie Bernard | C-AVI: 25.4 | D-AVI: 68.5
+- WR: Germie Bernard | C-AVI: 25.4 | D-AVI: 68.2
 - TE: Dalton Kincaid | C-AVI: 59.6 | D-AVI: 82.3
 - FLEX: Brian Thomas Jr. | C-AVI: 24.3 | D-AVI: 72.8
 - FLEX: Oronde Gadsden | C-AVI: 17.5 | D-AVI: 68.1
@@ -156,7 +156,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 23.0
 - Championship AVI (C-AVI, 0-100): 25.4
-- Dynasty AVI (D-AVI, 0-100): 68.5
+- Dynasty AVI (D-AVI, 0-100): 68.2
 - Projected PPR points: 98.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

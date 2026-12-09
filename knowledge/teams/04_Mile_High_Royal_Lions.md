@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 736992907139158016
 - Division: 4
 - Waiver position: 3
-- Last updated from Sleeper exports: 2026-12-08
+- Last updated from Sleeper exports: 2026-12-09
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -25,18 +25,18 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - championship_lineup_c_avi_avg: 60.79
 - offensive_roster_c_avi_sum: 664.7
 - offensive_roster_c_avi_avg: 41.54
-- offensive_roster_d_avi_sum: 1175.1
-- offensive_roster_d_avi_avg: 73.44
+- offensive_roster_d_avi_sum: 1176.4
+- offensive_roster_d_avi_avg: 73.53
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Matthew Stafford | C-AVI: 27.3 | D-AVI: 62.3
 - RB: Jahmyr Gibbs | C-AVI: 97.6 | D-AVI: 98.1
 - RB: Jonah Coleman | C-AVI: 70.5 | D-AVI: 85.7
-- WR: Drake London | C-AVI: 80.2 | D-AVI: 94.7
+- WR: Drake London | C-AVI: 80.2 | D-AVI: 94.4
 - WR: Garrett Wilson | C-AVI: 70.9 | D-AVI: 89.3
 - TE: Dalton Schultz | C-AVI: 38.8 | D-AVI: 68.2
-- FLEX: Pat Bryant | C-AVI: 55.4 | D-AVI: 72.2
+- FLEX: Pat Bryant | C-AVI: 55.4 | D-AVI: 73.8
 - FLEX: Jaylen Waddle | C-AVI: 45.6 | D-AVI: 80.9
 
 ## Current Roster — All Player Cards
@@ -139,7 +139,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 25.0
 - Championship AVI (C-AVI, 0-100): 80.2
-- Dynasty AVI (D-AVI, 0-100): 94.7
+- Dynasty AVI (D-AVI, 0-100): 94.4
 - Projected PPR points: 250.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -173,7 +173,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 23.0
 - Championship AVI (C-AVI, 0-100): 55.4
-- Dynasty AVI (D-AVI, 0-100): 72.2
+- Dynasty AVI (D-AVI, 0-100): 73.8
 - Projected PPR points: 96.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

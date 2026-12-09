@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 308805697879937024
 - Division: 2
 - Waiver position: 16
-- Last updated from Sleeper exports: 2026-12-08
+- Last updated from Sleeper exports: 2026-12-09
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,19 +21,19 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 616.7
-- championship_lineup_c_avi_avg: 77.09
-- offensive_roster_c_avi_sum: 708.3
-- offensive_roster_c_avi_avg: 44.27
-- offensive_roster_d_avi_sum: 1124.6
-- offensive_roster_d_avi_avg: 70.29
+- championship_lineup_c_avi_sum: 615.2
+- championship_lineup_c_avi_avg: 76.90
+- offensive_roster_c_avi_sum: 706.8
+- offensive_roster_c_avi_avg: 44.17
+- offensive_roster_d_avi_sum: 1124.4
+- offensive_roster_d_avi_avg: 70.28
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Trevor Lawrence | C-AVI: 60.2 | D-AVI: 81.1
 - RB: Christian McCaffrey | C-AVI: 96.3 | D-AVI: 93.9
 - RB: James Cook III | C-AVI: 85.4 | D-AVI: 95.0
-- WR: CeeDee Lamb | C-AVI: 97.2 | D-AVI: 98.5
+- WR: CeeDee Lamb | C-AVI: 95.7 | D-AVI: 98.3
 - WR: Chris Olave | C-AVI: 83.5 | D-AVI: 94.2
 - TE: George Kittle | C-AVI: 83.8 | D-AVI: 86.0
 - FLEX: Rhamondre Stevenson | C-AVI: 72.0 | D-AVI: 81.4
@@ -172,8 +172,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 27.0
-- Championship AVI (C-AVI, 0-100): 97.2
-- Dynasty AVI (D-AVI, 0-100): 98.5
+- Championship AVI (C-AVI, 0-100): 95.7
+- Dynasty AVI (D-AVI, 0-100): 98.3
 - Projected PPR points: 270.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
