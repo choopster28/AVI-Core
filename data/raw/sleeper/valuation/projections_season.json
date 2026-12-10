@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-09T06:51:15.681993+00:00",
+  "fetched_at_utc": "2026-12-10T02:54:56.582824+00:00",
   "players": {
     "1000": {
       "adp_2qb": 999.0,
@@ -5546,9 +5546,9 @@
       "idp_ff": 1.0,
       "idp_fum_rec": 1.0,
       "idp_sack": 2.5,
-      "idp_tkl": 40.0,
-      "idp_tkl_ast": 22.0,
-      "idp_tkl_solo": 18.0,
+      "idp_tkl": 65.0,
+      "idp_tkl_ast": 32.0,
+      "idp_tkl_solo": 33.0,
       "pts_half_ppr": 5.5,
       "pts_ppr": 5.5,
       "pts_std": 5.5
@@ -47402,13 +47402,15 @@
       "adp_rookie": 999.0,
       "adp_std": 999.0,
       "gp": 18.0,
+      "idp_ff": 1.0,
       "idp_fum_rec": 1.0,
+      "idp_sack": 3.0,
       "idp_tkl": 51.0,
       "idp_tkl_ast": 23.0,
       "idp_tkl_solo": 28.0,
-      "pts_half_ppr": 2.0,
-      "pts_ppr": 2.0,
-      "pts_std": 2.0
+      "pts_half_ppr": 6.0,
+      "pts_ppr": 6.0,
+      "pts_std": 6.0
     },
     "13392": {
       "adp_2qb": 999.0,
@@ -86110,13 +86112,13 @@
       "adp_std": 999.0,
       "gp": 18.0,
       "idp_ff": 1.0,
-      "idp_sack": 5.0,
-      "idp_tkl": 100.0,
-      "idp_tkl_ast": 43.0,
-      "idp_tkl_solo": 57.0,
-      "pts_half_ppr": 6.0,
-      "pts_ppr": 6.0,
-      "pts_std": 6.0
+      "idp_sack": 8.0,
+      "idp_tkl": 110.0,
+      "idp_tkl_ast": 45.0,
+      "idp_tkl_solo": 65.0,
+      "pts_half_ppr": 9.0,
+      "pts_ppr": 9.0,
+      "pts_std": 9.0
     },
     "4414": {
       "adp_2qb": 999.0,
@@ -112041,15 +112043,15 @@
       "adp_std": 999.0,
       "gp": 18.0,
       "idp_ff": 3.0,
-      "idp_fum_rec": 3.0,
-      "idp_int": 2.0,
-      "idp_sack": 12.0,
-      "idp_tkl": 55.0,
-      "idp_tkl_ast": 27.0,
-      "idp_tkl_solo": 28.0,
-      "pts_half_ppr": 25.0,
-      "pts_ppr": 25.0,
-      "pts_std": 25.0
+      "idp_fum_rec": 2.0,
+      "idp_int": 1.0,
+      "idp_sack": 10.0,
+      "idp_tkl": 33.0,
+      "idp_tkl_ast": 15.0,
+      "idp_tkl_solo": 18.0,
+      "pts_half_ppr": 19.0,
+      "pts_ppr": 19.0,
+      "pts_std": 19.0
     },
     "6184": {
       "adp_2qb": 999.0,
@@ -112498,13 +112500,13 @@
       "adp_std": 999.0,
       "gp": 18.0,
       "idp_fum_rec": 1.0,
-      "idp_sack": 7.0,
-      "idp_tkl": 135.0,
+      "idp_sack": 6.5,
+      "idp_tkl": 130.0,
       "idp_tkl_ast": 60.0,
-      "idp_tkl_solo": 75.0,
-      "pts_half_ppr": 9.0,
-      "pts_ppr": 9.0,
-      "pts_std": 9.0
+      "idp_tkl_solo": 70.0,
+      "pts_half_ppr": 8.5,
+      "pts_ppr": 8.5,
+      "pts_std": 8.5
     },
     "6218": {
       "adp_2qb": 999.0,

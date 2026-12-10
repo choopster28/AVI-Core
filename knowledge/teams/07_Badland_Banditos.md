@@ -8,35 +8,35 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner display name: IcebergSlim69
 - Owner ID: 737531831641128960
 - Division: 3
-- Waiver position: 10
-- Last updated from Sleeper exports: 2026-12-09
+- Waiver position: 16
+- Last updated from Sleeper exports: 2026-12-10
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
 - total_players: 22
-- offense: 18
+- offense: 17
 - kickers: 1
-- idp: 3
+- idp: 4
 - other: 0
 - keepers: 4
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 568.1
-- championship_lineup_c_avi_avg: 71.01
-- offensive_roster_c_avi_sum: 810.8
-- offensive_roster_c_avi_avg: 47.69
-- offensive_roster_d_avi_sum: 1218.7
-- offensive_roster_d_avi_avg: 71.69
+- championship_lineup_c_avi_sum: 631.3
+- championship_lineup_c_avi_avg: 78.91
+- offensive_roster_c_avi_sum: 800.9
+- offensive_roster_c_avi_avg: 50.06
+- offensive_roster_d_avi_sum: 1151.8
+- offensive_roster_d_avi_avg: 71.99
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
-- QB: Joe Burrow | C-AVI: 93.7 | D-AVI: 90.4
+- QB: Joe Burrow | C-AVI: 92.2 | D-AVI: 89.4
 - RB: Kenneth Walker III | C-AVI: 93.6 | D-AVI: 96.5
 - RB: Bucky Irving | C-AVI: 84.3 | D-AVI: 92.1
 - WR: Ja'Marr Chase | C-AVI: 94.7 | D-AVI: 98.8
-- WR: Mike Evans | C-AVI: 72.4 | D-AVI: 80.7
-- TE: Cade Otton | C-AVI: 16.8 | D-AVI: 59.8
-- FLEX: Stefon Diggs | C-AVI: 56.8 | D-AVI: 67.7
+- WR: Mike Evans | C-AVI: 66.4 | D-AVI: 79.7
+- TE: Brock Bowers | C-AVI: 87.4 | D-AVI: 92.2
+- FLEX: Stefon Diggs | C-AVI: 56.9 | D-AVI: 73.7
 - FLEX: Emmett Johnson | C-AVI: 55.8 | D-AVI: 78.3
 
 ## Current Roster — All Player Cards
@@ -52,9 +52,9 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - NFL team: CIN
 - Active: True
 - Status: Active
-- Age: 29.0
-- Championship AVI (C-AVI, 0-100): 93.7
-- Dynasty AVI (D-AVI, 0-100): 90.4
+- Age: 30.0
+- Championship AVI (C-AVI, 0-100): 92.2
+- Dynasty AVI (D-AVI, 0-100): 89.4
 - Projected PPR points: 306.1
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -70,8 +70,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 41.0
-- Championship AVI (C-AVI, 0-100): 16.0
-- Dynasty AVI (D-AVI, 0-100): 36.2
+- Championship AVI (C-AVI, 0-100): 16.1
+- Dynasty AVI (D-AVI, 0-100): 38.3
 - Projected PPR points: 28.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -88,7 +88,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 29.0
 - Championship AVI (C-AVI, 0-100): 14.8
-- Dynasty AVI (D-AVI, 0-100): 54.2
+- Dynasty AVI (D-AVI, 0-100): 52.8
 - Projected PPR points: 223.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -156,7 +156,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 29.0
 - Championship AVI (C-AVI, 0-100): 14.7
-- Dynasty AVI (D-AVI, 0-100): 52.3
+- Dynasty AVI (D-AVI, 0-100): 54.3
 - Projected PPR points: 30.6
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -189,8 +189,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 33.0
-- Championship AVI (C-AVI, 0-100): 72.4
-- Dynasty AVI (D-AVI, 0-100): 80.7
+- Championship AVI (C-AVI, 0-100): 66.4
+- Dynasty AVI (D-AVI, 0-100): 79.7
 - Projected PPR points: 222.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -206,8 +206,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 33.0
-- Championship AVI (C-AVI, 0-100): 56.8
-- Dynasty AVI (D-AVI, 0-100): 67.7
+- Championship AVI (C-AVI, 0-100): 56.9
+- Dynasty AVI (D-AVI, 0-100): 73.7
 - Projected PPR points: 157.3
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -224,7 +224,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 25.0
 - Championship AVI (C-AVI, 0-100): 45.5
-- Dynasty AVI (D-AVI, 0-100): 67.6
+- Dynasty AVI (D-AVI, 0-100): 66.9
 - Projected PPR points: 125.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -241,25 +241,25 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 23.0
 - Championship AVI (C-AVI, 0-100): 44.0
-- Dynasty AVI (D-AVI, 0-100): 73.4
+- Dynasty AVI (D-AVI, 0-100): 74.0
 - Projected PPR points: 94.8
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Cyrus Allen
-- Player name: Cyrus Allen
-- Player ID: 13413
+### PLAYER: Reggie Virgil
+- Player name: Reggie Virgil
+- Player ID: 13297
 - Current owner team: Badland Banditos 
 - Current owner roster ID: 7
 - Position: WR
 - Fantasy positions: ['WR']
-- NFL team: KC
+- NFL team: ARI
 - Active: True
 - Status: Active
-- Age: 23.0
+- Age: 22.0
 - Championship AVI (C-AVI, 0-100): 17.7
-- Dynasty AVI (D-AVI, 0-100): 54.5
-- Projected PPR points: 94.5
+- Dynasty AVI (D-AVI, 0-100): 32.7
+- Projected PPR points: 26.1
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -275,7 +275,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Inactive
 - Age: 31.0
 - Championship AVI (C-AVI, 0-100): 0.0
-- Dynasty AVI (D-AVI, 0-100): 67.9
+- Dynasty AVI (D-AVI, 0-100): 67.5
 - Projected PPR points: 213.8
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -308,8 +308,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 23.0
-- Championship AVI (C-AVI, 0-100): 75.0
-- Dynasty AVI (D-AVI, 0-100): 90.2
+- Championship AVI (C-AVI, 0-100): 87.4
+- Dynasty AVI (D-AVI, 0-100): 92.2
 - Projected PPR points: 226.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -326,25 +326,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 27.0
 - Championship AVI (C-AVI, 0-100): 16.8
-- Dynasty AVI (D-AVI, 0-100): 59.8
+- Dynasty AVI (D-AVI, 0-100): 64.6
 - Projected PPR points: 122.3
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Evan Engram
-- Player name: Evan Engram
-- Player ID: 4066
-- Current owner team: Badland Banditos 
-- Current owner roster ID: 7
-- Position: TE
-- Fantasy positions: ['TE']
-- NFL team: DEN
-- Active: True
-- Status: Active
-- Age: 32.0
-- Championship AVI (C-AVI, 0-100): 15.0
-- Dynasty AVI (D-AVI, 0-100): 58.1
-- Projected PPR points: 70.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -365,17 +348,17 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: kicker
 - Valuation status: EXCLUDED_FROM_AVI
 
-### PLAYER: Anthony Hill Jr.
-- Player name: Anthony Hill Jr.
-- Player ID: 13365
+### PLAYER: Quincy Williams
+- Player name: Quincy Williams
+- Player ID: 6214
 - Current owner team: Badland Banditos 
 - Current owner roster ID: 7
 - Position: LB
 - Fantasy positions: ['LB']
-- NFL team: TEN
+- NFL team: CLE
 - Active: True
 - Status: Active
-- Age: 21.0
+- Age: 30.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None
@@ -410,6 +393,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 30.0
+- Championship AVI (C-AVI, 0-100): None
+- Dynasty AVI (D-AVI, 0-100): None
+- Projected PPR points: None
+- Category: idp
+- Valuation status: EXCLUDED_FROM_AVI
+
+### PLAYER: Tykee Smith
+- Player name: Tykee Smith
+- Player ID: 11705
+- Current owner team: Badland Banditos 
+- Current owner roster ID: 7
+- Position: DB
+- Fantasy positions: ['DB']
+- NFL team: TB
+- Active: True
+- Status: Active
+- Age: 25.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None

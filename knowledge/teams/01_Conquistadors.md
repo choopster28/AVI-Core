@@ -8,35 +8,35 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner display name: Thecan
 - Owner ID: 736993578450030592
 - Division: 1
-- Waiver position: 13
-- Last updated from Sleeper exports: 2026-12-09
+- Waiver position: 15
+- Last updated from Sleeper exports: 2026-12-10
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
 - total_players: 22
-- offense: 17
+- offense: 18
 - kickers: 1
-- idp: 4
+- idp: 3
 - other: 0
 - keepers: 1
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 659.6
-- championship_lineup_c_avi_avg: 82.45
-- offensive_roster_c_avi_sum: 773.3
-- offensive_roster_c_avi_avg: 48.33
-- offensive_roster_d_avi_sum: 1240.5
-- offensive_roster_d_avi_avg: 77.53
+- championship_lineup_c_avi_sum: 658.3
+- championship_lineup_c_avi_avg: 82.29
+- offensive_roster_c_avi_sum: 772.4
+- offensive_roster_c_avi_avg: 45.44
+- offensive_roster_d_avi_sum: 1256.8
+- offensive_roster_d_avi_avg: 73.93
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Josh Allen | C-AVI: 88.7 | D-AVI: 91.4
 - RB: Bijan Robinson | C-AVI: 91.6 | D-AVI: 96.8
-- RB: Jonathan Taylor | C-AVI: 84.0 | D-AVI: 93.7
-- WR: George Pickens | C-AVI: 88.9 | D-AVI: 93.6
-- WR: Matthew Golden | C-AVI: 81.4 | D-AVI: 90.6
-- TE: Isaiah Likely | C-AVI: 85.7 | D-AVI: 88.1
-- FLEX: Harold Fannin Jr. | C-AVI: 77.4 | D-AVI: 87.9
+- RB: Jonathan Taylor | C-AVI: 84.0 | D-AVI: 93.3
+- WR: George Pickens | C-AVI: 88.9 | D-AVI: 93.3
+- WR: Matthew Golden | C-AVI: 81.5 | D-AVI: 91.0
+- TE: Isaiah Likely | C-AVI: 85.8 | D-AVI: 88.4
+- FLEX: Harold Fannin Jr. | C-AVI: 75.9 | D-AVI: 88.4
 - FLEX: Breece Hall | C-AVI: 61.9 | D-AVI: 87.9
 
 ## Current Roster — All Player Cards
@@ -88,7 +88,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 27.0
 - Championship AVI (C-AVI, 0-100): 84.0
-- Dynasty AVI (D-AVI, 0-100): 93.7
+- Dynasty AVI (D-AVI, 0-100): 93.3
 - Projected PPR points: 272.3
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -121,9 +121,26 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 25.0
-- Championship AVI (C-AVI, 0-100): 17.7
-- Dynasty AVI (D-AVI, 0-100): 67.0
+- Championship AVI (C-AVI, 0-100): 17.8
+- Dynasty AVI (D-AVI, 0-100): 68.2
 - Projected PPR points: 72.7
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Audric Estime
+- Player name: Audric Estime
+- Player ID: 11579
+- Current owner team: Conquistadors
+- Current owner roster ID: 1
+- Position: RB
+- Fantasy positions: ['RB']
+- NFL team: NO
+- Active: True
+- Status: Active
+- Age: 23.0
+- Championship AVI (C-AVI, 0-100): 17.7
+- Dynasty AVI (D-AVI, 0-100): 48.2
+- Projected PPR points: 22.6
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -139,7 +156,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 25.0
 - Championship AVI (C-AVI, 0-100): 16.1
-- Dynasty AVI (D-AVI, 0-100): 56.3
+- Dynasty AVI (D-AVI, 0-100): 57.6
 - Projected PPR points: 52.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -156,7 +173,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Inactive
 - Age: 25.0
 - Championship AVI (C-AVI, 0-100): 0.0
-- Dynasty AVI (D-AVI, 0-100): 79.3
+- Dynasty AVI (D-AVI, 0-100): 79.6
 - Projected PPR points: 257.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -173,7 +190,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 25.0
 - Championship AVI (C-AVI, 0-100): 88.9
-- Dynasty AVI (D-AVI, 0-100): 93.6
+- Dynasty AVI (D-AVI, 0-100): 93.3
 - Projected PPR points: 245.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -189,8 +206,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 23.0
-- Championship AVI (C-AVI, 0-100): 81.4
-- Dynasty AVI (D-AVI, 0-100): 90.6
+- Championship AVI (C-AVI, 0-100): 81.5
+- Dynasty AVI (D-AVI, 0-100): 91.0
 - Projected PPR points: 170.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -207,25 +224,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 28.0
 - Championship AVI (C-AVI, 0-100): 47.5
-- Dynasty AVI (D-AVI, 0-100): 60.6
+- Dynasty AVI (D-AVI, 0-100): 62.2
 - Projected PPR points: 110.6
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Calvin Ridley
-- Player name: Calvin Ridley
-- Player ID: 4981
-- Current owner team: Conquistadors
-- Current owner roster ID: 1
-- Position: WR
-- Fantasy positions: ['WR']
-- NFL team: TEN
-- Active: True
-- Status: Active
-- Age: 31.0
-- Championship AVI (C-AVI, 0-100): 17.4
-- Dynasty AVI (D-AVI, 0-100): 51.5
-- Projected PPR points: 77.3
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -241,7 +241,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 24.0
 - Championship AVI (C-AVI, 0-100): 15.0
-- Dynasty AVI (D-AVI, 0-100): 45.8
+- Dynasty AVI (D-AVI, 0-100): 47.0
 - Projected PPR points: 41.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -258,7 +258,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Inactive
 - Age: 23.0
 - Championship AVI (C-AVI, 0-100): 0.0
-- Dynasty AVI (D-AVI, 0-100): 68.2
+- Dynasty AVI (D-AVI, 0-100): 69.8
 - Projected PPR points: 128.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -279,6 +279,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Projected PPR points: 312.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Xavier Restrepo
+- Player name: Xavier Restrepo
+- Player ID: 12520
+- Current owner team: Conquistadors
+- Current owner roster ID: 1
+- Position: WR
+- Fantasy positions: ['WR']
+- NFL team: TEN
+- Active: True
+- Status: Active
+- Age: 24.0
+- Championship AVI (C-AVI, 0-100): 0.0
+- Dynasty AVI (D-AVI, 0-100): 11.9
+- Projected PPR points: None
+- Category: offense
+- Valuation status: INACTIVE_UNRANKED
 
 ### PLAYER: Simi Fehoko
 - Player name: Simi Fehoko
@@ -308,8 +325,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 26.0
-- Championship AVI (C-AVI, 0-100): 85.7
-- Dynasty AVI (D-AVI, 0-100): 88.1
+- Championship AVI (C-AVI, 0-100): 85.8
+- Dynasty AVI (D-AVI, 0-100): 88.4
 - Projected PPR points: 157.3
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -325,8 +342,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 22.0
-- Championship AVI (C-AVI, 0-100): 77.4
-- Dynasty AVI (D-AVI, 0-100): 87.9
+- Championship AVI (C-AVI, 0-100): 75.9
+- Dynasty AVI (D-AVI, 0-100): 88.4
 - Projected PPR points: 180.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -348,34 +365,17 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: kicker
 - Valuation status: EXCLUDED_FROM_AVI
 
-### PLAYER: Andrew Van Ginkel
-- Player name: Andrew Van Ginkel
-- Player ID: 6183
+### PLAYER: Carl Granderson
+- Player name: Carl Granderson
+- Player ID: 5912
 - Current owner team: Conquistadors
 - Current owner roster ID: 1
-- Position: LB
+- Position: DL
 - Fantasy positions: ['DL', 'LB']
-- NFL team: MIN
-- Active: True
-- Status: Inactive
-- Age: 31.0
-- Championship AVI (C-AVI, 0-100): None
-- Dynasty AVI (D-AVI, 0-100): None
-- Projected PPR points: None
-- Category: idp
-- Valuation status: EXCLUDED_FROM_AVI
-
-### PLAYER: Bobby Okereke
-- Player name: Bobby Okereke
-- Player ID: 5944
-- Current owner team: Conquistadors
-- Current owner roster ID: 1
-- Position: LB
-- Fantasy positions: ['LB']
-- NFL team: CAR
+- NFL team: NO
 - Active: True
 - Status: Active
-- Age: 30.0
+- Age: 29.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None
@@ -399,17 +399,17 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: idp
 - Valuation status: EXCLUDED_FROM_AVI
 
-### PLAYER: Devon Witherspoon
-- Player name: Devon Witherspoon
-- Player ID: 10891
+### PLAYER: Jeremy Chinn
+- Player name: Jeremy Chinn
+- Player ID: 7016
 - Current owner team: Conquistadors
 - Current owner roster ID: 1
 - Position: DB
-- Fantasy positions: ['DB']
-- NFL team: SEA
+- Fantasy positions: ['DB', 'LB']
+- NFL team: LV
 - Active: True
 - Status: Active
-- Age: 25.0
+- Age: 28.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None
