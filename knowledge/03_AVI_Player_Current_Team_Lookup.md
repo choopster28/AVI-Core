@@ -316,6 +316,14 @@ Retrieval purpose: identify whether a player is rostered or available. For roste
 - Current owner roster ID: 6
 - Team file: 06_Lightskin_Legends.md
 
+## PLAYER LOOKUP: Chris Godwin Jr.
+- Player name: Chris Godwin Jr.
+- Player ID: 4037
+- Position: WR
+- Current owner team: Lightskin Legends ✊🏽
+- Current owner roster ID: 6
+- Team file: 06_Lightskin_Legends.md
+
 ## PLAYER LOOKUP: Chris Olave
 - Player name: Chris Olave
 - Player ID: 8144
@@ -1260,14 +1268,6 @@ Retrieval purpose: identify whether a player is rostered or available. For roste
 - Current owner roster ID: 6
 - Team file: 06_Lightskin_Legends.md
 
-## PLAYER LOOKUP: Kyle Williams
-- Player name: Kyle Williams
-- Player ID: 12547
-- Position: WR
-- Current owner team: Lightskin Legends ✊🏽
-- Current owner roster ID: 6
-- Team file: 06_Lightskin_Legends.md
-
 ## PLAYER LOOKUP: Kyren Williams
 - Player name: Kyren Williams
 - Player ID: 8150
@@ -2079,15 +2079,6 @@ Retrieval purpose: identify whether a player is rostered or available. For roste
 - Dynasty AVI (D-AVI, 0-100): 40.9
 - Availability: available
 
-## AVAILABLE PLAYER: Chris Godwin Jr.
-- Player name: Chris Godwin Jr.
-- Player ID: 4037
-- Position: WR
-- NFL team: TB
-- Championship AVI (C-AVI, 0-100): 20.8
-- Dynasty AVI (D-AVI, 0-100): 62.1
-- Availability: available
-
 ## AVAILABLE PLAYER: Jack Bech
 - Player name: Jack Bech
 - Player ID: 12483
@@ -2473,6 +2464,15 @@ Retrieval purpose: identify whether a player is rostered or available. For roste
 - NFL team: PHI
 - Championship AVI (C-AVI, 0-100): 14.8
 - Dynasty AVI (D-AVI, 0-100): 51.9
+- Availability: available
+
+## AVAILABLE PLAYER: Kyle Williams
+- Player name: Kyle Williams
+- Player ID: 12547
+- Position: WR
+- NFL team: NE
+- Championship AVI (C-AVI, 0-100): 14.7
+- Dynasty AVI (D-AVI, 0-100): 54.7
 - Availability: available
 
 ## AVAILABLE PLAYER: Noah Gray

@@ -111,18 +111,6 @@
     {
       "active": true,
       "availability": "available",
-      "avi_id": "AVI-00004037",
-      "c_avi": 20.8,
-      "d_avi": 62.1,
-      "nfl_team": "TB",
-      "player_name": "Chris Godwin Jr.",
-      "position": "WR",
-      "sleeper_id": "4037",
-      "status": "Active"
-    },
-    {
-      "active": true,
-      "availability": "available",
       "avi_id": "AVI-00012483",
       "c_avi": 20.8,
       "d_avi": 55.6,
@@ -634,6 +622,18 @@
       "player_name": "Will Shipley",
       "position": "RB",
       "sleeper_id": "11577",
+      "status": "Active"
+    },
+    {
+      "active": true,
+      "availability": "available",
+      "avi_id": "AVI-00012547",
+      "c_avi": 14.7,
+      "d_avi": 54.7,
+      "nfl_team": "NE",
+      "player_name": "Kyle Williams",
+      "position": "WR",
+      "sleeper_id": "12547",
       "status": "Active"
     },
     {
@@ -3381,6 +3381,22 @@
     {
       "active": true,
       "availability": "rostered",
+      "avi_id": "AVI-00004037",
+      "c_avi": 20.8,
+      "d_avi": 62.1,
+      "nfl_team": "TB",
+      "owner_id": "872509429436829696",
+      "player_name": "Chris Godwin Jr.",
+      "position": "WR",
+      "roster_id": 6,
+      "sleeper_id": "4037",
+      "status": "Active",
+      "team_file": "06_Lightskin_Legends.md",
+      "team_name": "Lightskin Legends ✊🏽"
+    },
+    {
+      "active": true,
+      "availability": "rostered",
       "avi_id": "AVI-00008144",
       "c_avi": 83.5,
       "d_avi": 94.2,
@@ -5262,22 +5278,6 @@
       "position": "TE",
       "roster_id": 6,
       "sleeper_id": "7553",
-      "status": "Active",
-      "team_file": "06_Lightskin_Legends.md",
-      "team_name": "Lightskin Legends ✊🏽"
-    },
-    {
-      "active": true,
-      "availability": "rostered",
-      "avi_id": "AVI-00012547",
-      "c_avi": 14.7,
-      "d_avi": 54.7,
-      "nfl_team": "NE",
-      "owner_id": "872509429436829696",
-      "player_name": "Kyle Williams",
-      "position": "WR",
-      "roster_id": 6,
-      "sleeper_id": "12547",
       "status": "Active",
       "team_file": "06_Lightskin_Legends.md",
       "team_name": "Lightskin Legends ✊🏽"

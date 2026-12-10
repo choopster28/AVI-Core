@@ -19375,6 +19375,39 @@
     "_avi_season": 2026,
     "_avi_transaction_week": 14,
     "adds": {
+      "4037": 6
+    },
+    "consenter_ids": [
+      6
+    ],
+    "created": 1796825151134,
+    "creator": "872509429436829696",
+    "draft_picks": [],
+    "drops": {
+      "12547": 6
+    },
+    "leg": 14,
+    "metadata": {
+      "notes": "Your waiver claim was processed successfully!"
+    },
+    "roster_ids": [
+      6
+    ],
+    "settings": {
+      "seq": 0,
+      "waiver_bid": 5
+    },
+    "status": "complete",
+    "status_updated": 1796887426420,
+    "transaction_id": "1436392428486557696",
+    "type": "waiver",
+    "waiver_budget": []
+  },
+  {
+    "_avi_league_id": "1312185568032997376",
+    "_avi_season": 2026,
+    "_avi_transaction_week": 14,
+    "adds": {
       "5912": 1
     },
     "consenter_ids": [
@@ -19508,6 +19541,37 @@
     "status_updated": 1796806662509,
     "transaction_id": "1436314881572757504",
     "type": "free_agent",
+    "waiver_budget": []
+  },
+  {
+    "_avi_league_id": "1312185568032997376",
+    "_avi_season": 2026,
+    "_avi_transaction_week": 14,
+    "adds": {
+      "4037": 10
+    },
+    "consenter_ids": [
+      10
+    ],
+    "created": 1796806574575,
+    "creator": "308805697879937024",
+    "draft_picks": [],
+    "drops": null,
+    "leg": 14,
+    "metadata": {
+      "notes": "This player was claimed by another owner."
+    },
+    "roster_ids": [
+      10
+    ],
+    "settings": {
+      "seq": 1,
+      "waiver_bid": 1
+    },
+    "status": "failed",
+    "status_updated": 1796887426420,
+    "transaction_id": "1436314512754999296",
+    "type": "waiver",
     "waiver_budget": []
   }
 ]
