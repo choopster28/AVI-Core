@@ -8,7 +8,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner display name: Mentomorii
 - Owner ID: 992908759074680832
 - Division: 3
-- Waiver position: 13
+- Waiver position: 12
 - Last updated from Sleeper exports: 2026-12-10
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
@@ -23,8 +23,8 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Raw Team Score Inputs, Not Static Rankings
 - championship_lineup_c_avi_sum: 530.6
 - championship_lineup_c_avi_avg: 66.33
-- offensive_roster_c_avi_sum: 686.1
-- offensive_roster_c_avi_avg: 38.12
+- offensive_roster_c_avi_sum: 686.0
+- offensive_roster_c_avi_avg: 38.11
 - offensive_roster_d_avi_sum: 1324.2
 - offensive_roster_d_avi_avg: 73.57
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
@@ -155,7 +155,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 22.0
-- Championship AVI (C-AVI, 0-100): 21.9
+- Championship AVI (C-AVI, 0-100): 21.8
 - Dynasty AVI (D-AVI, 0-100): 57.6
 - Projected PPR points: 30.1
 - Category: offense

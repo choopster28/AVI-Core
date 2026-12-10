@@ -8,7 +8,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner display name: awang1900
 - Owner ID: 986498458162970624
 - Division: 3
-- Waiver position: 9
+- Waiver position: 8
 - Last updated from Sleeper exports: 2026-12-10
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
@@ -21,9 +21,9 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 527.2
-- championship_lineup_c_avi_avg: 65.90
-- offensive_roster_c_avi_sum: 722.6
+- championship_lineup_c_avi_sum: 527.1
+- championship_lineup_c_avi_avg: 65.89
+- offensive_roster_c_avi_sum: 722.5
 - offensive_roster_c_avi_avg: 48.17
 - offensive_roster_d_avi_sum: 1153.9
 - offensive_roster_d_avi_avg: 76.93
@@ -32,7 +32,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Patrick Mahomes | C-AVI: 62.7 | D-AVI: 80.6
 - RB: Josh Jacobs | C-AVI: 47.2 | D-AVI: 76.8
-- RB: Cam Skattebo | C-AVI: 46.5 | D-AVI: 80.1
+- RB: Cam Skattebo | C-AVI: 46.4 | D-AVI: 80.1
 - WR: Jaxon Smith-Njigba | C-AVI: 98.5 | D-AVI: 99.7
 - WR: Malik Nabers | C-AVI: 76.6 | D-AVI: 94.6
 - TE: Trey McBride | C-AVI: 92.9 | D-AVI: 92.7
@@ -104,7 +104,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 24.0
-- Championship AVI (C-AVI, 0-100): 46.5
+- Championship AVI (C-AVI, 0-100): 46.4
 - Dynasty AVI (D-AVI, 0-100): 80.1
 - Projected PPR points: 201.2
 - Category: offense

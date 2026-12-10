@@ -8,7 +8,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner display name: Burnfaze
 - Owner ID: 990097041671892992
 - Division: 4
-- Waiver position: 12
+- Waiver position: 11
 - Last updated from Sleeper exports: 2026-12-10
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
@@ -21,10 +21,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 428.7
-- championship_lineup_c_avi_avg: 53.59
-- offensive_roster_c_avi_sum: 572.2
-- offensive_roster_c_avi_avg: 40.87
+- championship_lineup_c_avi_sum: 428.6
+- championship_lineup_c_avi_avg: 53.58
+- offensive_roster_c_avi_sum: 572.1
+- offensive_roster_c_avi_avg: 40.86
 - offensive_roster_d_avi_sum: 1019.7
 - offensive_roster_d_avi_avg: 72.84
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
@@ -32,7 +32,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Bo Nix | C-AVI: 23.5 | D-AVI: 67.4
 - RB: Kyren Williams | C-AVI: 73.3 | D-AVI: 87.9
-- RB: Aaron Jones Sr. | C-AVI: 47.8 | D-AVI: 70.8
+- RB: Aaron Jones Sr. | C-AVI: 47.7 | D-AVI: 70.8
 - WR: Christian Watson | C-AVI: 85.9 | D-AVI: 91.5
 - WR: Jameson Williams | C-AVI: 68.1 | D-AVI: 86.6
 - TE: Juwan Johnson | C-AVI: 29.6 | D-AVI: 70.1
@@ -104,7 +104,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 32.0
-- Championship AVI (C-AVI, 0-100): 47.8
+- Championship AVI (C-AVI, 0-100): 47.7
 - Dynasty AVI (D-AVI, 0-100): 70.8
 - Projected PPR points: 137.1
 - Category: offense

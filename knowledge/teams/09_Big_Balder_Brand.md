@@ -8,7 +8,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner display name: Choopski
 - Owner ID: 863881053000011776
 - Division: 1
-- Waiver position: 14
+- Waiver position: 13
 - Last updated from Sleeper exports: 2026-12-10
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
@@ -23,7 +23,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Raw Team Score Inputs, Not Static Rankings
 - championship_lineup_c_avi_sum: 553.5
 - championship_lineup_c_avi_avg: 69.19
-- offensive_roster_c_avi_sum: 727.9
+- offensive_roster_c_avi_sum: 728.0
 - offensive_roster_c_avi_avg: 40.44
 - offensive_roster_d_avi_sum: 1330.0
 - offensive_roster_d_avi_avg: 73.89
@@ -87,7 +87,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 26.0
-- Championship AVI (C-AVI, 0-100): 23.9
+- Championship AVI (C-AVI, 0-100): 24.0
 - Dynasty AVI (D-AVI, 0-100): 54.1
 - Projected PPR points: 12.4
 - Category: offense

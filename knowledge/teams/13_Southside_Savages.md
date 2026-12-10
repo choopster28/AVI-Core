@@ -8,7 +8,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner display name: GGEZGoNext
 - Owner ID: 998253660243054592
 - Division: 2
-- Waiver position: 8
+- Waiver position: 7
 - Last updated from Sleeper exports: 2026-12-10
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
@@ -23,8 +23,8 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Raw Team Score Inputs, Not Static Rankings
 - championship_lineup_c_avi_sum: 347.8
 - championship_lineup_c_avi_avg: 43.48
-- offensive_roster_c_avi_sum: 480.3
-- offensive_roster_c_avi_avg: 30.02
+- offensive_roster_c_avi_sum: 480.2
+- offensive_roster_c_avi_avg: 30.01
 - offensive_roster_d_avi_sum: 997.0
 - offensive_roster_d_avi_avg: 62.31
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
@@ -138,7 +138,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 25.0
-- Championship AVI (C-AVI, 0-100): 8.6
+- Championship AVI (C-AVI, 0-100): 8.5
 - Dynasty AVI (D-AVI, 0-100): 45.2
 - Projected PPR points: 10.5
 - Category: offense
