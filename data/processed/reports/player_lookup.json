@@ -27,18 +27,6 @@
     {
       "active": true,
       "availability": "available",
-      "avi_id": "AVI-00012498",
-      "c_avi": 24.5,
-      "d_avi": 64.4,
-      "nfl_team": "NYJ",
-      "player_name": "Mason Taylor",
-      "position": "TE",
-      "sleeper_id": "12498",
-      "status": "Active"
-    },
-    {
-      "active": true,
-      "availability": "available",
       "avi_id": "AVI-00013268",
       "c_avi": 24.1,
       "d_avi": 55.3,
@@ -975,6 +963,18 @@
     {
       "active": true,
       "availability": "available",
+      "avi_id": "AVI-00011647",
+      "c_avi": 13.4,
+      "d_avi": 61.9,
+      "nfl_team": "LAC",
+      "player_name": "Kimani Vidal",
+      "position": "RB",
+      "sleeper_id": "11647",
+      "status": "Active"
+    },
+    {
+      "active": true,
+      "availability": "available",
       "avi_id": "AVI-00008225",
       "c_avi": 13.3,
       "d_avi": 39.7,
@@ -1570,6 +1570,18 @@
       "player_name": "Mac Jones",
       "position": "QB",
       "sleeper_id": "7527",
+      "status": "Active"
+    },
+    {
+      "active": true,
+      "availability": "available",
+      "avi_id": "AVI-00004033",
+      "c_avi": 8.9,
+      "d_avi": 62.4,
+      "nfl_team": "LAC",
+      "player_name": "David Njoku",
+      "position": "TE",
+      "sleeper_id": "4033",
       "status": "Active"
     },
     {
@@ -2750,8 +2762,8 @@
     }
   ],
   "counts": {
-    "available_players": 229,
-    "rostered_players": 249
+    "available_players": 230,
+    "rostered_players": 248
   },
   "rostered_players": [
     {
@@ -3761,22 +3773,6 @@
       "status": "Inactive",
       "team_file": "03_Ravens_Regime.md",
       "team_name": "Ravens Regime "
-    },
-    {
-      "active": true,
-      "availability": "rostered",
-      "avi_id": "AVI-00004033",
-      "c_avi": 8.9,
-      "d_avi": 62.4,
-      "nfl_team": "LAC",
-      "owner_id": "986498458162970624",
-      "player_name": "David Njoku",
-      "position": "TE",
-      "roster_id": 11,
-      "sleeper_id": "4033",
-      "status": "Active",
-      "team_file": "11_Corgi_Loaf_Baking_Co.md",
-      "team_name": "Corgi Loaf Baking Co. "
     },
     {
       "active": true,
@@ -5205,22 +5201,6 @@
     {
       "active": true,
       "availability": "rostered",
-      "avi_id": "AVI-00011647",
-      "c_avi": 13.4,
-      "d_avi": 61.9,
-      "nfl_team": "LAC",
-      "owner_id": "736994691492519936",
-      "player_name": "Kimani Vidal",
-      "position": "RB",
-      "roster_id": 8,
-      "sleeper_id": "11647",
-      "status": "Active",
-      "team_file": "08_All_Hail_King_Jesus.md",
-      "team_name": "All Hail King Jesus"
-    },
-    {
-      "active": true,
-      "availability": "rostered",
       "avi_id": "AVI-00001166",
       "c_avi": 49.0,
       "d_avi": 62.4,
@@ -5505,6 +5485,22 @@
       "status": "Active",
       "team_file": "13_Southside_Savages.md",
       "team_name": "Southside Savages"
+    },
+    {
+      "active": true,
+      "availability": "rostered",
+      "avi_id": "AVI-00012498",
+      "c_avi": 24.5,
+      "d_avi": 64.4,
+      "nfl_team": "NYJ",
+      "owner_id": "986498458162970624",
+      "player_name": "Mason Taylor",
+      "position": "TE",
+      "roster_id": 11,
+      "sleeper_id": "12498",
+      "status": "Active",
+      "team_file": "11_Corgi_Loaf_Baking_Co.md",
+      "team_name": "Corgi Loaf Baking Co. "
     },
     {
       "active": true,
