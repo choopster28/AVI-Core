@@ -566,12 +566,12 @@
       }
     },
     {
-      "average": 18.3,
+      "average": 17.5,
       "filename": "kirk-cousins.php",
-      "games": 13,
+      "games": 14,
       "player_id": 11177,
       "player_name": "Kirk Cousins",
-      "points": 238.00000000000003,
+      "points": 244.54000000000002,
       "position_id": "QB",
       "team_id": "MIN",
       "weeks": {
@@ -580,6 +580,7 @@
         "11": 8.4,
         "12": 10.2,
         "13": 22.7,
+        "14": 6.5,
         "2": 21.2,
         "3": 22.2,
         "4": 23.6,
@@ -1011,18 +1012,19 @@
       }
     },
     {
-      "average": 9.6,
+      "average": 8.8,
       "filename": "tommy-devito.php",
-      "games": 5,
+      "games": 6,
       "player_id": 25746,
       "player_name": "Tommy DeVito",
-      "points": 47.8,
+      "points": 52.62,
       "position_id": "QB",
       "team_id": "NE",
       "weeks": {
         "10": 8.1,
         "12": 15.7,
         "13": 21.7,
+        "14": 4.8,
         "3": 1.4,
         "9": 0.8
       }

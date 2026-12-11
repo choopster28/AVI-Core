@@ -114,10 +114,10 @@
     {
       "average": 4.8,
       "filename": "dremont-jones.php",
-      "games": 11,
+      "games": 12,
       "player_id": 18212,
       "player_name": "Dre'Mont Jones",
-      "points": 52.25,
+      "points": 57.5,
       "position_id": "DT",
       "team_id": "NE",
       "weeks": {
@@ -125,6 +125,7 @@
         "10": 2.3,
         "12": 19.5,
         "13": 1.5,
+        "14": 5.3,
         "2": 0.8,
         "4": 0,
         "5": 6.3,
@@ -135,12 +136,12 @@
       }
     },
     {
-      "average": 4.5,
+      "average": 4.7,
       "filename": "milton-williams.php",
-      "games": 12,
+      "games": 13,
       "player_id": 23209,
       "player_name": "Milton Williams",
-      "points": 53.5,
+      "points": 60.5,
       "position_id": "DT",
       "team_id": "NE",
       "weeks": {
@@ -148,6 +149,7 @@
         "10": 12,
         "12": 4.5,
         "13": 1.5,
+        "14": 7,
         "2": 0.8,
         "3": 6,
         "4": 0,
@@ -181,12 +183,12 @@
       }
     },
     {
-      "average": 3.8,
+      "average": 3.6,
       "filename": "cory-durden.php",
-      "games": 12,
+      "games": 13,
       "player_id": 25783,
       "player_name": "Cory Durden",
-      "points": 45.75,
+      "points": 47.25,
       "position_id": "DT",
       "team_id": "NE",
       "weeks": {
@@ -194,6 +196,7 @@
         "10": 2.3,
         "12": 5.3,
         "13": 0.8,
+        "14": 1.5,
         "2": 1.5,
         "3": 0,
         "4": 2.3,
@@ -205,9 +208,9 @@
       }
     },
     {
-      "average": 3,
+      "average": 2.7,
       "filename": "leonard-taylor-iii.php",
-      "games": 10,
+      "games": 11,
       "player_id": 26110,
       "player_name": "Leonard Taylor III",
       "points": 29.75,
@@ -218,6 +221,7 @@
         "10": 1.5,
         "12": 0.8,
         "13": 3,
+        "14": 0,
         "4": 0,
         "5": 8,
         "6": 4,
@@ -229,16 +233,17 @@
     {
       "average": 1.9,
       "filename": "joshua-farmer.php",
-      "games": 10,
+      "games": 11,
       "player_id": 27226,
       "player_name": "Joshua Farmer",
-      "points": 19.25,
+      "points": 20.75,
       "position_id": "DT",
       "team_id": "NE",
       "weeks": {
         "1": 0,
         "10": 0,
         "13": 2.3,
+        "14": 1.5,
         "2": 8.8,
         "3": 0.8,
         "4": 2.3,
@@ -2579,10 +2584,10 @@
     {
       "average": 4.5,
       "filename": "levi-drake-rodriguez.php",
-      "games": 12,
+      "games": 13,
       "player_id": 26502,
       "player_name": "Levi Drake Rodriguez",
-      "points": 54.25,
+      "points": 58.75,
       "position_id": "DT",
       "team_id": "MIN",
       "weeks": {
@@ -2591,6 +2596,7 @@
         "11": 2.3,
         "12": 3,
         "13": 3.8,
+        "14": 4.5,
         "2": 1.5,
         "3": 0.8,
         "4": 0,
@@ -2603,10 +2609,10 @@
     {
       "average": 1.5,
       "filename": "domonique-orange.php",
-      "games": 12,
+      "games": 13,
       "player_id": 28055,
       "player_name": "Domonique Orange",
-      "points": 17.5,
+      "points": 19.75,
       "position_id": "DT",
       "team_id": "MIN",
       "weeks": {
@@ -2615,6 +2621,7 @@
         "11": 3.8,
         "12": 0.8,
         "13": 0,
+        "14": 2.3,
         "2": 1.5,
         "3": 0,
         "4": 0,
@@ -2625,12 +2632,12 @@
       }
     },
     {
-      "average": 3.1,
+      "average": 3.4,
       "filename": "tyrion-ingramdawkins.php",
-      "games": 11,
+      "games": 12,
       "player_id": 27496,
       "player_name": "Tyrion Ingram-Dawkins",
-      "points": 33.75,
+      "points": 41,
       "position_id": "DT",
       "team_id": "MIN",
       "weeks": {
@@ -2638,6 +2645,7 @@
         "11": 1.5,
         "12": 6.3,
         "13": 3.8,
+        "14": 7.3,
         "2": 0.8,
         "3": 5.3,
         "4": 1.5,
@@ -3582,16 +3590,17 @@
     {
       "average": 1.4,
       "filename": "daquan-jones.php",
-      "games": 11,
+      "games": 12,
       "player_id": 12241,
       "player_name": "DaQuan Jones",
-      "points": 15.75,
+      "points": 16.5,
       "position_id": "DT",
       "team_id": "NE",
       "weeks": {
         "10": 3,
         "12": 1.5,
         "13": 0.8,
+        "14": 0.8,
         "2": 1.5,
         "3": 1.5,
         "4": 0.8,
@@ -4537,9 +4546,9 @@
       }
     },
     {
-      "average": 5.8,
+      "average": 4.8,
       "filename": "elijah-williams-dt.php",
-      "games": 5,
+      "games": 6,
       "player_id": 27913,
       "player_name": "Elijah Williams",
       "points": 28.75,
@@ -4550,6 +4559,7 @@
         "11": 4.8,
         "12": 1.5,
         "13": 0.8,
+        "14": 0,
         "9": 6
       }
     },
