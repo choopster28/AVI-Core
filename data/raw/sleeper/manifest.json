@@ -1,5 +1,5 @@
 {
-  "downloaded_at_utc": "2026-12-11T11:40:22.562447+00:00",
+  "downloaded_at_utc": "2026-12-11T22:41:08.016508+00:00",
   "record_counts": {
     "completed_trades": 87,
     "nfl_players": 12229
@@ -26,6 +26,6 @@
     2025,
     2026
   ],
-  "snapshot_id": "2026-12-11T11-40-22Z",
+  "snapshot_id": "2026-12-11T22-41-08Z",
   "status": "passed"
 }
