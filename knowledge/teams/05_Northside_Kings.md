@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 872351659366539264
 - Division: 1
 - Waiver position: 6
-- Last updated from Sleeper exports: 2026-12-10
+- Last updated from Sleeper exports: 2026-12-11
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -86,7 +86,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - NFL team: BAL
 - Active: True
 - Status: Active
-- Age: 33.0
+- Age: 34.0
 - Championship AVI (C-AVI, 0-100): 19.1
 - Dynasty AVI (D-AVI, 0-100): 51.9
 - Projected PPR points: 160.0

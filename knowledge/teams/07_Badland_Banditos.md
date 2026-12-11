@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 737531831641128960
 - Division: 3
 - Waiver position: 15
-- Last updated from Sleeper exports: 2026-12-10
+- Last updated from Sleeper exports: 2026-12-11
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,16 +21,16 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 4
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 631.3
-- championship_lineup_c_avi_avg: 78.91
-- offensive_roster_c_avi_sum: 800.9
-- offensive_roster_c_avi_avg: 50.06
-- offensive_roster_d_avi_sum: 1151.8
-- offensive_roster_d_avi_avg: 71.99
+- championship_lineup_c_avi_sum: 632.8
+- championship_lineup_c_avi_avg: 79.10
+- offensive_roster_c_avi_sum: 802.4
+- offensive_roster_c_avi_avg: 50.15
+- offensive_roster_d_avi_sum: 1152.1
+- offensive_roster_d_avi_avg: 72.01
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
-- QB: Joe Burrow | C-AVI: 92.2 | D-AVI: 89.4
+- QB: Joe Burrow | C-AVI: 93.7 | D-AVI: 89.7
 - RB: Kenneth Walker III | C-AVI: 93.6 | D-AVI: 96.5
 - RB: Bucky Irving | C-AVI: 84.3 | D-AVI: 92.1
 - WR: Ja'Marr Chase | C-AVI: 94.7 | D-AVI: 98.8
@@ -53,8 +53,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 30.0
-- Championship AVI (C-AVI, 0-100): 92.2
-- Dynasty AVI (D-AVI, 0-100): 89.4
+- Championship AVI (C-AVI, 0-100): 93.7
+- Dynasty AVI (D-AVI, 0-100): 89.7
 - Projected PPR points: 306.1
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

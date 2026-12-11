@@ -63,12 +63,12 @@
       }
     },
     {
-      "average": 14.4,
+      "average": 13.9,
       "filename": "rhamondre-stevenson.php",
-      "games": 12,
+      "games": 13,
       "player_id": 22726,
       "player_name": "Rhamondre Stevenson",
-      "points": 172.79999999999998,
+      "points": 180.29999999999998,
       "position_id": "RB",
       "team_id": "NE",
       "weeks": {
@@ -76,6 +76,7 @@
         "10": 1.5,
         "12": 42,
         "13": 15.6,
+        "14": 7.5,
         "2": 3.6,
         "3": 6.8,
         "4": 18.4,
@@ -87,12 +88,12 @@
       }
     },
     {
-      "average": 2.3,
+      "average": 2.1,
       "filename": "lan-larison.php",
-      "games": 6,
+      "games": 7,
       "player_id": 27498,
       "player_name": "Lan Larison",
-      "points": 14,
+      "points": 14.6,
       "position_id": "RB",
       "team_id": "NE",
       "weeks": {
@@ -100,17 +101,18 @@
         "10": 9.7,
         "12": 0.4,
         "13": 0,
+        "14": 0.6,
         "8": 0.6,
         "9": 0.4
       }
     },
     {
-      "average": 3.2,
+      "average": 3.1,
       "filename": "corey-kiner.php",
-      "games": 12,
+      "games": 13,
       "player_id": 22997,
       "player_name": "Corey Kiner",
-      "points": 38.9,
+      "points": 40,
       "position_id": "RB",
       "team_id": "NE",
       "weeks": {
@@ -118,6 +120,7 @@
         "10": 2.5,
         "12": 2.8,
         "13": 1.6,
+        "14": 1.1,
         "2": 0,
         "3": 3.7,
         "4": 0,
@@ -131,7 +134,7 @@
     {
       "average": 0.4,
       "filename": "reggie-gilliam.php",
-      "games": 7,
+      "games": 8,
       "player_id": 19844,
       "player_name": "Reggie Gilliam",
       "points": 3,
@@ -142,6 +145,7 @@
         "10": 1.6,
         "12": 0,
         "13": 0,
+        "14": 0,
         "2": 1.4,
         "3": 0,
         "4": 0
@@ -1592,12 +1596,12 @@
       }
     },
     {
-      "average": 7.8,
+      "average": 8.2,
       "filename": "jordan-mason.php",
-      "games": 8,
+      "games": 9,
       "player_id": 22969,
       "player_name": "Jordan Mason",
-      "points": 62.5,
+      "points": 73.5,
       "position_id": "RB",
       "team_id": "MIN",
       "weeks": {
@@ -1606,18 +1610,19 @@
         "11": 4.7,
         "12": 13.5,
         "13": 11.5,
+        "14": 11,
         "7": 6.8,
         "8": 2,
         "9": 6.2
       }
     },
     {
-      "average": 11.5,
+      "average": 11.3,
       "filename": "aaron-jones.php",
-      "games": 12,
+      "games": 13,
       "player_id": 16673,
       "player_name": "Aaron Jones Sr.",
-      "points": 137.5,
+      "points": 147.2,
       "position_id": "RB",
       "team_id": "MIN",
       "weeks": {
@@ -1626,6 +1631,7 @@
         "11": 11.3,
         "12": 14,
         "13": 16.8,
+        "14": 9.7,
         "2": 10.5,
         "3": 14.2,
         "4": 16.8,
@@ -1638,10 +1644,10 @@
     {
       "average": 1.2,
       "filename": "deejay-dallas.php",
-      "games": 12,
+      "games": 13,
       "player_id": 19521,
       "player_name": "DeeJay Dallas",
-      "points": 13.9,
+      "points": 16.1,
       "position_id": "RB",
       "team_id": "MIN",
       "weeks": {
@@ -1650,6 +1656,7 @@
         "11": 2,
         "12": 0,
         "13": 1.9,
+        "14": 2.2,
         "2": 3,
         "3": 0.2,
         "4": 2,

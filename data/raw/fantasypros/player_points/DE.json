@@ -94,12 +94,12 @@
       }
     },
     {
-      "average": 10,
+      "average": 9.6,
       "filename": "elijah-ponder-de.php",
-      "games": 12,
+      "games": 13,
       "player_id": 27734,
       "player_name": "Elijah Ponder",
-      "points": 119.75,
+      "points": 125,
       "position_id": "DE",
       "team_id": "NE",
       "weeks": {
@@ -107,6 +107,7 @@
         "10": 5.3,
         "12": 14.3,
         "13": 3,
+        "14": 5.3,
         "2": 27.5,
         "3": 4.3,
         "4": 15,
@@ -1679,12 +1680,12 @@
       }
     },
     {
-      "average": 8.9,
+      "average": 8.6,
       "filename": "dallas-turner.php",
-      "games": 12,
+      "games": 13,
       "player_id": 26097,
       "player_name": "Dallas Turner",
-      "points": 107.25,
+      "points": 111.5,
       "position_id": "DE",
       "team_id": "MIN",
       "weeks": {
@@ -1693,6 +1694,7 @@
         "11": 3.8,
         "12": 2.3,
         "13": 1.5,
+        "14": 4.3,
         "2": 19,
         "3": 5.8,
         "4": 19,
@@ -1703,12 +1705,12 @@
       }
     },
     {
-      "average": 8.3,
+      "average": 9.1,
       "filename": "jalen-redmond.php",
-      "games": 12,
+      "games": 13,
       "player_id": 25777,
       "player_name": "Jalen Redmond",
-      "points": 99.75,
+      "points": 118.25,
       "position_id": "DE",
       "team_id": "MIN",
       "weeks": {
@@ -1717,6 +1719,7 @@
         "11": 10.3,
         "12": 16.8,
         "13": 13.5,
+        "14": 18.5,
         "2": 10,
         "3": 3,
         "4": 3.8,
@@ -1892,7 +1895,7 @@
       "games": 12,
       "player_id": 22714,
       "player_name": "Odafe Oweh",
-      "points": 78.75,
+      "points": 79.5,
       "position_id": "DE",
       "team_id": "WAS",
       "weeks": {
@@ -1900,7 +1903,7 @@
         "10": 11.8,
         "11": 0,
         "12": 11,
-        "13": 1.5,
+        "13": 2.3,
         "2": 3,
         "3": 3.8,
         "4": 16,

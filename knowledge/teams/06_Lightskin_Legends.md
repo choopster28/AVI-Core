@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 872509429436829696
 - Division: 2
 - Waiver position: 16
-- Last updated from Sleeper exports: 2026-12-10
+- Last updated from Sleeper exports: 2026-12-11
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -23,10 +23,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Raw Team Score Inputs, Not Static Rankings
 - championship_lineup_c_avi_sum: 469.6
 - championship_lineup_c_avi_avg: 58.70
-- offensive_roster_c_avi_sum: 636.1
-- offensive_roster_c_avi_avg: 37.42
-- offensive_roster_d_avi_sum: 1182.9
-- offensive_roster_d_avi_avg: 69.58
+- offensive_roster_c_avi_sum: 634.6
+- offensive_roster_c_avi_avg: 37.33
+- offensive_roster_d_avi_sum: 1182.4
+- offensive_roster_d_avi_avg: 69.55
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -36,7 +36,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: Parker Washington | C-AVI: 76.0 | D-AVI: 91.2
 - WR: Ladd McConkey | C-AVI: 52.2 | D-AVI: 83.5
 - TE: Kyle Pitts Sr. | C-AVI: 33.7 | D-AVI: 77.9
-- FLEX: Travis Etienne Jr. | C-AVI: 39.3 | D-AVI: 77.6
+- FLEX: Travis Etienne Jr. | C-AVI: 39.3 | D-AVI: 77.3
 - FLEX: Josh Downs | C-AVI: 36.7 | D-AVI: 76.7
 
 ## Current Roster — All Player Cards
@@ -122,7 +122,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 27.0
 - Championship AVI (C-AVI, 0-100): 39.3
-- Dynasty AVI (D-AVI, 0-100): 77.6
+- Dynasty AVI (D-AVI, 0-100): 77.3
 - Projected PPR points: 207.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -308,8 +308,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 25.0
-- Championship AVI (C-AVI, 0-100): 16.6
-- Dynasty AVI (D-AVI, 0-100): 60.7
+- Championship AVI (C-AVI, 0-100): 15.1
+- Dynasty AVI (D-AVI, 0-100): 60.5
 - Projected PPR points: 85.1
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

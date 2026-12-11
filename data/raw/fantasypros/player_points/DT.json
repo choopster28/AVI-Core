@@ -2824,19 +2824,19 @@
       }
     },
     {
-      "average": 10.1,
+      "average": 10,
       "filename": "jalen-carter.php",
       "games": 12,
       "player_id": 24703,
       "player_name": "Jalen Carter",
-      "points": 121.5,
+      "points": 120,
       "position_id": "DT",
       "team_id": "PHI",
       "weeks": {
         "1": 7,
         "11": 2.3,
         "12": 11,
-        "13": 23.3,
+        "13": 21.8,
         "2": 8,
         "3": 6.3,
         "4": 0.8,
@@ -4618,7 +4618,7 @@
       "player_name": "Gabe Hall",
       "points": 8,
       "position_id": "DT",
-      "team_id": "FA",
+      "team_id": "PHI",
       "weeks": {
         "11": 8,
         "12": 0,

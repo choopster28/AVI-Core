@@ -9,32 +9,32 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 736994691492519936
 - Division: 4
 - Waiver position: 4
-- Last updated from Sleeper exports: 2026-12-10
+- Last updated from Sleeper exports: 2026-12-11
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
-- total_players: 22
-- offense: 14
+- total_players: 21
+- offense: 13
 - kickers: 1
 - idp: 7
 - other: 0
 - keepers: 1
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 585.9
-- championship_lineup_c_avi_avg: 73.24
-- offensive_roster_c_avi_sum: 675.1
-- offensive_roster_c_avi_avg: 51.93
-- offensive_roster_d_avi_sum: 972.5
-- offensive_roster_d_avi_avg: 74.81
+- championship_lineup_c_avi_sum: 590.4
+- championship_lineup_c_avi_avg: 73.80
+- offensive_roster_c_avi_sum: 666.2
+- offensive_roster_c_avi_avg: 55.52
+- offensive_roster_d_avi_sum: 912.8
+- offensive_roster_d_avi_avg: 76.07
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Brock Purdy | C-AVI: 83.0 | D-AVI: 87.0
-- RB: D'Andre Swift | C-AVI: 78.9 | D-AVI: 87.8
+- RB: D'Andre Swift | C-AVI: 78.9 | D-AVI: 88.2
 - RB: Tony Pollard | C-AVI: 70.6 | D-AVI: 80.0
 - WR: Amon-Ra St. Brown | C-AVI: 93.4 | D-AVI: 98.2
-- WR: Tee Higgins | C-AVI: 85.7 | D-AVI: 91.2
+- WR: Tee Higgins | C-AVI: 90.2 | D-AVI: 91.9
 - TE: Dallas Goedert | C-AVI: 44.3 | D-AVI: 73.0
 - FLEX: Justin Jefferson | C-AVI: 84.8 | D-AVI: 95.2
 - FLEX: Keenan Allen | C-AVI: 45.2 | D-AVI: 61.5
@@ -88,7 +88,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 27.0
 - Championship AVI (C-AVI, 0-100): 78.9
-- Dynasty AVI (D-AVI, 0-100): 87.8
+- Dynasty AVI (D-AVI, 0-100): 88.2
 - Projected PPR points: 208.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -107,23 +107,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 70.6
 - Dynasty AVI (D-AVI, 0-100): 80.0
 - Projected PPR points: 160.1
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Kimani Vidal
-- Player name: Kimani Vidal
-- Player ID: 11647
-- Current owner team: All Hail King Jesus
-- Current owner roster ID: 8
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: LAC
-- Active: True
-- Status: Active
-- Age: 25.0
-- Championship AVI (C-AVI, 0-100): 13.4
-- Dynasty AVI (D-AVI, 0-100): 61.9
-- Projected PPR points: 60.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -156,7 +139,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 25.0
 - Championship AVI (C-AVI, 0-100): 0.0
-- Dynasty AVI (D-AVI, 0-100): 69.4
+- Dynasty AVI (D-AVI, 0-100): 70.5
 - Projected PPR points: 67.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -189,8 +172,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 27.0
-- Championship AVI (C-AVI, 0-100): 85.7
-- Dynasty AVI (D-AVI, 0-100): 91.2
+- Championship AVI (C-AVI, 0-100): 90.2
+- Dynasty AVI (D-AVI, 0-100): 91.9
 - Projected PPR points: 224.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

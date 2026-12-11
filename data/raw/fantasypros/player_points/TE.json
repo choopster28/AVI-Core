@@ -114,12 +114,12 @@
       }
     },
     {
-      "average": 8.7,
+      "average": 8.6,
       "filename": "hunter-henry.php",
-      "games": 12,
+      "games": 13,
       "player_id": 15561,
       "player_name": "Hunter Henry",
-      "points": 104.39999999999999,
+      "points": 111.69999999999999,
       "position_id": "TE",
       "team_id": "NE",
       "weeks": {
@@ -127,6 +127,7 @@
         "10": 4.2,
         "12": 8.8,
         "13": 11.3,
+        "14": 7.3,
         "2": 7,
         "3": 1.5,
         "4": 11.2,
@@ -140,7 +141,7 @@
     {
       "average": 0,
       "filename": "cameron-latu.php",
-      "games": 12,
+      "games": 13,
       "player_id": 24331,
       "player_name": "Cameron Latu",
       "points": 0,
@@ -151,6 +152,7 @@
         "10": 0,
         "12": 0,
         "13": 0,
+        "14": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -1911,12 +1913,12 @@
       }
     },
     {
-      "average": 11.5,
+      "average": 11.4,
       "filename": "tj-hockenson.php",
-      "games": 11,
+      "games": 12,
       "player_id": 18290,
       "player_name": "T.J. Hockenson",
-      "points": 126.39999999999999,
+      "points": 136.2,
       "position_id": "TE",
       "team_id": "MIN",
       "weeks": {
@@ -1924,6 +1926,7 @@
         "11": 11.5,
         "12": 18.3,
         "13": 10.8,
+        "14": 9.8,
         "2": 5.9,
         "3": 3.1,
         "4": 24.9,
@@ -2824,12 +2827,12 @@
       }
     },
     {
-      "average": 1.2,
+      "average": 1.7,
       "filename": "ben-yurosek.php",
-      "games": 8,
+      "games": 9,
       "player_id": 27843,
       "player_name": "Ben Yurosek",
-      "points": 9.3,
+      "points": 15.100000000000001,
       "position_id": "TE",
       "team_id": "MIN",
       "weeks": {
@@ -2837,6 +2840,7 @@
         "11": 0,
         "12": 2.2,
         "13": 0,
+        "14": 5.8,
         "5": 2,
         "7": 0,
         "8": 3.4,

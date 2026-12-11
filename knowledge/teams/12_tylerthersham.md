@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 1002040303710224384
 - Division: 4
 - Waiver position: 5
-- Last updated from Sleeper exports: 2026-12-10
+- Last updated from Sleeper exports: 2026-12-11
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 240.3
-- championship_lineup_c_avi_avg: 30.04
-- offensive_roster_c_avi_sum: 329.1
-- offensive_roster_c_avi_avg: 23.51
-- offensive_roster_d_avi_sum: 895.9
-- offensive_roster_d_avi_avg: 63.99
+- championship_lineup_c_avi_sum: 243.3
+- championship_lineup_c_avi_avg: 30.41
+- offensive_roster_c_avi_sum: 332.1
+- offensive_roster_c_avi_avg: 23.72
+- offensive_roster_d_avi_sum: 896.4
+- offensive_roster_d_avi_avg: 64.03
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -35,7 +35,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Rachaad White | C-AVI: 20.6 | D-AVI: 65.9
 - WR: Jalen Coker | C-AVI: 59.3 | D-AVI: 81.8
 - WR: Jauan Jennings | C-AVI: 18.7 | D-AVI: 54.2
-- TE: Brenton Strange | C-AVI: 44.0 | D-AVI: 77.9
+- TE: Brenton Strange | C-AVI: 47.0 | D-AVI: 78.4
 - FLEX: Chig Okonkwo | C-AVI: 20.4 | D-AVI: 71.5
 - FLEX: Keaton Mitchell | C-AVI: 18.2 | D-AVI: 61.1
 
@@ -257,8 +257,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 25.0
-- Championship AVI (C-AVI, 0-100): 44.0
-- Dynasty AVI (D-AVI, 0-100): 77.9
+- Championship AVI (C-AVI, 0-100): 47.0
+- Dynasty AVI (D-AVI, 0-100): 78.4
 - Projected PPR points: 161.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

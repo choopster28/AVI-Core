@@ -2601,29 +2601,10 @@
       "Tee Higgins"
     ],
     "avi_id": "AVI-00006801",
-    "c_avi": 85.7,
-    "c_avi_availability_adjustment": {
-      "adjusted_c_avi": 85.7,
-      "amount": -4.5,
-      "availability_ceiling": 95.0,
-      "base_c_avi": 90.2,
-      "championship_horizon_end_week": 17,
-      "current_week": 14,
-      "expected_missed_weeks": 0.2,
-      "missed_games_beyond_bye": 2,
-      "ongoing_injury_risk_points": 4.5,
-      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
-      "projection_aware": true,
-      "reason_code": "questionable",
-      "status": "questionable active",
-      "status_source": "sleeper"
-    },
+    "c_avi": 90.2,
     "canonical_name": "Tee Higgins",
     "components": {
       "age_career_horizon": null,
-      "base_c_avi_before_availability_adjustment": 90.2,
-      "c_avi_availability_adjustment": -4.5,
-      "c_avi_availability_ceiling": 95.0,
       "dynasty_market": 90.5940594059406,
       "elite_upside": 87.3,
       "health_outlook": null,
@@ -2632,17 +2613,16 @@
       "long_term_ceiling": 88.3,
       "long_term_security": null,
       "observed_production_component": 90.2,
-      "ongoing_injury_risk_points": 4.5,
       "player_points": 90.2,
       "position_liquidity": 100.0,
       "projection": 84.38426501035198,
       "public_market": 92.86333742863339,
       "redraft_market": 93.43065693430657
     },
-    "d_avi": 91.2,
+    "d_avi": 91.9,
     "data_sources": {
       "dynasty_market": "fantasypros",
-      "injury": "sleeper",
+      "injury": "fantasypros",
       "news": "fantasypros",
       "production": "sleeper",
       "projection": "sleeper",
@@ -3801,29 +3781,10 @@
       "Joe Burrow"
     ],
     "avi_id": "AVI-00006770",
-    "c_avi": 92.2,
-    "c_avi_availability_adjustment": {
-      "adjusted_c_avi": 92.2,
-      "amount": -1.5,
-      "availability_ceiling": 95.0,
-      "base_c_avi": 93.7,
-      "championship_horizon_end_week": 17,
-      "current_week": 14,
-      "expected_missed_weeks": 0.2,
-      "missed_games_beyond_bye": 0,
-      "ongoing_injury_risk_points": 1.5,
-      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
-      "projection_aware": true,
-      "reason_code": "questionable",
-      "status": "questionable active",
-      "status_source": "sleeper"
-    },
+    "c_avi": 93.7,
     "canonical_name": "Joe Burrow",
     "components": {
       "age_career_horizon": null,
-      "base_c_avi_before_availability_adjustment": 93.7,
-      "c_avi_availability_adjustment": -1.5,
-      "c_avi_availability_ceiling": 95.0,
       "dynasty_market": 96.62921348314607,
       "elite_upside": 100.0,
       "health_outlook": null,
@@ -3832,17 +3793,16 @@
       "long_term_ceiling": 92.4,
       "long_term_security": null,
       "observed_production_component": 100.0,
-      "ongoing_injury_risk_points": 1.5,
       "player_points": 100.0,
       "position_liquidity": 60.0,
       "projection": 85.45290539721475,
       "public_market": 97.25687717938783,
       "redraft_market": 97.41379310344827
     },
-    "d_avi": 89.4,
+    "d_avi": 89.7,
     "data_sources": {
       "dynasty_market": "fantasypros",
-      "injury": "sleeper",
+      "injury": "fantasypros",
       "news": "fantasypros",
       "production": "sleeper",
       "projection": "sleeper",
@@ -3988,22 +3948,22 @@
       "base_c_avi_before_availability_adjustment": 80.4,
       "c_avi_availability_adjustment": -1.5,
       "c_avi_availability_ceiling": 95.0,
-      "dynasty_market": 89.88764044943821,
+      "dynasty_market": 90.4494382022472,
       "elite_upside": 66.0,
       "health_outlook": null,
       "injury_rebound_credit": 0.0,
       "league_context": 91.2,
-      "long_term_ceiling": 84.3,
+      "long_term_ceiling": 84.6,
       "long_term_security": null,
       "observed_production_component": 81.5,
       "ongoing_injury_risk_points": 1.5,
       "player_points": 81.5,
       "position_liquidity": 91.2,
       "projection": 74.8936067420141,
-      "public_market": 90.6657001328984,
+      "public_market": 90.77805968346019,
       "redraft_market": 90.86021505376344
     },
-    "d_avi": 87.8,
+    "d_avi": 88.2,
     "data_sources": {
       "dynasty_market": "fantasypros",
       "injury": "sleeper",
@@ -4437,48 +4397,28 @@
       "Jayden Daniels"
     ],
     "avi_id": "AVI-00011566",
-    "c_avi": 56.7,
-    "c_avi_availability_adjustment": {
-      "adjusted_c_avi": 56.7,
-      "amount": -4.5,
-      "availability_ceiling": 95.0,
-      "base_c_avi": 61.2,
-      "championship_horizon_end_week": 17,
-      "current_week": 14,
-      "expected_missed_weeks": 0.2,
-      "missed_games_beyond_bye": 2,
-      "ongoing_injury_risk_points": 4.5,
-      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
-      "projection_aware": true,
-      "reason_code": "questionable",
-      "status": "questionable active",
-      "status_source": "sleeper"
-    },
+    "c_avi": 47.9,
     "canonical_name": "Jayden Daniels",
     "components": {
       "age_career_horizon": null,
-      "base_c_avi_before_availability_adjustment": 61.2,
-      "c_avi_availability_adjustment": -4.5,
-      "c_avi_availability_ceiling": 95.0,
       "dynasty_market": 94.38202247191012,
       "elite_upside": 60.9,
       "health_outlook": null,
-      "injury_rebound_credit": 22.2,
+      "injury_rebound_credit": 0.0,
       "league_context": 60.0,
       "long_term_ceiling": 92.7,
       "long_term_security": null,
       "observed_production_component": 29.2,
-      "ongoing_injury_risk_points": 4.5,
-      "player_points": 51.4,
+      "player_points": 29.2,
       "position_liquidity": 60.0,
       "projection": 90.02809489514333,
       "public_market": 95.42812863231306,
       "redraft_market": 95.6896551724138
     },
-    "d_avi": 82.2,
+    "d_avi": 80.8,
     "data_sources": {
       "dynasty_market": "fantasypros",
-      "injury": "sleeper",
+      "injury": "fantasypros",
       "news": "fantasypros",
       "production": "sleeper",
       "projection": "sleeper",
@@ -4486,9 +4426,9 @@
     },
     "in_season_player_points": {
       "completed_through_week": 13,
-      "component_score": 51.4,
+      "component_score": 29.2,
       "games": 10,
-      "injury_rebound_credit": 22.2,
+      "injury_rebound_credit": 0.0,
       "observed_component_score": 29.2,
       "ppr_points_per_game": 16.35,
       "season_points": 163.52,
@@ -5326,78 +5266,6 @@
   {
     "active": true,
     "aliases": [
-      "Travis Etienne Jr."
-    ],
-    "avi_id": "AVI-00007543",
-    "c_avi": 39.3,
-    "canonical_name": "Travis Etienne Jr.",
-    "components": {
-      "age_career_horizon": null,
-      "dynasty_market": 84.26966292134831,
-      "elite_upside": 0.0,
-      "health_outlook": null,
-      "injury_rebound_credit": 0.0,
-      "league_context": 91.2,
-      "long_term_ceiling": 80.4,
-      "long_term_security": null,
-      "observed_production_component": 24.3,
-      "player_points": 24.3,
-      "position_liquidity": 91.2,
-      "projection": 74.02950688000676,
-      "public_market": 89.97221215416212,
-      "redraft_market": 91.39784946236558
-    },
-    "d_avi": 77.6,
-    "data_sources": {
-      "dynasty_market": "fantasypros",
-      "injury": "fantasypros",
-      "news": "fantasypros",
-      "production": "sleeper",
-      "projection": "sleeper",
-      "redraft_market": "fantasypros"
-    },
-    "in_season_player_points": {
-      "completed_through_week": 13,
-      "component_score": 24.3,
-      "games": 7,
-      "injury_rebound_credit": 0.0,
-      "observed_component_score": 24.3,
-      "ppr_points_per_game": 10.03,
-      "season_points": 70.2,
-      "source": "sleeper",
-      "weekly_ceiling_component": 0.0,
-      "weekly_ceiling_points": 14.8
-    },
-    "match": {
-      "confidence": "verified",
-      "method": "exact_name_position_unique"
-    },
-    "methodology_status": "active_2026_3_in_season",
-    "nfl_team": "NO",
-    "normalized_name": "travis etienne",
-    "position": "RB",
-    "projection": {
-      "component_score": 74.02950688000676,
-      "percentile": 85.29411764705883,
-      "position_rank": 18,
-      "raw_points": 207.7,
-      "source": "sleeper"
-    },
-    "season_phase": "regular_season",
-    "source_ids": {
-      "espn_id": null,
-      "fantasy_data_id": 21696,
-      "fantasypros_id": "19231",
-      "nfl_id": "2566157",
-      "rotowire_id": 15385,
-      "sleeper_id": "7543",
-      "sportradar_id": "970693f0-0af4-4627-ac0c-bf519f7433ee",
-      "sportsdata_player_id": "970693f0-0af4-4627-ac0c-bf519f7433ee"
-    }
-  },
-  {
-    "active": true,
-    "aliases": [
       "Jadarian Price"
     ],
     "avi_id": "AVI-00013286",
@@ -5490,28 +5358,28 @@
   {
     "active": true,
     "aliases": [
-      "Chuba Hubbard"
+      "Travis Etienne Jr."
     ],
-    "avi_id": "AVI-00007594",
-    "c_avi": 85.6,
-    "canonical_name": "Chuba Hubbard",
+    "avi_id": "AVI-00007543",
+    "c_avi": 39.3,
+    "canonical_name": "Travis Etienne Jr.",
     "components": {
       "age_career_horizon": null,
-      "dynasty_market": 90.4494382022472,
-      "elite_upside": 95.7,
+      "dynasty_market": 83.70786516853933,
+      "elite_upside": 0.0,
       "health_outlook": null,
       "injury_rebound_credit": 0.0,
       "league_context": 91.2,
-      "long_term_ceiling": 72.8,
+      "long_term_ceiling": 80.1,
       "long_term_security": null,
-      "observed_production_component": 93.7,
-      "player_points": 93.7,
+      "observed_production_component": 24.3,
+      "player_points": 24.3,
       "position_liquidity": 91.2,
-      "projection": 43.466273322120806,
-      "public_market": 84.32644678023439,
-      "redraft_market": 82.79569892473118
+      "projection": 74.02950688000676,
+      "public_market": 89.85985260360033,
+      "redraft_market": 91.39784946236558
     },
-    "d_avi": 88.3,
+    "d_avi": 77.3,
     "data_sources": {
       "dynasty_market": "fantasypros",
       "injury": "fantasypros",
@@ -5522,41 +5390,41 @@
     },
     "in_season_player_points": {
       "completed_through_week": 13,
-      "component_score": 93.7,
-      "games": 12,
+      "component_score": 24.3,
+      "games": 7,
       "injury_rebound_credit": 0.0,
-      "observed_component_score": 93.7,
-      "ppr_points_per_game": 22.0,
-      "season_points": 264.0,
+      "observed_component_score": 24.3,
+      "ppr_points_per_game": 10.03,
+      "season_points": 70.2,
       "source": "sleeper",
-      "weekly_ceiling_component": 95.7,
-      "weekly_ceiling_points": 44.0
+      "weekly_ceiling_component": 0.0,
+      "weekly_ceiling_points": 14.8
     },
     "match": {
       "confidence": "verified",
       "method": "exact_name_position_unique"
     },
     "methodology_status": "active_2026_3_in_season",
-    "nfl_team": "CAR",
-    "normalized_name": "chuba hubbard",
+    "nfl_team": "NO",
+    "normalized_name": "travis etienne",
     "position": "RB",
     "projection": {
-      "component_score": 43.466273322120806,
-      "percentile": 70.16806722689076,
-      "position_rank": 36,
-      "raw_points": 147.9,
+      "component_score": 74.02950688000676,
+      "percentile": 85.29411764705883,
+      "position_rank": 18,
+      "raw_points": 207.7,
       "source": "sleeper"
     },
     "season_phase": "regular_season",
     "source_ids": {
       "espn_id": null,
-      "fantasy_data_id": 21691,
-      "fantasypros_id": "19792",
-      "nfl_id": "2565899",
-      "rotowire_id": 15242,
-      "sleeper_id": "7594",
-      "sportradar_id": "32205e74-b23f-420a-b312-465b29260745",
-      "sportsdata_player_id": "32205e74-b23f-420a-b312-465b29260745"
+      "fantasy_data_id": 21696,
+      "fantasypros_id": "19231",
+      "nfl_id": "2566157",
+      "rotowire_id": 15385,
+      "sleeper_id": "7543",
+      "sportradar_id": "970693f0-0af4-4627-ac0c-bf519f7433ee",
+      "sportsdata_player_id": "970693f0-0af4-4627-ac0c-bf519f7433ee"
     }
   },
   {
@@ -5799,6 +5667,78 @@
   {
     "active": true,
     "aliases": [
+      "Chuba Hubbard"
+    ],
+    "avi_id": "AVI-00007594",
+    "c_avi": 85.6,
+    "canonical_name": "Chuba Hubbard",
+    "components": {
+      "age_career_horizon": null,
+      "dynasty_market": 89.88764044943821,
+      "elite_upside": 95.7,
+      "health_outlook": null,
+      "injury_rebound_credit": 0.0,
+      "league_context": 91.2,
+      "long_term_ceiling": 72.5,
+      "long_term_security": null,
+      "observed_production_component": 93.7,
+      "player_points": 93.7,
+      "position_liquidity": 91.2,
+      "projection": 43.466273322120806,
+      "public_market": 84.21408722967259,
+      "redraft_market": 82.79569892473118
+    },
+    "d_avi": 87.9,
+    "data_sources": {
+      "dynasty_market": "fantasypros",
+      "injury": "fantasypros",
+      "news": "fantasypros",
+      "production": "sleeper",
+      "projection": "sleeper",
+      "redraft_market": "fantasypros"
+    },
+    "in_season_player_points": {
+      "completed_through_week": 13,
+      "component_score": 93.7,
+      "games": 12,
+      "injury_rebound_credit": 0.0,
+      "observed_component_score": 93.7,
+      "ppr_points_per_game": 22.0,
+      "season_points": 264.0,
+      "source": "sleeper",
+      "weekly_ceiling_component": 95.7,
+      "weekly_ceiling_points": 44.0
+    },
+    "match": {
+      "confidence": "verified",
+      "method": "exact_name_position_unique"
+    },
+    "methodology_status": "active_2026_3_in_season",
+    "nfl_team": "CAR",
+    "normalized_name": "chuba hubbard",
+    "position": "RB",
+    "projection": {
+      "component_score": 43.466273322120806,
+      "percentile": 70.16806722689076,
+      "position_rank": 36,
+      "raw_points": 147.9,
+      "source": "sleeper"
+    },
+    "season_phase": "regular_season",
+    "source_ids": {
+      "espn_id": null,
+      "fantasy_data_id": 21691,
+      "fantasypros_id": "19792",
+      "nfl_id": "2565899",
+      "rotowire_id": 15242,
+      "sleeper_id": "7594",
+      "sportradar_id": "32205e74-b23f-420a-b312-465b29260745",
+      "sportsdata_player_id": "32205e74-b23f-420a-b312-465b29260745"
+    }
+  },
+  {
+    "active": true,
+    "aliases": [
       "Makai Lemon"
     ],
     "avi_id": "AVI-00013294",
@@ -5943,124 +5883,13 @@
   {
     "active": true,
     "aliases": [
-      "TreVeyon Henderson"
-    ],
-    "avi_id": "AVI-00012529",
-    "c_avi": 0.0,
-    "c_avi_availability_adjustment": {
-      "adjusted_c_avi": 0.0,
-      "amount": -24.5,
-      "availability_ceiling": 0.0,
-      "base_c_avi": 24.5,
-      "championship_horizon_end_week": 17,
-      "current_week": 14,
-      "expected_missed_weeks": 4.0,
-      "missed_games_beyond_bye": 6,
-      "ongoing_injury_risk_points": 9.0,
-      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
-      "projection_aware": true,
-      "reason_code": "injured_reserve",
-      "status": "ir inactive",
-      "status_source": "sleeper"
-    },
-    "canonical_name": "TreVeyon Henderson",
-    "components": {
-      "age_career_horizon": null,
-      "base_c_avi_before_availability_adjustment": 24.5,
-      "c_avi_availability_adjustment": -24.5,
-      "c_avi_availability_ceiling": 0.0,
-      "dynasty_market": 85.3932584269663,
-      "elite_upside": 0.0,
-      "health_outlook": null,
-      "injury_rebound_credit": 0.0,
-      "league_context": 91.2,
-      "long_term_ceiling": 75.1,
-      "long_term_security": null,
-      "observed_production_component": 0.0,
-      "ongoing_injury_risk_points": 9.0,
-      "player_points": 0.0,
-      "position_liquidity": 91.2,
-      "projection": 57.817088747105025,
-      "public_market": 85.89585598646852,
-      "redraft_market": 86.02150537634408
-    },
-    "d_avi": 71.3,
-    "data_sources": {
-      "dynasty_market": "fantasypros",
-      "injury": "sleeper",
-      "news": "fantasypros",
-      "production": "sleeper",
-      "projection": "sleeper",
-      "redraft_market": "fantasypros"
-    },
-    "in_season_player_points": {
-      "completed_through_week": 13,
-      "component_score": 0.0,
-      "games": 6,
-      "injury_rebound_credit": 0.0,
-      "observed_component_score": 0.0,
-      "ppr_points_per_game": 5.63,
-      "season_points": 33.8,
-      "source": "sleeper",
-      "weekly_ceiling_component": 0.0,
-      "weekly_ceiling_points": 13.6
-    },
-    "match": {
-      "confidence": "verified",
-      "method": "exact_name_position_unique"
-    },
-    "methodology_status": "active_2026_3_in_season",
-    "nfl_team": "NE",
-    "normalized_name": "treveyon henderson",
-    "position": "RB",
-    "projection": {
-      "component_score": 57.817088747105025,
-      "percentile": 80.25210084033614,
-      "position_rank": 24,
-      "raw_points": 171.0,
-      "source": "sleeper"
-    },
-    "season_phase": "regular_season",
-    "source_ids": {
-      "espn_id": null,
-      "fantasy_data_id": 23245,
-      "fantasypros_id": "23065",
-      "nfl_id": "2574374",
-      "rotowire_id": 18517,
-      "sleeper_id": "12529",
-      "sportradar_id": "0d9788e6-03ee-416d-8ba2-deb57037d209",
-      "sportsdata_player_id": "0d9788e6-03ee-416d-8ba2-deb57037d209"
-    }
-  },
-  {
-    "active": true,
-    "aliases": [
       "Brenton Strange"
     ],
     "avi_id": "AVI-00009480",
-    "c_avi": 44.0,
-    "c_avi_availability_adjustment": {
-      "adjusted_c_avi": 44.0,
-      "amount": -3.0,
-      "availability_ceiling": 95.0,
-      "base_c_avi": 47.0,
-      "championship_horizon_end_week": 17,
-      "current_week": 14,
-      "expected_missed_weeks": 0.2,
-      "missed_games_beyond_bye": 1,
-      "ongoing_injury_risk_points": 3.0,
-      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
-      "projection_aware": true,
-      "reason_code": "questionable",
-      "status": "questionable active",
-      "status_source": "sleeper"
-    },
+    "c_avi": 47.0,
     "canonical_name": "Brenton Strange",
     "components": {
       "age_career_horizon": null,
-      "base_c_avi_before_availability_adjustment": 47.0,
-      "c_avi_availability_adjustment": -3.0,
-      "c_avi_availability_ceiling": 95.0,
       "dynasty_market": 90.44117647058823,
       "elite_upside": 0.0,
       "health_outlook": null,
@@ -6069,17 +5898,16 @@
       "long_term_ceiling": 80.8,
       "long_term_security": null,
       "observed_production_component": 43.5,
-      "ongoing_injury_risk_points": 3.0,
       "player_points": 43.5,
       "position_liquidity": 66.2,
       "projection": 64.60643091206991,
       "public_market": 90.81550802139039,
       "redraft_market": 90.9090909090909
     },
-    "d_avi": 77.9,
+    "d_avi": 78.4,
     "data_sources": {
       "dynasty_market": "fantasypros",
-      "injury": "sleeper",
+      "injury": "fantasypros",
       "news": "fantasypros",
       "production": "sleeper",
       "projection": "sleeper",
@@ -6542,6 +6370,98 @@
       "sleeper_id": "13346",
       "sportradar_id": "a17e4b32-20bb-4552-855e-0aa3cf0bafab",
       "sportsdata_player_id": "a17e4b32-20bb-4552-855e-0aa3cf0bafab"
+    }
+  },
+  {
+    "active": true,
+    "aliases": [
+      "TreVeyon Henderson"
+    ],
+    "avi_id": "AVI-00012529",
+    "c_avi": 0.0,
+    "c_avi_availability_adjustment": {
+      "adjusted_c_avi": 0.0,
+      "amount": -24.5,
+      "availability_ceiling": 0.0,
+      "base_c_avi": 24.5,
+      "championship_horizon_end_week": 17,
+      "current_week": 14,
+      "expected_missed_weeks": 4.0,
+      "missed_games_beyond_bye": 6,
+      "ongoing_injury_risk_points": 9.0,
+      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
+      "projection_aware": true,
+      "reason_code": "injured_reserve",
+      "status": "ir inactive",
+      "status_source": "sleeper"
+    },
+    "canonical_name": "TreVeyon Henderson",
+    "components": {
+      "age_career_horizon": null,
+      "base_c_avi_before_availability_adjustment": 24.5,
+      "c_avi_availability_adjustment": -24.5,
+      "c_avi_availability_ceiling": 0.0,
+      "dynasty_market": 84.8314606741573,
+      "elite_upside": 0.0,
+      "health_outlook": null,
+      "injury_rebound_credit": 0.0,
+      "league_context": 91.2,
+      "long_term_ceiling": 74.7,
+      "long_term_security": null,
+      "observed_production_component": 0.0,
+      "ongoing_injury_risk_points": 9.0,
+      "player_points": 0.0,
+      "position_liquidity": 91.2,
+      "projection": 57.817088747105025,
+      "public_market": 85.78349643590673,
+      "redraft_market": 86.02150537634408
+    },
+    "d_avi": 70.9,
+    "data_sources": {
+      "dynasty_market": "fantasypros",
+      "injury": "sleeper",
+      "news": "fantasypros",
+      "production": "sleeper",
+      "projection": "sleeper",
+      "redraft_market": "fantasypros"
+    },
+    "in_season_player_points": {
+      "completed_through_week": 13,
+      "component_score": 0.0,
+      "games": 6,
+      "injury_rebound_credit": 0.0,
+      "observed_component_score": 0.0,
+      "ppr_points_per_game": 5.63,
+      "season_points": 33.8,
+      "source": "sleeper",
+      "weekly_ceiling_component": 0.0,
+      "weekly_ceiling_points": 13.6
+    },
+    "match": {
+      "confidence": "verified",
+      "method": "exact_name_position_unique"
+    },
+    "methodology_status": "active_2026_3_in_season",
+    "nfl_team": "NE",
+    "normalized_name": "treveyon henderson",
+    "position": "RB",
+    "projection": {
+      "component_score": 57.817088747105025,
+      "percentile": 80.25210084033614,
+      "position_rank": 24,
+      "raw_points": 171.0,
+      "source": "sleeper"
+    },
+    "season_phase": "regular_season",
+    "source_ids": {
+      "espn_id": null,
+      "fantasy_data_id": 23245,
+      "fantasypros_id": "23065",
+      "nfl_id": "2574374",
+      "rotowire_id": 18517,
+      "sleeper_id": "12529",
+      "sportradar_id": "0d9788e6-03ee-416d-8ba2-deb57037d209",
+      "sportsdata_player_id": "0d9788e6-03ee-416d-8ba2-deb57037d209"
     }
   },
   {
@@ -7656,78 +7576,6 @@
   {
     "active": true,
     "aliases": [
-      "Kyle Monangai"
-    ],
-    "avi_id": "AVI-00012534",
-    "c_avi": 49.0,
-    "canonical_name": "Kyle Monangai",
-    "components": {
-      "age_career_horizon": null,
-      "dynasty_market": 84.8314606741573,
-      "elite_upside": 53.2,
-      "health_outlook": null,
-      "injury_rebound_credit": 0.0,
-      "league_context": 91.2,
-      "long_term_ceiling": 71.0,
-      "long_term_security": null,
-      "observed_production_component": 39.0,
-      "player_points": 39.0,
-      "position_liquidity": 91.2,
-      "projection": 47.8905539937858,
-      "public_market": 80.19209858644436,
-      "redraft_market": 79.03225806451613
-    },
-    "d_avi": 78.8,
-    "data_sources": {
-      "dynasty_market": "fantasypros",
-      "injury": "fantasypros",
-      "news": "fantasypros",
-      "production": "sleeper",
-      "projection": "sleeper",
-      "redraft_market": "fantasypros"
-    },
-    "in_season_player_points": {
-      "completed_through_week": 13,
-      "component_score": 39.0,
-      "games": 7,
-      "injury_rebound_credit": 0.0,
-      "observed_component_score": 39.0,
-      "ppr_points_per_game": 12.11,
-      "season_points": 84.8,
-      "source": "sleeper",
-      "weekly_ceiling_component": 53.2,
-      "weekly_ceiling_points": 28.0
-    },
-    "match": {
-      "confidence": "verified",
-      "method": "exact_name_position_unique"
-    },
-    "methodology_status": "active_2026_3_in_season",
-    "nfl_team": "CHI",
-    "normalized_name": "kyle monangai",
-    "position": "RB",
-    "projection": {
-      "component_score": 47.8905539937858,
-      "percentile": 73.52941176470588,
-      "position_rank": 32,
-      "raw_points": 154.6,
-      "source": "sleeper"
-    },
-    "season_phase": "regular_season",
-    "source_ids": {
-      "espn_id": null,
-      "fantasy_data_id": 25952,
-      "fantasypros_id": "27131",
-      "nfl_id": "2574015",
-      "rotowire_id": 18520,
-      "sleeper_id": "12534",
-      "sportradar_id": "6edec23b-f938-40f7-a151-1db5374880dd",
-      "sportsdata_player_id": "6edec23b-f938-40f7-a151-1db5374880dd"
-    }
-  },
-  {
-    "active": true,
-    "aliases": [
       "David Montgomery"
     ],
     "avi_id": "AVI-00005892",
@@ -7815,6 +7663,78 @@
       "sleeper_id": "5892",
       "sportradar_id": "1c9e1cd5-8cb1-4a15-a2c8-3a0c0fd5423c",
       "sportsdata_player_id": "1c9e1cd5-8cb1-4a15-a2c8-3a0c0fd5423c"
+    }
+  },
+  {
+    "active": true,
+    "aliases": [
+      "Kyle Monangai"
+    ],
+    "avi_id": "AVI-00012534",
+    "c_avi": 49.0,
+    "canonical_name": "Kyle Monangai",
+    "components": {
+      "age_career_horizon": null,
+      "dynasty_market": 84.26966292134831,
+      "elite_upside": 53.2,
+      "health_outlook": null,
+      "injury_rebound_credit": 0.0,
+      "league_context": 91.2,
+      "long_term_ceiling": 70.6,
+      "long_term_security": null,
+      "observed_production_component": 39.0,
+      "player_points": 39.0,
+      "position_liquidity": 91.2,
+      "projection": 47.8905539937858,
+      "public_market": 80.07973903588257,
+      "redraft_market": 79.03225806451613
+    },
+    "d_avi": 78.4,
+    "data_sources": {
+      "dynasty_market": "fantasypros",
+      "injury": "fantasypros",
+      "news": "fantasypros",
+      "production": "sleeper",
+      "projection": "sleeper",
+      "redraft_market": "fantasypros"
+    },
+    "in_season_player_points": {
+      "completed_through_week": 13,
+      "component_score": 39.0,
+      "games": 7,
+      "injury_rebound_credit": 0.0,
+      "observed_component_score": 39.0,
+      "ppr_points_per_game": 12.11,
+      "season_points": 84.8,
+      "source": "sleeper",
+      "weekly_ceiling_component": 53.2,
+      "weekly_ceiling_points": 28.0
+    },
+    "match": {
+      "confidence": "verified",
+      "method": "exact_name_position_unique"
+    },
+    "methodology_status": "active_2026_3_in_season",
+    "nfl_team": "CHI",
+    "normalized_name": "kyle monangai",
+    "position": "RB",
+    "projection": {
+      "component_score": 47.8905539937858,
+      "percentile": 73.52941176470588,
+      "position_rank": 32,
+      "raw_points": 154.6,
+      "source": "sleeper"
+    },
+    "season_phase": "regular_season",
+    "source_ids": {
+      "espn_id": null,
+      "fantasy_data_id": 25952,
+      "fantasypros_id": "27131",
+      "nfl_id": "2574015",
+      "rotowire_id": 18520,
+      "sleeper_id": "12534",
+      "sportradar_id": "6edec23b-f938-40f7-a151-1db5374880dd",
+      "sportsdata_player_id": "6edec23b-f938-40f7-a151-1db5374880dd"
     }
   },
   {
@@ -8672,6 +8592,98 @@
   {
     "active": true,
     "aliases": [
+      "Zach Charbonnet"
+    ],
+    "avi_id": "AVI-00009753",
+    "c_avi": 0.0,
+    "c_avi_availability_adjustment": {
+      "adjusted_c_avi": 0.0,
+      "amount": -49.7,
+      "availability_ceiling": 0.0,
+      "base_c_avi": 49.7,
+      "championship_horizon_end_week": 17,
+      "current_week": 14,
+      "expected_missed_weeks": 4.0,
+      "missed_games_beyond_bye": 7,
+      "ongoing_injury_risk_points": 9.0,
+      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
+      "projection_aware": true,
+      "reason_code": "injured_reserve",
+      "status": "pup pup",
+      "status_source": "fantasypros"
+    },
+    "canonical_name": "Zach Charbonnet",
+    "components": {
+      "age_career_horizon": null,
+      "base_c_avi_before_availability_adjustment": 49.7,
+      "c_avi_availability_adjustment": -49.7,
+      "c_avi_availability_ceiling": 0.0,
+      "dynasty_market": 85.3932584269663,
+      "elite_upside": 46.8,
+      "health_outlook": null,
+      "injury_rebound_credit": 0.0,
+      "league_context": 91.2,
+      "long_term_ceiling": 65.6,
+      "long_term_security": null,
+      "observed_production_component": 44.4,
+      "ongoing_injury_risk_points": 9.0,
+      "player_points": 44.4,
+      "position_liquidity": 91.2,
+      "projection": 32.52100840336134,
+      "public_market": 74.71306028754381,
+      "redraft_market": 72.04301075268818
+    },
+    "d_avi": 70.5,
+    "data_sources": {
+      "dynasty_market": "fantasypros",
+      "injury": "fantasypros",
+      "news": "fantasypros",
+      "production": "sleeper",
+      "projection": "sleeper",
+      "redraft_market": "fantasypros"
+    },
+    "in_season_player_points": {
+      "completed_through_week": 13,
+      "component_score": 44.4,
+      "games": 5,
+      "injury_rebound_credit": 0.0,
+      "observed_component_score": 44.4,
+      "ppr_points_per_game": 12.28,
+      "season_points": 61.4,
+      "source": "sleeper",
+      "weekly_ceiling_component": 46.8,
+      "weekly_ceiling_points": 26.5
+    },
+    "match": {
+      "confidence": "verified",
+      "method": "exact_name_position_unique"
+    },
+    "methodology_status": "active_2026_3_in_season",
+    "nfl_team": "SEA",
+    "normalized_name": "zach charbonnet",
+    "position": "RB",
+    "projection": {
+      "component_score": 32.52100840336134,
+      "percentile": 54.20168067226891,
+      "position_rank": 55,
+      "raw_points": 67.2,
+      "source": "sleeper"
+    },
+    "season_phase": "regular_season",
+    "source_ids": {
+      "espn_id": null,
+      "fantasy_data_id": 23173,
+      "fantasypros_id": "23152",
+      "nfl_id": "2570335",
+      "rotowire_id": 16897,
+      "sleeper_id": "9753",
+      "sportradar_id": "7d7f1628-85a7-4633-9ffe-d82fc2761b00",
+      "sportsdata_player_id": "7d7f1628-85a7-4633-9ffe-d82fc2761b00"
+    }
+  },
+  {
+    "active": true,
+    "aliases": [
       "Jordan Love"
     ],
     "avi_id": "AVI-00006804",
@@ -8903,98 +8915,6 @@
       "sleeper_id": "12489",
       "sportradar_id": "fc6dbb83-b2b1-4962-b793-e79b2378b525",
       "sportsdata_player_id": "fc6dbb83-b2b1-4962-b793-e79b2378b525"
-    }
-  },
-  {
-    "active": true,
-    "aliases": [
-      "Zach Charbonnet"
-    ],
-    "avi_id": "AVI-00009753",
-    "c_avi": 0.0,
-    "c_avi_availability_adjustment": {
-      "adjusted_c_avi": 0.0,
-      "amount": -49.6,
-      "availability_ceiling": 0.0,
-      "base_c_avi": 49.6,
-      "championship_horizon_end_week": 17,
-      "current_week": 14,
-      "expected_missed_weeks": 4.0,
-      "missed_games_beyond_bye": 7,
-      "ongoing_injury_risk_points": 9.0,
-      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
-      "projection_aware": true,
-      "reason_code": "injured_reserve",
-      "status": "pup pup",
-      "status_source": "fantasypros"
-    },
-    "canonical_name": "Zach Charbonnet",
-    "components": {
-      "age_career_horizon": null,
-      "base_c_avi_before_availability_adjustment": 49.6,
-      "c_avi_availability_adjustment": -49.6,
-      "c_avi_availability_ceiling": 0.0,
-      "dynasty_market": 83.70786516853933,
-      "elite_upside": 46.8,
-      "health_outlook": null,
-      "injury_rebound_credit": 0.0,
-      "league_context": 91.2,
-      "long_term_ceiling": 64.5,
-      "long_term_security": null,
-      "observed_production_component": 44.4,
-      "ongoing_injury_risk_points": 9.0,
-      "player_points": 44.4,
-      "position_liquidity": 91.2,
-      "projection": 32.52100840336134,
-      "public_market": 74.37598163585841,
-      "redraft_market": 72.04301075268818
-    },
-    "d_avi": 69.4,
-    "data_sources": {
-      "dynasty_market": "fantasypros",
-      "injury": "fantasypros",
-      "news": "fantasypros",
-      "production": "sleeper",
-      "projection": "sleeper",
-      "redraft_market": "fantasypros"
-    },
-    "in_season_player_points": {
-      "completed_through_week": 13,
-      "component_score": 44.4,
-      "games": 5,
-      "injury_rebound_credit": 0.0,
-      "observed_component_score": 44.4,
-      "ppr_points_per_game": 12.28,
-      "season_points": 61.4,
-      "source": "sleeper",
-      "weekly_ceiling_component": 46.8,
-      "weekly_ceiling_points": 26.5
-    },
-    "match": {
-      "confidence": "verified",
-      "method": "exact_name_position_unique"
-    },
-    "methodology_status": "active_2026_3_in_season",
-    "nfl_team": "SEA",
-    "normalized_name": "zach charbonnet",
-    "position": "RB",
-    "projection": {
-      "component_score": 32.52100840336134,
-      "percentile": 54.20168067226891,
-      "position_rank": 55,
-      "raw_points": 67.2,
-      "source": "sleeper"
-    },
-    "season_phase": "regular_season",
-    "source_ids": {
-      "espn_id": null,
-      "fantasy_data_id": 23173,
-      "fantasypros_id": "23152",
-      "nfl_id": "2570335",
-      "rotowire_id": 16897,
-      "sleeper_id": "9753",
-      "sportradar_id": "7d7f1628-85a7-4633-9ffe-d82fc2761b00",
-      "sportsdata_player_id": "7d7f1628-85a7-4633-9ffe-d82fc2761b00"
     }
   },
   {
@@ -9331,10 +9251,29 @@
       "Jakobi Meyers"
     ],
     "avi_id": "AVI-00005947",
-    "c_avi": 45.3,
+    "c_avi": 43.8,
+    "c_avi_availability_adjustment": {
+      "adjusted_c_avi": 43.8,
+      "amount": -1.5,
+      "availability_ceiling": 95.0,
+      "base_c_avi": 45.3,
+      "championship_horizon_end_week": 17,
+      "current_week": 14,
+      "expected_missed_weeks": 0.2,
+      "missed_games_beyond_bye": 0,
+      "ongoing_injury_risk_points": 1.5,
+      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
+      "projection_aware": true,
+      "reason_code": "questionable",
+      "status": "questionable active",
+      "status_source": "sleeper"
+    },
     "canonical_name": "Jakobi Meyers",
     "components": {
       "age_career_horizon": null,
+      "base_c_avi_before_availability_adjustment": 45.3,
+      "c_avi_availability_adjustment": -1.5,
+      "c_avi_availability_ceiling": 95.0,
       "dynasty_market": 75.24752475247524,
       "elite_upside": 1.6,
       "health_outlook": null,
@@ -9343,16 +9282,17 @@
       "long_term_ceiling": 65.7,
       "long_term_security": null,
       "observed_production_component": 39.3,
+      "ongoing_injury_risk_points": 1.5,
       "player_points": 39.3,
       "position_liquidity": 100.0,
       "projection": 49.83326432022085,
       "public_market": 81.61884801618848,
       "redraft_market": 83.21167883211679
     },
-    "d_avi": 73.6,
+    "d_avi": 73.3,
     "data_sources": {
       "dynasty_market": "fantasypros",
-      "injury": "fantasypros",
+      "injury": "sleeper",
       "news": "fantasypros",
       "production": "sleeper",
       "projection": "sleeper",
@@ -15380,10 +15320,29 @@
       "Darnell Washington"
     ],
     "avi_id": "AVI-00009479",
-    "c_avi": 16.6,
+    "c_avi": 15.1,
+    "c_avi_availability_adjustment": {
+      "adjusted_c_avi": 15.1,
+      "amount": -1.5,
+      "availability_ceiling": 95.0,
+      "base_c_avi": 16.6,
+      "championship_horizon_end_week": 17,
+      "current_week": 14,
+      "expected_missed_weeks": 0.2,
+      "missed_games_beyond_bye": 0,
+      "ongoing_injury_risk_points": 1.5,
+      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
+      "projection_aware": true,
+      "reason_code": "questionable",
+      "status": "questionable active",
+      "status_source": "sleeper"
+    },
     "canonical_name": "Darnell Washington",
     "components": {
       "age_career_horizon": null,
+      "base_c_avi_before_availability_adjustment": 16.6,
+      "c_avi_availability_adjustment": -1.5,
+      "c_avi_availability_ceiling": 95.0,
       "dynasty_market": 72.05882352941177,
       "elite_upside": 0.0,
       "health_outlook": null,
@@ -15392,16 +15351,17 @@
       "long_term_ceiling": 58.4,
       "long_term_security": null,
       "observed_production_component": 1.3,
+      "ongoing_injury_risk_points": 1.5,
       "player_points": 1.3,
       "position_liquidity": 66.2,
       "projection": 35.625,
       "public_market": 76.22994652406416,
       "redraft_market": 77.27272727272727
     },
-    "d_avi": 60.7,
+    "d_avi": 60.5,
     "data_sources": {
       "dynasty_market": "fantasypros",
-      "injury": "fantasypros",
+      "injury": "sleeper",
       "news": "fantasypros",
       "production": "mixed_sleeper_fantasypros",
       "projection": "sleeper",
@@ -19772,10 +19732,29 @@
       "Kyle Williams"
     ],
     "avi_id": "AVI-00012547",
-    "c_avi": 14.7,
+    "c_avi": 11.7,
+    "c_avi_availability_adjustment": {
+      "adjusted_c_avi": 11.7,
+      "amount": -3.0,
+      "availability_ceiling": 75.0,
+      "base_c_avi": 14.7,
+      "championship_horizon_end_week": 17,
+      "current_week": 14,
+      "expected_missed_weeks": 1.0,
+      "missed_games_beyond_bye": 0,
+      "ongoing_injury_risk_points": 3.0,
+      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
+      "projection_aware": true,
+      "reason_code": "out",
+      "status": "out active",
+      "status_source": "sleeper"
+    },
     "canonical_name": "Kyle Williams",
     "components": {
       "age_career_horizon": null,
+      "base_c_avi_before_availability_adjustment": 14.7,
+      "c_avi_availability_adjustment": -3.0,
+      "c_avi_availability_ceiling": 75.0,
       "dynasty_market": 55.445544554455445,
       "elite_upside": 0.0,
       "health_outlook": null,
@@ -19784,16 +19763,17 @@
       "long_term_ceiling": 38.6,
       "long_term_security": null,
       "observed_production_component": 0.0,
+      "ongoing_injury_risk_points": 3.0,
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 10.621118012422361,
       "public_market": 62.18399942184,
       "redraft_market": 63.86861313868613
     },
-    "d_avi": 54.7,
+    "d_avi": 54.2,
     "data_sources": {
       "dynasty_market": "fantasypros",
-      "injury": "fantasypros",
+      "injury": "sleeper",
       "news": "fantasypros",
       "production": "mixed_sleeper_fantasypros",
       "projection": "sleeper",
@@ -25082,10 +25062,29 @@
       "Tommy Tremble"
     ],
     "avi_id": "AVI-00007694",
-    "c_avi": 14.0,
+    "c_avi": 12.5,
+    "c_avi_availability_adjustment": {
+      "adjusted_c_avi": 12.5,
+      "amount": -1.5,
+      "availability_ceiling": 95.0,
+      "base_c_avi": 14.0,
+      "championship_horizon_end_week": 17,
+      "current_week": 14,
+      "expected_missed_weeks": 0.2,
+      "missed_games_beyond_bye": 0,
+      "ongoing_injury_risk_points": 1.5,
+      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
+      "projection_aware": true,
+      "reason_code": "questionable",
+      "status": "questionable active",
+      "status_source": "sleeper"
+    },
     "canonical_name": "Tommy Tremble",
     "components": {
       "age_career_horizon": null,
+      "base_c_avi_before_availability_adjustment": 14.0,
+      "c_avi_availability_adjustment": -1.5,
+      "c_avi_availability_ceiling": 95.0,
       "dynasty_market": 49.26470588235294,
       "elite_upside": 21.7,
       "health_outlook": null,
@@ -25094,16 +25093,17 @@
       "long_term_ceiling": 35.6,
       "long_term_security": null,
       "observed_production_component": 0.0,
+      "ongoing_injury_risk_points": 1.5,
       "player_points": 0.0,
       "position_liquidity": 66.2,
       "projection": 12.75,
       "public_market": 65.30748663101605,
       "redraft_market": 69.31818181818181
     },
-    "d_avi": 45.1,
+    "d_avi": 44.8,
     "data_sources": {
       "dynasty_market": "fantasypros",
-      "injury": "fantasypros",
+      "injury": "sleeper",
       "news": "fantasypros",
       "production": "sleeper",
       "projection": "sleeper",
@@ -25626,29 +25626,29 @@
       "Barion Brown"
     ],
     "avi_id": "AVI-00013533",
-    "c_avi": 11.4,
+    "c_avi": 10.9,
     "c_avi_availability_adjustment": {
-      "adjusted_c_avi": 11.4,
-      "amount": -4.0,
-      "availability_ceiling": 81.2,
+      "adjusted_c_avi": 10.9,
+      "amount": -4.5,
+      "availability_ceiling": 75.0,
       "base_c_avi": 15.4,
       "championship_horizon_end_week": 17,
       "current_week": 14,
-      "expected_missed_weeks": 0.75,
+      "expected_missed_weeks": 1.0,
       "missed_games_beyond_bye": 1,
-      "ongoing_injury_risk_points": 4.0,
+      "ongoing_injury_risk_points": 4.5,
       "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
       "projection_aware": true,
-      "reason_code": "doubtful",
-      "status": "doubtful active",
+      "reason_code": "out",
+      "status": "out active",
       "status_source": "sleeper"
     },
     "canonical_name": "Barion Brown",
     "components": {
       "age_career_horizon": null,
       "base_c_avi_before_availability_adjustment": 15.4,
-      "c_avi_availability_adjustment": -4.0,
-      "c_avi_availability_ceiling": 81.2,
+      "c_avi_availability_adjustment": -4.5,
+      "c_avi_availability_ceiling": 75.0,
       "dynasty_market": 38.613861386138616,
       "elite_upside": 0.0,
       "health_outlook": null,
@@ -25657,7 +25657,7 @@
       "long_term_ceiling": 31.9,
       "long_term_security": null,
       "observed_production_component": 0.0,
-      "ongoing_injury_risk_points": 4.0,
+      "ongoing_injury_risk_points": 4.5,
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 20.683229813664596,
@@ -29027,29 +29027,10 @@
       "Tutu Atwell"
     ],
     "avi_id": "AVI-00007562",
-    "c_avi": 7.0,
-    "c_avi_availability_adjustment": {
-      "adjusted_c_avi": 7.0,
-      "amount": -6.0,
-      "availability_ceiling": 95.0,
-      "base_c_avi": 13.0,
-      "championship_horizon_end_week": 17,
-      "current_week": 14,
-      "expected_missed_weeks": 0.2,
-      "missed_games_beyond_bye": 3,
-      "ongoing_injury_risk_points": 6.0,
-      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
-      "projection_aware": true,
-      "reason_code": "questionable",
-      "status": "questionable active",
-      "status_source": "sleeper"
-    },
+    "c_avi": 13.0,
     "canonical_name": "Tutu Atwell",
     "components": {
       "age_career_horizon": null,
-      "base_c_avi_before_availability_adjustment": 13.0,
-      "c_avi_availability_adjustment": -6.0,
-      "c_avi_availability_ceiling": 95.0,
       "dynasty_market": 28.712871287128714,
       "elite_upside": 0.0,
       "health_outlook": null,
@@ -29058,17 +29039,16 @@
       "long_term_ceiling": 19.4,
       "long_term_security": null,
       "observed_production_component": 0.0,
-      "ongoing_injury_risk_points": 6.0,
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 3.913043478260869,
       "public_market": 47.786369877863706,
       "redraft_market": 52.55474452554745
     },
-    "d_avi": 36.2,
+    "d_avi": 37.2,
     "data_sources": {
       "dynasty_market": "fantasypros",
-      "injury": "sleeper",
+      "injury": "fantasypros",
       "news": "fantasypros",
       "production": "mixed_sleeper_fantasypros",
       "projection": "sleeper",
@@ -32771,6 +32751,22 @@
     ],
     "avi_id": "AVI-00003161",
     "c_avi": 0.0,
+    "c_avi_availability_adjustment": {
+      "adjusted_c_avi": 0.0,
+      "amount": 0.0,
+      "availability_ceiling": 75.0,
+      "base_c_avi": 0.0,
+      "championship_horizon_end_week": 17,
+      "current_week": 14,
+      "expected_missed_weeks": 1.0,
+      "missed_games_beyond_bye": 0,
+      "ongoing_injury_risk_points": 0.0,
+      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
+      "projection_aware": true,
+      "reason_code": "out",
+      "status": "out active",
+      "status_source": "sleeper"
+    },
     "canonical_name": "Carson Wentz",
     "components": {
       "age_career_horizon": null,
@@ -32788,7 +32784,7 @@
     },
     "d_avi": 15.7,
     "data_sources": {
-      "injury": "fantasypros"
+      "injury": "sleeper"
     },
     "match": {
       "confidence": "verified",
@@ -33342,22 +33338,6 @@
     ],
     "avi_id": "AVI-00007596",
     "c_avi": 0.0,
-    "c_avi_availability_adjustment": {
-      "adjusted_c_avi": 0.0,
-      "amount": 0.0,
-      "availability_ceiling": 95.0,
-      "base_c_avi": 0.0,
-      "championship_horizon_end_week": 17,
-      "current_week": 14,
-      "expected_missed_weeks": 0.2,
-      "missed_games_beyond_bye": 0,
-      "ongoing_injury_risk_points": 0.0,
-      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
-      "projection_aware": true,
-      "reason_code": "questionable",
-      "status": "questionable active",
-      "status_source": "sleeper"
-    },
     "canonical_name": "Elijah Moore",
     "components": {
       "age_career_horizon": null,
@@ -33375,7 +33355,7 @@
     },
     "d_avi": 13.9,
     "data_sources": {
-      "injury": "sleeper"
+      "injury": "fantasypros"
     },
     "match": {
       "confidence": "verified",

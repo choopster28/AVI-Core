@@ -25,12 +25,12 @@
       }
     },
     {
-      "average": 7,
+      "average": 7.4,
       "filename": "andres-borregales.php",
-      "games": 12,
+      "games": 13,
       "player_id": 27291,
       "player_name": "Andy Borregales",
-      "points": 84,
+      "points": 96,
       "position_id": "K",
       "team_id": "NE",
       "weeks": {
@@ -38,6 +38,7 @@
         "10": 4,
         "12": 5,
         "13": 17,
+        "14": 12,
         "2": 9,
         "3": 7,
         "4": 3,
@@ -538,12 +539,12 @@
       }
     },
     {
-      "average": 10.5,
+      "average": 10.2,
       "filename": "will-reichard.php",
-      "games": 12,
+      "games": 13,
       "player_id": 26341,
       "player_name": "Will Reichard",
-      "points": 126,
+      "points": 132,
       "position_id": "K",
       "team_id": "MIN",
       "weeks": {
@@ -552,6 +553,7 @@
         "11": 5,
         "12": 4,
         "13": 14,
+        "14": 6,
         "2": 10,
         "3": 16,
         "4": 19,

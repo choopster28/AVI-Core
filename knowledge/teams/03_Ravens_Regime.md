@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 992908759074680832
 - Division: 3
 - Waiver position: 12
-- Last updated from Sleeper exports: 2026-12-10
+- Last updated from Sleeper exports: 2026-12-11
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -25,8 +25,8 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - championship_lineup_c_avi_avg: 66.33
 - offensive_roster_c_avi_sum: 686.0
 - offensive_roster_c_avi_avg: 38.11
-- offensive_roster_d_avi_sum: 1324.2
-- offensive_roster_d_avi_avg: 73.57
+- offensive_roster_d_avi_sum: 1323.8
+- offensive_roster_d_avi_avg: 73.54
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -37,7 +37,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: Carnell Tate | C-AVI: 73.4 | D-AVI: 90.8
 - TE: Travis Kelce | C-AVI: 79.2 | D-AVI: 81.7
 - FLEX: KC Concepcion Jr. | C-AVI: 52.7 | D-AVI: 82.7
-- FLEX: Kyle Monangai | C-AVI: 49.0 | D-AVI: 78.8
+- FLEX: Kyle Monangai | C-AVI: 49.0 | D-AVI: 78.4
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -139,7 +139,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 24.0
 - Championship AVI (C-AVI, 0-100): 49.0
-- Dynasty AVI (D-AVI, 0-100): 78.8
+- Dynasty AVI (D-AVI, 0-100): 78.4
 - Projected PPR points: 154.6
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

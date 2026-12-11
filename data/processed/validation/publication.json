@@ -1,6 +1,6 @@
 {
-  "avi_generated_at_utc": "2026-12-10T10:30:47.710784+00:00",
-  "checked_at_utc": "2026-12-10T10:30:49.092199+00:00",
+  "avi_generated_at_utc": "2026-12-11T05:48:54.544858+00:00",
+  "checked_at_utc": "2026-12-11T05:48:55.934053+00:00",
   "counts": {
     "avi_players": 478,
     "player_lookup": 478,
@@ -15,8 +15,8 @@
       "Sleeper NFL state",
       "ESPN NFL scoreboard"
     ],
-    "current_week_schedule_complete": null,
-    "fantasypros_max_observed_week": 13,
+    "current_week_schedule_complete": false,
+    "fantasypros_max_observed_week": 14,
     "mapped_player_point_records": 436,
     "nfl_season": "2026",
     "nfl_season_type": "regular",
