@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 986498458162970624
 - Division: 3
 - Waiver position: 8
-- Last updated from Sleeper exports: 2026-12-11
+- Last updated from Sleeper exports: 2026-12-12
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,20 +21,20 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 527.1
-- championship_lineup_c_avi_avg: 65.89
-- offensive_roster_c_avi_sum: 738.1
-- offensive_roster_c_avi_avg: 49.21
-- offensive_roster_d_avi_sum: 1155.9
-- offensive_roster_d_avi_avg: 77.06
+- championship_lineup_c_avi_sum: 533.1
+- championship_lineup_c_avi_avg: 66.64
+- offensive_roster_c_avi_sum: 743.1
+- offensive_roster_c_avi_avg: 49.54
+- offensive_roster_d_avi_sum: 1156.8
+- offensive_roster_d_avi_avg: 77.12
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Patrick Mahomes | C-AVI: 62.7 | D-AVI: 80.6
+- RB: Cam Skattebo | C-AVI: 50.9 | D-AVI: 80.9
 - RB: Josh Jacobs | C-AVI: 47.2 | D-AVI: 76.8
-- RB: Cam Skattebo | C-AVI: 46.4 | D-AVI: 80.1
 - WR: Jaxon Smith-Njigba | C-AVI: 98.5 | D-AVI: 99.7
-- WR: Malik Nabers | C-AVI: 76.6 | D-AVI: 94.6
+- WR: Malik Nabers | C-AVI: 78.1 | D-AVI: 94.9
 - TE: Trey McBride | C-AVI: 92.9 | D-AVI: 92.7
 - FLEX: DJ Moore | C-AVI: 56.5 | D-AVI: 81.1
 - FLEX: Saquon Barkley | C-AVI: 46.3 | D-AVI: 81.8
@@ -76,6 +76,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
+### PLAYER: Cam Skattebo
+- Player name: Cam Skattebo
+- Player ID: 12481
+- Current owner team: Corgi Loaf Baking Co. 
+- Current owner roster ID: 11
+- Position: RB
+- Fantasy positions: ['RB']
+- NFL team: NYG
+- Active: True
+- Status: Active
+- Age: 24.0
+- Championship AVI (C-AVI, 0-100): 50.9
+- Dynasty AVI (D-AVI, 0-100): 80.9
+- Projected PPR points: 201.2
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
 ### PLAYER: Josh Jacobs
 - Player name: Josh Jacobs
 - Player ID: 5850
@@ -90,23 +107,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 47.2
 - Dynasty AVI (D-AVI, 0-100): 76.8
 - Projected PPR points: 139.4
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Cam Skattebo
-- Player name: Cam Skattebo
-- Player ID: 12481
-- Current owner team: Corgi Loaf Baking Co. 
-- Current owner roster ID: 11
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: NYG
-- Active: True
-- Status: Active
-- Age: 24.0
-- Championship AVI (C-AVI, 0-100): 46.4
-- Dynasty AVI (D-AVI, 0-100): 80.1
-- Projected PPR points: 201.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -138,8 +138,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 22.0
-- Championship AVI (C-AVI, 0-100): 34.4
-- Dynasty AVI (D-AVI, 0-100): 72.1
+- Championship AVI (C-AVI, 0-100): 33.4
+- Dynasty AVI (D-AVI, 0-100): 71.9
 - Projected PPR points: 23.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -172,8 +172,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 23.0
-- Championship AVI (C-AVI, 0-100): 76.6
-- Dynasty AVI (D-AVI, 0-100): 94.6
+- Championship AVI (C-AVI, 0-100): 78.1
+- Dynasty AVI (D-AVI, 0-100): 94.9
 - Projected PPR points: 236.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 736993578450030592
 - Division: 1
 - Waiver position: 14
-- Last updated from Sleeper exports: 2026-12-11
+- Last updated from Sleeper exports: 2026-12-12
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 1
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 658.3
-- championship_lineup_c_avi_avg: 82.29
-- offensive_roster_c_avi_sum: 772.4
-- offensive_roster_c_avi_avg: 45.44
-- offensive_roster_d_avi_sum: 1256.8
-- offensive_roster_d_avi_avg: 73.93
+- championship_lineup_c_avi_sum: 661.3
+- championship_lineup_c_avi_avg: 82.66
+- offensive_roster_c_avi_sum: 775.4
+- offensive_roster_c_avi_avg: 45.61
+- offensive_roster_d_avi_sum: 1257.3
+- offensive_roster_d_avi_avg: 73.96
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -34,9 +34,9 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Bijan Robinson | C-AVI: 91.6 | D-AVI: 96.8
 - RB: Jonathan Taylor | C-AVI: 84.0 | D-AVI: 93.3
 - WR: George Pickens | C-AVI: 88.9 | D-AVI: 93.3
-- WR: Matthew Golden | C-AVI: 81.5 | D-AVI: 91.0
+- WR: Matthew Golden | C-AVI: 83.0 | D-AVI: 91.2
 - TE: Isaiah Likely | C-AVI: 85.8 | D-AVI: 88.4
-- FLEX: Harold Fannin Jr. | C-AVI: 75.9 | D-AVI: 88.4
+- FLEX: Harold Fannin Jr. | C-AVI: 77.4 | D-AVI: 88.7
 - FLEX: Breece Hall | C-AVI: 61.9 | D-AVI: 87.9
 
 ## Current Roster — All Player Cards
@@ -206,8 +206,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 23.0
-- Championship AVI (C-AVI, 0-100): 81.5
-- Dynasty AVI (D-AVI, 0-100): 91.0
+- Championship AVI (C-AVI, 0-100): 83.0
+- Dynasty AVI (D-AVI, 0-100): 91.2
 - Projected PPR points: 170.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -222,7 +222,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - NFL team: NO
 - Active: True
 - Status: Active
-- Age: 28.0
+- Age: 29.0
 - Championship AVI (C-AVI, 0-100): 47.5
 - Dynasty AVI (D-AVI, 0-100): 62.2
 - Projected PPR points: 110.6
@@ -342,8 +342,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 22.0
-- Championship AVI (C-AVI, 0-100): 75.9
-- Dynasty AVI (D-AVI, 0-100): 88.4
+- Championship AVI (C-AVI, 0-100): 77.4
+- Dynasty AVI (D-AVI, 0-100): 88.7
 - Projected PPR points: 180.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

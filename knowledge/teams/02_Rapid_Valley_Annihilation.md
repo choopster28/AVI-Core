@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 1178861684281753600
 - Division: 2
 - Waiver position: 3
-- Last updated from Sleeper exports: 2026-12-11
+- Last updated from Sleeper exports: 2026-12-12
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,22 +21,22 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 299.0
-- championship_lineup_c_avi_avg: 37.38
-- offensive_roster_c_avi_sum: 473.3
-- offensive_roster_c_avi_avg: 29.58
-- offensive_roster_d_avi_sum: 1090.1
-- offensive_roster_d_avi_avg: 68.13
+- championship_lineup_c_avi_sum: 268.5
+- championship_lineup_c_avi_avg: 33.56
+- offensive_roster_c_avi_sum: 474.8
+- offensive_roster_c_avi_avg: 29.68
+- offensive_roster_d_avi_sum: 1090.3
+- offensive_roster_d_avi_avg: 68.14
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Caleb Williams | C-AVI: 70.2 | D-AVI: 86.1
-- RB: Quinshon Judkins | C-AVI: 49.2 | D-AVI: 82.3
 - RB: J.K. Dobbins | C-AVI: 21.4 | D-AVI: 63.6
+- RB: Jaylen Wright | C-AVI: 15.7 | D-AVI: 58.5
 - WR: Adonai Mitchell | C-AVI: 40.2 | D-AVI: 72.5
 - WR: Omar Cooper Jr. | C-AVI: 40.2 | D-AVI: 78.0
 - TE: AJ Barner | C-AVI: 21.1 | D-AVI: 67.4
-- FLEX: Denzel Boston | C-AVI: 35.2 | D-AVI: 78.8
+- FLEX: Denzel Boston | C-AVI: 38.2 | D-AVI: 79.3
 - FLEX: Ted Hurst III | C-AVI: 21.5 | D-AVI: 64.0
 
 ## Current Roster — All Player Cards
@@ -70,8 +70,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 23.0
-- Championship AVI (C-AVI, 0-100): 49.2
-- Dynasty AVI (D-AVI, 0-100): 82.3
+- Championship AVI (C-AVI, 0-100): 47.7
+- Dynasty AVI (D-AVI, 0-100): 82.0
 - Projected PPR points: 196.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -155,8 +155,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 23.0
-- Championship AVI (C-AVI, 0-100): 35.2
-- Dynasty AVI (D-AVI, 0-100): 78.8
+- Championship AVI (C-AVI, 0-100): 38.2
+- Dynasty AVI (D-AVI, 0-100): 79.3
 - Projected PPR points: 134.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 736994691492519936
 - Division: 4
 - Waiver position: 4
-- Last updated from Sleeper exports: 2026-12-11
+- Last updated from Sleeper exports: 2026-12-12
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 1
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 590.4
-- championship_lineup_c_avi_avg: 73.80
-- offensive_roster_c_avi_sum: 666.2
-- offensive_roster_c_avi_avg: 55.52
-- offensive_roster_d_avi_sum: 912.8
-- offensive_roster_d_avi_avg: 76.07
+- championship_lineup_c_avi_sum: 584.5
+- championship_lineup_c_avi_avg: 73.06
+- offensive_roster_c_avi_sum: 664.7
+- offensive_roster_c_avi_avg: 55.39
+- offensive_roster_d_avi_sum: 912.6
+- offensive_roster_d_avi_avg: 76.05
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -35,7 +35,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Tony Pollard | C-AVI: 70.6 | D-AVI: 80.0
 - WR: Amon-Ra St. Brown | C-AVI: 93.4 | D-AVI: 98.2
 - WR: Tee Higgins | C-AVI: 90.2 | D-AVI: 91.9
-- TE: Dallas Goedert | C-AVI: 44.3 | D-AVI: 73.0
+- TE: Tucker Kraft | C-AVI: 38.4 | D-AVI: 80.2
 - FLEX: Justin Jefferson | C-AVI: 84.8 | D-AVI: 95.2
 - FLEX: Keenan Allen | C-AVI: 45.2 | D-AVI: 61.5
 
@@ -223,8 +223,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 31.0
-- Championship AVI (C-AVI, 0-100): 44.3
-- Dynasty AVI (D-AVI, 0-100): 73.0
+- Championship AVI (C-AVI, 0-100): 42.8
+- Dynasty AVI (D-AVI, 0-100): 72.8
 - Projected PPR points: 136.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

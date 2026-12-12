@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 992908759074680832
 - Division: 3
 - Waiver position: 12
-- Last updated from Sleeper exports: 2026-12-11
+- Last updated from Sleeper exports: 2026-12-12
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 530.6
-- championship_lineup_c_avi_avg: 66.33
-- offensive_roster_c_avi_sum: 686.0
-- offensive_roster_c_avi_avg: 38.11
-- offensive_roster_d_avi_sum: 1323.8
-- offensive_roster_d_avi_avg: 73.54
+- championship_lineup_c_avi_sum: 532.1
+- championship_lineup_c_avi_avg: 66.51
+- offensive_roster_c_avi_sum: 687.5
+- offensive_roster_c_avi_avg: 38.19
+- offensive_roster_d_avi_sum: 1324.1
+- offensive_roster_d_avi_avg: 73.56
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -36,7 +36,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: Zay Flowers | C-AVI: 83.6 | D-AVI: 94.3
 - WR: Carnell Tate | C-AVI: 73.4 | D-AVI: 90.8
 - TE: Travis Kelce | C-AVI: 79.2 | D-AVI: 81.7
-- FLEX: KC Concepcion Jr. | C-AVI: 52.7 | D-AVI: 82.7
+- FLEX: KC Concepcion Jr. | C-AVI: 54.2 | D-AVI: 83.0
 - FLEX: Kyle Monangai | C-AVI: 49.0 | D-AVI: 78.4
 
 ## Current Roster — All Player Cards
@@ -257,8 +257,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 22.0
-- Championship AVI (C-AVI, 0-100): 52.7
-- Dynasty AVI (D-AVI, 0-100): 82.7
+- Championship AVI (C-AVI, 0-100): 54.2
+- Dynasty AVI (D-AVI, 0-100): 83.0
 - Projected PPR points: 156.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
