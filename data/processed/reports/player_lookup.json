@@ -1642,7 +1642,7 @@
       "player_name": "Luke McCaffrey",
       "position": "WR",
       "sleeper_id": "11650",
-      "status": "Active"
+      "status": "Inactive"
     },
     {
       "active": true,
@@ -4298,7 +4298,7 @@
       "position": "RB",
       "roster_id": 9,
       "sleeper_id": "8205",
-      "status": "Inactive",
+      "status": "Active",
       "team_file": "09_Big_Balder_Brand.md",
       "team_name": "Big Balder Brand"
     },
@@ -6186,7 +6186,7 @@
       "position": "RB",
       "roster_id": 9,
       "sleeper_id": "9225",
-      "status": "Inactive",
+      "status": "Active",
       "team_file": "09_Big_Balder_Brand.md",
       "team_name": "Big Balder Brand"
     },
@@ -6570,7 +6570,7 @@
       "position": "RB",
       "roster_id": 5,
       "sleeper_id": "11655",
-      "status": "Inactive",
+      "status": "Active",
       "team_file": "05_Northside_Kings.md",
       "team_name": "Northside Kings "
     },
