@@ -2710,7 +2710,7 @@
     "birth_state": null,
     "college": "Purdue",
     "competitions": [],
-    "depth_chart_order": null,
+    "depth_chart_order": 9,
     "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 24122,
@@ -59524,7 +59524,7 @@
       "genius_id": "1463971",
       "rookie_year": "2024"
     },
-    "news_updated": 1797013245077,
+    "news_updated": 1797075050575,
     "number": 5,
     "oddsjam_id": "89E40730C55A",
     "opta_id": null,
@@ -177881,7 +177881,7 @@
       "rookie_year": "2026",
       "source_id": "7a008ea0-851f-11ec-b344-83aa305ae234"
     },
-    "news_updated": 1797016545398,
+    "news_updated": 1797075650483,
     "number": 30,
     "oddsjam_id": null,
     "opta_id": null,
@@ -228208,7 +228208,7 @@
       "genius_id": "757965",
       "rookie_year": "2013"
     },
-    "news_updated": 1797042647422,
+    "news_updated": 1797066349695,
     "number": 3,
     "oddsjam_id": "513D9C7D0AE0",
     "opta_id": null,
@@ -275779,7 +275779,7 @@
       "injury_override_regular_2025_4": "Out",
       "rookie_year": "2014"
     },
-    "news_updated": 1797033646752,
+    "news_updated": 1797065749535,
     "number": 5,
     "oddsjam_id": "4CE26B1D3BB5",
     "opta_id": null,
@@ -393346,7 +393346,7 @@
       "injury_override_regular_2024_14": "IR",
       "rookie_year": "2017"
     },
-    "news_updated": 1796609446163,
+    "news_updated": 1797065749535,
     "number": 23,
     "oddsjam_id": "431D7E287938",
     "opta_id": null,
@@ -405456,7 +405456,7 @@
       "genius_id": "999472",
       "rookie_year": "2017"
     },
-    "news_updated": 1796916338504,
+    "news_updated": 1797066649618,
     "number": 85,
     "oddsjam_id": "42D0413964E3",
     "opta_id": null,
@@ -468984,7 +468984,7 @@
       "genius_id": "1007473",
       "rookie_year": "2018"
     },
-    "news_updated": 1796694318175,
+    "news_updated": 1797066649616,
     "number": 18,
     "oddsjam_id": "565DCFEF7659",
     "opta_id": null,
@@ -513806,7 +513806,7 @@
       "genius_id": "1013413",
       "rookie_year": "2019"
     },
-    "news_updated": 1797034246782,
+    "news_updated": 1797066349696,
     "number": 19,
     "oddsjam_id": "273E9A5C74E8",
     "opta_id": null,
@@ -663171,7 +663171,7 @@
       "genius_id": "1015283",
       "rookie_year": "2022"
     },
-    "news_updated": 1797024946117,
+    "news_updated": 1797074450442,
     "number": 2,
     "oddsjam_id": "BB802A531515",
     "opta_id": null,
@@ -664620,7 +664620,7 @@
       "injury_override_regular_2025_9": "Out",
       "rookie_year": "2022"
     },
-    "news_updated": 1796610046475,
+    "news_updated": 1797065449555,
     "number": 13,
     "oddsjam_id": "337418C8A92F",
     "opta_id": null,
