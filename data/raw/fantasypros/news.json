@@ -1,7 +1,238 @@
 {
-  "count": 25,
+  "count": 23,
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-12 21:39:41",
+      "created_formated": "Sat, Dec 12th 9:39pm UTC",
+      "desc": "Deebo Samuel Sr. (shoulder) is likely to play for the San Francisco 49ers against the Los Angeles Rams Sunday according to Matt Zenitz.",
+      "id": 626051,
+      "impact": "Samuel Sr. has progressed enough throughout the week in hopes of returning to the field for the NFC West divisional clash barring any setbacks, potentially boosting an already dynamic San Francisco offense for head coach Kyle Shanahan against the Rams.",
+      "link": "https://www.fantasypros.com/nfl/news/626051/deebo-samuel-sr-shoulder-likely-to-play-sunday.php",
+      "player_id": 18244,
+      "sport_id": "NFL",
+      "team_id": "SF",
+      "title": "Deebo Samuel Sr. (shoulder) likely to play Sunday"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-12 21:36:35",
+      "created_formated": "Sat, Dec 12th 9:36pm UTC",
+      "desc": "Mike Evans (Achilles) is likely to play for the San Francisco 49ers against the Los Angeles Rams Sunday according to Matt Zenitz.",
+      "id": 626050,
+      "impact": "Evans is trending in the right direction for head coach Kyle Shanahan, offering another impactful pass-catcher to the dynamic San Francisco offense barring any pregame setbacks Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/626050/mike-evans-achilles-likely-to-play-sunday.php",
+      "player_id": 12119,
+      "sport_id": "NFL",
+      "team_id": "SF",
+      "title": "Mike Evans (Achilles) likely to play Sunday"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-12 21:31:03",
+      "created_formated": "Sat, Dec 12th 9:31pm UTC",
+      "desc": "The Dolphins will not activate Malik Willis for Sunday's game against the Bears. ",
+      "id": 626049,
+      "impact": "Willis was able to return to limited practices this week. Kyle McCord will remain the starter behind center for at least one more week. ",
+      "link": "https://www.fantasypros.com/nfl/news/626049/malik-willis-groin-will-not-be-activated-week-14.php",
+      "player_id": 23499,
+      "sport_id": "NFL",
+      "team_id": "MIA",
+      "title": "Malik Willis (groin) will not be activated in Week 14"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-12 21:30:09",
+      "created_formated": "Sat, Dec 12th 9:30pm UTC",
+      "desc": "Kyle McCord will remain the Dolphins starter on Sunday against the Bears. ",
+      "id": 626048,
+      "impact": "Malik Willis returned to practice this week, but he is not ready to be activated. McCord remains off the fantasy radar. ",
+      "link": "https://www.fantasypros.com/nfl/news/626048/kyle-mccord-will-start-week-14-dolphins.php",
+      "player_id": 23066,
+      "sport_id": "NFL",
+      "team_id": "MIA",
+      "title": "Kyle McCord will start in Week 14 for Dolphins "
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-12 21:26:32",
+      "created_formated": "Sat, Dec 12th 9:26pm UTC",
+      "desc": "Penei Sewell (knee) has been placed on injured reserve by the Detroit Lions according to Adam Schefter.",
+      "id": 626047,
+      "impact": "Sewell was already looking at missing the remainder of the regular season after suffering the injury in a Week 13 win over the Atlanta Falcons, with Larry Borom in line to fill the All-Pro's spot on the starting offensive line for head coach Dan Campbell against the Titans Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/626047/penei-sewell-knee-placed-on-injured-reserve.php",
+      "player_id": 19782,
+      "sport_id": "NFL",
+      "team_id": "DET",
+      "title": "Penei Sewell (knee) placed on injured reserve"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-12 21:23:12",
+      "created_formated": "Sat, Dec 12th 9:23pm UTC",
+      "desc": "Isiah Pacheco (back) was activated from injured reserve by the Detroit Lions Saturday according to Adam Schefter.",
+      "id": 626046,
+      "impact": "Pacheco is in line to make his season debut in a Week 14 contest against the Tennessee Titans, with the veteran running back potentially sharing backfield duties with Sione Vaki with star RB1 Jahmyr Gibbs (ankle) listed as questionable for Sunday for head coach Dan Campbell.",
+      "link": "https://www.fantasypros.com/nfl/news/626046/isiah-pacheco-back-activated-from-injured-reserve.php",
+      "player_id": 24333,
+      "sport_id": "NFL",
+      "team_id": "DET",
+      "title": "Isiah Pacheco (back) activated from injured reserve"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-12 21:18:39",
+      "created_formated": "Sat, Dec 12th 9:18pm UTC",
+      "desc": "Rico Dowdle (concussion) is questionable for Monday night's contest between the Pittsburgh Steelers and Jacksonville Jaguars according to Mike Garafolo.",
+      "id": 626045,
+      "impact": "Dowdle continues to work through the league's concussion protocols in hopes of suiting up for head coach Mike McCarthy, with Jaylen Warren to handle the majority of backfield work if the running back is unable to suit up against the Jaguars.",
+      "link": "https://www.fantasypros.com/nfl/news/626045/rico-dowdle-concussion-questionable-week-14.php",
+      "player_id": 19647,
+      "sport_id": "NFL",
+      "team_id": "PIT",
+      "title": "Rico Dowdle (concussion) questionable for Week 14"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-12 21:15:35",
+      "created_formated": "Sat, Dec 12th 9:15pm UTC",
+      "desc": "Bhayshul Tuten (ankle/foot) is questionable for Monday night's matchup between the Jacksonville Jaguars and Pittsburgh Steelers according to Mike Garafolo.",
+      "id": 626044,
+      "impact": "Tuten will need to clear through pregame activities without suffering any setbacks in hopes of returning for head coach Liam Cohen, with Chris Rodriguez Jr. and J.K. Dobbins to see the majority of backfield work if Tuten cannot go against the Steelers Monday night.",
+      "link": "https://www.fantasypros.com/nfl/news/626044/bhayshul-tuten-anklefoot-questionable-week-14.php",
+      "player_id": 27297,
+      "sport_id": "NFL",
+      "team_id": "JAC",
+      "title": "Bhayshul Tuten (ankle/foot) questionable for Week 14"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-12 21:11:56",
+      "created_formated": "Sat, Dec 12th 9:11pm UTC",
+      "desc": "Parker Washington (shoulder) has been ruled out for Week 14 for the Jacksonville Jaguars against the Pittsburgh Steelers.",
+      "id": 626043,
+      "impact": "Washington will remain sidelined despite practicing in a limited fashion throughout the week, with Jakobi Meyers and Josh Cameron to see increased targets against the Steelers Monday night.",
+      "link": "https://www.fantasypros.com/nfl/news/626043/parker-washington-shoulder-ruled-out-week-14.php",
+      "player_id": 23106,
+      "sport_id": "NFL",
+      "team_id": "JAC",
+      "title": "Parker Washington (shoulder) ruled out for Week 14"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-12 17:28:23",
+      "created_formated": "Sat, Dec 12th 5:28pm UTC",
+      "desc": "Micheal Clemons has been ruled out for Sunday's game against the Eagles. ",
+      "id": 626032,
+      "impact": "Clemons will remain on injured reserve. ",
+      "link": "https://www.fantasypros.com/nfl/news/626032/micheal-clemons-toe-ruled-out-week-14.php",
+      "player_id": 24547,
+      "sport_id": "NFL",
+      "team_id": "IND",
+      "title": "Micheal Clemons (toe) ruled out for Week 14"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-12 17:26:40",
+      "created_formated": "Sat, Dec 12th 5:26pm UTC",
+      "desc": "Seth McGowan has been ruled out for Sunday's game against the Eagles. ",
+      "id": 626031,
+      "impact": "McGowan was trending in the wrong direction after missing practice on Thursday and Friday. Jonathan Taylor will remain the clear workhorse in the Colts backfield. ",
+      "link": "https://www.fantasypros.com/nfl/news/626031/seth-mcgowan-hamstring-ruled-out-week-14.php",
+      "player_id": 23079,
+      "sport_id": "NFL",
+      "team_id": "IND",
+      "title": "Seth McGowan (hamstring) ruled out for Week 14"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-12 17:22:13",
+      "created_formated": "Sat, Dec 12th 5:22pm UTC",
+      "desc": "The Commanders won't activate WR Brandon Aiyuk for Week 14's game against the Texans.",
+      "id": 626030,
+      "impact": "Aiyuk will have to wait at least one more week to make his debut with the Commanders. He remains off the fantasy radar for now. ",
+      "link": "https://www.fantasypros.com/nfl/news/626030/brandon-aiyuk-will-not-be-activated-week-14.php",
+      "player_id": 19252,
+      "sport_id": "NFL",
+      "team_id": "WAS",
+      "title": "Brandon Aiyuk will not be activated in Week 14"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-12 17:16:59",
+      "created_formated": "Sat, Dec 12th 5:16pm UTC",
+      "desc": "Jaguars head coach Liam Coen told reporters RB J.K. Dobbins will be active on Monday against the Steelers.",
+      "id": 626027,
+      "impact": "Dobbins signed a one-year contract with Jacksonville earlier this week. His immediate role could be dependent on the status of Bhayshul Tuten. ",
+      "link": "https://www.fantasypros.com/nfl/news/626027/jk-dobbins-will-be-active-jaguars-monday.php",
+      "player_id": 19245,
+      "sport_id": "NFL",
+      "team_id": "JAC",
+      "title": "J.K. Dobbins will be active for Jaguars' in Week 14"
+    },
     {
       "author": "Ari Koslow",
       "categories": [
@@ -179,276 +410,6 @@
       "sport_id": "NFL",
       "team_id": "LV",
       "title": "Tonka Hemingway (stinger) off injury report for Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 05:09:28",
-      "created_formated": "Sat, Dec 12th 5:09am UTC",
-      "desc": "Nakobe Dean is off the injury report for Sunday's game against the Chargers. ",
-      "id": 625983,
-      "impact": "Dean will be a full-go for the Raiders despite managing an elbow injury. ",
-      "link": "https://www.fantasypros.com/nfl/news/625983/nakobe-dean-elbow-off-injury-report-week-14.php",
-      "player_id": 23702,
-      "sport_id": "NFL",
-      "team_id": "LV",
-      "title": "Nakobe Dean (elbow) off injury report for Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 05:08:39",
-      "created_formated": "Sat, Dec 12th 5:08am UTC",
-      "desc": "Maxx Crosby is off the injury report for Sunday's game against the Chargers. ",
-      "id": 625982,
-      "impact": "Crosby will be a full-go for the Raiders against Justin Herbert and the Chargers. ",
-      "link": "https://www.fantasypros.com/nfl/news/625982/maxx-crosby-back-off-injury-report-week-14.php",
-      "player_id": 18702,
-      "sport_id": "NFL",
-      "team_id": "LV",
-      "title": "Maxx Crosby (back) off injury report for Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 05:07:49",
-      "created_formated": "Sat, Dec 12th 5:07am UTC",
-      "desc": "Adam Butler is off the injury report for Sunday's game against the Chargers. ",
-      "id": 625981,
-      "impact": "Butler is good to go after clearing concussion protocol. ",
-      "link": "https://www.fantasypros.com/nfl/news/625981/adam-butler-concussion-off-injury-report-week-14.php",
-      "player_id": 16796,
-      "sport_id": "NFL",
-      "team_id": "LV",
-      "title": "Adam Butler (concussion) off injury report for Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 05:05:26",
-      "created_formated": "Sat, Dec 12th 5:05am UTC",
-      "desc": "Emanuel Wilson is off the injury report for Sunday's game against the Giants. ",
-      "id": 625980,
-      "impact": "Wilson will be good to go in his reserve role behind Zach Charbonnet. ",
-      "link": "https://www.fantasypros.com/nfl/news/625980/emanuel-wilson-shoulder-off-injury-report-week-14.php",
-      "player_id": 25885,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Emanuel Wilson (shoulder) off injury report for Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 05:04:36",
-      "created_formated": "Sat, Dec 12th 5:04am UTC",
-      "desc": "Jarran Reed is listed as doubtful for Sunday's game against the Giants. ",
-      "id": 625979,
-      "impact": "Reed is unlikely to play after missing practice on Friday. ",
-      "link": "https://www.fantasypros.com/nfl/news/625979/jarran-reed-toe-listed-doubtful-week-14.php",
-      "player_id": 15540,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Jarran Reed (toe) listed doubtful for Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 05:03:39",
-      "created_formated": "Sat, Dec 12th 5:03am UTC",
-      "desc": "Nehemiah Pritchett has been ruled out for Sunday's game against the Giants. ",
-      "id": 625978,
-      "impact": "Pritchett will be sidelined with a hamstring injury after missing practice on Thursday and Friday. ",
-      "link": "https://www.fantasypros.com/nfl/news/625978/nehemiah-pritchett-hamstring-ruled-out-week-14.php",
-      "player_id": 26322,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Nehemiah Pritchett (hamstring) ruled out for Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 05:02:35",
-      "created_formated": "Sat, Dec 12th 5:02am UTC",
-      "desc": "Quenton Nelson is listed as questionable for Sunday's game against the Giants. ",
-      "id": 625977,
-      "impact": "Nelson is hopeful to play on Sunday despite missing practice on Thursday and Friday. ",
-      "link": "https://www.fantasypros.com/nfl/news/625977/quenton-nelson-knee-listed-questionable-week-14.php",
-      "player_id": 17275,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Quenton Nelson (knee) listed questionable for Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 05:01:30",
-      "created_formated": "Sat, Dec 12th 5:01am UTC",
-      "desc": "Abraham Lucas has been ruled out for Sunday's game against the Giants. ",
-      "id": 625976,
-      "impact": "Lucas remains week-to-week. ",
-      "link": "https://www.fantasypros.com/nfl/news/625976/abraham-lucas-ankle-ruled-out-week-14.php",
-      "player_id": 22777,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Abraham Lucas (ankle) ruled out for Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 05:00:50",
-      "created_formated": "Sat, Dec 12th 5:00am UTC",
-      "desc": "Ernest Jones IV is off the injury report for Sunday's game against the Giants. ",
-      "id": 625975,
-      "impact": "Jones will be a full-go in the linebacker room for the Seahawks. ",
-      "link": "https://www.fantasypros.com/nfl/news/625975/ernest-jones-iv-knee-off-injury-report-week-14.php",
-      "player_id": 23245,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Ernest Jones IV (knee) off injury report for Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 04:59:57",
-      "created_formated": "Sat, Dec 12th 4:59am UTC",
-      "desc": "Michael Dickson is listed as questionable for Sunday's game against the Giants. ",
-      "id": 625974,
-      "impact": "Dickson will need to be monitored closer to kickoff. ",
-      "link": "https://www.fantasypros.com/nfl/news/625974/michael-dickson-personal-listed-questionable-week-14.php",
-      "player_id": 17627,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Michael Dickson (personal) listed questionable for Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 04:59:05",
-      "created_formated": "Sat, Dec 12th 4:59am UTC",
-      "desc": "Irvin Charles is off the injury report for Sunday's game against the Giants. ",
-      "id": 625973,
-      "impact": "Charles will remain in his special teams role. ",
-      "link": "https://www.fantasypros.com/nfl/news/625973/irvin-charles-knee-off-injury-report-week-14.php",
-      "player_id": 24904,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Irvin Charles (knee) off injury report for Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 04:57:36",
-      "created_formated": "Sat, Dec 12th 4:57am UTC",
-      "desc": "Charvarius Ward Sr. is off the injury report for Sunday's game against the Eagles. ",
-      "id": 625972,
-      "impact": "Ward is good to go despite missing practice on Friday. ",
-      "link": "https://www.fantasypros.com/nfl/news/625972/charvarius-ward-sr-kneerest-off-injury-report-week-14.php",
-      "player_id": 17763,
-      "sport_id": "NFL",
-      "team_id": "IND",
-      "title": "Charvarius Ward Sr. (knee/rest) off injury report for Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 04:56:45",
-      "created_formated": "Sat, Dec 12th 4:56am UTC",
-      "desc": "Jalen Travis is off the injury report for Sunday's game against the Eagles. ",
-      "id": 625971,
-      "impact": "Travis is set to return after being a full participant in practice all week. ",
-      "link": "https://www.fantasypros.com/nfl/news/625971/jalen-travis-knee-off-injury-report-week-14.php",
-      "player_id": 27117,
-      "sport_id": "NFL",
-      "team_id": "IND",
-      "title": "Jalen Travis (knee) off injury report for Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 04:55:42",
-      "created_formated": "Sat, Dec 12th 4:55am UTC",
-      "desc": "Jerry Tillery is off the injury report for Sunday's game against the Eagles. ",
-      "id": 625970,
-      "impact": "Tillery was a full participant in practice all week. ",
-      "link": "https://www.fantasypros.com/nfl/news/625970/jerry-tillery-calf-off-injury-report-week-14.php",
-      "player_id": 18217,
-      "sport_id": "NFL",
-      "team_id": "IND",
-      "title": "Jerry Tillery (calf) off injury report for Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 04:53:58",
-      "created_formated": "Sat, Dec 12th 4:53am UTC",
-      "desc": "Drew Ogletree is listed as questionable for Sunday's game against the Eagles. ",
-      "id": 625969,
-      "impact": "Ogletree downgraded to a limited practice on Thursday and a missed practice on Friday following a full practice on Wednesday. ",
-      "link": "https://www.fantasypros.com/nfl/news/625969/drew-ogletree-knee-listed-questionable-week-14.php",
-      "player_id": 24561,
-      "sport_id": "NFL",
-      "team_id": "IND",
-      "title": "Drew Ogletree (knee) listed questionable for Week 14"
     }
   ],
   "public_api": true,
