@@ -1311,18 +1311,6 @@
     {
       "active": true,
       "availability": "available",
-      "avi_id": "AVI-00012472",
-      "c_avi": 11.8,
-      "d_avi": 46.2,
-      "nfl_team": "CLE",
-      "player_name": "Raheim Sanders",
-      "position": "RB",
-      "sleeper_id": "12472",
-      "status": "Active"
-    },
-    {
-      "active": true,
-      "availability": "available",
       "avi_id": "AVI-00012547",
       "c_avi": 11.7,
       "d_avi": 54.2,
@@ -2762,8 +2750,8 @@
     }
   ],
   "counts": {
-    "available_players": 230,
-    "rostered_players": 248
+    "available_players": 229,
+    "rostered_players": 249
   },
   "rostered_players": [
     {
@@ -5869,6 +5857,22 @@
       "status": "Active",
       "team_file": "12_tylerthersham.md",
       "team_name": "tylerthersham"
+    },
+    {
+      "active": true,
+      "availability": "rostered",
+      "avi_id": "AVI-00012472",
+      "c_avi": 11.8,
+      "d_avi": 46.2,
+      "nfl_team": "CLE",
+      "owner_id": "736992907139158016",
+      "player_name": "Raheim Sanders",
+      "position": "RB",
+      "roster_id": 4,
+      "sleeper_id": "12472",
+      "status": "Active",
+      "team_file": "04_Mile_High_Royal_Lions.md",
+      "team_name": "Mile High Royal Lions"
     },
     {
       "active": true,
