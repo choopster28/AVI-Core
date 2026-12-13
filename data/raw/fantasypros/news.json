@@ -1,60 +1,24 @@
 {
-  "count": 23,
+  "count": 25,
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
     {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 21:39:41",
-      "created_formated": "Sat, Dec 12th 9:39pm UTC",
-      "desc": "Deebo Samuel Sr. (shoulder) is likely to play for the San Francisco 49ers against the Los Angeles Rams Sunday according to Matt Zenitz.",
-      "id": 626051,
-      "impact": "Samuel Sr. has progressed enough throughout the week in hopes of returning to the field for the NFC West divisional clash barring any setbacks, potentially boosting an already dynamic San Francisco offense for head coach Kyle Shanahan against the Rams.",
-      "link": "https://www.fantasypros.com/nfl/news/626051/deebo-samuel-sr-shoulder-likely-to-play-sunday.php",
-      "player_id": 18244,
-      "sport_id": "NFL",
-      "team_id": "SF",
-      "title": "Deebo Samuel Sr. (shoulder) likely to play Sunday"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 21:36:35",
-      "created_formated": "Sat, Dec 12th 9:36pm UTC",
-      "desc": "Mike Evans (Achilles) is likely to play for the San Francisco 49ers against the Los Angeles Rams Sunday according to Matt Zenitz.",
-      "id": 626050,
-      "impact": "Evans is trending in the right direction for head coach Kyle Shanahan, offering another impactful pass-catcher to the dynamic San Francisco offense barring any pregame setbacks Sunday.",
-      "link": "https://www.fantasypros.com/nfl/news/626050/mike-evans-achilles-likely-to-play-sunday.php",
-      "player_id": 12119,
-      "sport_id": "NFL",
-      "team_id": "SF",
-      "title": "Mike Evans (Achilles) likely to play Sunday"
-    },
-    {
       "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-12 21:31:03",
-      "created_formated": "Sat, Dec 12th 9:31pm UTC",
-      "desc": "The Dolphins will not activate Malik Willis for Sunday's game against the Bears. ",
-      "id": 626049,
-      "impact": "Willis was able to return to limited practices this week. Kyle McCord will remain the starter behind center for at least one more week. ",
-      "link": "https://www.fantasypros.com/nfl/news/626049/malik-willis-groin-will-not-be-activated-week-14.php",
-      "player_id": 23499,
+      "created": "2026-12-13 07:26:01",
+      "created_formated": "Sun, Dec 13th 7:26am UTC",
+      "desc": "The Broncos activated DL Eyioma Uwazurike from injured reserve. ",
+      "id": 626196,
+      "impact": "Uwazurike will return for Sunday's game against the Jets. ",
+      "link": "https://www.fantasypros.com/nfl/news/626196/eyioma-uwazurike-activated-by-broncos.php",
+      "player_id": 23838,
       "sport_id": "NFL",
-      "team_id": "MIA",
-      "title": "Malik Willis (groin) will not be activated in Week 14"
+      "team_id": "DEN",
+      "title": "Eyioma Uwazurike activated by Broncos"
     },
     {
       "author": "Ari Koslow",
@@ -62,142 +26,16 @@
         "Commentary",
         "News"
       ],
-      "created": "2026-12-12 21:30:09",
-      "created_formated": "Sat, Dec 12th 9:30pm UTC",
-      "desc": "Kyle McCord will remain the Dolphins starter on Sunday against the Bears. ",
-      "id": 626048,
-      "impact": "Malik Willis returned to practice this week, but he is not ready to be activated. McCord remains off the fantasy radar. ",
-      "link": "https://www.fantasypros.com/nfl/news/626048/kyle-mccord-will-start-week-14-dolphins.php",
-      "player_id": 23066,
+      "created": "2026-12-13 07:25:11",
+      "created_formated": "Sun, Dec 13th 7:25am UTC",
+      "desc": "The Raiders elevated WR Deven Thompkins for Sunday's game against the Chargers. ",
+      "id": 626195,
+      "impact": "Thompkins will add depth in the wide receiver room for Las Vegas. ",
+      "link": "https://www.fantasypros.com/nfl/news/626195/deven-thompkins-elevated-by-raiders.php",
+      "player_id": 24134,
       "sport_id": "NFL",
-      "team_id": "MIA",
-      "title": "Kyle McCord will start in Week 14 for Dolphins "
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 21:26:32",
-      "created_formated": "Sat, Dec 12th 9:26pm UTC",
-      "desc": "Penei Sewell (knee) has been placed on injured reserve by the Detroit Lions according to Adam Schefter.",
-      "id": 626047,
-      "impact": "Sewell was already looking at missing the remainder of the regular season after suffering the injury in a Week 13 win over the Atlanta Falcons, with Larry Borom in line to fill the All-Pro's spot on the starting offensive line for head coach Dan Campbell against the Titans Sunday.",
-      "link": "https://www.fantasypros.com/nfl/news/626047/penei-sewell-knee-placed-on-injured-reserve.php",
-      "player_id": 19782,
-      "sport_id": "NFL",
-      "team_id": "DET",
-      "title": "Penei Sewell (knee) placed on injured reserve"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 21:23:12",
-      "created_formated": "Sat, Dec 12th 9:23pm UTC",
-      "desc": "Isiah Pacheco (back) was activated from injured reserve by the Detroit Lions Saturday according to Adam Schefter.",
-      "id": 626046,
-      "impact": "Pacheco is in line to make his season debut in a Week 14 contest against the Tennessee Titans, with the veteran running back potentially sharing backfield duties with Sione Vaki with star RB1 Jahmyr Gibbs (ankle) listed as questionable for Sunday for head coach Dan Campbell.",
-      "link": "https://www.fantasypros.com/nfl/news/626046/isiah-pacheco-back-activated-from-injured-reserve.php",
-      "player_id": 24333,
-      "sport_id": "NFL",
-      "team_id": "DET",
-      "title": "Isiah Pacheco (back) activated from injured reserve"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 21:18:39",
-      "created_formated": "Sat, Dec 12th 9:18pm UTC",
-      "desc": "Rico Dowdle (concussion) is questionable for Monday night's contest between the Pittsburgh Steelers and Jacksonville Jaguars according to Mike Garafolo.",
-      "id": 626045,
-      "impact": "Dowdle continues to work through the league's concussion protocols in hopes of suiting up for head coach Mike McCarthy, with Jaylen Warren to handle the majority of backfield work if the running back is unable to suit up against the Jaguars.",
-      "link": "https://www.fantasypros.com/nfl/news/626045/rico-dowdle-concussion-questionable-week-14.php",
-      "player_id": 19647,
-      "sport_id": "NFL",
-      "team_id": "PIT",
-      "title": "Rico Dowdle (concussion) questionable for Week 14"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 21:15:35",
-      "created_formated": "Sat, Dec 12th 9:15pm UTC",
-      "desc": "Bhayshul Tuten (ankle/foot) is questionable for Monday night's matchup between the Jacksonville Jaguars and Pittsburgh Steelers according to Mike Garafolo.",
-      "id": 626044,
-      "impact": "Tuten will need to clear through pregame activities without suffering any setbacks in hopes of returning for head coach Liam Cohen, with Chris Rodriguez Jr. and J.K. Dobbins to see the majority of backfield work if Tuten cannot go against the Steelers Monday night.",
-      "link": "https://www.fantasypros.com/nfl/news/626044/bhayshul-tuten-anklefoot-questionable-week-14.php",
-      "player_id": 27297,
-      "sport_id": "NFL",
-      "team_id": "JAC",
-      "title": "Bhayshul Tuten (ankle/foot) questionable for Week 14"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 21:11:56",
-      "created_formated": "Sat, Dec 12th 9:11pm UTC",
-      "desc": "Parker Washington (shoulder) has been ruled out for Week 14 for the Jacksonville Jaguars against the Pittsburgh Steelers.",
-      "id": 626043,
-      "impact": "Washington will remain sidelined despite practicing in a limited fashion throughout the week, with Jakobi Meyers and Josh Cameron to see increased targets against the Steelers Monday night.",
-      "link": "https://www.fantasypros.com/nfl/news/626043/parker-washington-shoulder-ruled-out-week-14.php",
-      "player_id": 23106,
-      "sport_id": "NFL",
-      "team_id": "JAC",
-      "title": "Parker Washington (shoulder) ruled out for Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 17:28:23",
-      "created_formated": "Sat, Dec 12th 5:28pm UTC",
-      "desc": "Micheal Clemons has been ruled out for Sunday's game against the Eagles. ",
-      "id": 626032,
-      "impact": "Clemons will remain on injured reserve. ",
-      "link": "https://www.fantasypros.com/nfl/news/626032/micheal-clemons-toe-ruled-out-week-14.php",
-      "player_id": 24547,
-      "sport_id": "NFL",
-      "team_id": "IND",
-      "title": "Micheal Clemons (toe) ruled out for Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 17:26:40",
-      "created_formated": "Sat, Dec 12th 5:26pm UTC",
-      "desc": "Seth McGowan has been ruled out for Sunday's game against the Eagles. ",
-      "id": 626031,
-      "impact": "McGowan was trending in the wrong direction after missing practice on Thursday and Friday. Jonathan Taylor will remain the clear workhorse in the Colts backfield. ",
-      "link": "https://www.fantasypros.com/nfl/news/626031/seth-mcgowan-hamstring-ruled-out-week-14.php",
-      "player_id": 23079,
-      "sport_id": "NFL",
-      "team_id": "IND",
-      "title": "Seth McGowan (hamstring) ruled out for Week 14"
+      "team_id": "LV",
+      "title": "Deven Thompkins elevated by Raiders"
     },
     {
       "author": "Ari Koslow",
@@ -205,33 +43,16 @@
         "Commentary",
         "News"
       ],
-      "created": "2026-12-12 17:22:13",
-      "created_formated": "Sat, Dec 12th 5:22pm UTC",
-      "desc": "The Commanders won't activate WR Brandon Aiyuk for Week 14's game against the Texans.",
-      "id": 626030,
-      "impact": "Aiyuk will have to wait at least one more week to make his debut with the Commanders. He remains off the fantasy radar for now. ",
-      "link": "https://www.fantasypros.com/nfl/news/626030/brandon-aiyuk-will-not-be-activated-week-14.php",
-      "player_id": 19252,
+      "created": "2026-12-13 07:24:18",
+      "created_formated": "Sun, Dec 13th 7:24am UTC",
+      "desc": "The Raiders elevated DT Brandon Cleveland for Sunday's game against the Chargers. ",
+      "id": 626194,
+      "impact": "Cleveland will add depth on the defensive line for Las Vegas. ",
+      "link": "https://www.fantasypros.com/nfl/news/626194/brandon-cleveland-elevated-by-raiders.php",
+      "player_id": 28487,
       "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Brandon Aiyuk will not be activated in Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-12 17:16:59",
-      "created_formated": "Sat, Dec 12th 5:16pm UTC",
-      "desc": "Jaguars head coach Liam Coen told reporters RB J.K. Dobbins will be active on Monday against the Steelers.",
-      "id": 626027,
-      "impact": "Dobbins signed a one-year contract with Jacksonville earlier this week. His immediate role could be dependent on the status of Bhayshul Tuten. ",
-      "link": "https://www.fantasypros.com/nfl/news/626027/jk-dobbins-will-be-active-jaguars-monday.php",
-      "player_id": 19245,
-      "sport_id": "NFL",
-      "team_id": "JAC",
-      "title": "J.K. Dobbins will be active for Jaguars' in Week 14"
+      "team_id": "LV",
+      "title": "Brandon Cleveland elevated by Raiders "
     },
     {
       "author": "Ari Koslow",
@@ -240,16 +61,34 @@
         "News",
         "Injury"
       ],
-      "created": "2026-12-12 05:27:00",
-      "created_formated": "Sat, Dec 12th 5:27am UTC",
-      "desc": "The Bears placed CB Josh Blackwell on injured reserve. ",
-      "id": 625994,
-      "impact": "Blackwell will miss at least the next four games for Chicago. ",
-      "link": "https://www.fantasypros.com/nfl/news/625994/josh-blackwell-ankle-placed-on-ir.php",
-      "player_id": 24780,
+      "created": "2026-12-13 07:23:13",
+      "created_formated": "Sun, Dec 13th 7:23am UTC",
+      "desc": "The Jets will not activate Marcelino McCrary-Ball for Sunday's game against the Broncos. ",
+      "id": 626193,
+      "impact": "McCrary-Ball will remain on injured reserve at least one more week. ",
+      "link": "https://www.fantasypros.com/nfl/news/626193/marcelino-mccrary-ball-ankle-will-not-be-activated-week-14.php",
+      "player_id": 24642,
       "sport_id": "NFL",
-      "team_id": "CHI",
-      "title": "Josh Blackwell (ankle) placed on IR"
+      "team_id": "NYJ",
+      "title": "Marcelino McCrary-Ball (ankle) will not be activated Week 14"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-13 07:22:35",
+      "created_formated": "Sun, Dec 13th 7:22am UTC",
+      "desc": "The Jets will not activate Anez Cooper for Sunday's game against the Broncos. ",
+      "id": 626192,
+      "impact": "Cooper will remain on injured reserve at least one more week. ",
+      "link": "https://www.fantasypros.com/nfl/news/626192/anez-cooper-shoulder-will-not-be-activated-week-14.php",
+      "player_id": 28504,
+      "sport_id": "NFL",
+      "team_id": "NYJ",
+      "title": "Anez Cooper (shoulder) will not be activated Week 14"
     },
     {
       "author": "Ari Koslow",
@@ -257,16 +96,171 @@
         "Commentary",
         "News"
       ],
-      "created": "2026-12-12 05:25:57",
-      "created_formated": "Sat, Dec 12th 5:25am UTC",
-      "desc": "The Titans waived DL Cam Horsley. ",
-      "id": 625993,
-      "impact": "Horsely will seek another opportunity. ",
-      "link": "https://www.fantasypros.com/nfl/news/625993/cam-horsley-waived-by-titans.php",
-      "player_id": 27234,
+      "created": "2026-12-13 07:21:33",
+      "created_formated": "Sun, Dec 13th 7:21am UTC",
+      "desc": "The Jets elevated OL Kohl Levao for Sunday's game against the Broncos. ",
+      "id": 626191,
+      "impact": "Levao will add depth on the offensive line for the Jets. ",
+      "link": "https://www.fantasypros.com/nfl/news/626191/kohl-levao-elevated-by-jets.php",
+      "player_id": 26981,
+      "sport_id": "NFL",
+      "team_id": "NYJ",
+      "title": "Kohl Levao elevated by Jets"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-13 07:20:27",
+      "created_formated": "Sun, Dec 13th 7:20am UTC",
+      "desc": "The Chiefs elevated DE Tyreke Smith for Sunday's game against the Bengals. ",
+      "id": 626190,
+      "impact": "Smith will add depth on the defensive line for Kansas City. ",
+      "link": "https://www.fantasypros.com/nfl/news/626190/tyreke-smith-elevated-by-chiefs.php",
+      "player_id": 23762,
+      "sport_id": "NFL",
+      "team_id": "KC",
+      "title": "Tyreke Smith elevated by Chiefs "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-13 07:19:23",
+      "created_formated": "Sun, Dec 13th 7:19am UTC",
+      "desc": "The Chiefs elevated K Justin Tucker for Sunday's game against the Bengals. ",
+      "id": 626189,
+      "impact": "Tucker will get another opportunity to kick for Kansas City. ",
+      "link": "https://www.fantasypros.com/nfl/news/626189/justin-tucker-elevated-by-chiefs.php",
+      "player_id": 11465,
+      "sport_id": "NFL",
+      "team_id": "KC",
+      "title": "Justin Tucker elevated by Chiefs "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-13 07:18:19",
+      "created_formated": "Sun, Dec 13th 7:18am UTC",
+      "desc": "Riley Patterson will kick for the Ravens in Sunday's game against the Buccaneers. ",
+      "id": 626188,
+      "impact": "Tyler Loop will remain on injured reserve. ",
+      "link": "https://www.fantasypros.com/nfl/news/626188/riley-patterson-to-kick-ravens-week-14.php",
+      "player_id": 23370,
+      "sport_id": "NFL",
+      "team_id": "BAL",
+      "title": "Riley Patterson to kick for Ravens in Week 14"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-13 07:17:37",
+      "created_formated": "Sun, Dec 13th 7:17am UTC",
+      "desc": "The Ravens are not activating K Tyler Loop for Sunday's game against the Buccaneers. ",
+      "id": 626187,
+      "impact": "Loop will remain on injured reserve for at least one more week. ",
+      "link": "https://www.fantasypros.com/nfl/news/626187/tyler-loop-groin-will-not-be-activated-week-14.php",
+      "player_id": 27534,
+      "sport_id": "NFL",
+      "team_id": "BAL",
+      "title": "Tyler Loop (groin) will not be activated for Week 14"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-13 07:16:43",
+      "created_formated": "Sun, Dec 13th 7:16am UTC",
+      "desc": "The Giants activated RB Tyrone Tracy Jr. from injured reserve. ",
+      "id": 626186,
+      "impact": "Tracy will return to a depth role in the Giants backfield. ",
+      "link": "https://www.fantasypros.com/nfl/news/626186/tyrone-tracy-jr-hamstring-activated-from-ir.php",
+      "player_id": 22980,
+      "sport_id": "NFL",
+      "team_id": "NYG",
+      "title": "Tyrone Tracy Jr. (hamstring) activated from IR"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-13 07:15:38",
+      "created_formated": "Sun, Dec 13th 7:15am UTC",
+      "desc": "The Seahawks elevated CB Michael Dansby for Sunday's game against the Giants. ",
+      "id": 626185,
+      "impact": "Dansby will add depth in the secondary for Seattle. ",
+      "link": "https://www.fantasypros.com/nfl/news/626185/michael-dansby-elevated-by-seahawks.php",
+      "player_id": 28482,
+      "sport_id": "NFL",
+      "team_id": "SEA",
+      "title": "Michael Dansby elevated by Seahawks "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-13 07:14:32",
+      "created_formated": "Sun, Dec 13th 7:14am UTC",
+      "desc": "The Chargers elevated Amar Johnson for Sunday's game against the Raiders. ",
+      "id": 626184,
+      "impact": "Johnson will add depth for the Chargers on Sunday. ",
+      "link": "https://www.fantasypros.com/nfl/news/626184/amar-johnson-elevated-by-chargers.php",
+      "player_id": 27696,
+      "sport_id": "NFL",
+      "team_id": "LAC",
+      "title": "Amar Johnson elevated by Chargers "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-13 07:14:02",
+      "created_formated": "Sun, Dec 13th 7:14am UTC",
+      "desc": "The Chargers elevated Luke Grimm for Sunday's game against the Raiders. ",
+      "id": 626183,
+      "impact": "Grimm will add depth for the Chargers on Sunday. ",
+      "link": "https://www.fantasypros.com/nfl/news/626183/luke-grimm-elevated-by-chargers.php",
+      "player_id": 27601,
+      "sport_id": "NFL",
+      "team_id": "LAC",
+      "title": "Luke Grimm elevated by Chargers"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-13 07:13:14",
+      "created_formated": "Sun, Dec 13th 7:13am UTC",
+      "desc": "The Chargers waived Theo Wease Jr. ",
+      "id": 626182,
+      "impact": "Wease will seek another opportunity. ",
+      "link": "https://www.fantasypros.com/nfl/news/626182/theo-wease-jr-waived-by-chargers.php",
+      "player_id": 27222,
       "sport_id": "NFL",
       "team_id": "FA",
-      "title": "Cam Horsley waived by Titans "
+      "title": "Theo Wease Jr. waived by Chargers "
     },
     {
       "author": "Ari Koslow",
@@ -274,16 +268,67 @@
         "Commentary",
         "News"
       ],
-      "created": "2026-12-12 05:25:06",
-      "created_formated": "Sat, Dec 12th 5:25am UTC",
-      "desc": "The Titans signed Chris Smith to their practice squad. ",
-      "id": 625992,
-      "impact": "Smith will add depth on the defensive line for Tennessee. ",
-      "link": "https://www.fantasypros.com/nfl/news/625992/chris-smith-signs-with-titans.php",
-      "player_id": 25790,
+      "created": "2026-12-13 07:12:12",
+      "created_formated": "Sun, Dec 13th 7:12am UTC",
+      "desc": "The Chargers signed Kyu Blu Kelly to their active roster. ",
+      "id": 626181,
+      "impact": "Kelly will add depth on the 53-man roster for the Chargers. ",
+      "link": "https://www.fantasypros.com/nfl/news/626181/kyu-blu-kelly-signs-with-chargers-active-roster.php",
+      "player_id": 25438,
       "sport_id": "NFL",
-      "team_id": "TEN",
-      "title": "Chris Smith signs with Titans "
+      "team_id": "LAC",
+      "title": "Kyu Blu Kelly signs with Chargers active roster "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-13 06:51:32",
+      "created_formated": "Sun, Dec 13th 6:51am UTC",
+      "desc": "The Colts elevated RB Davon Booth for Sunday's game against the Eagles. ",
+      "id": 626180,
+      "impact": "Booth will add depth in the backfield for Indianapolis. ",
+      "link": "https://www.fantasypros.com/nfl/news/626180/davon-booth-elevated-by-colts.php",
+      "player_id": 28121,
+      "sport_id": "NFL",
+      "team_id": "IND",
+      "title": "Davon Booth elevated by Colts "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-13 06:50:51",
+      "created_formated": "Sun, Dec 13th 6:50am UTC",
+      "desc": "The Colts elevated TE Harrison Bryant for Sunday's game against the Eagles. ",
+      "id": 626179,
+      "impact": "Bryant will add depth in the tight end room for Indianapolis. ",
+      "link": "https://www.fantasypros.com/nfl/news/626179/harrison-bryant-elevated-by-colts.php",
+      "player_id": 19389,
+      "sport_id": "NFL",
+      "team_id": "IND",
+      "title": "Harrison Bryant elevated by Colts "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-13 06:49:36",
+      "created_formated": "Sun, Dec 13th 6:49am UTC",
+      "desc": "The Ravens signed DL David Olajiga to their 53-man roster.",
+      "id": 626178,
+      "impact": "Olajiga made his NFL debut in Week 11 at Carolina. He will add depth on the defensive line for Baltimore. ",
+      "link": "https://www.fantasypros.com/nfl/news/626178/david-olajiga-signs-with-ravens-active-roster.php",
+      "player_id": 26794,
+      "sport_id": "NFL",
+      "team_id": "BAL",
+      "title": "David Olajiga signs with Ravens active roster"
     },
     {
       "author": "Ari Koslow",
@@ -292,124 +337,101 @@
         "News",
         "Injury"
       ],
-      "created": "2026-12-12 05:18:10",
-      "created_formated": "Sat, Dec 12th 5:18am UTC",
-      "desc": "Francis Mauigoa is off the injury report for Sunday's game against the Seahawks. ",
-      "id": 625991,
-      "impact": "Mauigoa will be a full-go for the Giants despite managing a neck injury. ",
-      "link": "https://www.fantasypros.com/nfl/news/625991/francis-mauigoa-neck-off-injury-report-week-14.php",
-      "player_id": 27949,
+      "created": "2026-12-13 06:48:28",
+      "created_formated": "Sun, Dec 13th 6:48am UTC",
+      "desc": "DeAndre Carter is now questionable for Sunday's game against the Titans. ",
+      "id": 626177,
+      "impact": "Carter was a late addition to the injury report. ",
+      "link": "https://www.fantasypros.com/nfl/news/626177/deandre-carter-abdomen-now-questionable-sunday.php",
+      "player_id": 14103,
       "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "Francis Mauigoa (neck) off injury report for Week 14"
+      "team_id": "DET",
+      "title": "DeAndre Carter (abdomen) now questionable Sunday "
     },
     {
       "author": "Ari Koslow",
       "categories": [
         "Commentary",
-        "News",
-        "Injury"
+        "News"
       ],
-      "created": "2026-12-12 05:17:26",
-      "created_formated": "Sat, Dec 12th 5:17am UTC",
-      "desc": "Jermaine Eluemunor is off the injury report for Sunday's game against the Seahawks. ",
-      "id": 625989,
-      "impact": "Eluemunor will be a full-go for the Giants despite managing an ankle injury. ",
-      "link": "https://www.fantasypros.com/nfl/news/625989/jermaine-eluemunor-ankle-off-injury-report-week-14.php",
-      "player_id": 16559,
+      "created": "2026-12-13 06:47:40",
+      "created_formated": "Sun, Dec 13th 6:47am UTC",
+      "desc": "The Eagles waived veteran LB A.J. Epenesa. ",
+      "id": 626176,
+      "impact": "Epenesa has appeared in eight games this season. He will seek another opportunity. ",
+      "link": "https://www.fantasypros.com/nfl/news/626176/aj-epenesa-waived-by-eagles.php",
+      "player_id": 19204,
       "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "Jermaine Eluemunor (ankle) off injury report for Week 14"
+      "team_id": "FA",
+      "title": "A.J. Epenesa waived by Eagles "
     },
     {
       "author": "Ari Koslow",
       "categories": [
         "Commentary",
-        "News",
-        "Injury"
+        "News"
       ],
-      "created": "2026-12-12 05:15:58",
-      "created_formated": "Sat, Dec 12th 5:15am UTC",
-      "desc": "Colton Hood is listed as questionable for Sunday's game against the Seahawks. ",
-      "id": 625988,
-      "impact": "Hood will need to clear concussion protocol by Sunday. ",
-      "link": "https://www.fantasypros.com/nfl/news/625988/colton-hood-concussion-listed-questionable-week-14.php",
+      "created": "2026-12-13 06:46:35",
+      "created_formated": "Sun, Dec 13th 6:46am UTC",
+      "desc": "The Browns elevated LB Krys Barnes for Sunday's game against the Falcons. ",
+      "id": 626175,
+      "impact": "Barnes will add depth in the linebacker room for Cleveland. ",
+      "link": "https://www.fantasypros.com/nfl/news/626175/krys-barnes-elevated-by-browns.php",
+      "player_id": 19466,
+      "sport_id": "NFL",
+      "team_id": "CLE",
+      "title": "Krys Barnes elevated by Browns"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-13 06:45:55",
+      "created_formated": "Sun, Dec 13th 6:45am UTC",
+      "desc": "The Browns elevated RB Hassan Haskins for Sunday's game against the Falcons. ",
+      "id": 626174,
+      "impact": "Haskins will add depth in the backfield for Cleveland. ",
+      "link": "https://www.fantasypros.com/nfl/news/626174/hassan-haskins-elevated-by-browns.php",
+      "player_id": 23798,
+      "sport_id": "NFL",
+      "team_id": "CLE",
+      "title": "Hassan Haskins elevated by Browns"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-13 06:44:54",
+      "created_formated": "Sun, Dec 13th 6:44am UTC",
+      "desc": "Giants DB Colton Hood has cleared concussion protocol. ",
+      "id": 626173,
+      "impact": "Hood will be good to go for Sunday's game against the Seahawks. ",
+      "link": "https://www.fantasypros.com/nfl/news/626173/colton-hood-clears-concussion-protocol.php",
       "player_id": 28051,
       "sport_id": "NFL",
       "team_id": "NYG",
-      "title": "Colton Hood (concussion) listed questionable for Week 14"
+      "title": "Colton Hood clears concussion protocol "
     },
     {
       "author": "Ari Koslow",
       "categories": [
         "Commentary",
-        "News",
-        "Injury"
+        "News"
       ],
-      "created": "2026-12-12 05:14:03",
-      "created_formated": "Sat, Dec 12th 5:14am UTC",
-      "desc": "Treydan Stukes is off the injury report for Sunday's game against the Chargers. ",
-      "id": 625987,
-      "impact": "Stukes will be a full-go for the Raiders despite managing a calf injury. ",
-      "link": "https://www.fantasypros.com/nfl/news/625987/treydan-stukes-calf-off-injury-report-week-14.php",
-      "player_id": 28201,
+      "created": "2026-12-13 06:44:09",
+      "created_formated": "Sun, Dec 13th 6:44am UTC",
+      "desc": "The Giants released RB Gregory Desrosiers Jr.",
+      "id": 626172,
+      "impact": "Desrosiers will seek another opportunity. ",
+      "link": "https://www.fantasypros.com/nfl/news/626172/gregory-desrosiers-jr-released-by-giants.php",
+      "player_id": 28510,
       "sport_id": "NFL",
-      "team_id": "LV",
-      "title": "Treydan Stukes (calf) off injury report for Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 05:13:11",
-      "created_formated": "Sat, Dec 12th 5:13am UTC",
-      "desc": "Quay Walker is off the injury report for Sunday's game against the Chargers. ",
-      "id": 625986,
-      "impact": "Walker will be a full-go for the Raiders despite managing a hand injury. ",
-      "link": "https://www.fantasypros.com/nfl/news/625986/quay-walker-hand-off-injury-report-week-14.php",
-      "player_id": 23729,
-      "sport_id": "NFL",
-      "team_id": "LV",
-      "title": "Quay Walker (hand) off injury report for Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 05:11:39",
-      "created_formated": "Sat, Dec 12th 5:11am UTC",
-      "desc": "Jermod McCoy is off the injury report for Sunday's game against the Chargers. ",
-      "id": 625985,
-      "impact": "McCoy will be a full-go for the Raiders despite managing a knee injury. ",
-      "link": "https://www.fantasypros.com/nfl/news/625985/jermod-mccoy-knee-off-injury-report-week-14.php",
-      "player_id": 27956,
-      "sport_id": "NFL",
-      "team_id": "LV",
-      "title": "Jermod McCoy (knee) off injury report for Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-12 05:10:40",
-      "created_formated": "Sat, Dec 12th 5:10am UTC",
-      "desc": "Tonka Hemingway is off the injury report for Sunday's game against the Chargers. ",
-      "id": 625984,
-      "impact": "Hemingway will be a full-go for the Raiders despite managing a stinger. ",
-      "link": "https://www.fantasypros.com/nfl/news/625984/tonka-hemingway-stinger-off-injury-report-week-14.php",
-      "player_id": 27235,
-      "sport_id": "NFL",
-      "team_id": "LV",
-      "title": "Tonka Hemingway (stinger) off injury report for Week 14"
+      "team_id": "FA",
+      "title": "Gregory Desrosiers Jr. released by Giants "
     }
   ],
   "public_api": true,
