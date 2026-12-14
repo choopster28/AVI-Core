@@ -530,12 +530,12 @@
       }
     },
     {
-      "average": 3.6,
+      "average": 4.6,
       "filename": "jordan-hancock.php",
-      "games": 6,
+      "games": 7,
       "player_id": 27125,
       "player_name": "Jordan Hancock",
-      "points": 21.75,
+      "points": 32.25,
       "position_id": "CB",
       "team_id": "BUF",
       "weeks": {
@@ -544,6 +544,7 @@
         "11": 5.3,
         "12": 3,
         "13": 5.3,
+        "14": 10.5,
         "2": 6
       }
     },
@@ -1708,18 +1709,19 @@
       }
     },
     {
-      "average": 7.3,
+      "average": 6.9,
       "filename": "christian-benford.php",
-      "games": 9,
+      "games": 10,
       "player_id": 24565,
       "player_name": "Christian Benford",
-      "points": 66,
+      "points": 69,
       "position_id": "CB",
       "team_id": "BUF",
       "weeks": {
         "1": 6,
         "10": 4.5,
         "13": 12,
+        "14": 3,
         "2": 12.8,
         "3": 5.3,
         "5": 12.8,
@@ -1879,10 +1881,10 @@
     {
       "average": 3.5,
       "filename": "dee-alford.php",
-      "games": 10,
+      "games": 11,
       "player_id": 23703,
       "player_name": "Dee Alford",
-      "points": 35,
+      "points": 38,
       "position_id": "CB",
       "team_id": "BUF",
       "weeks": {
@@ -1891,6 +1893,7 @@
         "11": 3,
         "12": 1.5,
         "13": 0,
+        "14": 3,
         "2": 4.5,
         "3": 5.3,
         "4": 8,
@@ -2028,12 +2031,12 @@
       }
     },
     {
-      "average": 7,
+      "average": 6.8,
       "filename": "davison-igbinosun.php",
-      "games": 12,
+      "games": 13,
       "player_id": 27174,
       "player_name": "Davison Igbinosun",
-      "points": 84.5,
+      "points": 89,
       "position_id": "CB",
       "team_id": "BUF",
       "weeks": {
@@ -2042,6 +2045,7 @@
         "11": 9,
         "12": 6.8,
         "13": 6.8,
+        "14": 4.5,
         "2": 4.5,
         "3": 6.8,
         "4": 6.8,
@@ -2588,9 +2592,9 @@
       }
     },
     {
-      "average": 0.4,
+      "average": 0.3,
       "filename": "kamal-hadden.php",
-      "games": 12,
+      "games": 13,
       "player_id": 26171,
       "player_name": "Kamal Hadden",
       "points": 4.5,
@@ -2601,6 +2605,7 @@
         "10": 1.5,
         "12": 0,
         "13": 1.5,
+        "14": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -2729,12 +2734,12 @@
       }
     },
     {
-      "average": 1.9,
+      "average": 2.1,
       "filename": "carrington-valentine.php",
-      "games": 11,
+      "games": 12,
       "player_id": 25493,
       "player_name": "Carrington Valentine",
-      "points": 21,
+      "points": 25.75,
       "position_id": "CB",
       "team_id": "GB",
       "weeks": {
@@ -2742,6 +2747,7 @@
         "10": 10.5,
         "12": 0,
         "13": 0,
+        "14": 4.8,
         "2": 0,
         "4": 1.5,
         "5": 0,
@@ -2752,12 +2758,12 @@
       }
     },
     {
-      "average": 6.7,
+      "average": 6.8,
       "filename": "brandon-cisse.php",
-      "games": 12,
+      "games": 13,
       "player_id": 28075,
       "player_name": "Brandon Cisse",
-      "points": 80.5,
+      "points": 88.5,
       "position_id": "CB",
       "team_id": "GB",
       "weeks": {
@@ -2765,6 +2771,7 @@
         "10": 0.8,
         "12": 2.3,
         "13": 2.3,
+        "14": 8,
         "2": 7.3,
         "3": 8.3,
         "4": 8.3,
@@ -3435,12 +3442,12 @@
       }
     },
     {
-      "average": 11,
+      "average": 10.8,
       "filename": "keisean-nixon.php",
-      "games": 12,
+      "games": 13,
       "player_id": 18495,
       "player_name": "Keisean Nixon",
-      "points": 131.5,
+      "points": 139.75,
       "position_id": "CB",
       "team_id": "GB",
       "weeks": {
@@ -3448,6 +3455,7 @@
         "10": 8.3,
         "12": 15.3,
         "13": 15,
+        "14": 8.3,
         "2": 9.8,
         "3": 6.8,
         "4": 13.8,
@@ -3669,12 +3677,12 @@
       }
     },
     {
-      "average": 2.5,
+      "average": 2.6,
       "filename": "maxwell-hairston.php",
-      "games": 12,
+      "games": 13,
       "player_id": 27070,
       "player_name": "Maxwell Hairston",
-      "points": 30.25,
+      "points": 33.25,
       "position_id": "CB",
       "team_id": "BUF",
       "weeks": {
@@ -3683,6 +3691,7 @@
         "11": 3,
         "12": 2.3,
         "13": 0,
+        "14": 3,
         "2": 1.5,
         "3": 3.8,
         "4": 5.3,
@@ -3880,12 +3889,12 @@
       }
     },
     {
-      "average": 7.7,
+      "average": 7.8,
       "filename": "javon-bullard.php",
-      "games": 12,
+      "games": 13,
       "player_id": 26121,
       "player_name": "Javon Bullard",
-      "points": 92.75,
+      "points": 101.75,
       "position_id": "S",
       "team_id": "GB",
       "weeks": {
@@ -3893,6 +3902,7 @@
         "10": 11,
         "12": 1.5,
         "13": 7,
+        "14": 9,
         "2": 17,
         "3": 10,
         "4": 4.5,
@@ -4379,12 +4389,12 @@
       }
     },
     {
-      "average": 3.4,
+      "average": 3.5,
       "filename": "damar-hamlin.php",
-      "games": 12,
+      "games": 13,
       "player_id": 23189,
       "player_name": "Damar Hamlin",
-      "points": 41,
+      "points": 45,
       "position_id": "S",
       "team_id": "BUF",
       "weeks": {
@@ -4393,6 +4403,7 @@
         "11": 6.5,
         "12": 0,
         "13": 3,
+        "14": 4,
         "2": 0.8,
         "3": 1.5,
         "4": 1.5,
@@ -5357,12 +5368,12 @@
       }
     },
     {
-      "average": 13.2,
+      "average": 12.6,
       "filename": "evan-williams.php",
-      "games": 12,
+      "games": 13,
       "player_id": 26131,
       "player_name": "Evan Williams",
-      "points": 158.75,
+      "points": 163.25,
       "position_id": "S",
       "team_id": "GB",
       "weeks": {
@@ -5370,6 +5381,7 @@
         "10": 8.3,
         "12": 11.3,
         "13": 12.3,
+        "14": 4.5,
         "2": 16.8,
         "3": 10.5,
         "4": 22,
@@ -5381,12 +5393,12 @@
       }
     },
     {
-      "average": 8.7,
+      "average": 8.8,
       "filename": "cole-bishop.php",
-      "games": 12,
+      "games": 13,
       "player_id": 26229,
       "player_name": "Cole Bishop",
-      "points": 104,
+      "points": 113.75,
       "position_id": "S",
       "team_id": "BUF",
       "weeks": {
@@ -5395,6 +5407,7 @@
         "11": 9.3,
         "12": 7.5,
         "13": 6.8,
+        "14": 9.8,
         "2": 8.3,
         "3": 6.8,
         "4": 8.3,
@@ -5649,12 +5662,12 @@
       }
     },
     {
-      "average": 11.5,
+      "average": 11.3,
       "filename": "amani-hooker.php",
-      "games": 11,
+      "games": 12,
       "player_id": 18589,
       "player_name": "Amani Hooker",
-      "points": 126.75,
+      "points": 135,
       "position_id": "S",
       "team_id": "BUF",
       "weeks": {
@@ -5663,6 +5676,7 @@
         "11": 4.5,
         "12": 3,
         "13": 9.3,
+        "14": 8.3,
         "2": 13.3,
         "3": 9.8,
         "4": 9,
@@ -5672,9 +5686,9 @@
       }
     },
     {
-      "average": 0.4,
+      "average": 0.3,
       "filename": "kitan-oladapo.php",
-      "games": 12,
+      "games": 13,
       "player_id": 26320,
       "player_name": "Kitan Oladapo",
       "points": 4.5,
@@ -5685,6 +5699,7 @@
         "10": 0,
         "12": 0,
         "13": 0,
+        "14": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -6176,12 +6191,12 @@
       }
     },
     {
-      "average": 10.1,
+      "average": 10.6,
       "filename": "xavier-mckinney.php",
-      "games": 12,
+      "games": 13,
       "player_id": 19216,
       "player_name": "Xavier McKinney",
-      "points": 121.25,
+      "points": 137.5,
       "position_id": "S",
       "team_id": "GB",
       "weeks": {
@@ -6189,6 +6204,7 @@
         "10": 15.8,
         "12": 8.3,
         "13": 13.3,
+        "14": 16.3,
         "2": 4.5,
         "3": 13.3,
         "4": 11.8,

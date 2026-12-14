@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-14T03:46:10.610229+00:00",
+  "fetched_at_utc": "2026-12-14T10:04:16.473319+00:00",
   "players": {
     "1000": {
       "adp_2qb": 999.0,
@@ -89689,21 +89689,6 @@
       "adp_idp": 999.0,
       "adp_idp_1qb": 999.0,
       "adp_ppr": 999.0,
-      "adp_rookie": 999.0,
-      "adp_std": 999.0,
-      "gp": 18.0
-    },
-    "4683": {
-      "adp_2qb": 478.0,
-      "adp_dynasty": 999.0,
-      "adp_dynasty_2qb": 674.5,
-      "adp_dynasty_half_ppr": 999.0,
-      "adp_dynasty_ppr": 522.5,
-      "adp_dynasty_std": 999.0,
-      "adp_half_ppr": 999.0,
-      "adp_idp": 999.0,
-      "adp_idp_1qb": 999.0,
-      "adp_ppr": 680.3,
       "adp_rookie": 999.0,
       "adp_std": 999.0,
       "gp": 18.0

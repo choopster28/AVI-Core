@@ -1261,12 +1261,12 @@
       }
     },
     {
-      "average": 11.3,
+      "average": 12.1,
       "filename": "dj-moore-wr.php",
-      "games": 10,
+      "games": 11,
       "player_id": 17265,
       "player_name": "DJ Moore",
-      "points": 113,
+      "points": 133,
       "position_id": "WR",
       "team_id": "BUF",
       "weeks": {
@@ -1275,6 +1275,7 @@
         "11": 23.1,
         "12": 3.5,
         "13": 7.5,
+        "14": 20,
         "2": -0.1,
         "3": 12.7,
         "4": 2.7,
@@ -1301,12 +1302,12 @@
       }
     },
     {
-      "average": 10.4,
+      "average": 11.3,
       "filename": "khalil-shakir.php",
-      "games": 12,
+      "games": 13,
       "player_id": 23748,
       "player_name": "Khalil Shakir",
-      "points": 125.3,
+      "points": 146.6,
       "position_id": "WR",
       "team_id": "BUF",
       "weeks": {
@@ -1315,6 +1316,7 @@
         "11": 15.3,
         "12": 6.3,
         "13": 20,
+        "14": 21.3,
         "2": 6.8,
         "3": 1.6,
         "4": 13.2,
@@ -1325,12 +1327,12 @@
       }
     },
     {
-      "average": 7,
+      "average": 6.6,
       "filename": "keon-coleman.php",
-      "games": 11,
+      "games": 12,
       "player_id": 26019,
       "player_name": "Keon Coleman",
-      "points": 77.20000000000002,
+      "points": 79.70000000000002,
       "position_id": "WR",
       "team_id": "BUF",
       "weeks": {
@@ -1338,6 +1340,7 @@
         "10": 2.1,
         "11": 3.7,
         "12": 0,
+        "14": 2.5,
         "2": 12.3,
         "3": 4.7,
         "4": 23.6,
@@ -1367,7 +1370,7 @@
     {
       "average": 0.1,
       "filename": "greg-dortch.php",
-      "games": 12,
+      "games": 13,
       "player_id": 18585,
       "player_name": "Greg Dortch",
       "points": 0.7,
@@ -1379,6 +1382,7 @@
         "11": 0,
         "12": 0,
         "13": 0.7,
+        "14": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -2885,12 +2889,12 @@
       }
     },
     {
-      "average": 18.4,
+      "average": 18.2,
       "filename": "christian-watson.php",
-      "games": 12,
+      "games": 13,
       "player_id": 23886,
       "player_name": "Christian Watson",
-      "points": 220.4,
+      "points": 237.20000000000002,
       "position_id": "WR",
       "team_id": "GB",
       "weeks": {
@@ -2898,6 +2902,7 @@
         "10": 6.7,
         "12": 16.5,
         "13": 20.3,
+        "14": 16.8,
         "2": 14.1,
         "3": 22.6,
         "4": 7.7,
@@ -2909,12 +2914,12 @@
       }
     },
     {
-      "average": 17.2,
+      "average": 17.8,
       "filename": "matthew-golden.php",
-      "games": 12,
+      "games": 13,
       "player_id": 26024,
       "player_name": "Matthew Golden",
-      "points": 206.4,
+      "points": 231.8,
       "position_id": "WR",
       "team_id": "GB",
       "weeks": {
@@ -2922,6 +2927,7 @@
         "10": 12,
         "12": 4.9,
         "13": 25.6,
+        "14": 25.4,
         "2": 9.8,
         "3": 21,
         "4": 11.7,
@@ -2949,10 +2955,10 @@
     {
       "average": 1.8,
       "filename": "bo-melton.php",
-      "games": 12,
+      "games": 13,
       "player_id": 24049,
       "player_name": "Bo Melton",
-      "points": 21.2,
+      "points": 23.7,
       "position_id": "WR",
       "team_id": "GB",
       "weeks": {
@@ -2960,6 +2966,7 @@
         "10": 0,
         "12": 4.3,
         "13": 8.5,
+        "14": 2.5,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -3779,9 +3786,9 @@
       }
     },
     {
-      "average": 1.6,
+      "average": 1.5,
       "filename": "jmichael-sturdivant.php",
-      "games": 11,
+      "games": 12,
       "player_id": 26139,
       "player_name": "J. Michael Sturdivant",
       "points": 17.5,
@@ -3791,6 +3798,7 @@
         "10": 9.7,
         "12": 0,
         "13": 0,
+        "14": 0,
         "2": 0,
         "3": 5.2,
         "4": 0,
@@ -4676,18 +4684,19 @@
       }
     },
     {
-      "average": 6.2,
+      "average": 6.6,
       "filename": "savion-williams.php",
-      "games": 7,
+      "games": 8,
       "player_id": 27144,
       "player_name": "Savion Williams",
-      "points": 43.2,
+      "points": 52.400000000000006,
       "position_id": "WR",
       "team_id": "GB",
       "weeks": {
         "10": 4.7,
         "12": 3.1,
         "13": 3.1,
+        "14": 9.2,
         "6": 8.1,
         "7": 8.1,
         "8": 3.3,
@@ -4695,15 +4704,16 @@
       }
     },
     {
-      "average": -0.5,
+      "average": 0.3,
       "filename": "coleman-owen.php",
-      "games": 4,
+      "games": 5,
       "player_id": 27621,
       "player_name": "Coleman Owen",
-      "points": -2,
+      "points": 1.2999999999999998,
       "position_id": "WR",
       "team_id": "GB",
       "weeks": {
+        "14": 3.3,
         "6": 0,
         "7": 0,
         "8": -2,
@@ -5030,18 +5040,19 @@
       }
     },
     {
-      "average": 0.7,
+      "average": 2.5,
       "filename": "tyrell-shavers.php",
-      "games": 3,
+      "games": 4,
       "player_id": 25813,
       "player_name": "Tyrell Shavers",
-      "points": 2,
+      "points": 10,
       "position_id": "WR",
       "team_id": "BUF",
       "weeks": {
         "11": 0,
         "12": 0,
-        "13": 2
+        "13": 2,
+        "14": 8
       }
     },
     {

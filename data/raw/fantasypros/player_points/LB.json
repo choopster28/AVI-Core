@@ -480,12 +480,12 @@
       }
     },
     {
-      "average": 4.8,
+      "average": 5,
       "filename": "brenton-cox.php",
-      "games": 12,
+      "games": 13,
       "player_id": 22748,
       "player_name": "Brenton Cox Jr.",
-      "points": 57.75,
+      "points": 65.5,
       "position_id": "LB",
       "team_id": "GB",
       "weeks": {
@@ -493,6 +493,7 @@
         "10": 3,
         "12": 4,
         "13": 0.8,
+        "14": 7.8,
         "2": 2.3,
         "3": 6.3,
         "4": 6.3,
@@ -574,12 +575,12 @@
       }
     },
     {
-      "average": 10.3,
+      "average": 10.1,
       "filename": "dorian-williams.php",
-      "games": 11,
+      "games": 12,
       "player_id": 25453,
       "player_name": "Dorian Williams",
-      "points": 113.75,
+      "points": 121.25,
       "position_id": "LB",
       "team_id": "BUF",
       "weeks": {
@@ -587,6 +588,7 @@
         "10": 18.5,
         "12": 4.5,
         "13": 6.8,
+        "14": 7.5,
         "2": 12.3,
         "3": 9.8,
         "4": 11.5,
@@ -643,9 +645,9 @@
       }
     },
     {
-      "average": 0.8,
+      "average": 0.7,
       "filename": "nick-niemann.php",
-      "games": 12,
+      "games": 13,
       "player_id": 23271,
       "player_name": "Nick Niemann",
       "points": 9,
@@ -656,6 +658,7 @@
         "10": 0,
         "12": 0,
         "13": 0,
+        "14": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -856,7 +859,7 @@
     {
       "average": 0,
       "filename": "sam-franklin-jr.php",
-      "games": 12,
+      "games": 13,
       "player_id": 19957,
       "player_name": "Sam Franklin Jr.",
       "points": 0,
@@ -868,6 +871,7 @@
         "11": 0,
         "12": 0,
         "13": 0,
+        "14": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -1328,10 +1332,10 @@
     {
       "average": 9.3,
       "filename": "terrel-bernard.php",
-      "games": 12,
+      "games": 13,
       "player_id": 23772,
       "player_name": "Terrel Bernard",
-      "points": 111.25,
+      "points": 121.25,
       "position_id": "LB",
       "team_id": "BUF",
       "weeks": {
@@ -1340,6 +1344,7 @@
         "11": 2.3,
         "12": 7.5,
         "13": 7.8,
+        "14": 10,
         "2": 10,
         "3": 6,
         "4": 9,
@@ -1594,12 +1599,12 @@
       }
     },
     {
-      "average": 3.7,
+      "average": 3.5,
       "filename": "bradley-chubb.php",
-      "games": 12,
+      "games": 13,
       "player_id": 17277,
       "player_name": "Bradley Chubb",
-      "points": 44.25,
+      "points": 45,
       "position_id": "LB",
       "team_id": "BUF",
       "weeks": {
@@ -1608,6 +1613,7 @@
         "11": 2.3,
         "12": 5.5,
         "13": 1.5,
+        "14": 0.8,
         "2": 13,
         "3": 2.3,
         "4": 7,
@@ -1835,7 +1841,7 @@
     {
       "average": 0,
       "filename": "joe-andreessen.php",
-      "games": 12,
+      "games": 13,
       "player_id": 26949,
       "player_name": "Joe Andreessen",
       "points": 0,
@@ -1847,6 +1853,7 @@
         "11": 0,
         "12": 0,
         "13": 0,
+        "14": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -2366,12 +2373,12 @@
       }
     },
     {
-      "average": 8.8,
+      "average": 8.3,
       "filename": "isaiah-mcduffie.php",
-      "games": 12,
+      "games": 13,
       "player_id": 23292,
       "player_name": "Isaiah McDuffie",
-      "points": 105.25,
+      "points": 108.25,
       "position_id": "LB",
       "team_id": "GB",
       "weeks": {
@@ -2379,6 +2386,7 @@
         "10": 9.8,
         "12": 12.3,
         "13": 5.5,
+        "14": 3,
         "2": 0,
         "3": 5.5,
         "4": 3.8,
@@ -2732,10 +2740,10 @@
     {
       "average": 2.7,
       "filename": "kaleb-elarmsorr.php",
-      "games": 12,
+      "games": 13,
       "player_id": 28440,
       "player_name": "Kaleb Elarms-Orr",
-      "points": 32.75,
+      "points": 35,
       "position_id": "LB",
       "team_id": "BUF",
       "weeks": {
@@ -2744,6 +2752,7 @@
         "11": 3.8,
         "12": 3,
         "13": 1.5,
+        "14": 2.3,
         "2": 1.5,
         "3": 2.3,
         "4": 0.8,
@@ -3068,17 +3077,18 @@
       }
     },
     {
-      "average": 9,
+      "average": 8.8,
       "filename": "zaire-franklin.php",
-      "games": 7,
+      "games": 8,
       "player_id": 17563,
       "player_name": "Zaire Franklin",
-      "points": 63,
+      "points": 70.5,
       "position_id": "LB",
       "team_id": "GB",
       "weeks": {
         "1": 4.5,
         "13": 8.3,
+        "14": 7.5,
         "2": 6.8,
         "3": 12.3,
         "4": 8.3,
@@ -4548,12 +4558,12 @@
       }
     },
     {
-      "average": 4.9,
+      "average": 4.8,
       "filename": "tj-parker.php",
-      "games": 12,
+      "games": 13,
       "player_id": 27948,
       "player_name": "TJ Parker",
-      "points": 58.75,
+      "points": 61.75,
       "position_id": "LB",
       "team_id": "BUF",
       "weeks": {
@@ -4562,6 +4572,7 @@
         "11": 0.8,
         "12": 0.8,
         "13": 11.5,
+        "14": 3,
         "2": 0,
         "3": 0,
         "4": 11.3,
@@ -4574,10 +4585,10 @@
     {
       "average": 1.6,
       "filename": "javon-solomon.php",
-      "games": 12,
+      "games": 13,
       "player_id": 26166,
       "player_name": "Javon Solomon",
-      "points": 19,
+      "points": 20.5,
       "position_id": "LB",
       "team_id": "BUF",
       "weeks": {
@@ -4586,6 +4597,7 @@
         "11": 0,
         "12": 0,
         "13": 0,
+        "14": 1.5,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -4906,18 +4918,19 @@
       }
     },
     {
-      "average": 8.4,
+      "average": 8.1,
       "filename": "tyron-hopper.php",
-      "games": 11,
+      "games": 12,
       "player_id": 26204,
       "player_name": "Ty'Ron Hopper",
-      "points": 92,
+      "points": 97.25,
       "position_id": "LB",
       "team_id": "GB",
       "weeks": {
         "10": 9,
         "12": 16.3,
         "13": 22.8,
+        "14": 5.3,
         "2": 0,
         "3": 0,
         "4": 0.8,
@@ -5818,17 +5831,18 @@
       }
     },
     {
-      "average": 12,
+      "average": 11.7,
       "filename": "micah-parsons.php",
-      "games": 2,
+      "games": 3,
       "player_id": 19784,
       "player_name": "Micah Parsons",
-      "points": 24,
+      "points": 35,
       "position_id": "LB",
       "team_id": "GB",
       "weeks": {
         "12": 8,
-        "13": 16
+        "13": 16,
+        "14": 11
       }
     },
     {

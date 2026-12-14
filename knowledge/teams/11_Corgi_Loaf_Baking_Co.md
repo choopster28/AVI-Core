@@ -21,10 +21,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 539.2
-- championship_lineup_c_avi_avg: 67.40
-- offensive_roster_c_avi_sum: 732.4
-- offensive_roster_c_avi_avg: 48.83
+- championship_lineup_c_avi_sum: 539.1
+- championship_lineup_c_avi_avg: 67.39
+- offensive_roster_c_avi_sum: 732.3
+- offensive_roster_c_avi_avg: 48.82
 - offensive_roster_d_avi_sum: 1155.0
 - offensive_roster_d_avi_avg: 77.00
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
@@ -32,7 +32,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Patrick Mahomes | C-AVI: 61.2 | D-AVI: 80.3
 - RB: Josh Jacobs | C-AVI: 54.7 | D-AVI: 78.1
-- RB: Cam Skattebo | C-AVI: 51.0 | D-AVI: 80.9
+- RB: Cam Skattebo | C-AVI: 50.9 | D-AVI: 80.9
 - WR: Jaxon Smith-Njigba | C-AVI: 98.5 | D-AVI: 99.7
 - WR: Malik Nabers | C-AVI: 78.1 | D-AVI: 94.9
 - TE: Trey McBride | C-AVI: 92.9 | D-AVI: 92.7
@@ -104,7 +104,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 24.0
-- Championship AVI (C-AVI, 0-100): 51.0
+- Championship AVI (C-AVI, 0-100): 50.9
 - Dynasty AVI (D-AVI, 0-100): 80.9
 - Projected PPR points: 201.2
 - Category: offense

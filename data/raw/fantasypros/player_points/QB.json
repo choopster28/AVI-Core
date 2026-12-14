@@ -322,12 +322,12 @@
       }
     },
     {
-      "average": 22.7,
+      "average": 23.7,
       "filename": "josh-allen-qb.php",
-      "games": 12,
+      "games": 13,
       "player_id": 17298,
       "player_name": "Josh Allen",
-      "points": 272.4,
+      "points": 308.53999999999996,
       "position_id": "QB",
       "team_id": "BUF",
       "weeks": {
@@ -336,6 +336,7 @@
         "11": 14.2,
         "12": 5.5,
         "13": 22.7,
+        "14": 36.1,
         "2": 40.8,
         "3": 19.5,
         "4": 19.5,
@@ -639,12 +640,12 @@
       }
     },
     {
-      "average": 19.9,
+      "average": 20.6,
       "filename": "jordan-love.php",
-      "games": 12,
+      "games": 13,
       "player_id": 19246,
       "player_name": "Jordan Love",
-      "points": 238.20000000000002,
+      "points": 267.48,
       "position_id": "QB",
       "team_id": "GB",
       "weeks": {
@@ -652,6 +653,7 @@
         "10": 11.8,
         "12": 10.6,
         "13": 24.8,
+        "14": 29.3,
         "2": 13.8,
         "3": 19.5,
         "4": 14.1,

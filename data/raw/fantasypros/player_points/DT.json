@@ -1180,12 +1180,12 @@
       }
     },
     {
-      "average": 5.2,
+      "average": 5.3,
       "filename": "deone-walker.php",
-      "games": 12,
+      "games": 13,
       "player_id": 27014,
       "player_name": "Deone Walker",
-      "points": 62.25,
+      "points": 69.25,
       "position_id": "DT",
       "team_id": "BUF",
       "weeks": {
@@ -1194,6 +1194,7 @@
         "11": 3.8,
         "12": 4.5,
         "13": 0.8,
+        "14": 7,
         "2": 5.3,
         "3": 4.5,
         "4": 5.5,
@@ -1204,12 +1205,12 @@
       }
     },
     {
-      "average": 5.1,
+      "average": 4.9,
       "filename": "ed-oliver.php",
-      "games": 9,
+      "games": 10,
       "player_id": 18202,
       "player_name": "Ed Oliver",
-      "points": 46,
+      "points": 49,
       "position_id": "DT",
       "team_id": "BUF",
       "weeks": {
@@ -1218,6 +1219,7 @@
         "11": 4.8,
         "12": 1.5,
         "13": 17.8,
+        "14": 3,
         "3": 1.5,
         "4": 4.3,
         "8": 0,
@@ -1270,9 +1272,9 @@
       }
     },
     {
-      "average": 1.6,
+      "average": 1.5,
       "filename": "michael-hoecht.php",
-      "games": 12,
+      "games": 13,
       "player_id": 20024,
       "player_name": "Michael Hoecht",
       "points": 19.75,
@@ -1284,6 +1286,7 @@
         "11": 1.5,
         "12": 0,
         "13": 0.8,
+        "14": 0,
         "2": 2.8,
         "3": 0,
         "4": 2.3,
@@ -2753,12 +2756,12 @@
       }
     },
     {
-      "average": 5.4,
+      "average": 5.2,
       "filename": "devonte-wyatt.php",
-      "games": 12,
+      "games": 13,
       "player_id": 23757,
       "player_name": "Devonte Wyatt",
-      "points": 64.75,
+      "points": 67,
       "position_id": "DT",
       "team_id": "GB",
       "weeks": {
@@ -2766,6 +2769,7 @@
         "10": 0.8,
         "12": 5.3,
         "13": 8.8,
+        "14": 2.3,
         "2": 0.8,
         "3": 4.5,
         "4": 3,
@@ -2777,12 +2781,12 @@
       }
     },
     {
-      "average": 4.1,
+      "average": 4,
       "filename": "barryn-sorrell.php",
-      "games": 12,
+      "games": 13,
       "player_id": 27266,
       "player_name": "Barryn Sorrell",
-      "points": 49.75,
+      "points": 52,
       "position_id": "DT",
       "team_id": "GB",
       "weeks": {
@@ -2790,6 +2794,7 @@
         "10": 5.8,
         "12": 4.5,
         "13": 0.8,
+        "14": 2.3,
         "2": 7.3,
         "3": 3,
         "4": 1.5,
@@ -2843,10 +2848,10 @@
     {
       "average": 3,
       "filename": "chris-mcclellan.php",
-      "games": 12,
+      "games": 13,
       "player_id": 28246,
       "player_name": "Chris McClellan",
-      "points": 36.5,
+      "points": 39.5,
       "position_id": "DT",
       "team_id": "GB",
       "weeks": {
@@ -2854,6 +2859,7 @@
         "10": 3,
         "12": 11.5,
         "13": 6.3,
+        "14": 3,
         "2": 0,
         "3": 0.8,
         "4": 3,
@@ -4238,14 +4244,15 @@
     {
       "average": 1.5,
       "filename": "mazi-smith.php",
-      "games": 2,
+      "games": 3,
       "player_id": 25253,
       "player_name": "Mazi Smith",
-      "points": 3,
+      "points": 4.5,
       "position_id": "DT",
       "team_id": "GB",
       "weeks": {
         "13": 3,
+        "14": 1.5,
         "4": 0
       }
     },
@@ -4381,17 +4388,18 @@
       }
     },
     {
-      "average": 2,
+      "average": 1.9,
       "filename": "tj-sanders.php",
-      "games": 6,
+      "games": 7,
       "player_id": 27032,
       "player_name": "T.J. Sanders",
-      "points": 12,
+      "points": 13.5,
       "position_id": "DT",
       "team_id": "BUF",
       "weeks": {
         "10": 2.3,
         "12": 0,
+        "14": 1.5,
         "5": 5.3,
         "6": 1.5,
         "8": 2.3,

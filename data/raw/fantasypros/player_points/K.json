@@ -266,12 +266,12 @@
       }
     },
     {
-      "average": 11.2,
+      "average": 10.6,
       "filename": "tyler-bass.php",
-      "games": 12,
+      "games": 13,
       "player_id": 19760,
       "player_name": "Tyler Bass",
-      "points": 134,
+      "points": 138,
       "position_id": "K",
       "team_id": "BUF",
       "weeks": {
@@ -280,6 +280,7 @@
         "11": 18,
         "12": 11,
         "13": 7,
+        "14": 4,
         "2": 5,
         "3": 6,
         "4": 8,
@@ -579,12 +580,12 @@
       }
     },
     {
-      "average": 8.8,
+      "average": 8.6,
       "filename": "trey-smack.php",
-      "games": 12,
+      "games": 13,
       "player_id": 28507,
       "player_name": "Trey Smack",
-      "points": 105,
+      "points": 112,
       "position_id": "K",
       "team_id": "GB",
       "weeks": {
@@ -592,6 +593,7 @@
         "10": 5,
         "12": 10,
         "13": 18,
+        "14": 7,
         "2": 8,
         "3": 2,
         "4": 7,

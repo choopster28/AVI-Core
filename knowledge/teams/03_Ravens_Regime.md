@@ -23,8 +23,8 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Raw Team Score Inputs, Not Static Rankings
 - championship_lineup_c_avi_sum: 532.1
 - championship_lineup_c_avi_avg: 66.51
-- offensive_roster_c_avi_sum: 678.6
-- offensive_roster_c_avi_avg: 37.70
+- offensive_roster_c_avi_sum: 678.5
+- offensive_roster_c_avi_avg: 37.69
 - offensive_roster_d_avi_sum: 1322.6
 - offensive_roster_d_avi_avg: 73.48
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
@@ -172,7 +172,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 22.0
-- Championship AVI (C-AVI, 0-100): 12.9
+- Championship AVI (C-AVI, 0-100): 12.8
 - Dynasty AVI (D-AVI, 0-100): 56.1
 - Projected PPR points: 30.1
 - Category: offense
