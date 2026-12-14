@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 872509429436829696
 - Division: 2
 - Waiver position: 16
-- Last updated from Sleeper exports: 2026-12-13
+- Last updated from Sleeper exports: 2026-12-14
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 422.7
-- championship_lineup_c_avi_avg: 52.84
-- offensive_roster_c_avi_sum: 633.6
-- offensive_roster_c_avi_avg: 37.27
-- offensive_roster_d_avi_sum: 1182.2
-- offensive_roster_d_avi_avg: 69.54
+- championship_lineup_c_avi_sum: 424.2
+- championship_lineup_c_avi_avg: 53.02
+- offensive_roster_c_avi_sum: 633.1
+- offensive_roster_c_avi_avg: 37.24
+- offensive_roster_d_avi_sum: 1182.0
+- offensive_roster_d_avi_avg: 69.53
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -35,7 +35,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Chase Brown | C-AVI: 67.2 | D-AVI: 88.0
 - WR: Ladd McConkey | C-AVI: 52.2 | D-AVI: 83.5
 - WR: Josh Downs | C-AVI: 36.7 | D-AVI: 76.7
-- TE: Kyle Pitts Sr. | C-AVI: 33.7 | D-AVI: 77.9
+- TE: Kyle Pitts Sr. | C-AVI: 35.2 | D-AVI: 78.1
 - FLEX: Travis Etienne Jr. | C-AVI: 39.3 | D-AVI: 77.3
 - FLEX: Mike Gesicki | C-AVI: 29.1 | D-AVI: 62.4
 
@@ -206,8 +206,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 30.0
-- Championship AVI (C-AVI, 0-100): 20.8
-- Dynasty AVI (D-AVI, 0-100): 62.1
+- Championship AVI (C-AVI, 0-100): 19.3
+- Dynasty AVI (D-AVI, 0-100): 61.8
 - Projected PPR points: 173.6
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -223,8 +223,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 27.0
-- Championship AVI (C-AVI, 0-100): 18.8
-- Dynasty AVI (D-AVI, 0-100): 58.0
+- Championship AVI (C-AVI, 0-100): 18.3
+- Dynasty AVI (D-AVI, 0-100): 57.9
 - Projected PPR points: 102.3
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -274,8 +274,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 26.0
-- Championship AVI (C-AVI, 0-100): 33.7
-- Dynasty AVI (D-AVI, 0-100): 77.9
+- Championship AVI (C-AVI, 0-100): 35.2
+- Dynasty AVI (D-AVI, 0-100): 78.1
 - Projected PPR points: 171.6
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 990097041671892992
 - Division: 4
 - Waiver position: 11
-- Last updated from Sleeper exports: 2026-12-13
+- Last updated from Sleeper exports: 2026-12-14
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,10 +21,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 431.6
-- championship_lineup_c_avi_avg: 53.95
-- offensive_roster_c_avi_sum: 575.1
-- offensive_roster_c_avi_avg: 41.08
+- championship_lineup_c_avi_sum: 431.7
+- championship_lineup_c_avi_avg: 53.96
+- offensive_roster_c_avi_sum: 575.2
+- offensive_roster_c_avi_avg: 41.09
 - offensive_roster_d_avi_sum: 1020.2
 - offensive_roster_d_avi_avg: 72.87
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
@@ -32,7 +32,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Bo Nix | C-AVI: 23.5 | D-AVI: 67.4
 - RB: Kyren Williams | C-AVI: 74.8 | D-AVI: 88.2
-- RB: Aaron Jones Sr. | C-AVI: 47.7 | D-AVI: 70.8
+- RB: Aaron Jones Sr. | C-AVI: 47.8 | D-AVI: 70.8
 - WR: Christian Watson | C-AVI: 87.4 | D-AVI: 91.7
 - WR: Jameson Williams | C-AVI: 68.1 | D-AVI: 86.6
 - TE: Juwan Johnson | C-AVI: 29.6 | D-AVI: 70.1
@@ -104,7 +104,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 32.0
-- Championship AVI (C-AVI, 0-100): 47.7
+- Championship AVI (C-AVI, 0-100): 47.8
 - Dynasty AVI (D-AVI, 0-100): 70.8
 - Projected PPR points: 137.1
 - Category: offense

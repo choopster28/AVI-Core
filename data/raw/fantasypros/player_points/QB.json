@@ -17,18 +17,19 @@
       }
     },
     {
-      "average": 13.8,
+      "average": 15.4,
       "filename": "sam-darnold.php",
-      "games": 9,
+      "games": 10,
       "player_id": 17236,
       "player_name": "Sam Darnold",
-      "points": 124.63999999999999,
+      "points": 154,
       "position_id": "QB",
       "team_id": "SEA",
       "weeks": {
         "1": 0.5,
         "12": 17,
         "13": 6.3,
+        "14": 29.4,
         "3": 29.7,
         "4": 14.3,
         "5": 10.3,
@@ -60,12 +61,12 @@
       }
     },
     {
-      "average": 15.6,
+      "average": 15,
       "filename": "matthew-stafford.php",
-      "games": 12,
+      "games": 13,
       "player_id": 9451,
       "player_name": "Matthew Stafford",
-      "points": 187.45999999999998,
+      "points": 194.49999999999997,
       "position_id": "QB",
       "team_id": "LAR",
       "weeks": {
@@ -73,6 +74,7 @@
         "10": 20.8,
         "12": 4.6,
         "13": 10.2,
+        "14": 7,
         "2": 28,
         "3": 22.9,
         "4": 11.7,
@@ -98,12 +100,12 @@
       }
     },
     {
-      "average": 23.6,
+      "average": 23.2,
       "filename": "brock-purdy.php",
-      "games": 11,
+      "games": 12,
       "player_id": 19797,
       "player_name": "Brock Purdy",
-      "points": 259.48,
+      "points": 278.96000000000004,
       "position_id": "QB",
       "team_id": "SF",
       "weeks": {
@@ -111,6 +113,7 @@
         "10": 31.7,
         "11": 22.2,
         "13": 29.3,
+        "14": 19.5,
         "2": 28.5,
         "3": 31.3,
         "4": 19.6,
@@ -121,12 +124,12 @@
       }
     },
     {
-      "average": 18.2,
+      "average": 18.9,
       "filename": "bryce-young.php",
-      "games": 12,
+      "games": 13,
       "player_id": 22900,
       "player_name": "Bryce Young",
-      "points": 218,
+      "points": 246.18,
       "position_id": "QB",
       "team_id": "CAR",
       "weeks": {
@@ -135,6 +138,7 @@
         "11": 17,
         "12": 20.2,
         "13": 20.2,
+        "14": 28.2,
         "2": 24.1,
         "3": 14.6,
         "4": 21.5,
@@ -160,12 +164,12 @@
       }
     },
     {
-      "average": 19.7,
+      "average": 19.5,
       "filename": "caleb-williams.php",
-      "games": 9,
+      "games": 10,
       "player_id": 23084,
       "player_name": "Caleb Williams",
-      "points": 177.14000000000001,
+      "points": 195.02,
       "position_id": "QB",
       "team_id": "CHI",
       "weeks": {
@@ -173,6 +177,7 @@
         "11": 15.3,
         "12": 25.3,
         "13": 21.2,
+        "14": 17.9,
         "2": 8.7,
         "6": 16.5,
         "7": 22.1,
@@ -181,12 +186,12 @@
       }
     },
     {
-      "average": 24,
+      "average": 23.3,
       "filename": "joe-burrow.php",
-      "games": 12,
+      "games": 13,
       "player_id": 19196,
       "player_name": "Joe Burrow",
-      "points": 288.58,
+      "points": 303.26,
       "position_id": "QB",
       "team_id": "CIN",
       "weeks": {
@@ -195,6 +200,7 @@
         "11": 19.9,
         "12": 19.1,
         "13": 11.2,
+        "14": 14.7,
         "2": 16.2,
         "3": 22.6,
         "4": 25.7,
@@ -221,12 +227,12 @@
       }
     },
     {
-      "average": 12.4,
+      "average": 13.9,
       "filename": "baker-mayfield.php",
-      "games": 9,
+      "games": 10,
       "player_id": 17237,
       "player_name": "Baker Mayfield",
-      "points": 111.24000000000001,
+      "points": 139.48000000000002,
       "position_id": "QB",
       "team_id": "TB",
       "weeks": {
@@ -234,6 +240,7 @@
         "11": 19.1,
         "12": 16.9,
         "13": 20.4,
+        "14": 28.2,
         "2": 13.2,
         "3": 12.3,
         "7": 6.7,
@@ -242,12 +249,12 @@
       }
     },
     {
-      "average": 18.7,
+      "average": 19.2,
       "filename": "jared-goff.php",
-      "games": 12,
+      "games": 13,
       "player_id": 15501,
       "player_name": "Jared Goff",
-      "points": 224.28000000000003,
+      "points": 250.12000000000003,
       "position_id": "QB",
       "team_id": "DET",
       "weeks": {
@@ -256,6 +263,7 @@
         "11": 20.4,
         "12": 16.8,
         "13": 15.3,
+        "14": 25.8,
         "2": 29.8,
         "3": 19.4,
         "4": 20.5,
@@ -289,12 +297,12 @@
       }
     },
     {
-      "average": 20.5,
+      "average": 20,
       "filename": "cj-stroud.php",
-      "games": 12,
+      "games": 13,
       "player_id": 23071,
       "player_name": "C.J. Stroud",
-      "points": 246.3,
+      "points": 260.56,
       "position_id": "QB",
       "team_id": "HOU",
       "weeks": {
@@ -303,6 +311,7 @@
         "11": 21.5,
         "12": 24.5,
         "13": 12.8,
+        "14": 14.3,
         "2": 17,
         "3": 11.7,
         "4": 23.1,
@@ -472,12 +481,12 @@
       }
     },
     {
-      "average": 16.5,
+      "average": 16.9,
       "filename": "cam-ward.php",
-      "games": 12,
+      "games": 13,
       "player_id": 24755,
       "player_name": "Cam Ward",
-      "points": 198.4,
+      "points": 219.94,
       "position_id": "QB",
       "team_id": "TEN",
       "weeks": {
@@ -486,6 +495,7 @@
         "11": 22.2,
         "12": 24.4,
         "13": 26.1,
+        "14": 21.5,
         "2": 20,
         "3": 10.4,
         "4": 16.6,
@@ -496,12 +506,12 @@
       }
     },
     {
-      "average": 14.4,
+      "average": 14.3,
       "filename": "geno-smith.php",
-      "games": 12,
+      "games": 13,
       "player_id": 11687,
       "player_name": "Geno Smith",
-      "points": 172.4,
+      "points": 185.84,
       "position_id": "QB",
       "team_id": "NYJ",
       "weeks": {
@@ -509,6 +519,7 @@
         "10": 5.9,
         "11": 19.4,
         "12": 13.5,
+        "14": 13.4,
         "2": 15.6,
         "3": 26,
         "4": 8.8,
@@ -520,12 +531,12 @@
       }
     },
     {
-      "average": 12.5,
+      "average": 14.2,
       "filename": "justin-herbert.php",
-      "games": 11,
+      "games": 12,
       "player_id": 18635,
       "player_name": "Justin Herbert",
-      "points": 137.30000000000004,
+      "points": 170.88000000000005,
       "position_id": "QB",
       "team_id": "LAC",
       "weeks": {
@@ -533,6 +544,7 @@
         "10": 16.3,
         "11": 22.4,
         "13": 7,
+        "14": 33.6,
         "2": 9.9,
         "3": 13.7,
         "4": 11.6,
@@ -543,12 +555,12 @@
       }
     },
     {
-      "average": 14.6,
+      "average": 15.2,
       "filename": "jacoby-brissett.php",
-      "games": 11,
+      "games": 12,
       "player_id": 15642,
       "player_name": "Jacoby Brissett",
-      "points": 160.14000000000001,
+      "points": 182.66000000000003,
       "position_id": "QB",
       "team_id": "BAL",
       "weeks": {
@@ -556,6 +568,7 @@
         "10": 12.8,
         "11": 14.7,
         "12": 14.4,
+        "14": 22.5,
         "2": 7.5,
         "3": 25.6,
         "4": 13.4,
@@ -667,12 +680,12 @@
       }
     },
     {
-      "average": 16.4,
+      "average": 16.2,
       "filename": "jayden-daniels.php",
-      "games": 10,
+      "games": 11,
       "player_id": 22902,
       "player_name": "Jayden Daniels",
-      "points": 163.52,
+      "points": 178.18,
       "position_id": "QB",
       "team_id": "WAS",
       "weeks": {
@@ -681,6 +694,7 @@
         "11": 17.1,
         "12": 8.1,
         "13": 0.4,
+        "14": 14.7,
         "2": 14.7,
         "5": 32.3,
         "6": 21,
@@ -728,12 +742,12 @@
       }
     },
     {
-      "average": 19.1,
+      "average": 18.8,
       "filename": "patrick-mahomes.php",
-      "games": 12,
+      "games": 13,
       "player_id": 16413,
       "player_name": "Patrick Mahomes II",
-      "points": 228.71999999999997,
+      "points": 244.63999999999996,
       "position_id": "QB",
       "team_id": "KC",
       "weeks": {
@@ -742,6 +756,7 @@
         "11": 25,
         "12": 7.2,
         "13": 15.2,
+        "14": 15.9,
         "2": 29,
         "3": 16.9,
         "4": 17,
@@ -768,12 +783,12 @@
       }
     },
     {
-      "average": 14.4,
+      "average": 14.7,
       "filename": "bo-nix.php",
-      "games": 12,
+      "games": 13,
       "player_id": 22910,
       "player_name": "Bo Nix",
-      "points": 173.18,
+      "points": 191.34,
       "position_id": "QB",
       "team_id": "DEN",
       "weeks": {
@@ -781,6 +796,7 @@
         "11": 12.5,
         "12": 3.5,
         "13": 22.4,
+        "14": 18.2,
         "2": 15.1,
         "3": 25.1,
         "4": 13.6,
@@ -936,12 +952,12 @@
       }
     },
     {
-      "average": 8.8,
+      "average": 8,
       "filename": "jameis-winston.php",
-      "games": 11,
+      "games": 12,
       "player_id": 13891,
       "player_name": "Jameis Winston",
-      "points": 97.32,
+      "points": 96.41999999999999,
       "position_id": "QB",
       "team_id": "NYG",
       "weeks": {
@@ -949,6 +965,7 @@
         "11": 6.5,
         "12": 6.2,
         "13": 6.3,
+        "14": -0.9,
         "2": 3.5,
         "3": 6.1,
         "4": 20,
@@ -981,17 +998,18 @@
       }
     },
     {
-      "average": 8.9,
+      "average": 10.1,
       "filename": "shedeur-sanders.php",
-      "games": 5,
+      "games": 6,
       "player_id": 25968,
       "player_name": "Shedeur Sanders",
-      "points": 44.62,
+      "points": 60.31999999999999,
       "position_id": "QB",
       "team_id": "CLE",
       "weeks": {
         "12": 0,
         "13": 21.9,
+        "14": 15.7,
         "3": 0,
         "8": 0.1,
         "9": 22.7
@@ -1075,16 +1093,17 @@
       }
     },
     {
-      "average": 5.7,
+      "average": 9.8,
       "filename": "andy-dalton.php",
-      "games": 2,
+      "games": 3,
       "player_id": 9907,
       "player_name": "Andy Dalton",
-      "points": 11.42,
+      "points": 29.42,
       "position_id": "QB",
       "team_id": "ATL",
       "weeks": {
         "13": 12.4,
+        "14": 18,
         "3": -1
       }
     },
@@ -1130,28 +1149,29 @@
       }
     },
     {
-      "average": 13,
+      "average": 12.5,
       "filename": "fernando-mendoza.php",
-      "games": 4,
+      "games": 5,
       "player_id": 28013,
       "player_name": "Fernando Mendoza",
-      "points": 51.98,
+      "points": 62.31999999999999,
       "position_id": "QB",
       "team_id": "LV",
       "weeks": {
         "10": 13.9,
         "11": 23.9,
         "12": 12,
+        "14": 10.3,
         "5": 2.2
       }
     },
     {
-      "average": 12.1,
+      "average": 12.2,
       "filename": "jj-mccarthy.php",
-      "games": 8,
+      "games": 9,
       "player_id": 23018,
       "player_name": "J.J. McCarthy",
-      "points": 96.96,
+      "points": 110.1,
       "position_id": "QB",
       "team_id": "NYG",
       "weeks": {
@@ -1159,6 +1179,7 @@
         "11": 14.2,
         "12": 13.6,
         "13": 16,
+        "14": 13.1,
         "5": 0.2,
         "6": 17.3,
         "7": 10.2,
@@ -1193,30 +1214,32 @@
       }
     },
     {
-      "average": 4.7,
+      "average": 11.7,
       "filename": "spencer-rattler.php",
-      "games": 3,
+      "games": 4,
       "player_id": 23081,
       "player_name": "Spencer Rattler",
-      "points": 14.06,
+      "points": 46.940000000000005,
       "position_id": "QB",
       "team_id": "NO",
       "weeks": {
         "12": 0,
         "13": 14.1,
+        "14": 32.9,
         "6": 0
       }
     },
     {
-      "average": 10.7,
+      "average": 8.5,
       "filename": "tanner-mckee.php",
-      "games": 3,
+      "games": 4,
       "player_id": 24740,
       "player_name": "Tanner McKee",
-      "points": 32.120000000000005,
+      "points": 34.00000000000001,
       "position_id": "QB",
       "team_id": "PHI",
       "weeks": {
+        "14": 1.9,
         "6": 12.6,
         "7": 11.5,
         "8": 8
@@ -1281,17 +1304,18 @@
       }
     },
     {
-      "average": 6.4,
+      "average": 11.5,
       "filename": "anthony-richardson.php",
-      "games": 3,
+      "games": 4,
       "player_id": 24347,
       "player_name": "Anthony Richardson Sr.",
-      "points": 19.340000000000003,
+      "points": 45.84,
       "position_id": "QB",
       "team_id": "IND",
       "weeks": {
         "11": 0.2,
         "12": 18.4,
+        "14": 26.5,
         "8": 0.7
       }
     },
@@ -1309,18 +1333,19 @@
       }
     },
     {
-      "average": 15.8,
+      "average": 13.2,
       "filename": "joe-milton.php",
-      "games": 4,
+      "games": 5,
       "player_id": 25967,
       "player_name": "Joe Milton III",
-      "points": 63.03999999999999,
+      "points": 65.99999999999999,
       "position_id": "QB",
       "team_id": "PHI",
       "weeks": {
         "11": 6.3,
         "12": 31.7,
         "13": 11.8,
+        "14": 3,
         "9": 13.2
       }
     },
@@ -1365,19 +1390,20 @@
       }
     },
     {
-      "average": 9.8,
+      "average": 11.5,
       "filename": "kyle-mccord.php",
-      "games": 4,
+      "games": 5,
       "player_id": 23066,
       "player_name": "Kyle McCord",
-      "points": 39.339999999999996,
+      "points": 57.44,
       "position_id": "QB",
       "team_id": "MIA",
       "weeks": {
         "10": 12.8,
         "11": 4,
         "12": 11.8,
-        "13": 10.8
+        "13": 10.8,
+        "14": 18.1
       }
     },
     {
@@ -1498,6 +1524,32 @@
       "team_id": "DAL",
       "weeks": {
         "13": 0.8
+      }
+    },
+    {
+      "average": 7.7,
+      "filename": "aidan-oconnell.php",
+      "games": 1,
+      "player_id": 24330,
+      "player_name": "Aidan O'Connell",
+      "points": 7.68,
+      "position_id": "QB",
+      "team_id": "LV",
+      "weeks": {
+        "14": 7.7
+      }
+    },
+    {
+      "average": 0,
+      "filename": "jalen-milroe.php",
+      "games": 1,
+      "player_id": 22884,
+      "player_name": "Jalen Milroe",
+      "points": 0,
+      "position_id": "QB",
+      "team_id": "SEA",
+      "weeks": {
+        "14": 0
       }
     }
   ],
