@@ -86,9 +86,9 @@
       }
     },
     {
-      "average": 0.7,
+      "average": 0.5,
       "filename": "stetson-bennett.php",
-      "games": 2,
+      "games": 3,
       "player_id": 23927,
       "player_name": "Stetson Bennett IV",
       "points": 1.42,
@@ -96,6 +96,7 @@
       "team_id": "LAR",
       "weeks": {
         "1": 1.4,
+        "14": 0,
         "6": 0
       }
     },
@@ -1127,13 +1128,14 @@
     {
       "average": 0,
       "filename": "cole-payton.php",
-      "games": 1,
+      "games": 2,
       "player_id": 28302,
       "player_name": "Cole Payton",
       "points": 0,
       "position_id": "QB",
       "team_id": "PHI",
       "weeks": {
+        "14": 0,
         "5": 0
       }
     },
@@ -1552,6 +1554,19 @@
       "points": 0,
       "position_id": "QB",
       "team_id": "SEA",
+      "weeks": {
+        "14": 0
+      }
+    },
+    {
+      "average": 0,
+      "filename": "matthew-caldwell.php",
+      "games": 1,
+      "player_id": 28514,
+      "player_name": "Matthew Caldwell",
+      "points": 0,
+      "position_id": "QB",
+      "team_id": "LAR",
       "weeks": {
         "14": 0
       }

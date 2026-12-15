@@ -324,9 +324,9 @@
       }
     },
     {
-      "average": 0.3,
+      "average": 0.2,
       "filename": "ashtyn-davis.php",
-      "games": 12,
+      "games": 13,
       "player_id": 19232,
       "player_name": "Ashtyn Davis",
       "points": 3,
@@ -338,6 +338,7 @@
         "11": 0,
         "12": 0,
         "13": 0,
+        "14": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -348,9 +349,9 @@
       }
     },
     {
-      "average": 5.5,
+      "average": 5,
       "filename": "nick-scott.php",
-      "games": 11,
+      "games": 12,
       "player_id": 18476,
       "player_name": "Nick Scott",
       "points": 60.5,
@@ -362,6 +363,7 @@
         "11": 0,
         "12": 0,
         "13": 2.3,
+        "14": 0,
         "2": 5.5,
         "4": 3.8,
         "6": 10.5,
@@ -1334,9 +1336,9 @@
       }
     },
     {
-      "average": 3.5,
+      "average": 3,
       "filename": "rayshawn-jenkins.php",
-      "games": 7,
+      "games": 8,
       "player_id": 16616,
       "player_name": "Rayshawn Jenkins",
       "points": 24.25,
@@ -1345,6 +1347,7 @@
       "weeks": {
         "1": 0.8,
         "12": 6.3,
+        "14": 0,
         "2": 6.8,
         "3": 10.5,
         "4": 0,
@@ -1569,9 +1572,9 @@
       }
     },
     {
-      "average": 1.6,
+      "average": 1.4,
       "filename": "terrell-burgess.php",
-      "games": 10,
+      "games": 11,
       "player_id": 19279,
       "player_name": "Terrell Burgess",
       "points": 15.75,
@@ -1581,6 +1584,7 @@
         "1": 0,
         "10": 1.5,
         "11": 0.8,
+        "14": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -1865,7 +1869,7 @@
     {
       "average": 0,
       "filename": "tristin-mccollum.php",
-      "games": 3,
+      "games": 4,
       "player_id": 24591,
       "player_name": "Tristin McCollum",
       "points": 0,
@@ -1874,6 +1878,7 @@
       "weeks": {
         "1": 0,
         "12": 0,
+        "14": 0,
         "3": 0
       }
     },
@@ -2248,7 +2253,7 @@
     {
       "average": 0,
       "filename": "tyler-owens.php",
-      "games": 11,
+      "games": 12,
       "player_id": 26568,
       "player_name": "Tyler Owens",
       "points": 0,
@@ -2260,6 +2265,7 @@
         "11": 0,
         "12": 0,
         "13": 0,
+        "14": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -2334,7 +2340,7 @@
     {
       "average": 0,
       "filename": "elijah-campbell.php",
-      "games": 11,
+      "games": 12,
       "player_id": 17673,
       "player_name": "Elijah Campbell",
       "points": 0,
@@ -2345,6 +2351,7 @@
         "10": 0,
         "11": 0,
         "13": 0,
+        "14": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -2680,9 +2687,9 @@
       }
     },
     {
-      "average": 4.3,
+      "average": 3.9,
       "filename": "christian-izien.php",
-      "games": 11,
+      "games": 12,
       "player_id": 25867,
       "player_name": "Christian Izien",
       "points": 47,
@@ -2693,6 +2700,7 @@
         "11": 1.5,
         "12": 0.8,
         "13": 0,
+        "14": 0,
         "2": 2.3,
         "3": 24,
         "4": 18.5,
@@ -2901,7 +2909,7 @@
     {
       "average": 0.1,
       "filename": "julius-wood.php",
-      "games": 12,
+      "games": 13,
       "player_id": 26696,
       "player_name": "Julius Wood",
       "points": 0.75,
@@ -2913,6 +2921,7 @@
         "11": 0,
         "12": 0,
         "13": 0,
+        "14": 0,
         "2": 0.8,
         "3": 0,
         "4": 0,
@@ -3258,7 +3267,7 @@
     {
       "average": 0,
       "filename": "lorenzo-styles.php",
-      "games": 8,
+      "games": 9,
       "player_id": 25412,
       "player_name": "Lorenzo Styles Jr.",
       "points": 0,
@@ -3269,6 +3278,7 @@
         "11": 0,
         "12": 0,
         "13": 0,
+        "14": 0,
         "5": 0,
         "6": 0,
         "7": 0,
@@ -3548,6 +3558,19 @@
       "team_id": "PHI",
       "weeks": {
         "13": 0
+      }
+    },
+    {
+      "average": 0,
+      "filename": "jalen-stroman.php",
+      "games": 1,
+      "player_id": 28557,
+      "player_name": "Jalen Stroman",
+      "points": 0,
+      "position_id": "S",
+      "team_id": "SF",
+      "weeks": {
+        "14": 0
       }
     }
   ],
