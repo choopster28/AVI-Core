@@ -1207,9 +1207,9 @@
       }
     },
     {
-      "average": 8.7,
+      "average": 8,
       "filename": "brenton-strange.php",
-      "games": 11,
+      "games": 12,
       "player_id": 25345,
       "player_name": "Brenton Strange",
       "points": 95.9,
@@ -1220,6 +1220,7 @@
         "10": 8.9,
         "11": 4.6,
         "12": 10.8,
+        "14": 0,
         "2": 3.7,
         "3": 6.2,
         "4": 16.5,
@@ -1230,12 +1231,12 @@
       }
     },
     {
-      "average": 3.5,
+      "average": 3.4,
       "filename": "nate-boerkircher.php",
-      "games": 12,
+      "games": 13,
       "player_id": 28427,
       "player_name": "Nate Boerkircher",
-      "points": 41.900000000000006,
+      "points": 44.60000000000001,
       "position_id": "TE",
       "team_id": "JAC",
       "weeks": {
@@ -1244,6 +1245,7 @@
         "11": 0,
         "12": 1.3,
         "13": 3,
+        "14": 2.7,
         "2": 0,
         "3": 0,
         "4": 2.5,
@@ -1352,12 +1354,12 @@
       }
     },
     {
-      "average": 9.5,
+      "average": 9.4,
       "filename": "pat-freiermuth.php",
-      "games": 12,
+      "games": 13,
       "player_id": 20163,
       "player_name": "Pat Freiermuth",
-      "points": 113.39999999999999,
+      "points": 122.6,
       "position_id": "TE",
       "team_id": "PIT",
       "weeks": {
@@ -1366,6 +1368,7 @@
         "11": 9,
         "12": 1.1,
         "13": 12.8,
+        "14": 9.2,
         "2": 7.4,
         "3": 5.1,
         "4": 10.7,
@@ -1376,12 +1379,12 @@
       }
     },
     {
-      "average": 6.3,
+      "average": 5.9,
       "filename": "darnell-washington.php",
-      "games": 12,
+      "games": 13,
       "player_id": 22967,
       "player_name": "Darnell Washington",
-      "points": 75.5,
+      "points": 77.1,
       "position_id": "TE",
       "team_id": "PIT",
       "weeks": {
@@ -1390,6 +1393,7 @@
         "11": 5.2,
         "12": 0,
         "13": 6.4,
+        "14": 1.6,
         "2": 1.7,
         "3": 9.7,
         "4": 11.7,
@@ -1402,7 +1406,7 @@
     {
       "average": 0,
       "filename": "riley-nowakowski.php",
-      "games": 12,
+      "games": 13,
       "player_id": 28437,
       "player_name": "Riley Nowakowski",
       "points": 0,
@@ -1414,6 +1418,7 @@
         "11": 0,
         "12": 0,
         "13": 0,
+        "14": 0,
         "2": 0,
         "3": 0,
         "4": 0,

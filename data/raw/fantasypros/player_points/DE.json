@@ -1163,12 +1163,12 @@
       }
     },
     {
-      "average": 8.3,
+      "average": 8.6,
       "filename": "josh-allen-olb.php",
-      "games": 12,
+      "games": 13,
       "player_id": 18201,
       "player_name": "Josh Hines-Allen",
-      "points": 99.75,
+      "points": 111.5,
       "position_id": "DE",
       "team_id": "JAC",
       "weeks": {
@@ -1177,6 +1177,7 @@
         "11": 18,
         "12": 16,
         "13": 3.8,
+        "14": 11.8,
         "2": 2.3,
         "3": 4.5,
         "4": 3,
@@ -1187,12 +1188,12 @@
       }
     },
     {
-      "average": 5.8,
+      "average": 7.1,
       "filename": "travon-walker.php",
-      "games": 12,
+      "games": 13,
       "player_id": 23724,
       "player_name": "Travon Walker",
-      "points": 69,
+      "points": 92.75,
       "position_id": "DE",
       "team_id": "JAC",
       "weeks": {
@@ -1201,6 +1202,7 @@
         "11": 3.8,
         "12": 10,
         "13": 3.8,
+        "14": 23.8,
         "2": 2.3,
         "3": 3,
         "4": 2.3,

@@ -1581,29 +1581,30 @@
       }
     },
     {
-      "average": 2.1,
+      "average": 2,
       "filename": "caleb-ransaw.php",
-      "games": 5,
+      "games": 6,
       "player_id": 27267,
       "player_name": "Caleb Ransaw",
-      "points": 10.5,
+      "points": 12,
       "position_id": "CB",
       "team_id": "JAC",
       "weeks": {
         "1": 8.3,
         "13": 0,
+        "14": 1.5,
         "2": 0,
         "3": 2.3,
         "4": 0
       }
     },
     {
-      "average": 5.7,
+      "average": 6,
       "filename": "montaric-brown.php",
-      "games": 10,
+      "games": 11,
       "player_id": 23932,
       "player_name": "Montaric Brown",
-      "points": 57.25,
+      "points": 66.5,
       "position_id": "CB",
       "team_id": "JAC",
       "weeks": {
@@ -1612,6 +1613,7 @@
         "11": 4.5,
         "12": 9.3,
         "13": 3,
+        "14": 9.3,
         "2": 6,
         "3": 3,
         "5": 1.5,
@@ -1620,12 +1622,12 @@
       }
     },
     {
-      "average": 5.2,
+      "average": 5.1,
       "filename": "jourdan-lewis.php",
-      "games": 12,
+      "games": 13,
       "player_id": 16632,
       "player_name": "Jourdan Lewis",
-      "points": 62.25,
+      "points": 66.75,
       "position_id": "CB",
       "team_id": "JAC",
       "weeks": {
@@ -1634,6 +1636,7 @@
         "11": 2.3,
         "12": 6,
         "13": 3.8,
+        "14": 4.5,
         "2": 12.5,
         "3": 0,
         "4": 12.5,
@@ -1810,12 +1813,12 @@
       }
     },
     {
-      "average": 9.8,
+      "average": 9.7,
       "filename": "jalen-ramsey.php",
-      "games": 12,
+      "games": 13,
       "player_id": 15491,
       "player_name": "Jalen Ramsey",
-      "points": 117.75,
+      "points": 126,
       "position_id": "CB",
       "team_id": "PIT",
       "weeks": {
@@ -1824,6 +1827,7 @@
         "11": 5.5,
         "12": 14,
         "13": 5.3,
+        "14": 8.3,
         "2": 5.3,
         "3": 11.5,
         "4": 1.5,
@@ -1834,12 +1838,12 @@
       }
     },
     {
-      "average": 9.3,
+      "average": 9.7,
       "filename": "jamel-dean.php",
-      "games": 11,
+      "games": 12,
       "player_id": 18583,
       "player_name": "Jamel Dean",
-      "points": 102.25,
+      "points": 116.75,
       "position_id": "CB",
       "team_id": "PIT",
       "weeks": {
@@ -1848,6 +1852,7 @@
         "11": 9,
         "12": 9,
         "13": 14,
+        "14": 14.5,
         "2": 7.8,
         "3": 7.5,
         "4": 2.3,
@@ -1881,12 +1886,12 @@
       }
     },
     {
-      "average": 6.5,
+      "average": 6.6,
       "filename": "daylen-everette.php",
-      "games": 12,
+      "games": 13,
       "player_id": 27092,
       "player_name": "Daylen Everette",
-      "points": 78,
+      "points": 85.5,
       "position_id": "CB",
       "team_id": "PIT",
       "weeks": {
@@ -1895,6 +1900,7 @@
         "11": 8.3,
         "12": 14.8,
         "13": 9,
+        "14": 7.5,
         "2": 0,
         "3": 3,
         "4": 6,
@@ -4783,7 +4789,7 @@
     {
       "average": 0.1,
       "filename": "jaylon-jones.php",
-      "games": 6,
+      "games": 7,
       "player_id": 24736,
       "player_name": "Jaylon Jones",
       "points": 0.75,
@@ -4794,6 +4800,7 @@
         "11": 0,
         "12": 0,
         "13": 0,
+        "14": 0,
         "8": 0.8,
         "9": 0
       }

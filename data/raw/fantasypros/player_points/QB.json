@@ -387,12 +387,12 @@
       }
     },
     {
-      "average": 18.6,
+      "average": 17.8,
       "filename": "trevor-lawrence.php",
-      "games": 12,
+      "games": 13,
       "player_id": 19780,
       "player_name": "Trevor Lawrence",
-      "points": 223.68,
+      "points": 231.88,
       "position_id": "QB",
       "team_id": "JAC",
       "weeks": {
@@ -401,6 +401,7 @@
         "11": 14.7,
         "12": 16.4,
         "13": 13.6,
+        "14": 8.2,
         "2": 7.2,
         "3": 20.8,
         "4": 13.1,
@@ -857,18 +858,19 @@
       }
     },
     {
-      "average": 4.2,
+      "average": 4.9,
       "filename": "mason-rudolph.php",
-      "games": 6,
+      "games": 7,
       "player_id": 17234,
       "player_name": "Mason Rudolph",
-      "points": 25.4,
+      "points": 34.239999999999995,
       "position_id": "QB",
       "team_id": "PIT",
       "weeks": {
         "10": 1,
         "12": 9.7,
         "13": 14.6,
+        "14": 8.8,
         "2": 0.3,
         "5": -0.2,
         "8": 0

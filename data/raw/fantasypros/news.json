@@ -9,34 +9,50 @@
         "News",
         "Injury"
       ],
-      "created": "2026-12-14 08:38:03",
-      "created_formated": "Mon, Dec 14th 8:38am UTC",
-      "desc": "Devin Bush Jr. suffered a knee injury in Sunday's game against the Dolphins. ",
-      "id": 626459,
-      "impact": "Bush was carted back to the locker room early in the second half. He'll figure to be further evaluated early in the week. ",
-      "link": "https://www.fantasypros.com/nfl/news/626459/devin-bush-jr-suffers-knee-injury-sunday.php",
-      "player_id": 18237,
+      "created": "2026-12-15 06:20:32",
+      "created_formated": "Tue, Dec 15th 6:20am UTC",
+      "desc": "Lions coach Dan Campbell said he doesn't expect Cade Mays to return this week. ",
+      "id": 626688,
+      "impact": "Mays is first eligible to have his practice window opened this week. He remains week-to-week. ",
+      "link": "https://www.fantasypros.com/nfl/news/626688/cade-mays-ankle-will-not-return-week-15.php",
+      "player_id": 20138,
+      "sport_id": "NFL",
+      "team_id": "DET",
+      "title": "Cade Mays (ankle) will not return in Week 15"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-15 06:19:24",
+      "created_formated": "Tue, Dec 15th 6:19am UTC",
+      "desc": "The Bears signed Rivaldo Fairweather to their practice squad. ",
+      "id": 626687,
+      "impact": "Fairweather will add depth on the practice squad for Chicago. ",
+      "link": "https://www.fantasypros.com/nfl/news/626687/rivaldo-fairweather-signs-with-bears.php",
+      "player_id": 27467,
       "sport_id": "NFL",
       "team_id": "CHI",
-      "title": "Devin Bush Jr. suffers knee injury Sunday "
+      "title": "Rivaldo Fairweather signs with Bears"
     },
     {
       "author": "Ari Koslow",
       "categories": [
         "Commentary",
-        "News",
-        "Injury"
+        "News"
       ],
-      "created": "2026-12-14 08:36:22",
-      "created_formated": "Mon, Dec 14th 8:36am UTC",
-      "desc": "Sauce Gardner suffered a neck injury in Sunday's game against the Eagles. ",
-      "id": 626458,
-      "impact": "Gardner will figure to be further evaluated early in the week. ",
-      "link": "https://www.fantasypros.com/nfl/news/626458/sauce-gardner-suffers-neck-injury-sunday.php",
-      "player_id": 23472,
+      "created": "2026-12-15 06:18:40",
+      "created_formated": "Tue, Dec 15th 6:18am UTC",
+      "desc": "The Patriots signed DT Tommy Akingbesote to their practice squad. ",
+      "id": 626686,
+      "impact": "Akingbesote will add depth on the defensive line for New England. ",
+      "link": "https://www.fantasypros.com/nfl/news/626686/tommy-akingbesote-signs-with-patriots.php",
+      "player_id": 27548,
       "sport_id": "NFL",
-      "team_id": "IND",
-      "title": "Sauce Gardner suffers neck injury Sunday "
+      "team_id": "NE",
+      "title": "Tommy Akingbesote signs with Patriots "
     },
     {
       "author": "Ari Koslow",
@@ -45,34 +61,50 @@
         "News",
         "Injury"
       ],
-      "created": "2026-12-14 08:35:21",
-      "created_formated": "Mon, Dec 14th 8:35am UTC",
-      "desc": "Nate Wiggins was carted off the field in the fourth quarter of Sunday's game against the Buccaneers. ",
-      "id": 626457,
-      "impact": "Wiggins suffered the injury on a tackle of Ted Hurst. He should be further evaluated early in the week. ",
-      "link": "https://www.fantasypros.com/nfl/news/626457/nate-wiggins-carted-off-field-sunday.php",
-      "player_id": 26100,
+      "created": "2026-12-15 06:17:46",
+      "created_formated": "Tue, Dec 15th 6:17am UTC",
+      "desc": "Packers coach Matt LaFleur said he expects to get Josh Whyle back from concussion protocol. ",
+      "id": 626685,
+      "impact": "Whyle returning would help Green Bay after losing Tucker Kraft for an extended period of time. ",
+      "link": "https://www.fantasypros.com/nfl/news/626685/josh-whyle-concussion-could-return-week-15.php",
+      "player_id": 22923,
       "sport_id": "NFL",
-      "team_id": "BAL",
-      "title": "Nate Wiggins carted off field Sunday"
+      "team_id": "GB",
+      "title": "Josh Whyle (concussion) could return in Week 15"
     },
     {
       "author": "Ari Koslow",
       "categories": [
         "Commentary",
-        "News",
-        "Injury"
+        "News"
       ],
-      "created": "2026-12-14 08:34:08",
-      "created_formated": "Mon, Dec 14th 8:34am UTC",
-      "desc": "Jack Bech suffered a concussion in Sunday's game against the Chargers. ",
-      "id": 626456,
-      "impact": "Bech got hurt on a huge gain for the Raiders. He will have to clear concussion protocol at some point this upcoming week to be able to play in Week 15. ",
-      "link": "https://www.fantasypros.com/nfl/news/626456/jack-bech-suffers-concussion-sunday.php",
-      "player_id": 27224,
+      "created": "2026-12-15 06:16:10",
+      "created_formated": "Tue, Dec 15th 6:16am UTC",
+      "desc": "The Dolphins released EDGE Amari Gainer from their practice squad. ",
+      "id": 626684,
+      "impact": "Gainer will figure to seek another opportunity. ",
+      "link": "https://www.fantasypros.com/nfl/news/626684/amari-gainer-released-by-dolphins.php",
+      "player_id": 26523,
       "sport_id": "NFL",
-      "team_id": "LV",
-      "title": "Jack Bech suffers concussion Sunday "
+      "team_id": "FA",
+      "title": "Amari Gainer released by Dolphins "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-15 06:15:23",
+      "created_formated": "Tue, Dec 15th 6:15am UTC",
+      "desc": "The Dolphins signed DB Tyrique Stevenson Sr.",
+      "id": 626683,
+      "impact": "Stevenson was released by the Bears last week. He will provide immediate experience in the secondary for Miami. ",
+      "link": "https://www.fantasypros.com/nfl/news/626683/tyrique-stevenson-sr-signs-with-dolphins.php",
+      "player_id": 25263,
+      "sport_id": "NFL",
+      "team_id": "MIA",
+      "title": "Tyrique Stevenson Sr. signs with Dolphins"
     },
     {
       "author": "Ari Koslow",
@@ -81,16 +113,176 @@
         "News",
         "Injury"
       ],
-      "created": "2026-12-14 08:32:39",
-      "created_formated": "Mon, Dec 14th 8:32am UTC",
-      "desc": "49ers coach Kyle Shanahan said there is \"some concern\" that Deommodore Lenoir suffered an MCL sprain in Sunday's game against the Rams. ",
-      "id": 626455,
-      "impact": "Lenoir will continue to be further evaluated. There should be an update on his status in the upcoming days. ",
-      "link": "https://www.fantasypros.com/nfl/news/626455/deommodore-lenoir-suffers-knee-injury-sunday.php",
+      "created": "2026-12-15 06:14:24",
+      "created_formated": "Tue, Dec 15th 6:14am UTC",
+      "desc": "The Dolphins placed OL Chukwuebuka Godrick on injured reserve. ",
+      "id": 626682,
+      "impact": "Godrick will be out for the season for Miami. ",
+      "link": "https://www.fantasypros.com/nfl/news/626682/chukwuebuka-godrick-placed-on-ir.php",
+      "player_id": 25700,
+      "sport_id": "NFL",
+      "team_id": "MIA",
+      "title": "Chukwuebuka Godrick placed on IR"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-15 06:13:40",
+      "created_formated": "Tue, Dec 15th 6:13am UTC",
+      "desc": "The Ravens released WR Ihmir Smith-Marsette from their practice squad. ",
+      "id": 626681,
+      "impact": "Smith-Marsette will figure to seek another opportunity. ",
+      "link": "https://www.fantasypros.com/nfl/news/626681/ihmir-smith-marsette-released-by-ravens.php",
+      "player_id": 20116,
+      "sport_id": "NFL",
+      "team_id": "FA",
+      "title": "Ihmir Smith-Marsette released by Ravens "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-15 06:12:37",
+      "created_formated": "Tue, Dec 15th 6:12am UTC",
+      "desc": "Chuck Clark is appealing his one-game suspension. ",
+      "id": 626680,
+      "impact": "There should be an announcement from the NFL later this week. ",
+      "link": "https://www.fantasypros.com/nfl/news/626680/chuck-clark-appealing-suspension.php",
+      "player_id": 16558,
+      "sport_id": "NFL",
+      "team_id": "DET",
+      "title": "Chuck Clark appealing suspension"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-15 06:11:42",
+      "created_formated": "Tue, Dec 15th 6:11am UTC",
+      "desc": "Lions coach Dan Campbell said Devin Cochran is dealing with an injury and could miss time. ",
+      "id": 626679,
+      "impact": "Cochran was filling in for Blake Miller on the offensive line for Detroit. There should be an update on his status later in the week. ",
+      "link": "https://www.fantasypros.com/nfl/news/626679/devin-cochran-dealing-with-injury.php",
+      "player_id": 24246,
+      "sport_id": "NFL",
+      "team_id": "DET",
+      "title": "Devin Cochran dealing with injury"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-15 06:09:53",
+      "created_formated": "Tue, Dec 15th 6:09am UTC",
+      "desc": "The Saints placed WR Jalen Cropper in concussion protocol. ",
+      "id": 626678,
+      "impact": "Cropper is up in the air to play in Week 15. ",
+      "link": "https://www.fantasypros.com/nfl/news/626678/jalen-cropper-placed-concussion-protocol.php",
+      "player_id": 25359,
+      "sport_id": "NFL",
+      "team_id": "NO",
+      "title": "Jalen Cropper placed in concussion protocol "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-15 06:08:58",
+      "created_formated": "Tue, Dec 15th 6:08am UTC",
+      "desc": "Rams coach Sean McVay said OL Warren McClendon Jr. is out for the season. ",
+      "id": 626677,
+      "impact": "McClendon is out for the season with a ruptured triceps. It is a big blow for the Rams offensive line. ",
+      "link": "https://www.fantasypros.com/nfl/news/626677/warren-mcclendon-jr-triceps-out-season.php",
+      "player_id": 25582,
+      "sport_id": "NFL",
+      "team_id": "LAR",
+      "title": "Warren McClendon Jr. (triceps) out for season "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-15 06:07:26",
+      "created_formated": "Tue, Dec 15th 6:07am UTC",
+      "desc": "Chris Johnson underwent surgery on his shoulder. ",
+      "id": 626676,
+      "impact": "Johnson suffered a season-ending shoulder injury. ",
+      "link": "https://www.fantasypros.com/nfl/news/626676/chris-johnson-shoulder-undergoes-surgery.php",
+      "player_id": 28065,
+      "sport_id": "NFL",
+      "team_id": "MIA",
+      "title": "Chris Johnson (shoulder) undergoes surgery"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-15 06:06:07",
+      "created_formated": "Tue, Dec 15th 6:06am UTC",
+      "desc": "Barion Brown will not return in Week 15 against the Buccaneers. ",
+      "id": 626675,
+      "impact": "Brown remains week-to-week with a knee injury. ",
+      "link": "https://www.fantasypros.com/nfl/news/626675/barion-brown-knee-ruled-out-week-15.php",
+      "player_id": 25416,
+      "sport_id": "NFL",
+      "team_id": "NO",
+      "title": "Barion Brown (knee) ruled out for Week 15"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-15 06:05:19",
+      "created_formated": "Tue, Dec 15th 6:05am UTC",
+      "desc": "Christen Miller will not return in Week 15 against the Buccaneers. ",
+      "id": 626674,
+      "impact": "Miller remains week-to-week with a knee injury. ",
+      "link": "https://www.fantasypros.com/nfl/news/626674/christen-miller-knee-will-not-return-week-15.php",
+      "player_id": 27955,
+      "sport_id": "NFL",
+      "team_id": "NO",
+      "title": "Christen Miller (knee) will not return in Week 15"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-15 06:04:10",
+      "created_formated": "Tue, Dec 15th 6:04am UTC",
+      "desc": "Deommodore Lenoir was listed as \"DNP\" on Monday's estimated injury report. ",
+      "id": 626673,
+      "impact": "Lenoir suffered a knee injury in Sunday's win over the Rams. His status is uncertain on a short week. ",
+      "link": "https://www.fantasypros.com/nfl/news/626673/deommodore-lenoir-knee-listed-dnp-monday.php",
       "player_id": 19282,
       "sport_id": "NFL",
       "team_id": "SF",
-      "title": "Deommodore Lenoir suffers knee injury Sunday "
+      "title": "Deommodore Lenoir (knee) listed as DNP Monday "
     },
     {
       "author": "Ari Koslow",
@@ -99,16 +291,71 @@
         "News",
         "Injury"
       ],
-      "created": "2026-12-14 08:31:29",
-      "created_formated": "Mon, Dec 14th 8:31am UTC",
-      "desc": "Seahawks coach Mike Macdonald said Ty Okada will undergo imaging on his knee. ",
-      "id": 626454,
-      "impact": "Okada immediately grabbed at his knee before walking off the field under his own power. There should be an update on his status in the upcoming days. ",
-      "link": "https://www.fantasypros.com/nfl/news/626454/ty-okada-knee-to-undergo-imaging.php",
-      "player_id": 25688,
+      "created": "2026-12-15 06:02:45",
+      "created_formated": "Tue, Dec 15th 6:02am UTC",
+      "desc": "Buccaneers coach Todd Bowles told reporters that Chris Godwin Jr. was close to playing in Week 14. ",
+      "id": 626672,
+      "impact": "Bowles said the team decided not to risk it and focus on getting him ready for the next week. He remains a WR5 for fantasy managers in his current role. ",
+      "link": "https://www.fantasypros.com/nfl/news/626672/chris-godwin-jr-shoulder-was-close-to-playing-week-14.php",
+      "player_id": 16406,
       "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Ty Okada (knee) to undergo imaging "
+      "team_id": "TB",
+      "title": "Chris Godwin Jr. (shoulder) was close to playing Week 14"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-15 06:01:29",
+      "created_formated": "Tue, Dec 15th 6:01am UTC",
+      "desc": "The Buccaneers waived DL DeMonte Capehart. ",
+      "id": 626671,
+      "impact": "Capehart was a fifth-round pick. He will seek another opportunity. ",
+      "link": "https://www.fantasypros.com/nfl/news/626671/demonte-capehart-waived-by-bucs.php",
+      "player_id": 27095,
+      "sport_id": "NFL",
+      "team_id": "FA",
+      "title": "DeMonte Capehart waived by Bucs"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury",
+        "Breaking"
+      ],
+      "created": "2026-12-15 05:16:15",
+      "created_formated": "Tue, Dec 15th 5:16am UTC",
+      "desc": "The Jaguars placed QB Trevor Lawrence in concussion protocol. ",
+      "id": 626670,
+      "impact": "Lawrence finished the game on Monday so it is unclear when he suffered the injury. His status heading into Week 15 is uncertain. ",
+      "link": "https://www.fantasypros.com/nfl/news/626670/trevor-lawrence-placed-concussion-protocol.php",
+      "player_id": 19780,
+      "sport_id": "NFL",
+      "team_id": "JAC",
+      "title": "Trevor Lawrence placed in concussion protocol "
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury",
+        "Breaking"
+      ],
+      "created": "2026-12-14 23:49:51",
+      "created_formated": "Mon, Dec 14th 11:49pm UTC",
+      "desc": "Bhayshul Tuten (ankle/foot) is officially active for Week 14 for the Jacksonville Jaguars against the Pittsburgh Steelers according to Adam Schefter.",
+      "id": 626622,
+      "impact": "",
+      "link": "https://www.fantasypros.com/nfl/news/626622/bhayshul-tuten-anklefoot-active-week-14.php",
+      "player_id": 27297,
+      "sport_id": "NFL",
+      "team_id": "JAC",
+      "title": "Bhayshul Tuten (ankle/foot) active for Week 14"
     },
     {
       "author": "Ari Koslow",
@@ -117,340 +364,88 @@
         "News",
         "Injury"
       ],
-      "created": "2026-12-14 08:30:26",
-      "created_formated": "Mon, Dec 14th 8:30am UTC",
-      "desc": "Tucker Kraft was carted to the locker room in the first quarter of Week 14 against the Bills.",
-      "id": 626453,
-      "impact": "It is another brutal injury blow for Kraft, who had been involved early and often prior to his injury. He will figure to be further evaluated on Monday. ",
-      "link": "https://www.fantasypros.com/nfl/news/626453/tucker-kraft-carted-off-field-sunday.php",
-      "player_id": 25298,
+      "created": "2026-12-14 23:15:39",
+      "created_formated": "Mon, Dec 14th 11:15pm UTC",
+      "desc": "Mike Evans was listed as \"DNP\" on Monday's estimated practice report. ",
+      "id": 626621,
+      "impact": "It is a short week for the 49ers heading into Week 15. Evans continues to play through his Achilles injury. ",
+      "link": "https://www.fantasypros.com/nfl/news/626621/mike-evans-achilles-listed-dnp-practice-monday.php",
+      "player_id": 12119,
       "sport_id": "NFL",
-      "team_id": "GB",
-      "title": "Tucker Kraft carted off field Sunday"
+      "team_id": "SF",
+      "title": "Mike Evans (Achilles) listed as DNP on practice report Monday "
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-14 22:52:38",
+      "created_formated": "Mon, Dec 14th 10:52pm UTC",
+      "desc": "The Kansas City Chiefs D/ST managed to get two sacks and a fumble recovery in the team's 30-20 loss to the Bengals on Sunday.",
+      "id": 626616,
+      "impact": "The Chiefs' defense struggled against the run in this one, allowing 130 rushing yards to a previously struggling Bengals rushing offense. They held Joe Burrow to zero passing touchdowns, but it wasn't enough to notch the win. They'll look to contain Tommy DeVito and the Patriots next week.",
+      "link": "https://www.fantasypros.com/nfl/news/626616/kansas-city-chiefs-dst-run-over-by-bengals.php",
+      "player_id": 8156,
+      "sport_id": "NFL",
+      "team_id": "KC",
+      "title": "Kansas City Chiefs D/ST run over by Bengals"
     },
     {
       "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
+        "Injury"
+      ],
+      "created": "2026-12-14 22:49:53",
+      "created_formated": "Mon, Dec 14th 10:49pm UTC",
+      "desc": "Rams WR Davante Adams is not expected to have his practice window opened this week. ",
+      "id": 626615,
+      "impact": "\"Not that I'm aware of,\" Rams coach Sean McVay said when asked if Adams will have his practice window opened this week. He will be sidelined for an eighth straight game. ",
+      "link": "https://www.fantasypros.com/nfl/news/626615/davante-adams-hamstring-will-not-return-to-practice-this-week.php",
+      "player_id": 12123,
+      "sport_id": "NFL",
+      "team_id": "LAR",
+      "title": "Davante Adams (hamstring) will not return to practice this week"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
         "Results"
       ],
-      "created": "2026-12-14 06:50:50",
-      "created_formated": "Mon, Dec 14th 6:50am UTC",
-      "desc": "The Seahawks defense allowed 10 points on 219 total yards with one interception and six sacks against the Giants. ",
-      "id": 626424,
-      "impact": "J.J. McCarthy had some moments off script in the first half, but he and the entire Giants offense were completely shut down all throughout the second half. The Seahawks remain one of the most dominant defenses in football this season and will be a top play against Joe Milton and the Eagles defense next week. ",
-      "link": "https://www.fantasypros.com/nfl/news/626424/seahawks-dst-dominates-second-half-week-14.php",
-      "player_id": 8260,
+      "created": "2026-12-14 22:46:41",
+      "created_formated": "Mon, Dec 14th 10:46pm UTC",
+      "desc": "Justin Tucker hit both of his PATs and field goal attempts in the Chiefs' 30-20 loss to the Bengals on Sunday.",
+      "id": 626614,
+      "impact": "Tucker has done well in his two games for the Chiefs, hitting five out of six total field goal attempts. He should remain a nice option next week against the Patriots.",
+      "link": "https://www.fantasypros.com/nfl/news/626614/justin-tucker-goes-eight-kicking-points-loss.php",
+      "player_id": 11465,
       "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Seahawks D/ST dominates in second half in Week 14"
+      "team_id": "KC",
+      "title": "Justin Tucker goes for eight kicking points in loss"
     },
     {
       "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
-        "Results"
+        "Injury"
       ],
-      "created": "2026-12-14 06:48:48",
-      "created_formated": "Mon, Dec 14th 6:48am UTC",
-      "desc": "Jason Myers made his lone field goal attempt on Sunday. ",
-      "id": 626423,
-      "impact": "Myers connected from 30 yards out. He connected on all five extra points in a big day for the Seahawks offense. ",
-      "link": "https://www.fantasypros.com/nfl/news/626423/jason-myers-makes-lone-field-goal-week-14.php",
-      "player_id": 14003,
+      "created": "2026-12-14 22:25:59",
+      "created_formated": "Mon, Dec 14th 10:25pm UTC",
+      "desc": "Lions head coach Dan Campbell said OT Blake Miller will miss about six weeks. ",
+      "id": 626613,
+      "impact": "Miller left Sunday's game early against the Titans with a knee injury. He is officially done for the regular season. ",
+      "link": "https://www.fantasypros.com/nfl/news/626613/blake-miller-knee-to-miss-about-six-weeks.php",
+      "player_id": 27069,
       "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Jason Myers makes lone field goal in Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-14 06:47:55",
-      "created_formated": "Mon, Dec 14th 6:47am UTC",
-      "desc": "AJ Barner caught 1-of-2 targets for 10 yards in the Seahawks 38-10 win over the Giants. ",
-      "id": 626422,
-      "impact": "Barner remains a touchdown dependent TE2 for fantasy managers. ",
-      "link": "https://www.fantasypros.com/nfl/news/626422/aj-barner-quiet-week-14.php",
-      "player_id": 26335,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "AJ Barner quiet in Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-14 06:47:09",
-      "created_formated": "Mon, Dec 14th 6:47am UTC",
-      "desc": "Cooper Kupp caught his lone target for two yards and a touchdown in the Seahawks 38-10 win over the Giants. ",
-      "id": 626421,
-      "impact": "Kupp had a heads up play, catching a tipped pass as he stayed just barely in the end zone for the touchdown. He remains off the fantasy radar. ",
-      "link": "https://www.fantasypros.com/nfl/news/626421/cooper-kupp-hauls-touchdown-week-14.php",
-      "player_id": 16433,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Cooper Kupp hauls in touchdown in Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-14 06:45:57",
-      "created_formated": "Mon, Dec 14th 6:45am UTC",
-      "desc": "Rashid Shaheed caught 2-of-2 targets for 17 yards in the Seahawks 38-10 win over the Giants. ",
-      "id": 626420,
-      "impact": "Shaheed continues to have a limited role in the passing game. He was able to have a big day as a returner in the win. ",
-      "link": "https://www.fantasypros.com/nfl/news/626420/rashid-shaheed-catches-two-passes-week-14.php",
-      "player_id": 24687,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Rashid Shaheed catches two passes in Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-14 06:44:49",
-      "created_formated": "Mon, Dec 14th 6:44am UTC",
-      "desc": "Jaxon Smith-Njigba caught 7-of-9 targets for 171 yards and three touchdowns in the Seahawks 38-10 win over the Giants. ",
-      "id": 626419,
-      "impact": "After a quiet performance last week against the Cowboys, Smith-Njigba didn't do much in the first half again on Sunday. That completely changed in the final two quarters. He hauled in touchdown passes from 11, 18, and 89 yards out from Sam Darnold. Smith-Njigba needs 416 receiving yards in the final four games to break the record set by Calvin Johnson. ",
-      "link": "https://www.fantasypros.com/nfl/news/626419/jaxon-smith-njigba-explodes-second-half-week-14.php",
-      "player_id": 23070,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Jaxon Smith-Njigba explodes in second half in Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-14 06:42:25",
-      "created_formated": "Mon, Dec 14th 6:42am UTC",
-      "desc": "Emanuel Wilson ran for 72 yards on 10 carries in the Seahawks 38-10 win over the Giants. ",
-      "id": 626418,
-      "impact": "Wilson had most of his production late with the game out of hand. He remains the clear backup behind Zach Charbonnet. ",
-      "link": "https://www.fantasypros.com/nfl/news/626418/emanuel-wilson-runs-72-yards-week-14.php",
-      "player_id": 25885,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Emanuel Wilson runs for 72 yards in Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-14 06:41:13",
-      "created_formated": "Mon, Dec 14th 6:41am UTC",
-      "desc": "Zach Charbonnet ran for 65 yards on 18 carries in the Seahawks 38-10 win over the Giants. He also caught 2-of-2 targets for 24 yards and a receiving touchdown. ",
-      "id": 626417,
-      "impact": "Charbonnet hauled in a receiving touchdown from Sam Darnold early in the game. He didn't have his most efficient performance, but remained in his workhorse role. He'll remain a strong RB2 next week against the Eagles. ",
-      "link": "https://www.fantasypros.com/nfl/news/626417/zach-charbonnet-sees-18-carries-week-14.php",
-      "player_id": 23152,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Zach Charbonnet sees 18 carries in Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-14 06:39:25",
-      "created_formated": "Mon, Dec 14th 6:39am UTC",
-      "desc": "Sam Darnold completed 14-of-18 passes for 234 yards and five touchdowns in the Seahawks 38-10 win over the Giants. ",
-      "id": 626416,
-      "impact": "It has been a struggle for Darnold for much of this season, but he was able to put all of that behind him in a big day on Sunday. He threw for more touchdowns than incompletions, including three of them to Jaxon Smith-Njigba in the second half. He will be a QB2 play next week against the Eagles. ",
-      "link": "https://www.fantasypros.com/nfl/news/626416/sam-darnold-tosses-five-touchdowns-week-15.php",
-      "player_id": 17236,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Sam Darnold tosses five touchdowns in Week 15"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-14 06:35:13",
-      "created_formated": "Mon, Dec 14th 6:35am UTC",
-      "desc": "The Giants defense allowed 38 points on 358 total yards with one sack against the Seahawks. ",
-      "id": 626415,
-      "impact": "It was a near perfect day for Sam Darnold and another huge afternoon for Jaxon Smith-Njigba. The Giants will take on the Browns next week. ",
-      "link": "https://www.fantasypros.com/nfl/news/626415/giants-dst-struggles-week-15.php",
-      "player_id": 8200,
-      "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "Giants D/ST struggles in Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-14 06:33:56",
-      "created_formated": "Mon, Dec 14th 6:33am UTC",
-      "desc": "Dominic Zvada made 1-of-2 field goal attempts against the Seahawks. ",
-      "id": 626414,
-      "impact": "Zvada missed a 47-yard field goal in the rain in Seattle. He later connected on a 25-yarder to end the first half. ",
-      "link": "https://www.fantasypros.com/nfl/news/626414/dominic-zvada-goes-1-of-2-on-field-goals-week-14.php",
-      "player_id": 28176,
-      "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "Dominic Zvada goes 1-of-2 on field goals in Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-14 06:32:16",
-      "created_formated": "Mon, Dec 14th 6:32am UTC",
-      "desc": "Isaiah Likely caught 7-of-12 targets for 66 yards and a touchdown in the Giants 38-10 loss against the Seahawks. ",
-      "id": 626413,
-      "impact": "Likely was involved early and often in the first half, connecting on a touchdown from J.J. McCarthy. He recorded most of his production in the first half as was the case for the entire Giants offense. He remains a TE1 heading into next week against the Browns. ",
-      "link": "https://www.fantasypros.com/nfl/news/626413/isaiah-likely-hauls-touchdown-week-14.php",
-      "player_id": 23781,
-      "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "Isaiah Likely hauls in touchdown in Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-14 06:30:31",
-      "created_formated": "Mon, Dec 14th 6:30am UTC",
-      "desc": "Malachi Fields did not catch any of his four targets in the Giants 38-10 loss against the Seahawks. ",
-      "id": 626412,
-      "impact": "While Fields has had his moments this season, he remains off the fantasy radar in his current role. ",
-      "link": "https://www.fantasypros.com/nfl/news/626412/malachi-fields-does-not-catch-pass-week-14.php",
-      "player_id": 27994,
-      "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "Malachi Fields does not catch pass in Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-14 06:29:20",
-      "created_formated": "Mon, Dec 14th 6:29am UTC",
-      "desc": "Malik Nabers caught 7-of-9 targets for 66 yards in the Giants 38-10 loss against the Seahawks. ",
-      "id": 626411,
-      "impact": "Nabers was targeted early and often after the talk entering this week was his lack of targets the past two games. He had most of his production in the first half. He'll take on the Browns next week. ",
-      "link": "https://www.fantasypros.com/nfl/news/626411/malik-nabers-sees-nine-targets-week-14.php",
-      "player_id": 25409,
-      "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "Malik Nabers sees nine targets in Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-14 06:27:13",
-      "created_formated": "Mon, Dec 14th 6:27am UTC",
-      "desc": "Devin Singletary ran for 13 yards on four carries in the Giants 38-10 loss against the Seahawks. ",
-      "id": 626410,
-      "impact": "Singletary is off the fantasy radar with the return of Tyrone Tracy Jr. from injured reserve. ",
-      "link": "https://www.fantasypros.com/nfl/news/626410/devin-singletary-sees-four-carries-sunday.php",
-      "player_id": 18280,
-      "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "Devin Singletary sees four carries Sunday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-14 06:26:20",
-      "created_formated": "Mon, Dec 14th 6:26am UTC",
-      "desc": "Tyrone Tracy Jr. ran for five yards on four carries in the Giants 38-10 loss against the Seahawks. He also caught his lone target for seven yards receiving. ",
-      "id": 626409,
-      "impact": "Tracy made his return from injured reserve on a day where the Giants had little success as an offense. He remains off the fantasy radar in a depth role. ",
-      "link": "https://www.fantasypros.com/nfl/news/626409/tyrone-tracy-jr-sees-five-touches-return-week-14.php",
-      "player_id": 22980,
-      "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "Tyrone Tracy Jr. sees five touches in return in Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-14 06:24:12",
-      "created_formated": "Mon, Dec 14th 6:24am UTC",
-      "desc": "Cam Skattebo ran for 45 yards on 11 carries in the Giants 38-10 loss against the Seahawks. He also caught his lone target for eight yards receiving. ",
-      "id": 626408,
-      "impact": "Skattebo returned to his lead role, but saw just 11 carries. He'll be a touchdown dependent RB2 next week against the Browns. ",
-      "link": "https://www.fantasypros.com/nfl/news/626408/cam-skattebo-runs-45-yards-week-14.php",
-      "player_id": 27166,
-      "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "Cam Skattebo runs for 45 yards in Week 14"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-14 06:22:18",
-      "created_formated": "Mon, Dec 14th 6:22am UTC",
-      "desc": "J.J. McCarthy completed 17-of-30 passes for 166 yards with one touchdown and one interception in the Giants 38-10 loss against the Seahawks. ",
-      "id": 626407,
-      "impact": "McCarthy was hit hard all afternoon in the rain in Seattle. He had some moments in the first half, including a touchdown pass to Isaiah Likely but the entire offense was shut down in the second half. He'll be a QB2 play next week against the Browns. ",
-      "link": "https://www.fantasypros.com/nfl/news/626407/jj-mccarthy-takes-six-sacks-week-15.php",
-      "player_id": 23018,
-      "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "J.J. McCarthy takes six sacks in Week 14"
+      "team_id": "DET",
+      "title": "Blake Miller (knee) to miss about six weeks"
     }
   ],
   "public_api": true,

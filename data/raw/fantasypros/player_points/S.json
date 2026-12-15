@@ -1161,12 +1161,12 @@
       }
     },
     {
-      "average": 8.4,
+      "average": 8.1,
       "filename": "antonio-johnson-cb.php",
-      "games": 11,
+      "games": 12,
       "player_id": 24719,
       "player_name": "Antonio Johnson",
-      "points": 92.75,
+      "points": 97.25,
       "position_id": "S",
       "team_id": "JAC",
       "weeks": {
@@ -1175,6 +1175,7 @@
         "11": 17.8,
         "12": 11.3,
         "13": 3.8,
+        "14": 4.5,
         "2": 7.5,
         "3": 5.3,
         "4": 7.8,
@@ -1184,9 +1185,9 @@
       }
     },
     {
-      "average": 3.6,
+      "average": 3.3,
       "filename": "rayuan-lane-iii.php",
-      "games": 12,
+      "games": 13,
       "player_id": 27475,
       "player_name": "Rayuan Lane III",
       "points": 43.25,
@@ -1198,6 +1199,7 @@
         "11": 0,
         "12": 0,
         "13": 0,
+        "14": 0,
         "2": 0,
         "3": 0.8,
         "4": 11.3,
@@ -1307,12 +1309,12 @@
       }
     },
     {
-      "average": 7.8,
+      "average": 7.7,
       "filename": "jaquan-brisker.php",
-      "games": 12,
+      "games": 13,
       "player_id": 23719,
       "player_name": "Jaquan Brisker",
-      "points": 93.5,
+      "points": 100.25,
       "position_id": "S",
       "team_id": "PIT",
       "weeks": {
@@ -1321,6 +1323,7 @@
         "11": 3.8,
         "12": 7.5,
         "13": 6.8,
+        "14": 6.8,
         "2": 5.3,
         "3": 8.3,
         "4": 8.3,
@@ -1350,12 +1353,12 @@
       }
     },
     {
-      "average": 4.5,
+      "average": 4.3,
       "filename": "robert-spearsjennings.php",
-      "games": 12,
+      "games": 13,
       "player_id": 28443,
       "player_name": "Robert Spears-Jennings",
-      "points": 54,
+      "points": 56.25,
       "position_id": "S",
       "team_id": "PIT",
       "weeks": {
@@ -1364,6 +1367,7 @@
         "11": 2.3,
         "12": 9.3,
         "13": 5.3,
+        "14": 2.3,
         "2": 0,
         "3": 0,
         "4": 17.8,
@@ -1399,12 +1403,12 @@
       }
     },
     {
-      "average": 11.7,
+      "average": 11.3,
       "filename": "jessie-bates-iii.php",
-      "games": 12,
+      "games": 13,
       "player_id": 17544,
       "player_name": "Jessie Bates III",
-      "points": 140.25,
+      "points": 147.25,
       "position_id": "S",
       "team_id": "JAC",
       "weeks": {
@@ -1412,6 +1416,7 @@
         "11": 3.8,
         "12": 10.5,
         "13": 21.8,
+        "14": 7,
         "2": 8.3,
         "3": 5.3,
         "4": 2.3,
