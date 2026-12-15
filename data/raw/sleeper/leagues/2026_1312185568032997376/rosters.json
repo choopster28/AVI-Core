@@ -6,8 +6,8 @@
     ],
     "league_id": "1312185568032997376",
     "metadata": {
-      "record": "WWWWWWLWWWLWL",
-      "streak": "1L"
+      "record": "WWWWWWLWWWLWLW",
+      "streak": "1W"
     },
     "owner_id": "736993578450030592",
     "player_map": null,
@@ -42,18 +42,18 @@
     "roster_id": 1,
     "settings": {
       "division": 1,
-      "fpts": 2147,
-      "fpts_against": 1591,
-      "fpts_against_decimal": 26,
-      "fpts_decimal": 48,
+      "fpts": 2339,
+      "fpts_against": 1735,
+      "fpts_against_decimal": 52,
+      "fpts_decimal": 72,
       "losses": 3,
-      "ppts": 2305,
-      "ppts_decimal": 74,
+      "ppts": 2504,
+      "ppts_decimal": 98,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 10000,
       "waiver_position": 14,
-      "wins": 10
+      "wins": 11
     },
     "starters": [
       "4984",
@@ -79,9 +79,9 @@
       "allow_pn_inactive_starters": "on",
       "allow_pn_player_injury_status": "on",
       "allow_pn_scoring": "on",
-      "record": "LLLLWLWLLLLLL",
+      "record": "LLLLWLWLLLLLLW",
       "restrict_pn_scoring_starters_only": "on",
-      "streak": "6L"
+      "streak": "1W"
     },
     "owner_id": "1178861684281753600",
     "player_map": null,
@@ -111,18 +111,18 @@
     "roster_id": 2,
     "settings": {
       "division": 2,
-      "fpts": 1305,
-      "fpts_against": 1697,
-      "fpts_against_decimal": 58,
-      "fpts_decimal": 5,
+      "fpts": 1423,
+      "fpts_against": 1788,
+      "fpts_against_decimal": 14,
+      "fpts_decimal": 13,
       "losses": 11,
-      "ppts": 1548,
-      "ppts_decimal": 86,
+      "ppts": 1698,
+      "ppts_decimal": 44,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 9719,
       "waiver_position": 3,
-      "wins": 2
+      "wins": 3
     },
     "starters": [
       "11560",
@@ -145,8 +145,8 @@
     "keepers": null,
     "league_id": "1312185568032997376",
     "metadata": {
-      "record": "WWWWWLWWLLWWL",
-      "streak": "1L"
+      "record": "WWWWWLWWLLWWLW",
+      "streak": "1W"
     },
     "owner_id": "992908759074680832",
     "player_map": null,
@@ -181,18 +181,18 @@
     "roster_id": 3,
     "settings": {
       "division": 3,
-      "fpts": 1822,
-      "fpts_against": 1530,
-      "fpts_against_decimal": 81,
-      "fpts_decimal": 40,
+      "fpts": 2014,
+      "fpts_against": 1622,
+      "fpts_against_decimal": 35,
+      "fpts_decimal": 97,
       "losses": 4,
-      "ppts": 2055,
-      "ppts_decimal": 92,
+      "ppts": 2268,
+      "ppts_decimal": 13,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 9985,
       "waiver_position": 12,
-      "wins": 9
+      "wins": 10
     },
     "starters": [
       "12522",
@@ -215,8 +215,8 @@
     "keepers": null,
     "league_id": "1312185568032997376",
     "metadata": {
-      "record": "WWWLWLWLWWWWW",
-      "streak": "5W"
+      "record": "WWWLWLWLWWWWWL",
+      "streak": "1L"
     },
     "owner_id": "736992907139158016",
     "player_map": null,
@@ -250,13 +250,13 @@
     "roster_id": 4,
     "settings": {
       "division": 4,
-      "fpts": 1929,
-      "fpts_against": 1523,
-      "fpts_against_decimal": 70,
-      "fpts_decimal": 78,
-      "losses": 3,
-      "ppts": 2140,
-      "ppts_decimal": 11,
+      "fpts": 2067,
+      "fpts_against": 1662,
+      "fpts_against_decimal": 18,
+      "fpts_decimal": 2,
+      "losses": 4,
+      "ppts": 2298,
+      "ppts_decimal": 55,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 9902,
@@ -284,8 +284,8 @@
     "keepers": null,
     "league_id": "1312185568032997376",
     "metadata": {
-      "record": "LLLWLWLWWLWLW",
-      "streak": "1W"
+      "record": "LLLWLWLWWLWLWW",
+      "streak": "2W"
     },
     "owner_id": "872351659366539264",
     "player_map": null,
@@ -296,7 +296,6 @@
       "11624",
       "11655",
       "11727",
-      "11729",
       "11792",
       "12489",
       "13075",
@@ -314,29 +313,29 @@
       "9756"
     ],
     "reserve": [
-      "11655",
+      "7567",
       "8289"
     ],
     "roster_id": 5,
     "settings": {
       "division": 1,
-      "fpts": 1516,
-      "fpts_against": 1760,
-      "fpts_against_decimal": 45,
-      "fpts_decimal": 38,
+      "fpts": 1645,
+      "fpts_against": 1873,
+      "fpts_against_decimal": 83,
+      "fpts_decimal": 4,
       "losses": 7,
-      "ppts": 1666,
-      "ppts_decimal": 6,
+      "ppts": 1804,
+      "ppts_decimal": 19,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 9706,
       "waiver_position": 6,
-      "wins": 6
+      "wins": 7
     },
     "starters": [
       "6804",
       "12489",
-      "11729",
+      "11655",
       "11624",
       "8676",
       "5844",
@@ -354,8 +353,8 @@
     "keepers": null,
     "league_id": "1312185568032997376",
     "metadata": {
-      "record": "LLLWLWWLWWLWW",
-      "streak": "2W"
+      "record": "LLLWLWWLWWLWWL",
+      "streak": "1L"
     },
     "owner_id": "872509429436829696",
     "player_map": null,
@@ -390,13 +389,13 @@
     "roster_id": 6,
     "settings": {
       "division": 2,
-      "fpts": 1732,
-      "fpts_against": 1669,
-      "fpts_against_decimal": 7,
-      "fpts_decimal": 0,
-      "losses": 6,
-      "ppts": 1995,
-      "ppts_decimal": 60,
+      "fpts": 1871,
+      "fpts_against": 1815,
+      "fpts_against_decimal": 57,
+      "fpts_decimal": 94,
+      "losses": 7,
+      "ppts": 2140,
+      "ppts_decimal": 4,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 9681,
@@ -429,8 +428,8 @@
     ],
     "league_id": "1312185568032997376",
     "metadata": {
-      "record": "WLWLLWWWWWLWW",
-      "streak": "2W"
+      "record": "WLWLLWWWWWLWWL",
+      "streak": "1L"
     },
     "owner_id": "737531831641128960",
     "player_map": null,
@@ -465,13 +464,13 @@
     "roster_id": 7,
     "settings": {
       "division": 3,
-      "fpts": 2104,
-      "fpts_against": 1832,
-      "fpts_against_decimal": 34,
-      "fpts_decimal": 46,
-      "losses": 4,
-      "ppts": 2264,
-      "ppts_decimal": 19,
+      "fpts": 2204,
+      "fpts_against": 1988,
+      "fpts_against_decimal": 6,
+      "fpts_decimal": 94,
+      "losses": 5,
+      "ppts": 2394,
+      "ppts_decimal": 57,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 9930,
@@ -504,9 +503,9 @@
       "allow_pn_inactive_starters": "on",
       "allow_pn_player_injury_status": "on",
       "allow_pn_scoring": "off",
-      "record": "WLLWLLLWWWLWW",
+      "record": "WLLWLLLWWWLWWW",
       "restrict_pn_scoring_starters_only": "on",
-      "streak": "2W"
+      "streak": "3W"
     },
     "owner_id": "736994691492519936",
     "player_map": null,
@@ -541,18 +540,18 @@
     "roster_id": 8,
     "settings": {
       "division": 4,
-      "fpts": 1951,
-      "fpts_against": 1626,
-      "fpts_against_decimal": 86,
-      "fpts_decimal": 74,
+      "fpts": 2090,
+      "fpts_against": 1764,
+      "fpts_against_decimal": 10,
+      "fpts_decimal": 22,
       "losses": 6,
-      "ppts": 2147,
-      "ppts_decimal": 85,
+      "ppts": 2297,
+      "ppts_decimal": 23,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 9408,
       "waiver_position": 4,
-      "wins": 7
+      "wins": 8
     },
     "starters": [
       "8183",
@@ -577,8 +576,8 @@
     ],
     "league_id": "1312185568032997376",
     "metadata": {
-      "record": "LLLLLWLLLWWWW",
-      "streak": "4W"
+      "record": "LLLLLWLLLWWWWL",
+      "streak": "1L"
     },
     "owner_id": "863881053000011776",
     "player_map": null,
@@ -613,13 +612,13 @@
     "roster_id": 9,
     "settings": {
       "division": 1,
-      "fpts": 1672,
-      "fpts_against": 1694,
-      "fpts_against_decimal": 25,
-      "fpts_decimal": 78,
-      "losses": 8,
-      "ppts": 1946,
-      "ppts_decimal": 16,
+      "fpts": 1817,
+      "fpts_against": 1886,
+      "fpts_against_decimal": 49,
+      "fpts_decimal": 4,
+      "losses": 9,
+      "ppts": 2102,
+      "ppts_decimal": 95,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 9980,
@@ -647,8 +646,8 @@
     "keepers": null,
     "league_id": "1312185568032997376",
     "metadata": {
-      "record": "WWWLLWLLWWWWW",
-      "streak": "5W"
+      "record": "WWWLLWLLWWWWWW",
+      "streak": "6W"
     },
     "owner_id": "308805697879937024",
     "player_map": null,
@@ -683,24 +682,24 @@
     "roster_id": 10,
     "settings": {
       "division": 2,
-      "fpts": 2058,
-      "fpts_against": 1799,
-      "fpts_against_decimal": 36,
-      "fpts_decimal": 38,
+      "fpts": 2204,
+      "fpts_against": 1939,
+      "fpts_against_decimal": 30,
+      "fpts_decimal": 88,
       "losses": 4,
-      "ppts": 2185,
-      "ppts_decimal": 61,
+      "ppts": 2332,
+      "ppts_decimal": 71,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 9988,
       "waiver_position": 9,
-      "wins": 9
+      "wins": 10
     },
     "starters": [
       "7523",
       "4034",
       "8138",
-      "12499",
+      "6786",
       "8144",
       "4217",
       "7611",
@@ -708,7 +707,7 @@
       "1945",
       "8385",
       "7648",
-      "12567"
+      "13376"
     ],
     "taxi": null
   },
@@ -717,8 +716,8 @@
     "keepers": null,
     "league_id": "1312185568032997376",
     "metadata": {
-      "record": "LWWWWWWWWWWLL",
-      "streak": "2L"
+      "record": "LWWWWWWWWWWLLW",
+      "streak": "1W"
     },
     "owner_id": "986498458162970624",
     "player_map": null,
@@ -748,18 +747,18 @@
     "roster_id": 11,
     "settings": {
       "division": 3,
-      "fpts": 1949,
-      "fpts_against": 1670,
-      "fpts_against_decimal": 73,
-      "fpts_decimal": 78,
+      "fpts": 2105,
+      "fpts_against": 1771,
+      "fpts_against_decimal": 21,
+      "fpts_decimal": 50,
       "losses": 3,
-      "ppts": 2179,
-      "ppts_decimal": 65,
+      "ppts": 2335,
+      "ppts_decimal": 57,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 10000,
       "waiver_position": 8,
-      "wins": 10
+      "wins": 11
     },
     "starters": [
       "4046",
@@ -782,8 +781,8 @@
     "keepers": null,
     "league_id": "1312185568032997376",
     "metadata": {
-      "record": "LWWLLLLLLLLLL",
-      "streak": "10L"
+      "record": "LWWLLLLLLLLLLL",
+      "streak": "11L"
     },
     "owner_id": "1002040303710224384",
     "player_map": null,
@@ -816,13 +815,13 @@
     "roster_id": 12,
     "settings": {
       "division": 4,
-      "fpts": 1081,
-      "fpts_against": 1627,
-      "fpts_against_decimal": 8,
-      "fpts_decimal": 81,
-      "losses": 11,
-      "ppts": 1322,
-      "ppts_decimal": 73,
+      "fpts": 1195,
+      "fpts_against": 1784,
+      "fpts_against_decimal": 89,
+      "fpts_decimal": 63,
+      "losses": 12,
+      "ppts": 1447,
+      "ppts_decimal": 12,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 9755,
@@ -854,9 +853,9 @@
       "allow_pn_player_injury_status": "on",
       "allow_pn_scoring": "on",
       "p_nick_11564": "Drake Maye",
-      "record": "LLLWWLLLLLWLL",
+      "record": "LLLWWLLLLLWLLL",
       "restrict_pn_scoring_starters_only": "on",
-      "streak": "2L"
+      "streak": "3L"
     },
     "owner_id": "998253660243054592",
     "player_map": null,
@@ -891,13 +890,13 @@
     "roster_id": 13,
     "settings": {
       "division": 2,
-      "fpts": 1450,
-      "fpts_against": 1822,
-      "fpts_against_decimal": 47,
-      "fpts_decimal": 86,
-      "losses": 10,
-      "ppts": 1627,
-      "ppts_decimal": 0,
+      "fpts": 1541,
+      "fpts_against": 1940,
+      "fpts_against_decimal": 55,
+      "fpts_decimal": 42,
+      "losses": 11,
+      "ppts": 1735,
+      "ppts_decimal": 12,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 9689,
@@ -925,8 +924,8 @@
     "keepers": null,
     "league_id": "1312185568032997376",
     "metadata": {
-      "record": "WWLLWLWWLLLLW",
-      "streak": "1W"
+      "record": "WWLLWLWWLLLLWL",
+      "streak": "1L"
     },
     "owner_id": "1132141719354535936",
     "player_map": null,
@@ -959,13 +958,13 @@
     "roster_id": 14,
     "settings": {
       "division": 3,
-      "fpts": 1613,
-      "fpts_against": 1803,
-      "fpts_against_decimal": 79,
-      "fpts_decimal": 50,
-      "losses": 7,
-      "ppts": 1755,
-      "ppts_decimal": 64,
+      "fpts": 1705,
+      "fpts_against": 1996,
+      "fpts_against_decimal": 36,
+      "fpts_decimal": 4,
+      "losses": 8,
+      "ppts": 1867,
+      "ppts_decimal": 18,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 9552,
@@ -993,8 +992,8 @@
     "keepers": null,
     "league_id": "1312185568032997376",
     "metadata": {
-      "record": "WWWWWLWWLLWLL",
-      "streak": "2L"
+      "record": "WWWWWLWWLLWLLW",
+      "streak": "1W"
     },
     "owner_id": "990097041671892992",
     "player_map": null,
@@ -1024,18 +1023,18 @@
     "roster_id": 15,
     "settings": {
       "division": 4,
-      "fpts": 1576,
-      "fpts_against": 1680,
-      "fpts_against_decimal": 1,
-      "fpts_decimal": 24,
+      "fpts": 1734,
+      "fpts_against": 1793,
+      "fpts_against_decimal": 83,
+      "fpts_decimal": 5,
       "losses": 5,
-      "ppts": 1821,
-      "ppts_decimal": 25,
+      "ppts": 1996,
+      "ppts_decimal": 91,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 9716,
       "waiver_position": 11,
-      "wins": 8
+      "wins": 9
     },
     "starters": [
       "11563",
@@ -1061,9 +1060,9 @@
       "allow_pn_inactive_starters": "on",
       "allow_pn_player_injury_status": "on",
       "allow_pn_scoring": "on",
-      "record": "LLLLLWLLLLLLL",
+      "record": "LLLLLWLLLLLLLL",
       "restrict_pn_scoring_starters_only": "on",
-      "streak": "7L"
+      "streak": "8L"
     },
     "owner_id": "471824466389757952",
     "player_map": null,
@@ -1098,13 +1097,13 @@
     "roster_id": 16,
     "settings": {
       "division": 1,
-      "fpts": 1163,
-      "fpts_against": 1746,
-      "fpts_against_decimal": 21,
-      "fpts_decimal": 33,
-      "losses": 12,
-      "ppts": 1382,
-      "ppts_decimal": 81,
+      "fpts": 1276,
+      "fpts_against": 1874,
+      "fpts_against_decimal": 87,
+      "fpts_decimal": 71,
+      "losses": 13,
+      "ppts": 1514,
+      "ppts_decimal": 87,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 9798,
