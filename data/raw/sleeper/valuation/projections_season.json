@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-16T05:55:32.110973+00:00",
+  "fetched_at_utc": "2026-12-16T09:55:41.472169+00:00",
   "players": {
     "1000": {
       "adp_2qb": 999.0,
@@ -106241,16 +106241,14 @@
       "adp_rookie": 999.0,
       "adp_std": 999.0,
       "gp": 18.0,
-      "idp_ff": 1.0,
-      "idp_fum_rec": 3.0,
-      "idp_int": 1.0,
-      "idp_sack": 3.0,
-      "idp_tkl": 100.0,
-      "idp_tkl_ast": 45.0,
-      "idp_tkl_solo": 55.0,
-      "pts_half_ppr": 12.0,
-      "pts_ppr": 12.0,
-      "pts_std": 12.0
+      "idp_fum_rec": 2.0,
+      "idp_sack": 2.0,
+      "idp_tkl": 71.0,
+      "idp_tkl_ast": 35.0,
+      "idp_tkl_solo": 36.0,
+      "pts_half_ppr": 6.0,
+      "pts_ppr": 6.0,
+      "pts_std": 6.0
     },
     "5844": {
       "adp_2qb": 169.6,
@@ -108402,9 +108400,9 @@
       "idp_fum_rec": 1.0,
       "idp_int": 2.0,
       "idp_sack": 1.0,
-      "idp_tkl": 55.0,
-      "idp_tkl_ast": 25.0,
-      "idp_tkl_solo": 30.0,
+      "idp_tkl": 70.0,
+      "idp_tkl_ast": 30.0,
+      "idp_tkl_solo": 40.0,
       "pts_half_ppr": 8.0,
       "pts_ppr": 8.0,
       "pts_std": 8.0

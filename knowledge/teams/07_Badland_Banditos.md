@@ -8,7 +8,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner display name: IcebergSlim69
 - Owner ID: 737531831641128960
 - Division: 3
-- Waiver position: 15
+- Waiver position: 16
 - Last updated from Sleeper exports: 2026-12-16
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
@@ -348,17 +348,17 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: kicker
 - Valuation status: EXCLUDED_FROM_AVI
 
-### PLAYER: Quincy Williams
-- Player name: Quincy Williams
-- Player ID: 6214
+### PLAYER: Anthony Hill Jr.
+- Player name: Anthony Hill Jr.
+- Player ID: 13365
 - Current owner team: Badland Banditos 
 - Current owner roster ID: 7
 - Position: LB
 - Fantasy positions: ['LB']
-- NFL team: CLE
+- NFL team: TEN
 - Active: True
 - Status: Active
-- Age: 30.0
+- Age: 21.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None

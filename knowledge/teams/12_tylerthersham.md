@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 234.8
-- championship_lineup_c_avi_avg: 29.35
-- offensive_roster_c_avi_sum: 317.7
-- offensive_roster_c_avi_avg: 22.69
-- offensive_roster_d_avi_sum: 942.2
-- offensive_roster_d_avi_avg: 67.30
+- championship_lineup_c_avi_sum: 243.2
+- championship_lineup_c_avi_avg: 30.40
+- offensive_roster_c_avi_sum: 319.2
+- offensive_roster_c_avi_avg: 22.80
+- offensive_roster_d_avi_sum: 942.5
+- offensive_roster_d_avi_avg: 67.32
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -34,10 +34,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Jacory Croskey-Merritt | C-AVI: 46.0 | D-AVI: 74.5
 - RB: Rachaad White | C-AVI: 20.2 | D-AVI: 65.9
 - WR: Jalen Coker | C-AVI: 58.8 | D-AVI: 83.7
-- WR: Jauan Jennings | C-AVI: 18.9 | D-AVI: 67.1
+- WR: Antonio Williams | C-AVI: 26.6 | D-AVI: 75.2
 - TE: Brenton Strange | C-AVI: 33.3 | D-AVI: 75.6
 - FLEX: Chig Okonkwo | C-AVI: 20.5 | D-AVI: 71.6
-- FLEX: Keaton Mitchell | C-AVI: 18.2 | D-AVI: 62.0
+- FLEX: Jauan Jennings | C-AVI: 18.9 | D-AVI: 67.1
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -189,8 +189,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 22.0
-- Championship AVI (C-AVI, 0-100): 25.1
-- Dynasty AVI (D-AVI, 0-100): 74.9
+- Championship AVI (C-AVI, 0-100): 26.6
+- Dynasty AVI (D-AVI, 0-100): 75.2
 - Projected PPR points: 75.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

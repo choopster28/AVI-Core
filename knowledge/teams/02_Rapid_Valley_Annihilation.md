@@ -21,23 +21,23 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 252.3
-- championship_lineup_c_avi_avg: 31.54
-- offensive_roster_c_avi_sum: 464.7
-- offensive_roster_c_avi_avg: 29.04
-- offensive_roster_d_avi_sum: 1140.3
-- offensive_roster_d_avi_avg: 71.27
+- championship_lineup_c_avi_sum: 293.7
+- championship_lineup_c_avi_avg: 36.71
+- offensive_roster_c_avi_sum: 469.2
+- offensive_roster_c_avi_avg: 29.32
+- offensive_roster_d_avi_sum: 1141.0
+- offensive_roster_d_avi_avg: 71.31
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Caleb Williams | C-AVI: 71.2 | D-AVI: 86.0
+- RB: Quinshon Judkins | C-AVI: 49.9 | D-AVI: 82.4
 - RB: J.K. Dobbins | C-AVI: 21.7 | D-AVI: 62.3
-- RB: Jaylen Wright | C-AVI: 15.7 | D-AVI: 59.0
 - WR: Adonai Mitchell | C-AVI: 39.4 | D-AVI: 76.2
 - WR: Omar Cooper Jr. | C-AVI: 36.2 | D-AVI: 78.8
 - TE: AJ Barner | C-AVI: 18.2 | D-AVI: 67.4
+- FLEX: Denzel Boston | C-AVI: 31.5 | D-AVI: 79.9
 - FLEX: Quentin Johnston | C-AVI: 25.6 | D-AVI: 73.4
-- FLEX: Ted Hurst III | C-AVI: 24.3 | D-AVI: 68.9
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -70,8 +70,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 23.0
-- Championship AVI (C-AVI, 0-100): 48.4
-- Dynasty AVI (D-AVI, 0-100): 82.2
+- Championship AVI (C-AVI, 0-100): 49.9
+- Dynasty AVI (D-AVI, 0-100): 82.4
 - Projected PPR points: 196.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -155,8 +155,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 23.0
-- Championship AVI (C-AVI, 0-100): 30.0
-- Dynasty AVI (D-AVI, 0-100): 79.6
+- Championship AVI (C-AVI, 0-100): 31.5
+- Dynasty AVI (D-AVI, 0-100): 79.9
 - Projected PPR points: 134.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -229,6 +229,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
+### PLAYER: Tre' Harris
+- Player name: Tre' Harris
+- Player ID: 12509
+- Current owner team: Rapid Valley Annihilation
+- Current owner roster ID: 2
+- Position: WR
+- Fantasy positions: ['WR']
+- NFL team: LAC
+- Active: True
+- Status: Active
+- Age: 24.0
+- Championship AVI (C-AVI, 0-100): 14.6
+- Dynasty AVI (D-AVI, 0-100): 67.8
+- Projected PPR points: 112.9
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
 ### PLAYER: Roman Wilson
 - Player name: Roman Wilson
 - Player ID: 11630
@@ -243,23 +260,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 13.7
 - Dynasty AVI (D-AVI, 0-100): 56.5
 - Projected PPR points: 26.8
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Tre' Harris
-- Player name: Tre' Harris
-- Player ID: 12509
-- Current owner team: Rapid Valley Annihilation
-- Current owner roster ID: 2
-- Position: WR
-- Fantasy positions: ['WR']
-- NFL team: LAC
-- Active: True
-- Status: Active
-- Age: 24.0
-- Championship AVI (C-AVI, 0-100): 13.1
-- Dynasty AVI (D-AVI, 0-100): 67.6
-- Projected PPR points: 112.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 

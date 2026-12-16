@@ -21,18 +21,18 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 337.2
-- championship_lineup_c_avi_avg: 42.15
-- offensive_roster_c_avi_sum: 428.4
-- offensive_roster_c_avi_avg: 28.56
-- offensive_roster_d_avi_sum: 1038.3
-- offensive_roster_d_avi_avg: 69.22
+- championship_lineup_c_avi_sum: 338.0
+- championship_lineup_c_avi_avg: 42.25
+- offensive_roster_c_avi_sum: 435.9
+- offensive_roster_c_avi_avg: 29.06
+- offensive_roster_d_avi_sum: 1039.5
+- offensive_roster_d_avi_avg: 69.30
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Jordan Love | C-AVI: 74.2 | D-AVI: 82.3
 - RB: RJ Harvey | C-AVI: 51.7 | D-AVI: 76.2
-- RB: Tyrone Tracy Jr. | C-AVI: 19.7 | D-AVI: 63.0
+- RB: MarShawn Lloyd | C-AVI: 20.5 | D-AVI: 60.8
 - WR: Khalil Shakir | C-AVI: 54.2 | D-AVI: 77.9
 - WR: Jordan Addison | C-AVI: 23.8 | D-AVI: 77.4
 - TE: T.J. Hockenson | C-AVI: 70.4 | D-AVI: 82.6
@@ -110,6 +110,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
+### PLAYER: MarShawn Lloyd
+- Player name: MarShawn Lloyd
+- Player ID: 11581
+- Current owner team: Northside Kings 
+- Current owner roster ID: 5
+- Position: RB
+- Fantasy positions: ['RB']
+- NFL team: GB
+- Active: True
+- Status: Active
+- Age: 25.0
+- Championship AVI (C-AVI, 0-100): 20.5
+- Dynasty AVI (D-AVI, 0-100): 60.8
+- Projected PPR points: 149.0
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
 ### PLAYER: Tyrone Tracy Jr.
 - Player name: Tyrone Tracy Jr.
 - Player ID: 11655
@@ -141,23 +158,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 16.0
 - Dynasty AVI (D-AVI, 0-100): 49.3
 - Projected PPR points: 58.0
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: MarShawn Lloyd
-- Player name: MarShawn Lloyd
-- Player ID: 11581
-- Current owner team: Northside Kings 
-- Current owner roster ID: 5
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: GB
-- Active: True
-- Status: Active
-- Age: 25.0
-- Championship AVI (C-AVI, 0-100): 13.0
-- Dynasty AVI (D-AVI, 0-100): 59.6
-- Projected PPR points: 149.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 

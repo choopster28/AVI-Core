@@ -8,25 +8,25 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner display name: AlexPete6800
 - Owner ID: 308805697879937024
 - Division: 2
-- Waiver position: 9
+- Waiver position: 15
 - Last updated from Sleeper exports: 2026-12-16
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
 - total_players: 22
-- offense: 17
+- offense: 18
 - kickers: 1
-- idp: 4
+- idp: 3
 - other: 0
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
 - championship_lineup_c_avi_sum: 609.2
 - championship_lineup_c_avi_avg: 76.15
-- offensive_roster_c_avi_sum: 708.1
-- offensive_roster_c_avi_avg: 47.21
-- offensive_roster_d_avi_sum: 1141.2
-- offensive_roster_d_avi_avg: 76.08
+- offensive_roster_c_avi_sum: 727.2
+- offensive_roster_c_avi_avg: 45.45
+- offensive_roster_d_avi_sum: 1190.8
+- offensive_roster_d_avi_avg: 74.42
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -56,6 +56,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 54.3
 - Dynasty AVI (D-AVI, 0-100): 81.2
 - Projected PPR points: 303.4
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Spencer Rattler
+- Player name: Spencer Rattler
+- Player ID: 11562
+- Current owner team: SmokyValleyWheatWarriors
+- Current owner roster ID: 10
+- Position: QB
+- Fantasy positions: ['QB']
+- NFL team: NO
+- Active: True
+- Status: Active
+- Age: 26.0
+- Championship AVI (C-AVI, 0-100): 19.1
+- Dynasty AVI (D-AVI, 0-100): 49.6
+- Projected PPR points: 12.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -393,23 +410,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 22.0
-- Championship AVI (C-AVI, 0-100): None
-- Dynasty AVI (D-AVI, 0-100): None
-- Projected PPR points: None
-- Category: idp
-- Valuation status: EXCLUDED_FROM_AVI
-
-### PLAYER: Malaki Starks
-- Player name: Malaki Starks
-- Player ID: 12567
-- Current owner team: SmokyValleyWheatWarriors
-- Current owner roster ID: 10
-- Position: DB
-- Fantasy positions: ['DB']
-- NFL team: BAL
-- Active: True
-- Status: Active
-- Age: 23.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None

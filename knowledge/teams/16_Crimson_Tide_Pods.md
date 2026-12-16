@@ -8,7 +8,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner display name: nickas
 - Owner ID: 471824466389757952
 - Division: 1
-- Waiver position: 10
+- Waiver position: 9
 - Last updated from Sleeper exports: 2026-12-16
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
@@ -21,17 +21,18 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 207.4
-- championship_lineup_c_avi_avg: 29.63
-- offensive_roster_c_avi_sum: 292.1
-- offensive_roster_c_avi_avg: 20.86
-- offensive_roster_d_avi_sum: 973.4
-- offensive_roster_d_avi_avg: 69.53
+- championship_lineup_c_avi_sum: 230.2
+- championship_lineup_c_avi_avg: 28.77
+- offensive_roster_c_avi_sum: 296.6
+- offensive_roster_c_avi_avg: 21.19
+- offensive_roster_d_avi_sum: 974.1
+- offensive_roster_d_avi_avg: 69.58
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Justin Herbert | C-AVI: 27.8 | D-AVI: 71.4
 - RB: Dylan Sampson | C-AVI: 26.7 | D-AVI: 67.6
+- RB: Chris Rodriguez Jr. | C-AVI: 22.8 | D-AVI: 66.0
 - WR: Germie Bernard | C-AVI: 24.6 | D-AVI: 71.0
 - WR: Brian Thomas Jr. | C-AVI: 24.4 | D-AVI: 78.4
 - TE: Dalton Kincaid | C-AVI: 61.5 | D-AVI: 82.8
@@ -103,8 +104,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 27.0
-- Championship AVI (C-AVI, 0-100): 18.3
-- Dynasty AVI (D-AVI, 0-100): 65.3
+- Championship AVI (C-AVI, 0-100): 22.8
+- Dynasty AVI (D-AVI, 0-100): 66.0
 - Projected PPR points: 132.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

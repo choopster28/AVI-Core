@@ -21,19 +21,21 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 1
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 464.8
-- championship_lineup_c_avi_avg: 77.47
-- offensive_roster_c_avi_sum: 647.3
-- offensive_roster_c_avi_avg: 53.94
-- offensive_roster_d_avi_sum: 921.9
-- offensive_roster_d_avi_avg: 76.83
+- championship_lineup_c_avi_sum: 587.2
+- championship_lineup_c_avi_avg: 73.40
+- offensive_roster_c_avi_sum: 663.4
+- offensive_roster_c_avi_avg: 55.28
+- offensive_roster_d_avi_sum: 924.6
+- offensive_roster_d_avi_avg: 77.05
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Brock Purdy | C-AVI: 80.1 | D-AVI: 87.1
+- RB: D'Andre Swift | C-AVI: 79.8 | D-AVI: 88.0
 - RB: Tony Pollard | C-AVI: 75.0 | D-AVI: 81.1
 - WR: Amon-Ra St. Brown | C-AVI: 95.2 | D-AVI: 98.7
 - WR: Tee Higgins | C-AVI: 87.5 | D-AVI: 93.8
+- TE: Dallas Goedert | C-AVI: 42.6 | D-AVI: 72.4
 - FLEX: Justin Jefferson | C-AVI: 83.5 | D-AVI: 95.8
 - FLEX: Keenan Allen | C-AVI: 43.5 | D-AVI: 66.4
 
@@ -74,6 +76,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: NOT_IN_AVI_OUTPUT
 
+### PLAYER: D'Andre Swift
+- Player name: D'Andre Swift
+- Player ID: 6790
+- Current owner team: All Hail King Jesus
+- Current owner roster ID: 8
+- Position: RB
+- Fantasy positions: ['RB']
+- NFL team: CHI
+- Active: True
+- Status: Active
+- Age: 27.0
+- Championship AVI (C-AVI, 0-100): 79.8
+- Dynasty AVI (D-AVI, 0-100): 88.0
+- Projected PPR points: 208.0
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
 ### PLAYER: Tony Pollard
 - Player name: Tony Pollard
 - Player ID: 5967
@@ -88,23 +107,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 75.0
 - Dynasty AVI (D-AVI, 0-100): 81.1
 - Projected PPR points: 160.1
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: D'Andre Swift
-- Player name: D'Andre Swift
-- Player ID: 6790
-- Current owner team: All Hail King Jesus
-- Current owner roster ID: 8
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: CHI
-- Active: True
-- Status: Active
-- Age: 27.0
-- Championship AVI (C-AVI, 0-100): 66.7
-- Dynasty AVI (D-AVI, 0-100): 85.8
-- Projected PPR points: 208.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -238,9 +240,26 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 31.0
-- Championship AVI (C-AVI, 0-100): 41.1
-- Dynasty AVI (D-AVI, 0-100): 72.1
+- Championship AVI (C-AVI, 0-100): 42.6
+- Dynasty AVI (D-AVI, 0-100): 72.4
 - Projected PPR points: 136.0
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Darren Waller
+- Player name: Darren Waller
+- Player ID: 2505
+- Current owner team: All Hail King Jesus
+- Current owner roster ID: 8
+- Position: TE
+- Fantasy positions: ['TE']
+- NFL team: CAR
+- Active: True
+- Status: Active
+- Age: 34.0
+- Championship AVI (C-AVI, 0-100): 38.1
+- Dynasty AVI (D-AVI, 0-100): 59.0
+- Projected PPR points: 122.6
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -258,23 +277,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 38.1
 - Dynasty AVI (D-AVI, 0-100): 80.1
 - Projected PPR points: 174.4
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Darren Waller
-- Player name: Darren Waller
-- Player ID: 2505
-- Current owner team: All Hail King Jesus
-- Current owner roster ID: 8
-- Position: TE
-- Fantasy positions: ['TE']
-- NFL team: CAR
-- Active: True
-- Status: Active
-- Age: 34.0
-- Championship AVI (C-AVI, 0-100): 36.6
-- Dynasty AVI (D-AVI, 0-100): 58.8
-- Projected PPR points: 122.6
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 

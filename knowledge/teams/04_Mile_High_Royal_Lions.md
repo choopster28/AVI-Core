@@ -21,18 +21,18 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 415.3
-- championship_lineup_c_avi_avg: 51.91
-- offensive_roster_c_avi_sum: 662.2
-- offensive_roster_c_avi_avg: 38.95
-- offensive_roster_d_avi_sum: 1276.8
-- offensive_roster_d_avi_avg: 75.11
+- championship_lineup_c_avi_sum: 496.6
+- championship_lineup_c_avi_avg: 62.08
+- offensive_roster_c_avi_sum: 691.5
+- offensive_roster_c_avi_avg: 40.68
+- offensive_roster_d_avi_sum: 1281.7
+- offensive_roster_d_avi_avg: 75.39
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Matthew Stafford | C-AVI: 23.9 | D-AVI: 65.2
+- RB: Jahmyr Gibbs | C-AVI: 96.0 | D-AVI: 97.9
 - RB: Jonah Coleman | C-AVI: 69.7 | D-AVI: 86.0
-- RB: Raheim Sanders | C-AVI: 14.7 | D-AVI: 47.6
 - WR: Drake London | C-AVI: 85.8 | D-AVI: 96.0
 - WR: Garrett Wilson | C-AVI: 70.6 | D-AVI: 90.5
 - TE: Dalton Schultz | C-AVI: 35.2 | D-AVI: 65.4
@@ -93,6 +93,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
+### PLAYER: Jahmyr Gibbs
+- Player name: Jahmyr Gibbs
+- Player ID: 9221
+- Current owner team: Mile High Royal Lions
+- Current owner roster ID: 4
+- Position: RB
+- Fantasy positions: ['RB']
+- NFL team: DET
+- Active: True
+- Status: Active
+- Age: 24.0
+- Championship AVI (C-AVI, 0-100): 96.0
+- Dynasty AVI (D-AVI, 0-100): 97.9
+- Projected PPR points: 331.4
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
 ### PLAYER: Jonah Coleman
 - Player name: Jonah Coleman
 - Player ID: 13345
@@ -107,23 +124,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 69.7
 - Dynasty AVI (D-AVI, 0-100): 86.0
 - Projected PPR points: 63.9
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Jahmyr Gibbs
-- Player name: Jahmyr Gibbs
-- Player ID: 9221
-- Current owner team: Mile High Royal Lions
-- Current owner roster ID: 4
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: DET
-- Active: True
-- Status: Active
-- Age: 24.0
-- Championship AVI (C-AVI, 0-100): 66.7
-- Dynasty AVI (D-AVI, 0-100): 93.0
-- Projected PPR points: 331.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
