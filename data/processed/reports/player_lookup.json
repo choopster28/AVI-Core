@@ -135,6 +135,18 @@
     {
       "active": true,
       "availability": "available",
+      "avi_id": "AVI-00006783",
+      "c_avi": 19.5,
+      "d_avi": 59.2,
+      "nfl_team": "CLE",
+      "player_name": "Jerry Jeudy",
+      "position": "WR",
+      "sleeper_id": "6783",
+      "status": "Active"
+    },
+    {
+      "active": true,
+      "availability": "available",
       "avi_id": "AVI-00011562",
       "c_avi": 18.9,
       "d_avi": 42.0,
@@ -2762,8 +2774,8 @@
     }
   ],
   "counts": {
-    "available_players": 230,
-    "rostered_players": 248
+    "available_players": 231,
+    "rostered_players": 247
   },
   "rostered_players": [
     {
@@ -4715,22 +4727,6 @@
       "roster_id": 9,
       "sleeper_id": "13287",
       "status": "Inactive",
-      "team_file": "09_Big_Balder_Brand.md",
-      "team_name": "Big Balder Brand"
-    },
-    {
-      "active": true,
-      "availability": "rostered",
-      "avi_id": "AVI-00006783",
-      "c_avi": 19.5,
-      "d_avi": 59.2,
-      "nfl_team": "CLE",
-      "owner_id": "863881053000011776",
-      "player_name": "Jerry Jeudy",
-      "position": "WR",
-      "roster_id": 9,
-      "sleeper_id": "6783",
-      "status": "Active",
       "team_file": "09_Big_Balder_Brand.md",
       "team_name": "Big Balder Brand"
     },
