@@ -411,6 +411,18 @@
     {
       "active": true,
       "availability": "available",
+      "avi_id": "AVI-00000019",
+      "c_avi": 16.3,
+      "d_avi": 44.6,
+      "nfl_team": "CIN",
+      "player_name": "Joe Flacco",
+      "position": "QB",
+      "sleeper_id": "19",
+      "status": "Active"
+    },
+    {
+      "active": true,
+      "availability": "available",
       "avi_id": "AVI-00011370",
       "c_avi": 16.1,
       "d_avi": 53.5,
@@ -1419,18 +1431,6 @@
     {
       "active": true,
       "availability": "available",
-      "avi_id": "AVI-00013424",
-      "c_avi": 10.8,
-      "d_avi": 60.6,
-      "nfl_team": "IND",
-      "player_name": "Seth McGowan",
-      "position": "RB",
-      "sleeper_id": "13424",
-      "status": "Active"
-    },
-    {
-      "active": true,
-      "availability": "available",
       "avi_id": "AVI-00012473",
       "c_avi": 10.6,
       "d_avi": 49.1,
@@ -2295,18 +2295,6 @@
     {
       "active": true,
       "availability": "available",
-      "avi_id": "AVI-00012787",
-      "c_avi": 0.0,
-      "d_avi": 0.0,
-      "nfl_team": "TB",
-      "player_name": "Josh Williams",
-      "position": "RB",
-      "sleeper_id": "12787",
-      "status": "Active"
-    },
-    {
-      "active": true,
-      "availability": "available",
       "avi_id": "AVI-00007670",
       "c_avi": 0.0,
       "d_avi": 46.9,
@@ -2762,8 +2750,8 @@
     }
   ],
   "counts": {
-    "available_players": 230,
-    "rostered_players": 248
+    "available_players": 229,
+    "rostered_players": 249
   },
   "rostered_players": [
     {
@@ -4737,22 +4725,6 @@
     {
       "active": true,
       "availability": "rostered",
-      "avi_id": "AVI-00000019",
-      "c_avi": 16.3,
-      "d_avi": 44.6,
-      "nfl_team": "CIN",
-      "owner_id": "737531831641128960",
-      "player_name": "Joe Flacco",
-      "position": "QB",
-      "roster_id": 7,
-      "sleeper_id": "19",
-      "status": "Active",
-      "team_file": "07_Badland_Banditos.md",
-      "team_name": "Badland Banditos "
-    },
-    {
-      "active": true,
-      "availability": "rostered",
       "avi_id": "AVI-00011557",
       "c_avi": 16.6,
       "d_avi": 57.3,
@@ -4957,6 +4929,22 @@
       "status": "Active",
       "team_file": "11_Corgi_Loaf_Baking_Co.md",
       "team_name": "Corgi Loaf Baking Co. "
+    },
+    {
+      "active": true,
+      "availability": "rostered",
+      "avi_id": "AVI-00012787",
+      "c_avi": 0.0,
+      "d_avi": 0.0,
+      "nfl_team": "TB",
+      "owner_id": "737531831641128960",
+      "player_name": "Josh Williams",
+      "position": "RB",
+      "roster_id": 7,
+      "sleeper_id": "12787",
+      "status": "Active",
+      "team_file": "07_Badland_Banditos.md",
+      "team_name": "Badland Banditos "
     },
     {
       "active": true,
@@ -6109,6 +6097,22 @@
       "status": "Active",
       "team_file": "01_Conquistadors.md",
       "team_name": "Conquistadors"
+    },
+    {
+      "active": true,
+      "availability": "rostered",
+      "avi_id": "AVI-00013424",
+      "c_avi": 10.8,
+      "d_avi": 60.6,
+      "nfl_team": "IND",
+      "owner_id": "737531831641128960",
+      "player_name": "Seth McGowan",
+      "position": "RB",
+      "roster_id": 7,
+      "sleeper_id": "13424",
+      "status": "Active",
+      "team_file": "07_Badland_Banditos.md",
+      "team_name": "Badland Banditos "
     },
     {
       "active": true,
