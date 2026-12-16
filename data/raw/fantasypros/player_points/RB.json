@@ -2745,7 +2745,7 @@
       "player_name": "Pierre Strong Jr.",
       "points": 22,
       "position_id": "RB",
-      "team_id": "GB",
+      "team_id": "FA",
       "weeks": {
         "5": 4.8,
         "6": 11.7,
@@ -3251,7 +3251,7 @@
       "player_name": "Jaret Patterson",
       "points": 0,
       "position_id": "RB",
-      "team_id": "DEN",
+      "team_id": "FA",
       "weeks": {
         "13": 0
       }

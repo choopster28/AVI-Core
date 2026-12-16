@@ -924,7 +924,7 @@
     },
     {
       "cbs_player_id": "3169819",
-      "player_bye_week": null,
+      "player_bye_week": "8",
       "player_ecr_delta": null,
       "player_eligibility": "K",
       "player_filename": "ben-sauls.php",
@@ -937,7 +937,7 @@
       "player_position_id": "K",
       "player_positions": "K",
       "player_short_name": "B. Sauls",
-      "player_team_id": "FA",
+      "player_team_id": "NYG",
       "player_yahoo_id": "42379",
       "player_yahoo_positions": "K",
       "pos_rank": "K35",
