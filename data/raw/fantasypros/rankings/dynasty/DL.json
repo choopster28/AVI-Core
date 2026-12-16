@@ -1145,13 +1145,13 @@
       "player_owned_espn": 7.8,
       "player_owned_yahoo": 20,
       "player_page_url": "https://www.fantasypros.com/nfl/players/austin-booker.php",
-      "player_position_id": "LB",
-      "player_positions": "LB",
+      "player_position_id": "DE",
+      "player_positions": "DE",
       "player_short_name": "A. Booker",
       "player_team_id": "CHI",
       "player_yahoo_id": "41042",
       "player_yahoo_positions": "DL,DE",
-      "pos_rank": "LB10",
+      "pos_rank": "DE31",
       "rank_ecr": 48,
       "sportsdata_id": "e062739b-9948-47aa-aa50-604483c45b8b",
       "tier": 6
@@ -1175,7 +1175,7 @@
       "player_team_id": "NYG",
       "player_yahoo_id": "33960",
       "player_yahoo_positions": "LB",
-      "pos_rank": "DE31",
+      "pos_rank": "DE32",
       "rank_ecr": 49,
       "sportsdata_id": "47b9a4ca-aad6-41a0-a1b1-d6b2091f0296",
       "tier": 6
@@ -1199,7 +1199,7 @@
       "player_team_id": "NE",
       "player_yahoo_id": "31011",
       "player_yahoo_positions": "LB,DE",
-      "pos_rank": "LB11",
+      "pos_rank": "LB10",
       "rank_ecr": 50,
       "sportsdata_id": "60d5e71e-e127-463b-8e6b-26a7dac3db76",
       "tier": 7
@@ -1295,7 +1295,7 @@
       "player_team_id": "DAL",
       "player_yahoo_id": "31844",
       "player_yahoo_positions": "LB",
-      "pos_rank": "LB12",
+      "pos_rank": "LB11",
       "rank_ecr": 54,
       "sportsdata_id": "99847f76-5bf2-4cbe-8573-9a477f7fb472",
       "tier": 7
@@ -1319,7 +1319,7 @@
       "player_team_id": "SEA",
       "player_yahoo_id": "27562",
       "player_yahoo_positions": "LB,DE",
-      "pos_rank": "DE32",
+      "pos_rank": "DE33",
       "rank_ecr": 55,
       "sportsdata_id": "3e3bd10a-6462-47f8-8938-42518781d060",
       "tier": 7
@@ -1343,7 +1343,7 @@
       "player_team_id": "CIN",
       "player_yahoo_id": "40057",
       "player_yahoo_positions": "DE",
-      "pos_rank": "DE33",
+      "pos_rank": "DE34",
       "rank_ecr": 56,
       "sportsdata_id": "fb188308-cd65-4c61-b8c5-b9252b638b09",
       "tier": 7
@@ -1367,7 +1367,7 @@
       "player_team_id": "TB",
       "player_yahoo_id": "40107",
       "player_yahoo_positions": "LB,DE",
-      "pos_rank": "DE34",
+      "pos_rank": "DE35",
       "rank_ecr": 57,
       "sportsdata_id": "62a727ba-8ffd-40bd-bad7-f49bf6a2edf7",
       "tier": 7
@@ -1391,7 +1391,7 @@
       "player_team_id": "NO",
       "player_yahoo_id": "32490",
       "player_yahoo_positions": "LB,DE",
-      "pos_rank": "DE35",
+      "pos_rank": "DE36",
       "rank_ecr": 58,
       "sportsdata_id": "d9cf7aa3-71b1-4ef2-98c5-3db5d44b6f1e",
       "tier": 7
@@ -1415,7 +1415,7 @@
       "player_team_id": "DAL",
       "player_yahoo_id": "41829",
       "player_yahoo_positions": "LB,DE",
-      "pos_rank": "DE36",
+      "pos_rank": "DE37",
       "rank_ecr": 59,
       "sportsdata_id": "31076b50-c01e-4cce-9898-8bd2b04cf6e4",
       "tier": 7
@@ -1511,7 +1511,7 @@
       "player_team_id": "TB",
       "player_yahoo_id": "42637",
       "player_yahoo_positions": "LB,DE",
-      "pos_rank": "DE37",
+      "pos_rank": "DE38",
       "rank_ecr": 63,
       "sportsdata_id": "08dc5052-8d6a-4c5e-9d3b-0a5c33e81f82",
       "tier": 7
@@ -1535,7 +1535,7 @@
       "player_team_id": "NYJ",
       "player_yahoo_id": "42624",
       "player_yahoo_positions": "LB,DE",
-      "pos_rank": "DE38",
+      "pos_rank": "DE39",
       "rank_ecr": 64,
       "sportsdata_id": "cb62f97b-0ce4-4bed-ba62-fead97c0ea11",
       "tier": 7
@@ -1607,7 +1607,7 @@
       "player_team_id": "PHI",
       "player_yahoo_id": "40054",
       "player_yahoo_positions": "LB",
-      "pos_rank": "DE39",
+      "pos_rank": "DE40",
       "rank_ecr": 67,
       "sportsdata_id": "e9194ad2-d400-4dfe-9f4f-8b984537df60",
       "tier": 7
@@ -1655,7 +1655,7 @@
       "player_team_id": "DET",
       "player_yahoo_id": "33957",
       "player_yahoo_positions": "DL,DE",
-      "pos_rank": "DE40",
+      "pos_rank": "DE41",
       "rank_ecr": 69,
       "sportsdata_id": "f2083e8e-df1e-4365-a5d1-235887841f42",
       "tier": 1
@@ -1679,7 +1679,7 @@
       "player_team_id": "HOU",
       "player_yahoo_id": "40031",
       "player_yahoo_positions": "DE",
-      "pos_rank": "DE41",
+      "pos_rank": "DE42",
       "rank_ecr": 70,
       "sportsdata_id": "9e22bbe3-5323-42e0-a82e-03e3794ea67f",
       "tier": 1
@@ -1703,7 +1703,7 @@
       "player_team_id": "DET",
       "player_yahoo_id": "40036",
       "player_yahoo_positions": "LB",
-      "pos_rank": "LB13",
+      "pos_rank": "LB12",
       "rank_ecr": 71,
       "sportsdata_id": "1f7ce27f-61ef-47e5-bd48-eac4b1c0228f"
     },
@@ -1726,7 +1726,7 @@
       "player_team_id": "BUF",
       "player_yahoo_id": "30975",
       "player_yahoo_positions": "LB",
-      "pos_rank": "LB14",
+      "pos_rank": "LB13",
       "rank_ecr": 72,
       "sportsdata_id": "66313049-299d-4e58-beb9-8e051ab6548a",
       "tier": 8
@@ -1750,7 +1750,7 @@
       "player_team_id": "LAC",
       "player_yahoo_id": "27533",
       "player_yahoo_positions": "LB,DE",
-      "pos_rank": "LB15",
+      "pos_rank": "LB14",
       "rank_ecr": 73,
       "sportsdata_id": "33c74bf8-7621-48be-a769-e219703988d9",
       "tier": 8
@@ -1774,7 +1774,7 @@
       "player_team_id": "WAS",
       "player_yahoo_id": "32690",
       "player_yahoo_positions": "LB,DE",
-      "pos_rank": "DE42",
+      "pos_rank": "DE43",
       "rank_ecr": 74,
       "sportsdata_id": "74439c42-a6db-4a9a-be25-559f3e03ef59",
       "tier": 8
@@ -1822,7 +1822,7 @@
       "player_team_id": "MIN",
       "player_yahoo_id": "40572",
       "player_yahoo_positions": "DT",
-      "pos_rank": "DE43",
+      "pos_rank": "DE44",
       "rank_ecr": 76,
       "sportsdata_id": "15a85030-ec59-11ed-ae91-5be3a63bf6e6",
       "tier": 8
@@ -1846,7 +1846,7 @@
       "player_team_id": "BAL",
       "player_yahoo_id": "30978",
       "player_yahoo_positions": "LB",
-      "pos_rank": "LB16",
+      "pos_rank": "LB15",
       "rank_ecr": 77,
       "sportsdata_id": "3291c582-9377-4bc2-8ee5-61d887873797"
     },
@@ -1917,7 +1917,7 @@
       "player_team_id": "NO",
       "player_yahoo_id": "24811",
       "player_yahoo_positions": "DE",
-      "pos_rank": "DE44",
+      "pos_rank": "DE45",
       "rank_ecr": 80,
       "sportsdata_id": "543e5e1e-50e5-482d-a6ad-498d7fab497e",
       "tier": 8
@@ -1989,7 +1989,7 @@
       "player_team_id": "WAS",
       "player_yahoo_id": "33419",
       "player_yahoo_positions": "LB",
-      "pos_rank": "DE45",
+      "pos_rank": "DE46",
       "rank_ecr": 83,
       "sportsdata_id": "232b1ab6-7a50-48a3-b213-681e782d6daa",
       "tier": 8
@@ -2013,7 +2013,7 @@
       "player_team_id": "ATL",
       "player_yahoo_id": "40115",
       "player_yahoo_positions": "DL,DE",
-      "pos_rank": "DE46",
+      "pos_rank": "DE47",
       "rank_ecr": 84,
       "sportsdata_id": "9d1624c5-958f-42ec-965d-f6dbb85e0401",
       "tier": 8
@@ -2061,7 +2061,7 @@
       "player_team_id": "BAL",
       "player_yahoo_id": "8827",
       "player_yahoo_positions": "DT,DE",
-      "pos_rank": "DE47",
+      "pos_rank": "DE48",
       "rank_ecr": 86,
       "sportsdata_id": "0333b8f0-3aab-45aa-a684-6d402a309413",
       "tier": 8
@@ -2109,7 +2109,7 @@
       "player_team_id": "LV",
       "player_yahoo_id": "33467",
       "player_yahoo_positions": "DE",
-      "pos_rank": "DE48",
+      "pos_rank": "DE49",
       "rank_ecr": 88,
       "sportsdata_id": "83436be9-f646-4cb6-94e0-99a939298e3f",
       "tier": 8
@@ -2157,7 +2157,7 @@
       "player_team_id": "GB",
       "player_yahoo_id": "40037",
       "player_yahoo_positions": "LB,DE",
-      "pos_rank": "DE49",
+      "pos_rank": "DE50",
       "rank_ecr": 90,
       "sportsdata_id": "1f8b4936-d0f8-4e9e-9f6f-5f4138180d7d",
       "tier": 8
@@ -2205,7 +2205,7 @@
       "player_team_id": "CIN",
       "player_yahoo_id": "33995",
       "player_yahoo_positions": "LB,DE",
-      "pos_rank": "DE50",
+      "pos_rank": "DE51",
       "rank_ecr": 92,
       "sportsdata_id": "6f62968f-4241-439f-b5c6-6723920ca5b2",
       "tier": 9
@@ -2229,7 +2229,7 @@
       "player_team_id": "SF",
       "player_yahoo_id": "31040",
       "player_yahoo_positions": "LB",
-      "pos_rank": "LB17",
+      "pos_rank": "LB16",
       "rank_ecr": 93,
       "sportsdata_id": "75a74283-5ab6-49d4-bf2f-e6fcaf91ec36"
     },
@@ -2252,7 +2252,7 @@
       "player_team_id": "ARI",
       "player_yahoo_id": "33493",
       "player_yahoo_positions": "LB",
-      "pos_rank": "LB18",
+      "pos_rank": "LB17",
       "rank_ecr": 94,
       "sportsdata_id": "faf72326-5e36-4bdd-9843-5d2a6b4ee6b4",
       "tier": 9
@@ -2276,7 +2276,7 @@
       "player_team_id": "CLE",
       "player_yahoo_id": "34034",
       "player_yahoo_positions": "DE",
-      "pos_rank": "DE51",
+      "pos_rank": "DE52",
       "rank_ecr": 95,
       "sportsdata_id": "1e3d482b-e619-4245-bc4e-b347b47dfeba",
       "tier": 9
@@ -2300,7 +2300,7 @@
       "player_team_id": "MIA",
       "player_yahoo_id": "32697",
       "player_yahoo_positions": "LB",
-      "pos_rank": "LB19",
+      "pos_rank": "LB18",
       "rank_ecr": 96,
       "sportsdata_id": "ef422c88-b74f-4720-a831-947010c44ebe"
     },
@@ -2323,7 +2323,7 @@
       "player_team_id": "WAS",
       "player_yahoo_id": "31086",
       "player_yahoo_positions": "LB,DE",
-      "pos_rank": "DE52",
+      "pos_rank": "DE53",
       "rank_ecr": 97,
       "sportsdata_id": "a28daf84-6354-49e6-a047-1bc549997f29",
       "tier": 9
@@ -2347,7 +2347,7 @@
       "player_team_id": "TB",
       "player_yahoo_id": "30309",
       "player_yahoo_positions": "LB,DE",
-      "pos_rank": "DE53",
+      "pos_rank": "DE54",
       "rank_ecr": 98,
       "sportsdata_id": "08875a0a-0a3c-4fc1-b5f7-41d510503628",
       "tier": 9
@@ -2371,7 +2371,7 @@
       "player_team_id": "NO",
       "player_yahoo_id": "40043",
       "player_yahoo_positions": "DE",
-      "pos_rank": "DE54",
+      "pos_rank": "DE55",
       "rank_ecr": 99,
       "sportsdata_id": "73aefe0e-8b0e-46c2-a0fe-cc4eb269f969",
       "tier": 9
@@ -2395,7 +2395,7 @@
       "player_team_id": "JAC",
       "player_yahoo_id": "31170",
       "player_yahoo_positions": "LB",
-      "pos_rank": "LB20",
+      "pos_rank": "LB19",
       "rank_ecr": 100,
       "sportsdata_id": "0a415a08-ea30-40b2-aac9-42689e3e996a"
     },
@@ -2418,7 +2418,7 @@
       "player_team_id": "PHI",
       "player_yahoo_id": "40968",
       "player_yahoo_positions": "LB,DE",
-      "pos_rank": "LB21",
+      "pos_rank": "LB20",
       "rank_ecr": 101,
       "sportsdata_id": "b779251c-3250-405f-ae4a-3cadbf6925d9",
       "tier": 9
@@ -2442,7 +2442,7 @@
       "player_team_id": "NYJ",
       "player_yahoo_id": "33457",
       "player_yahoo_positions": "DE",
-      "pos_rank": "DE55",
+      "pos_rank": "DE56",
       "rank_ecr": 102,
       "sportsdata_id": "f46bc3a8-dbcc-4d96-8d6e-50034429de29",
       "tier": 9
@@ -2466,7 +2466,7 @@
       "player_team_id": "BAL",
       "player_yahoo_id": "42667",
       "player_yahoo_positions": "LB,DE",
-      "pos_rank": "DE56",
+      "pos_rank": "DE57",
       "rank_ecr": 103,
       "sportsdata_id": "211a4cbc-957a-4b9c-b562-1cb49a83d1ed",
       "tier": 9
@@ -2610,7 +2610,7 @@
       "player_team_id": "SF",
       "player_yahoo_id": "31834",
       "player_yahoo_positions": "DL,DE",
-      "pos_rank": "DE57",
+      "pos_rank": "DE58",
       "rank_ecr": 109,
       "sportsdata_id": "987c5e68-21d5-4bcb-a5f3-2e09cc512374",
       "tier": 2
@@ -2658,7 +2658,7 @@
       "player_team_id": "ARI",
       "player_yahoo_id": "33404",
       "player_yahoo_positions": "LB,DE",
-      "pos_rank": "LB22",
+      "pos_rank": "LB21",
       "rank_ecr": 111,
       "sportsdata_id": "61fda7fc-a8d7-435f-9397-5657662cd6b2",
       "tier": 9
@@ -2682,7 +2682,7 @@
       "player_team_id": "LAR",
       "player_yahoo_id": "41853",
       "player_yahoo_positions": "LB,DE",
-      "pos_rank": "DE58",
+      "pos_rank": "DE59",
       "rank_ecr": 112,
       "sportsdata_id": "11a0dc4d-a8fa-44b4-a630-f2a0042268d6",
       "tier": 9
@@ -2706,7 +2706,7 @@
       "player_team_id": "TEN",
       "player_yahoo_id": "42653",
       "player_yahoo_positions": "DE",
-      "pos_rank": "DE59",
+      "pos_rank": "DE60",
       "rank_ecr": 113,
       "sportsdata_id": "84699fca-289e-4716-96e1-366588fd2caa",
       "tier": 9
@@ -2730,7 +2730,7 @@
       "player_team_id": "DAL",
       "player_yahoo_id": "42645",
       "player_yahoo_positions": "LB,DE",
-      "pos_rank": "DE60",
+      "pos_rank": "DE61",
       "rank_ecr": 114,
       "sportsdata_id": "2cf5c141-ac7f-48b2-849d-905ffa13bdcb",
       "tier": 9
@@ -2754,7 +2754,7 @@
       "player_team_id": "LV",
       "player_yahoo_id": "33409",
       "player_yahoo_positions": "DE",
-      "pos_rank": "DE61",
+      "pos_rank": "DE62",
       "rank_ecr": 115,
       "sportsdata_id": "4c52a12f-6745-468e-86d9-977ffa512c4b",
       "tier": 9

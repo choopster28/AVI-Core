@@ -423,6 +423,31 @@
       }
     },
     {
+      "average": 8.2,
+      "filename": "austin-booker.php",
+      "games": 13,
+      "player_id": 26313,
+      "player_name": "Austin Booker",
+      "points": 106.25,
+      "position_id": "DE",
+      "team_id": "CHI",
+      "weeks": {
+        "1": 2.3,
+        "11": 11.5,
+        "12": 3,
+        "13": 5.3,
+        "14": 6.8,
+        "2": 8,
+        "3": 9.3,
+        "4": 8.8,
+        "5": 26.3,
+        "6": 4.5,
+        "7": 4.5,
+        "8": 4.5,
+        "9": 11.8
+      }
+    },
+    {
       "average": 5.5,
       "filename": "dayo-odeyingbo.php",
       "games": 6,
@@ -507,6 +532,31 @@
         "5": 0.8,
         "7": 8,
         "8": 4.8
+      }
+    },
+    {
+      "average": 2.1,
+      "filename": "cedric-johnson.php",
+      "games": 13,
+      "player_id": 26174,
+      "player_name": "Cedric Johnson",
+      "points": 27.25,
+      "position_id": "DE",
+      "team_id": "CIN",
+      "weeks": {
+        "1": 0,
+        "10": 0.8,
+        "11": 1.5,
+        "12": 0.8,
+        "13": 0,
+        "14": 3,
+        "2": 16.8,
+        "3": 0.8,
+        "4": 0,
+        "5": 0,
+        "7": 1.5,
+        "8": 0.8,
+        "9": 1.5
       }
     },
     {
@@ -1054,6 +1104,29 @@
       }
     },
     {
+      "average": 2.8,
+      "filename": "caden-curry.php",
+      "games": 11,
+      "player_id": 28187,
+      "player_name": "Caden Curry",
+      "points": 30.25,
+      "position_id": "DE",
+      "team_id": "IND",
+      "weeks": {
+        "1": 0,
+        "10": 0.8,
+        "11": 1.5,
+        "2": 1.5,
+        "3": 0,
+        "4": 1.5,
+        "5": 0,
+        "6": 0,
+        "7": 0.8,
+        "8": 10.8,
+        "9": 13.5
+      }
+    },
+    {
       "average": 8.1,
       "filename": "tavius-robinson.php",
       "games": 6,
@@ -1491,6 +1564,31 @@
       }
     },
     {
+      "average": 7.6,
+      "filename": "jake-martin.php",
+      "games": 13,
+      "player_id": 17629,
+      "player_name": "Jacob Martin",
+      "points": 98.5,
+      "position_id": "DE",
+      "team_id": "TEN",
+      "weeks": {
+        "1": 0,
+        "10": 8.8,
+        "11": 5.3,
+        "12": 8,
+        "13": 8.8,
+        "14": 6.3,
+        "2": 8,
+        "3": 0,
+        "4": 4.3,
+        "5": 9.5,
+        "6": 10.3,
+        "7": 4,
+        "8": 25.5
+      }
+    },
+    {
       "average": 15.8,
       "filename": "david-bailey-edge.php",
       "games": 12,
@@ -1561,6 +1659,22 @@
         "7": 0,
         "8": 8.8,
         "9": 5.5
+      }
+    },
+    {
+      "average": 1.1,
+      "filename": "braiden-mcgregor.php",
+      "games": 4,
+      "player_id": 26339,
+      "player_name": "Braiden McGregor",
+      "points": 4.5,
+      "position_id": "DE",
+      "team_id": "NYJ",
+      "weeks": {
+        "1": 2.3,
+        "2": 0.8,
+        "3": 0,
+        "4": 1.5
       }
     },
     {
@@ -1636,6 +1750,31 @@
         "7": 3,
         "8": 12.5,
         "9": 1.5
+      }
+    },
+    {
+      "average": 3.3,
+      "filename": "lj-collier.php",
+      "games": 13,
+      "player_id": 18518,
+      "player_name": "L.J. Collier",
+      "points": 43,
+      "position_id": "DE",
+      "team_id": "ARI",
+      "weeks": {
+        "1": 0.8,
+        "10": 11,
+        "11": 2.3,
+        "12": 2.3,
+        "13": 1.5,
+        "2": 2.3,
+        "3": 0,
+        "4": 0.8,
+        "5": 3,
+        "6": 1.5,
+        "7": 3,
+        "8": 12.5,
+        "9": 2.3
       }
     },
     {
@@ -2582,6 +2721,29 @@
       }
     },
     {
+      "average": 1.8,
+      "filename": "mike-morris.php",
+      "games": 11,
+      "player_id": 25454,
+      "player_name": "Mike Morris",
+      "points": 20.25,
+      "position_id": "DE",
+      "team_id": "SEA",
+      "weeks": {
+        "10": 0.8,
+        "12": 0.8,
+        "13": 1.5,
+        "14": 5.5,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0.8,
+        "7": 0,
+        "8": 9.5,
+        "9": 1.5
+      }
+    },
+    {
       "average": 3.9,
       "filename": "jonathan-greenard.php",
       "games": 10,
@@ -2939,6 +3101,22 @@
       "team_id": "HOU",
       "weeks": {
         "11": 0
+      }
+    },
+    {
+      "average": 1.1,
+      "filename": "eric-watts.php",
+      "games": 4,
+      "player_id": 26361,
+      "player_name": "Eric Watts",
+      "points": 4.5,
+      "position_id": "DE",
+      "team_id": "MIA",
+      "weeks": {
+        "11": 0,
+        "12": 3,
+        "13": 1.5,
+        "14": 0
       }
     },
     {

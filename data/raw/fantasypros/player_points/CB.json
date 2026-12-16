@@ -4942,7 +4942,7 @@
     {
       "average": 0,
       "filename": "kc-eziomume.php",
-      "games": 2,
+      "games": 3,
       "player_id": 28606,
       "player_name": "KC Eziomume",
       "points": 0,
@@ -4950,6 +4950,7 @@
       "team_id": "CHI",
       "weeks": {
         "13": 0,
+        "14": 0,
         "9": 0
       }
     },

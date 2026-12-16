@@ -1564,21 +1564,6 @@
       }
     },
     {
-      "average": 0,
-      "filename": "carl-jones-jr.php",
-      "games": 3,
-      "player_id": 26643,
-      "player_name": "Carl Jones Jr.",
-      "points": 0,
-      "position_id": "DT",
-      "team_id": "BAL",
-      "weeks": {
-        "1": 0,
-        "2": 0,
-        "6": 0
-      }
-    },
-    {
       "average": 0.2,
       "filename": "aeneas-peebles.php",
       "games": 5,
@@ -1933,31 +1918,6 @@
         "6": 9.5,
         "7": 5.5,
         "8": 0.8
-      }
-    },
-    {
-      "average": 0,
-      "filename": "dylan-cook.php",
-      "games": 13,
-      "player_id": 24907,
-      "player_name": "Dylan Cook",
-      "points": 0,
-      "position_id": "DT",
-      "team_id": "PIT",
-      "weeks": {
-        "1": 0,
-        "10": 0,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 0
       }
     },
     {
@@ -3574,31 +3534,6 @@
       }
     },
     {
-      "average": 0,
-      "filename": "alex-palczewski.php",
-      "games": 13,
-      "player_id": 25887,
-      "player_name": "Alex Palczewski",
-      "points": 0,
-      "position_id": "DT",
-      "team_id": "DEN",
-      "weeks": {
-        "1": 0,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 0,
-        "9": 0
-      }
-    },
-    {
       "average": 0.5,
       "filename": "levi-onwuzurike.php",
       "games": 12,
@@ -4769,19 +4704,6 @@
         "12": 0,
         "13": 0,
         "14": 6.8
-      }
-    },
-    {
-      "average": 0,
-      "filename": "julius-welschof.php",
-      "games": 1,
-      "player_id": 26513,
-      "player_name": "Julius Welschof",
-      "points": 0,
-      "position_id": "DT",
-      "team_id": "PIT",
-      "weeks": {
-        "11": 0
       }
     },
     {

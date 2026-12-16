@@ -946,6 +946,31 @@
       }
     },
     {
+      "average": 0,
+      "filename": "sam-franklin-jr.php",
+      "games": 13,
+      "player_id": 19957,
+      "player_name": "Sam Franklin Jr.",
+      "points": 0,
+      "position_id": "S",
+      "team_id": "BUF",
+      "weeks": {
+        "1": 0,
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "8": 0,
+        "9": 0
+      }
+    },
+    {
       "average": 5,
       "filename": "camryn-bynum.php",
       "games": 13,
@@ -1550,25 +1575,6 @@
         "6": 23,
         "7": 4,
         "8": 3.8
-      }
-    },
-    {
-      "average": 0.1,
-      "filename": "james-williams-s.php",
-      "games": 7,
-      "player_id": 26308,
-      "player_name": "James Williams Sr.",
-      "points": 0.75,
-      "position_id": "S",
-      "team_id": "TEN",
-      "weeks": {
-        "1": 0.8,
-        "3": 0,
-        "4": 0,
-        "5": 0,
-        "6": 0,
-        "7": 0,
-        "8": 0
       }
     },
     {
@@ -2883,6 +2889,31 @@
       }
     },
     {
+      "average": 4.2,
+      "filename": "zayne-anderson.php",
+      "games": 13,
+      "player_id": 23429,
+      "player_name": "Zayne Anderson",
+      "points": 54.5,
+      "position_id": "S",
+      "team_id": "MIA",
+      "weeks": {
+        "1": 10,
+        "10": 0,
+        "11": 29.5,
+        "12": 0,
+        "13": 2.3,
+        "14": 1.5,
+        "2": 3,
+        "3": 0,
+        "4": 4.5,
+        "5": 0,
+        "7": 3.8,
+        "8": 0,
+        "9": 0
+      }
+    },
+    {
       "average": 6.3,
       "filename": "dante-trader.php",
       "games": 12,
@@ -3356,23 +3387,9 @@
       }
     },
     {
-      "average": 2.3,
-      "filename": "jalen-graham.php",
-      "games": 2,
-      "player_id": 25577,
-      "player_name": "Jalen Graham",
-      "points": 4.5,
-      "position_id": "S",
-      "team_id": "SF",
-      "weeks": {
-        "6": 3,
-        "7": 1.5
-      }
-    },
-    {
-      "average": 1,
+      "average": 0.8,
       "filename": "deshon-elliott.php",
-      "games": 3,
+      "games": 4,
       "player_id": 17344,
       "player_name": "DeShon Elliott",
       "points": 3,
@@ -3380,6 +3397,7 @@
       "team_id": "PIT",
       "weeks": {
         "11": 0,
+        "14": 0,
         "7": 1.5,
         "8": 1.5
       }
@@ -3464,22 +3482,6 @@
       }
     },
     {
-      "average": 8.3,
-      "filename": "zayne-anderson.php",
-      "games": 4,
-      "player_id": 23429,
-      "player_name": "Zayne Anderson",
-      "points": 33.25,
-      "position_id": "S",
-      "team_id": "MIA",
-      "weeks": {
-        "11": 29.5,
-        "12": 0,
-        "13": 2.3,
-        "14": 1.5
-      }
-    },
-    {
       "average": 0,
       "filename": "kendell-brooks.php",
       "games": 1,
@@ -3506,19 +3508,6 @@
         "12": 10.5,
         "13": 11,
         "14": 17
-      }
-    },
-    {
-      "average": 0,
-      "filename": "jamal-adams.php",
-      "games": 1,
-      "player_id": 16375,
-      "player_name": "Jamal Adams",
-      "points": 0,
-      "position_id": "S",
-      "team_id": "MIN",
-      "weeks": {
-        "11": 0
       }
     },
     {

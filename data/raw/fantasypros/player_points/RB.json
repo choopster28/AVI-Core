@@ -2685,7 +2685,7 @@
       "player_name": "Dare Ogunbowale",
       "points": 3.8,
       "position_id": "RB",
-      "team_id": "HOU",
+      "team_id": "FA",
       "weeks": {
         "10": 2.5,
         "4": 0,
@@ -3033,7 +3033,7 @@
       "player_name": "Jaydon Blue",
       "points": -0.10000000000000009,
       "position_id": "RB",
-      "team_id": "FA",
+      "team_id": "NO",
       "weeks": {
         "11": -2,
         "12": 0,
@@ -3104,7 +3104,7 @@
       "filename": "greg-desrosiers-jr.php",
       "games": 4,
       "player_id": 28510,
-      "player_name": "Gregory Desrosiers Jr.",
+      "player_name": "Gregory Desrosiers",
       "points": 3.7,
       "position_id": "RB",
       "team_id": "LAC",
@@ -3280,6 +3280,19 @@
       "team_id": "DET",
       "weeks": {
         "14": 8.7
+      }
+    },
+    {
+      "average": 0,
+      "filename": "jmari-taylor.php",
+      "games": 1,
+      "player_id": 28109,
+      "player_name": "J'Mari Taylor",
+      "points": 0,
+      "position_id": "RB",
+      "team_id": "JAC",
+      "weeks": {
+        "14": 0
       }
     }
   ],

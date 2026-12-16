@@ -1,5 +1,5 @@
 {
-  "count": "204",
+  "count": "202",
   "experts": [],
   "last_updated": null,
   "players": [
@@ -4627,29 +4627,6 @@
       "team_id": "MIA"
     },
     {
-      "filename": "james-williams-s.php",
-      "fpid": 26308,
-      "mflid": 16793,
-      "name": "James Williams Sr.",
-      "position_id": "DB",
-      "stats": {
-        "def_assist": 5.54,
-        "def_ff": 0.08,
-        "def_fr": 0.05,
-        "def_int": 0.06,
-        "def_pd": 0.4,
-        "def_sack": 0.18,
-        "def_safety": 0,
-        "def_tackle": 12.52,
-        "def_td": 0.01,
-        "def_tlost": 0,
-        "points": 25.14,
-        "points_half": 25.14,
-        "points_ppr": 25.14
-      },
-      "team_id": "TEN"
-    },
-    {
       "filename": "christian-izien.php",
       "fpid": 25867,
       "mflid": 16457,
@@ -4671,29 +4648,6 @@
         "points_ppr": 19.86
       },
       "team_id": "DET"
-    },
-    {
-      "filename": "jamal-adams.php",
-      "fpid": 16375,
-      "mflid": 13230,
-      "name": "Jamal Adams",
-      "position_id": "DB",
-      "stats": {
-        "def_assist": 0,
-        "def_ff": 0,
-        "def_fr": 0,
-        "def_int": 0,
-        "def_pd": 0,
-        "def_sack": 0,
-        "def_safety": 0,
-        "def_tackle": 0,
-        "def_td": 0,
-        "def_tlost": 0,
-        "points": 0,
-        "points_half": 0,
-        "points_ppr": 0
-      },
-      "team_id": "MIN"
     }
   ],
   "positions": "DB",

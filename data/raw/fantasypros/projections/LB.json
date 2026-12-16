@@ -1,5 +1,5 @@
 {
-  "count": "216",
+  "count": "215",
   "experts": [],
   "last_updated": null,
   "players": [
@@ -1911,29 +1911,6 @@
         "points_ppr": 121.85
       },
       "team_id": "SEA"
-    },
-    {
-      "filename": "austin-booker.php",
-      "fpid": 26313,
-      "mflid": 16734,
-      "name": "Austin Booker",
-      "position_id": "LB",
-      "stats": {
-        "def_assist": 20.27,
-        "def_ff": 1.12,
-        "def_fr": 0.73,
-        "def_int": 0.04,
-        "def_pd": 0.6,
-        "def_sack": 6.16,
-        "def_safety": 0,
-        "def_tackle": 47.88,
-        "def_td": 0.1,
-        "def_tlost": 0,
-        "points": 120.76,
-        "points_half": 120.76,
-        "points_ppr": 120.76
-      },
-      "team_id": "CHI"
     },
     {
       "filename": "josh-allen-olb.php",
@@ -4286,7 +4263,7 @@
       "fpid": 26308,
       "mflid": 16793,
       "name": "James Williams Sr.",
-      "position_id": "DB",
+      "position_id": "LB",
       "stats": {
         "def_assist": 5.54,
         "def_ff": 0.08,
@@ -4792,7 +4769,7 @@
       "fpid": 16375,
       "mflid": 13230,
       "name": "Jamal Adams",
-      "position_id": "DB",
+      "position_id": "LB",
       "stats": {
         "def_assist": 0,
         "def_ff": 0,
