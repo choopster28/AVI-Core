@@ -36202,7 +36202,7 @@
       "genius_id": "1017694",
       "rookie_year": "2023"
     },
-    "news_updated": 1797457213104,
+    "news_updated": 1797534321690,
     "number": 16,
     "oddsjam_id": "E5C9338241FE",
     "opta_id": null,
@@ -55570,7 +55570,7 @@
       "injury_override_regular_2025_9": "Out",
       "rookie_year": "2024"
     },
-    "news_updated": 1797528320828,
+    "news_updated": 1797534621558,
     "number": 7,
     "oddsjam_id": "A45A1C03F17B",
     "opta_id": null,
@@ -58563,7 +58563,7 @@
       "genius_id": "1463963",
       "rookie_year": "2024"
     },
-    "news_updated": 1797468915585,
+    "news_updated": 1797532521458,
     "number": 81,
     "oddsjam_id": "8761214CCFC6",
     "opta_id": null,
@@ -60374,7 +60374,7 @@
       "genius_id": "1463697",
       "rookie_year": "2024"
     },
-    "news_updated": 1797468614345,
+    "news_updated": 1797532822695,
     "number": 2,
     "oddsjam_id": "ED2FA8702561",
     "opta_id": null,
@@ -60985,7 +60985,7 @@
       "genius_id": "1463684",
       "rookie_year": "2024"
     },
-    "news_updated": 1797444313436,
+    "news_updated": 1797533423149,
     "number": 8,
     "oddsjam_id": "A94C2E63EFC5",
     "opta_id": null,
@@ -68377,10 +68377,10 @@
     "hashtag": "#jaylinsimpson-NFL-MIA-32",
     "height": "72",
     "high_school": "Frederica Academy (GA)",
-    "injury_body_part": "Illness",
-    "injury_notes": "Cramps",
+    "injury_body_part": null,
+    "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Questionable",
+    "injury_status": null,
     "kalshi_id": "4a902ad8-8fd7-4d25-87ce-04c8e404b1dd",
     "last_name": "Simpson",
     "metadata": {
@@ -68388,7 +68388,7 @@
       "genius_id": "1464089",
       "rookie_year": "2024"
     },
-    "news_updated": 1797195003540,
+    "news_updated": 1797534021860,
     "number": 32,
     "oddsjam_id": "50AFECFABC3C",
     "opta_id": null,
@@ -92262,7 +92262,7 @@
       "genius_id": "1482939",
       "rookie_year": "2024"
     },
-    "news_updated": 1797453612549,
+    "news_updated": 1797532521456,
     "number": 60,
     "oddsjam_id": "F4F49D16019C",
     "opta_id": null,
@@ -92281,7 +92281,7 @@
     "sport": "nfl",
     "sportradar_id": "e92bd7c0-07be-11ef-8acd-b170ddeb1ce6",
     "stats_id": null,
-    "status": "Active",
+    "status": "Inactive",
     "swish_id": 1176122,
     "team": "NYG",
     "team_abbr": null,
@@ -117717,7 +117717,7 @@
       "rookie_year": "2025",
       "source_id": "b0c3a640-863a-11ec-ac3f-2f01cb0af5e4"
     },
-    "news_updated": 1797531021280,
+    "news_updated": 1797533423169,
     "number": 10,
     "oddsjam_id": "EFD3A435BF24E96E",
     "opta_id": null,
@@ -134809,7 +134809,7 @@
       "genius_id": "1498139",
       "rookie_year": "2025"
     },
-    "news_updated": 1797532221492,
+    "news_updated": 1797534022741,
     "number": 83,
     "oddsjam_id": "4C68FFA619FE2376",
     "opta_id": null,
@@ -136259,7 +136259,7 @@
       "genius_id": "1521746",
       "rookie_year": "2025"
     },
-    "news_updated": 1797475214741,
+    "news_updated": 1797532821631,
     "number": 18,
     "oddsjam_id": "E7126EEA0D87AC59",
     "opta_id": null,
@@ -173818,7 +173818,7 @@
       "rookie_year": "2026",
       "source_id": "c50267b0-8e80-11ec-8d02-85ead82574a9"
     },
-    "news_updated": 1797531321399,
+    "news_updated": 1797533423160,
     "number": 12,
     "oddsjam_id": null,
     "opta_id": null,
@@ -174575,7 +174575,7 @@
     "team": "NE",
     "team_abbr": null,
     "team_changed_at": null,
-    "weight": "243",
+    "weight": "247",
     "yahoo_id": null,
     "years_exp": 0
   },
@@ -206187,7 +206187,7 @@
     "full_name": "Tanner Arkin",
     "gsis_id": null,
     "hashtag": "#tannerarkin-NFL-GB-84",
-    "height": "76",
+    "height": "75",
     "high_school": "Fossil Ridge (CO)",
     "injury_body_part": null,
     "injury_notes": null,
@@ -294565,7 +294565,7 @@
       "genius_id": "835484",
       "rookie_year": "2015"
     },
-    "news_updated": 1797454213792,
+    "news_updated": 1797532822710,
     "number": 88,
     "oddsjam_id": "0A3F18022F3C",
     "opta_id": null,
@@ -341683,7 +341683,7 @@
       "genius_id": "941045",
       "rookie_year": "2016"
     },
-    "news_updated": 1797444313457,
+    "news_updated": 1797533423138,
     "number": 96,
     "oddsjam_id": "8E5B7158282F",
     "opta_id": null,
@@ -394874,10 +394874,10 @@
     "hashtag": "#solomonthomas-NFL-TEN-90",
     "height": "74",
     "high_school": "Coppell (TX)",
-    "injury_body_part": null,
+    "injury_body_part": "Illness",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "20f90125-4eef-4e6c-b4ab-d2a117138867",
     "last_name": "Thomas",
     "metadata": {
@@ -400043,7 +400043,7 @@
       "genius_id": "998859",
       "rookie_year": "2017"
     },
-    "news_updated": 1797468014290,
+    "news_updated": 1797532822669,
     "number": 91,
     "oddsjam_id": "E87FA4A4B031",
     "opta_id": null,
@@ -627606,7 +627606,7 @@
       "genius_id": "1073525",
       "rookie_year": "2021"
     },
-    "news_updated": 1797532221472,
+    "news_updated": 1797534022732,
     "number": 15,
     "oddsjam_id": "AEB5561160EE",
     "opta_id": null,
@@ -663173,7 +663173,7 @@
       "genius_id": "1015283",
       "rookie_year": "2022"
     },
-    "news_updated": 1797480915552,
+    "news_updated": 1797532821631,
     "number": 2,
     "oddsjam_id": "BB802A531515",
     "opta_id": null,
@@ -663535,7 +663535,7 @@
       "injury_override_pre_2025_0": "IR",
       "rookie_year": "2022"
     },
-    "news_updated": 1797531321391,
+    "news_updated": 1797533721525,
     "number": 9,
     "oddsjam_id": "AE6FD0191907",
     "opta_id": null,
@@ -708937,10 +708937,10 @@
     "hashtag": "#tonyadams-NFL-TEN-29",
     "height": "71",
     "high_school": "St. Louis University (MO)",
-    "injury_body_part": "Hand",
+    "injury_body_part": null,
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Questionable",
+    "injury_status": null,
     "kalshi_id": "7c272e7c-bf63-4535-b898-e54cac83fe46",
     "last_name": "Adams",
     "metadata": {
@@ -716118,7 +716118,7 @@
       "genius_id": "1398586",
       "rookie_year": "2023"
     },
-    "news_updated": 1797517819681,
+    "news_updated": 1797534621744,
     "number": 0,
     "oddsjam_id": "DA5A17B9EDF4",
     "opta_id": null,
@@ -719902,7 +719902,7 @@
       "genius_id": "1399258",
       "rookie_year": "2023"
     },
-    "news_updated": 1797450013338,
+    "news_updated": 1797534022749,
     "number": 3,
     "oddsjam_id": "CF2E0926A725",
     "opta_id": null,
@@ -724132,7 +724132,7 @@
       "genius_id": "1398595",
       "rookie_year": "2023"
     },
-    "news_updated": 1797531621471,
+    "news_updated": 1797533423182,
     "number": 4,
     "oddsjam_id": "F39E10BEE1F4",
     "opta_id": null,
