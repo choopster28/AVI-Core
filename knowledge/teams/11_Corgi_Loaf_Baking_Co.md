@@ -24,9 +24,9 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - championship_lineup_c_avi_sum: 532.4
 - championship_lineup_c_avi_avg: 66.55
 - offensive_roster_c_avi_sum: 729.6
-- offensive_roster_c_avi_avg: 45.60
-- offensive_roster_d_avi_sum: 1170.0
-- offensive_roster_d_avi_avg: 73.12
+- offensive_roster_c_avi_avg: 48.64
+- offensive_roster_d_avi_sum: 1137.7
+- offensive_roster_d_avi_avg: 75.85
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -36,7 +36,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: Jaxon Smith-Njigba | C-AVI: 99.3 | D-AVI: 99.9
 - WR: Malik Nabers | C-AVI: 77.6 | D-AVI: 94.3
 - TE: Trey McBride | C-AVI: 93.2 | D-AVI: 92.7
-- FLEX: DJ Moore | C-AVI: 57.5 | D-AVI: 80.6
+- FLEX: DJ Moore | C-AVI: 57.5 | D-AVI: 81.0
 - FLEX: Saquon Barkley | C-AVI: 45.7 | D-AVI: 81.6
 
 ## Current Roster — All Player Cards
@@ -75,6 +75,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Projected PPR points: 270.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Kedon Slovis
+- Player name: Kedon Slovis
+- Player ID: 11648
+- Current owner team: Corgi Loaf Baking Co. 
+- Current owner roster ID: 11
+- Position: QB
+- Fantasy positions: ['QB']
+- NFL team: ARI
+- Active: True
+- Status: Active
+- Age: 25.0
+- Championship AVI (C-AVI, 0-100): None
+- Dynasty AVI (D-AVI, 0-100): None
+- Projected PPR points: None
+- Category: offense
+- Valuation status: NOT_IN_AVI_OUTPUT
 
 ### PLAYER: Josh Jacobs
 - Player name: Josh Jacobs
@@ -144,23 +161,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Jawhar Jordan
-- Player name: Jawhar Jordan
-- Player ID: 11588
-- Current owner team: Corgi Loaf Baking Co. 
-- Current owner roster ID: 11
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: HOU
-- Active: True
-- Status: Active
-- Age: 27.0
-- Championship AVI (C-AVI, 0-100): 0.0
-- Dynasty AVI (D-AVI, 0-100): 32.7
-- Projected PPR points: None
-- Category: offense
-- Valuation status: INACTIVE_UNRANKED
-
 ### PLAYER: Jaxon Smith-Njigba
 - Player name: Jaxon Smith-Njigba
 - Player ID: 9488
@@ -207,7 +207,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 29.0
 - Championship AVI (C-AVI, 0-100): 57.5
-- Dynasty AVI (D-AVI, 0-100): 80.6
+- Dynasty AVI (D-AVI, 0-100): 81.0
 - Projected PPR points: 179.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -314,17 +314,17 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Joey Slye
-- Player name: Joey Slye
-- Player ID: 6528
+### PLAYER: Jason Sanders
+- Player name: Jason Sanders
+- Player ID: 5119
 - Current owner team: Corgi Loaf Baking Co. 
 - Current owner roster ID: 11
 - Position: K
 - Fantasy positions: ['K']
-- NFL team: TEN
+- NFL team: NYJ
 - Active: True
 - Status: Active
-- Age: 30.0
+- Age: 31.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None

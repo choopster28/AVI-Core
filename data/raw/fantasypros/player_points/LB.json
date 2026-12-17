@@ -2476,7 +2476,7 @@
       "games": 13,
       "player_id": 14399,
       "player_name": "Alex Singleton",
-      "points": 205,
+      "points": 205.75,
       "position_id": "LB",
       "team_id": "DEN",
       "weeks": {
@@ -2484,7 +2484,7 @@
         "11": 18.5,
         "12": 14.5,
         "13": 13.3,
-        "14": 16.8,
+        "14": 17.5,
         "2": 12,
         "3": 9.8,
         "4": 18.3,
@@ -2741,12 +2741,12 @@
       }
     },
     {
-      "average": 7.2,
+      "average": 7.1,
       "filename": "delshawn-phillips.php",
       "games": 13,
       "player_id": 18858,
       "player_name": "Del'Shawn Phillips",
-      "points": 94,
+      "points": 92.5,
       "position_id": "LB",
       "team_id": "LAC",
       "weeks": {
@@ -2755,7 +2755,7 @@
         "11": 4.5,
         "12": 10.5,
         "13": 9.8,
-        "14": 19.3,
+        "14": 17.8,
         "2": 8.3,
         "3": 5.3,
         "4": 5.3,
@@ -2960,12 +2960,12 @@
       }
     },
     {
-      "average": 11.9,
+      "average": 12,
       "filename": "anthony-hill-jr.php",
       "games": 13,
       "player_id": 27954,
       "player_name": "Anthony Hill Jr.",
-      "points": 155,
+      "points": 155.75,
       "position_id": "LB",
       "team_id": "TEN",
       "weeks": {
@@ -2974,7 +2974,7 @@
         "11": 8.3,
         "12": 13.8,
         "13": 13.5,
-        "14": 20.8,
+        "14": 21.5,
         "2": 11.3,
         "3": 9,
         "4": 8.3,
@@ -3965,12 +3965,12 @@
       }
     },
     {
-      "average": 10.4,
+      "average": 10.5,
       "filename": "demario-davis.php",
       "games": 13,
       "player_id": 11293,
       "player_name": "Demario Davis",
-      "points": 135.75,
+      "points": 136.5,
       "position_id": "LB",
       "team_id": "NYJ",
       "weeks": {
@@ -3978,7 +3978,7 @@
         "10": 6.8,
         "11": 10,
         "12": 13.3,
-        "14": 8.3,
+        "14": 9,
         "2": 7.8,
         "3": 19.3,
         "4": 17.8,
@@ -4052,7 +4052,7 @@
       "games": 13,
       "player_id": 28323,
       "player_name": "Wade Woodaz",
-      "points": 12.75,
+      "points": 13.5,
       "position_id": "LB",
       "team_id": "HOU",
       "weeks": {
@@ -4061,7 +4061,7 @@
         "11": 3,
         "12": 0,
         "13": 0,
-        "14": 6.8,
+        "14": 7.5,
         "2": 0,
         "3": 1.5,
         "4": 0,
@@ -4914,12 +4914,12 @@
       }
     },
     {
-      "average": 8.8,
+      "average": 8.7,
       "filename": "cedric-gray.php",
       "games": 12,
       "player_id": 26168,
       "player_name": "Cedric Gray",
-      "points": 105.5,
+      "points": 104.75,
       "position_id": "LB",
       "team_id": "TEN",
       "weeks": {
@@ -4927,7 +4927,7 @@
         "11": 9,
         "12": 9.8,
         "13": 9,
-        "14": 13,
+        "14": 12.3,
         "2": 7.8,
         "3": 6,
         "4": 7,
@@ -5408,7 +5408,7 @@
       "player_name": "Jimmy Ciarlo",
       "points": 0,
       "position_id": "LB",
-      "team_id": "TEN",
+      "team_id": "FA",
       "weeks": {
         "6": 0,
         "7": 0

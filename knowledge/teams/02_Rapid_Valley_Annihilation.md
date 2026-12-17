@@ -25,8 +25,8 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - championship_lineup_c_avi_avg: 35.75
 - offensive_roster_c_avi_sum: 460.7
 - offensive_roster_c_avi_avg: 28.79
-- offensive_roster_d_avi_sum: 1061.5
-- offensive_roster_d_avi_avg: 66.34
+- offensive_roster_d_avi_sum: 1061.1
+- offensive_roster_d_avi_avg: 66.32
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -34,7 +34,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Quinshon Judkins | C-AVI: 49.9 | D-AVI: 82.6
 - RB: J.K. Dobbins | C-AVI: 21.8 | D-AVI: 63.5
 - WR: Omar Cooper Jr. | C-AVI: 36.1 | D-AVI: 73.7
-- WR: Adonai Mitchell | C-AVI: 31.8 | D-AVI: 68.7
+- WR: Adonai Mitchell | C-AVI: 31.8 | D-AVI: 68.3
 - TE: AJ Barner | C-AVI: 18.2 | D-AVI: 66.0
 - FLEX: Denzel Boston | C-AVI: 31.5 | D-AVI: 76.4
 - FLEX: Quentin Johnston | C-AVI: 25.5 | D-AVI: 67.0
@@ -139,7 +139,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 24.0
 - Championship AVI (C-AVI, 0-100): 31.8
-- Dynasty AVI (D-AVI, 0-100): 68.7
+- Dynasty AVI (D-AVI, 0-100): 68.3
 - Projected PPR points: 98.3
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

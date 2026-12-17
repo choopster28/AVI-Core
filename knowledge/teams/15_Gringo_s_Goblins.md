@@ -14,8 +14,8 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 
 ## Roster Counts
 - total_players: 20
-- offense: 14
-- kickers: 2
+- offense: 15
+- kickers: 1
 - idp: 4
 - other: 0
 - keepers: 0
@@ -23,17 +23,17 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Raw Team Score Inputs, Not Static Rankings
 - championship_lineup_c_avi_sum: 439.0
 - championship_lineup_c_avi_avg: 54.88
-- offensive_roster_c_avi_sum: 573.5
-- offensive_roster_c_avi_avg: 40.96
-- offensive_roster_d_avi_sum: 1014.4
-- offensive_roster_d_avi_avg: 72.46
+- offensive_roster_c_avi_sum: 602.0
+- offensive_roster_c_avi_avg: 40.13
+- offensive_roster_d_avi_sum: 1067.2
+- offensive_roster_d_avi_avg: 71.15
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Bo Nix | C-AVI: 25.5 | D-AVI: 68.9
 - RB: Kyren Williams | C-AVI: 71.1 | D-AVI: 87.0
 - RB: Aaron Jones Sr. | C-AVI: 48.2 | D-AVI: 72.1
-- WR: Christian Watson | C-AVI: 88.7 | D-AVI: 91.8
+- WR: Christian Watson | C-AVI: 88.7 | D-AVI: 92.1
 - WR: Jameson Williams | C-AVI: 75.4 | D-AVI: 85.8
 - TE: Juwan Johnson | C-AVI: 36.2 | D-AVI: 68.4
 - FLEX: Emeka Egbuka | C-AVI: 53.6 | D-AVI: 84.5
@@ -71,7 +71,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 36.0
 - Championship AVI (C-AVI, 0-100): 16.6
-- Dynasty AVI (D-AVI, 0-100): 55.4
+- Dynasty AVI (D-AVI, 0-100): 54.7
 - Projected PPR points: 222.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -190,7 +190,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 27.0
 - Championship AVI (C-AVI, 0-100): 88.7
-- Dynasty AVI (D-AVI, 0-100): 91.8
+- Dynasty AVI (D-AVI, 0-100): 92.1
 - Projected PPR points: 207.6
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -263,6 +263,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
+### PLAYER: Tommy Tremble
+- Player name: Tommy Tremble
+- Player ID: 7694
+- Current owner team: Gringo’s Goblins 
+- Current owner roster ID: 15
+- Position: TE
+- Fantasy positions: ['TE']
+- NFL team: CAR
+- Active: True
+- Status: Active
+- Age: 26.0
+- Championship AVI (C-AVI, 0-100): 28.5
+- Dynasty AVI (D-AVI, 0-100): 53.2
+- Projected PPR points: 31.8
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
 ### PLAYER: Jake Ferguson
 - Player name: Jake Ferguson
 - Player ID: 8110
@@ -291,23 +308,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 31.0
-- Championship AVI (C-AVI, 0-100): None
-- Dynasty AVI (D-AVI, 0-100): None
-- Projected PPR points: None
-- Category: kicker
-- Valuation status: EXCLUDED_FROM_AVI
-
-### PLAYER: Matt Gay
-- Player name: Matt Gay
-- Player ID: 6083
-- Current owner team: Gringo’s Goblins 
-- Current owner roster ID: 15
-- Position: K
-- Fantasy positions: ['K']
-- NFL team: LV
-- Active: True
-- Status: Active
-- Age: 32.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None

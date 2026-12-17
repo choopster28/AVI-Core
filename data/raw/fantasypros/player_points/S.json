@@ -106,7 +106,7 @@
       "player_name": "Dell Pettus",
       "points": 3,
       "position_id": "S",
-      "team_id": "FA",
+      "team_id": "BUF",
       "weeks": {
         "1": 3,
         "2": 0,
@@ -820,7 +820,7 @@
       "games": 11,
       "player_id": 22754,
       "player_name": "Reed Blankenship",
-      "points": 102.75,
+      "points": 102,
       "position_id": "S",
       "team_id": "HOU",
       "weeks": {
@@ -829,7 +829,7 @@
         "11": 4.5,
         "12": 12.3,
         "13": 7.8,
-        "14": 15.3,
+        "14": 14.5,
         "2": 6,
         "3": 18.5,
         "4": 11.3,
@@ -1627,12 +1627,12 @@
       }
     },
     {
-      "average": 9.9,
+      "average": 9.8,
       "filename": "dane-belton.php",
       "games": 13,
       "player_id": 23914,
       "player_name": "Dane Belton",
-      "points": 128.25,
+      "points": 127.5,
       "position_id": "S",
       "team_id": "NYJ",
       "weeks": {
@@ -1640,7 +1640,7 @@
         "10": 6.8,
         "11": 4.5,
         "12": 8.3,
-        "14": 7.5,
+        "14": 6.8,
         "2": 7.5,
         "3": 9.8,
         "4": 16.5,
