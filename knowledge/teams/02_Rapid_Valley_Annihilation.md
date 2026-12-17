@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 1178861684281753600
 - Division: 2
 - Waiver position: 3
-- Last updated from Sleeper exports: 2026-12-16
+- Last updated from Sleeper exports: 2026-12-17
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,20 +21,20 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 293.5
-- championship_lineup_c_avi_avg: 36.69
-- offensive_roster_c_avi_sum: 468.2
-- offensive_roster_c_avi_avg: 29.26
-- offensive_roster_d_avi_sum: 1062.7
-- offensive_roster_d_avi_avg: 66.42
+- championship_lineup_c_avi_sum: 286.0
+- championship_lineup_c_avi_avg: 35.75
+- offensive_roster_c_avi_sum: 460.7
+- offensive_roster_c_avi_avg: 28.79
+- offensive_roster_d_avi_sum: 1061.5
+- offensive_roster_d_avi_avg: 66.34
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Caleb Williams | C-AVI: 71.2 | D-AVI: 85.5
 - RB: Quinshon Judkins | C-AVI: 49.9 | D-AVI: 82.6
 - RB: J.K. Dobbins | C-AVI: 21.8 | D-AVI: 63.5
-- WR: Adonai Mitchell | C-AVI: 39.3 | D-AVI: 69.9
 - WR: Omar Cooper Jr. | C-AVI: 36.1 | D-AVI: 73.7
+- WR: Adonai Mitchell | C-AVI: 31.8 | D-AVI: 68.7
 - TE: AJ Barner | C-AVI: 18.2 | D-AVI: 66.0
 - FLEX: Denzel Boston | C-AVI: 31.5 | D-AVI: 76.4
 - FLEX: Quentin Johnston | C-AVI: 25.5 | D-AVI: 67.0
@@ -86,7 +86,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - NFL team: JAX
 - Active: True
 - Status: Active
-- Age: 27.0
+- Age: 28.0
 - Championship AVI (C-AVI, 0-100): 21.8
 - Dynasty AVI (D-AVI, 0-100): 63.5
 - Projected PPR points: 160.2
@@ -110,23 +110,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Adonai Mitchell
-- Player name: Adonai Mitchell
-- Player ID: 11625
-- Current owner team: Rapid Valley Annihilation
-- Current owner roster ID: 2
-- Position: WR
-- Fantasy positions: ['WR']
-- NFL team: NYJ
-- Active: True
-- Status: Active
-- Age: 24.0
-- Championship AVI (C-AVI, 0-100): 39.3
-- Dynasty AVI (D-AVI, 0-100): 69.9
-- Projected PPR points: 98.3
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
 ### PLAYER: Omar Cooper Jr.
 - Player name: Omar Cooper Jr.
 - Player ID: 13276
@@ -141,6 +124,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 36.1
 - Dynasty AVI (D-AVI, 0-100): 73.7
 - Projected PPR points: 127.1
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Adonai Mitchell
+- Player name: Adonai Mitchell
+- Player ID: 11625
+- Current owner team: Rapid Valley Annihilation
+- Current owner roster ID: 2
+- Position: WR
+- Fantasy positions: ['WR']
+- NFL team: NYJ
+- Active: True
+- Status: Active
+- Age: 24.0
+- Championship AVI (C-AVI, 0-100): 31.8
+- Dynasty AVI (D-AVI, 0-100): 68.7
+- Projected PPR points: 98.3
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 

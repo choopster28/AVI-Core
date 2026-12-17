@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 736994691492519936
 - Division: 4
 - Waiver position: 4
-- Last updated from Sleeper exports: 2026-12-16
+- Last updated from Sleeper exports: 2026-12-17
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,18 +21,18 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 1
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 587.0
-- championship_lineup_c_avi_avg: 73.38
-- offensive_roster_c_avi_sum: 663.1
-- offensive_roster_c_avi_avg: 55.26
-- offensive_roster_d_avi_sum: 905.4
-- offensive_roster_d_avi_avg: 75.45
+- championship_lineup_c_avi_sum: 585.5
+- championship_lineup_c_avi_avg: 73.19
+- offensive_roster_c_avi_sum: 623.5
+- offensive_roster_c_avi_avg: 51.96
+- offensive_roster_d_avi_sum: 898.8
+- offensive_roster_d_avi_avg: 74.90
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Brock Purdy | C-AVI: 80.1 | D-AVI: 86.4
 - RB: D'Andre Swift | C-AVI: 79.8 | D-AVI: 88.1
-- RB: Tony Pollard | C-AVI: 75.0 | D-AVI: 81.4
+- RB: Tony Pollard | C-AVI: 73.5 | D-AVI: 81.1
 - WR: Amon-Ra St. Brown | C-AVI: 95.2 | D-AVI: 98.5
 - WR: Tee Higgins | C-AVI: 87.5 | D-AVI: 91.6
 - TE: Dallas Goedert | C-AVI: 42.6 | D-AVI: 71.0
@@ -104,8 +104,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 29.0
-- Championship AVI (C-AVI, 0-100): 75.0
-- Dynasty AVI (D-AVI, 0-100): 81.4
+- Championship AVI (C-AVI, 0-100): 73.5
+- Dynasty AVI (D-AVI, 0-100): 81.1
 - Projected PPR points: 160.1
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -246,23 +246,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Tucker Kraft
-- Player name: Tucker Kraft
-- Player ID: 9484
-- Current owner team: All Hail King Jesus
-- Current owner roster ID: 8
-- Position: TE
-- Fantasy positions: ['TE']
-- NFL team: GB
-- Active: True
-- Status: Active
-- Age: 26.0
-- Championship AVI (C-AVI, 0-100): 38.1
-- Dynasty AVI (D-AVI, 0-100): 79.7
-- Projected PPR points: 174.4
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
 ### PLAYER: Darren Waller
 - Player name: Darren Waller
 - Player ID: 2505
@@ -277,6 +260,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 38.0
 - Dynasty AVI (D-AVI, 0-100): 54.6
 - Projected PPR points: 122.6
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Tucker Kraft
+- Player name: Tucker Kraft
+- Player ID: 9484
+- Current owner team: All Hail King Jesus
+- Current owner roster ID: 8
+- Position: TE
+- Fantasy positions: ['TE']
+- NFL team: GB
+- Active: True
+- Status: Inactive
+- Age: 26.0
+- Championship AVI (C-AVI, 0-100): 0.0
+- Dynasty AVI (D-AVI, 0-100): 73.4
+- Projected PPR points: 174.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 

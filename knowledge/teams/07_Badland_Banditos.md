@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 737531831641128960
 - Division: 3
 - Waiver position: 16
-- Last updated from Sleeper exports: 2026-12-16
+- Last updated from Sleeper exports: 2026-12-17
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 4
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 621.1
-- championship_lineup_c_avi_avg: 77.64
-- offensive_roster_c_avi_sum: 784.8
-- offensive_roster_c_avi_avg: 46.16
-- offensive_roster_d_avi_sum: 1163.6
-- offensive_roster_d_avi_avg: 68.45
+- championship_lineup_c_avi_sum: 613.6
+- championship_lineup_c_avi_avg: 76.70
+- offensive_roster_c_avi_sum: 777.3
+- offensive_roster_c_avi_avg: 45.72
+- offensive_roster_d_avi_sum: 1162.4
+- offensive_roster_d_avi_avg: 68.38
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -35,7 +35,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Bucky Irving | C-AVI: 81.8 | D-AVI: 92.1
 - WR: Ja'Marr Chase | C-AVI: 94.5 | D-AVI: 98.7
 - WR: Mike Evans | C-AVI: 61.7 | D-AVI: 78.3
-- TE: Brock Bowers | C-AVI: 93.8 | D-AVI: 93.3
+- TE: Brock Bowers | C-AVI: 86.3 | D-AVI: 92.1
 - FLEX: Stefon Diggs | C-AVI: 55.7 | D-AVI: 69.5
 - FLEX: Emmett Johnson | C-AVI: 51.1 | D-AVI: 77.8
 
@@ -325,8 +325,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 24.0
-- Championship AVI (C-AVI, 0-100): 93.8
-- Dynasty AVI (D-AVI, 0-100): 93.3
+- Championship AVI (C-AVI, 0-100): 86.3
+- Dynasty AVI (D-AVI, 0-100): 92.1
 - Projected PPR points: 226.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
