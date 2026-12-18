@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 986498458162970624
 - Division: 3
 - Waiver position: 8
-- Last updated from Sleeper exports: 2026-12-17
+- Last updated from Sleeper exports: 2026-12-18
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,16 +21,16 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 532.4
-- championship_lineup_c_avi_avg: 66.55
-- offensive_roster_c_avi_sum: 729.6
-- offensive_roster_c_avi_avg: 48.64
-- offensive_roster_d_avi_sum: 1137.7
-- offensive_roster_d_avi_avg: 75.85
+- championship_lineup_c_avi_sum: 533.9
+- championship_lineup_c_avi_avg: 66.74
+- offensive_roster_c_avi_sum: 731.1
+- offensive_roster_c_avi_avg: 48.74
+- offensive_roster_d_avi_sum: 1138.0
+- offensive_roster_d_avi_avg: 75.87
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
-- QB: Patrick Mahomes | C-AVI: 57.1 | D-AVI: 78.8
+- QB: Patrick Mahomes | C-AVI: 58.6 | D-AVI: 79.1
 - RB: Josh Jacobs | C-AVI: 53.3 | D-AVI: 78.1
 - RB: Cam Skattebo | C-AVI: 48.7 | D-AVI: 81.1
 - WR: Jaxon Smith-Njigba | C-AVI: 99.3 | D-AVI: 99.9
@@ -53,8 +53,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 31.0
-- Championship AVI (C-AVI, 0-100): 57.1
-- Dynasty AVI (D-AVI, 0-100): 78.8
+- Championship AVI (C-AVI, 0-100): 58.6
+- Dynasty AVI (D-AVI, 0-100): 79.1
 - Projected PPR points: 286.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 863881053000011776
 - Division: 1
 - Waiver position: 12
-- Last updated from Sleeper exports: 2026-12-17
+- Last updated from Sleeper exports: 2026-12-18
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -23,10 +23,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Raw Team Score Inputs, Not Static Rankings
 - championship_lineup_c_avi_sum: 554.9
 - championship_lineup_c_avi_avg: 69.36
-- offensive_roster_c_avi_sum: 711.3
-- offensive_roster_c_avi_avg: 41.84
-- offensive_roster_d_avi_sum: 1266.3
-- offensive_roster_d_avi_avg: 74.49
+- offensive_roster_c_avi_sum: 731.4
+- offensive_roster_c_avi_avg: 43.02
+- offensive_roster_d_avi_sum: 1269.7
+- offensive_roster_d_avi_avg: 74.69
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -69,7 +69,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - NFL team: WAS
 - Active: True
 - Status: Active
-- Age: 25.0
+- Age: 26.0
 - Championship AVI (C-AVI, 0-100): 46.2
 - Dynasty AVI (D-AVI, 0-100): 78.9
 - Projected PPR points: 308.7
@@ -87,7 +87,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 26.0
-- Championship AVI (C-AVI, 0-100): 16.4
+- Championship AVI (C-AVI, 0-100): 16.3
 - Dynasty AVI (D-AVI, 0-100): 47.9
 - Projected PPR points: 12.4
 - Category: offense
@@ -189,8 +189,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 27.0
-- Championship AVI (C-AVI, 0-100): 0.0
-- Dynasty AVI (D-AVI, 0-100): 54.5
+- Championship AVI (C-AVI, 0-100): 20.2
+- Dynasty AVI (D-AVI, 0-100): 57.9
 - Projected PPR points: 53.6
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

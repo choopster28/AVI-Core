@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 736992907139158016
 - Division: 4
 - Waiver position: 2
-- Last updated from Sleeper exports: 2026-12-17
+- Last updated from Sleeper exports: 2026-12-18
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 496.2
-- championship_lineup_c_avi_avg: 62.02
-- offensive_roster_c_avi_sum: 689.3
-- offensive_roster_c_avi_avg: 40.55
-- offensive_roster_d_avi_sum: 1225.6
-- offensive_roster_d_avi_avg: 72.09
+- championship_lineup_c_avi_sum: 503.2
+- championship_lineup_c_avi_avg: 62.90
+- offensive_roster_c_avi_sum: 696.7
+- offensive_roster_c_avi_avg: 40.98
+- offensive_roster_d_avi_sum: 1226.8
+- offensive_roster_d_avi_avg: 72.16
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -36,8 +36,8 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: Drake London | C-AVI: 85.8 | D-AVI: 95.1
 - WR: Garrett Wilson | C-AVI: 70.5 | D-AVI: 87.7
 - TE: Dalton Schultz | C-AVI: 35.2 | D-AVI: 65.4
+- FLEX: Deebo Samuel Sr. | C-AVI: 64.1 | D-AVI: 69.1
 - FLEX: Jakobi Meyers | C-AVI: 58.1 | D-AVI: 75.0
-- FLEX: Pat Bryant | C-AVI: 57.1 | D-AVI: 74.9
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -178,6 +178,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
+### PLAYER: Deebo Samuel Sr.
+- Player name: Deebo Samuel Sr.
+- Player ID: 5872
+- Current owner team: Mile High Royal Lions
+- Current owner roster ID: 4
+- Position: WR
+- Fantasy positions: ['WR']
+- NFL team: SF
+- Active: True
+- Status: Active
+- Age: 30.0
+- Championship AVI (C-AVI, 0-100): 64.1
+- Dynasty AVI (D-AVI, 0-100): 69.1
+- Projected PPR points: 155.7
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
 ### PLAYER: Jakobi Meyers
 - Player name: Jakobi Meyers
 - Player ID: 5947
@@ -209,23 +226,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 57.1
 - Dynasty AVI (D-AVI, 0-100): 74.9
 - Projected PPR points: 96.4
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Deebo Samuel Sr.
-- Player name: Deebo Samuel Sr.
-- Player ID: 5872
-- Current owner team: Mile High Royal Lions
-- Current owner roster ID: 4
-- Position: WR
-- Fantasy positions: ['WR']
-- NFL team: SF
-- Active: True
-- Status: Active
-- Age: 30.0
-- Championship AVI (C-AVI, 0-100): 56.6
-- Dynasty AVI (D-AVI, 0-100): 67.9
-- Projected PPR points: 155.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -274,7 +274,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 24.0
-- Championship AVI (C-AVI, 0-100): 25.7
+- Championship AVI (C-AVI, 0-100): 25.6
 - Dynasty AVI (D-AVI, 0-100): 73.0
 - Projected PPR points: 186.2
 - Category: offense

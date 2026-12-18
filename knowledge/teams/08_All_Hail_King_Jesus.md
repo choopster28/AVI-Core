@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 736994691492519936
 - Division: 4
 - Waiver position: 4
-- Last updated from Sleeper exports: 2026-12-17
+- Last updated from Sleeper exports: 2026-12-18
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,23 +21,23 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 1
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 585.5
-- championship_lineup_c_avi_avg: 73.19
-- offensive_roster_c_avi_sum: 623.5
-- offensive_roster_c_avi_avg: 51.96
-- offensive_roster_d_avi_sum: 898.8
-- offensive_roster_d_avi_avg: 74.90
+- championship_lineup_c_avi_sum: 583.0
+- championship_lineup_c_avi_avg: 72.88
+- offensive_roster_c_avi_sum: 667.4
+- offensive_roster_c_avi_avg: 55.62
+- offensive_roster_d_avi_sum: 906.2
+- offensive_roster_d_avi_avg: 75.52
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Brock Purdy | C-AVI: 80.1 | D-AVI: 86.4
 - RB: D'Andre Swift | C-AVI: 79.8 | D-AVI: 88.1
-- RB: Tony Pollard | C-AVI: 73.5 | D-AVI: 81.1
+- RB: Tony Pollard | C-AVI: 75.0 | D-AVI: 81.4
 - WR: Amon-Ra St. Brown | C-AVI: 95.2 | D-AVI: 98.5
 - WR: Tee Higgins | C-AVI: 87.5 | D-AVI: 91.6
-- TE: Dallas Goedert | C-AVI: 42.6 | D-AVI: 71.0
+- TE: Darren Waller | C-AVI: 37.0 | D-AVI: 54.4
 - FLEX: Justin Jefferson | C-AVI: 83.5 | D-AVI: 95.1
-- FLEX: Keenan Allen | C-AVI: 43.3 | D-AVI: 53.5
+- FLEX: Zach Charbonnet | C-AVI: 44.9 | D-AVI: 78.6
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -104,9 +104,26 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 29.0
-- Championship AVI (C-AVI, 0-100): 73.5
-- Dynasty AVI (D-AVI, 0-100): 81.1
+- Championship AVI (C-AVI, 0-100): 75.0
+- Dynasty AVI (D-AVI, 0-100): 81.4
 - Projected PPR points: 160.1
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Zach Charbonnet
+- Player name: Zach Charbonnet
+- Player ID: 9753
+- Current owner team: All Hail King Jesus
+- Current owner roster ID: 8
+- Position: RB
+- Fantasy positions: ['RB']
+- NFL team: SEA
+- Active: True
+- Status: Active
+- Age: 25.0
+- Championship AVI (C-AVI, 0-100): 44.9
+- Dynasty AVI (D-AVI, 0-100): 78.6
+- Projected PPR points: 67.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -126,23 +143,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Projected PPR points: None
 - Category: offense
 - Valuation status: INACTIVE_UNRANKED
-
-### PLAYER: Zach Charbonnet
-- Player name: Zach Charbonnet
-- Player ID: 9753
-- Current owner team: All Hail King Jesus
-- Current owner roster ID: 8
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: SEA
-- Active: True
-- Status: Active
-- Age: 25.0
-- Championship AVI (C-AVI, 0-100): 0.0
-- Dynasty AVI (D-AVI, 0-100): 71.1
-- Projected PPR points: 67.2
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
 
 ### PLAYER: Salvon Ahmed
 - Player name: Salvon Ahmed
@@ -240,8 +240,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 31.0
-- Championship AVI (C-AVI, 0-100): 42.6
-- Dynasty AVI (D-AVI, 0-100): 71.0
+- Championship AVI (C-AVI, 0-100): 41.1
+- Dynasty AVI (D-AVI, 0-100): 70.8
 - Projected PPR points: 136.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -257,8 +257,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 34.0
-- Championship AVI (C-AVI, 0-100): 38.0
-- Dynasty AVI (D-AVI, 0-100): 54.6
+- Championship AVI (C-AVI, 0-100): 37.0
+- Dynasty AVI (D-AVI, 0-100): 54.4
 - Projected PPR points: 122.6
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -357,7 +357,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Fantasy positions: ['DB']
 - NFL team: LAC
 - Active: True
-- Status: Inactive
+- Status: Active
 - Age: 30.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None

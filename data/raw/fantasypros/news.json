@@ -3,442 +3,454 @@
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
     {
-      "author": "Ari Koslow",
+      "author": "Leo Sells",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-17 17:50:02",
-      "created_formated": "Thu, Dec 17th 5:50pm UTC",
-      "desc": "Austin Booker will be a game-time decision for Saturday's game against the Bills. ",
-      "id": 627233,
-      "impact": "\"We're still going to push this thing up to the deadline to see if he can go or not,\" Ben Johnson said. \"He's been so impactful as a pass rusher. We don't want to take that away.\" ",
-      "link": "https://www.fantasypros.com/nfl/news/627233/austin-booker-oblique-to-be-game-time-decision-week-15.php",
-      "player_id": 26313,
+      "created": "2026-12-18 00:30:27",
+      "created_formated": "Fri, Dec 18th 12:30am UTC",
+      "desc": "Caleb Douglas (quad) was upgraded to a full participant at practice on Thursday.",
+      "id": 627394,
+      "impact": "The rookie was upgraded to a full participant at practice on Thursday after being limited by a quad injury on Wednesday. He should be available to play in Week 15, but his fantasy outlook is uncertain at this point with Miami unsure if Malik Willis (groin) or Kyle McCord will start at quarterback this week.",
+      "link": "https://www.fantasypros.com/nfl/news/627394/caleb-douglas-quad-upgraded-to-full-participant-thursday.php",
+      "player_id": 28135,
       "sport_id": "NFL",
-      "team_id": "CHI",
-      "title": "Austin Booker (oblique) to be game-time decision Week 15"
+      "team_id": "MIA",
+      "title": "Caleb Douglas (quad) upgraded to full participant Thursday"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Leo Sells",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-17 17:48:23",
-      "created_formated": "Thu, Dec 17th 5:48pm UTC",
-      "desc": "Bears coach Ben Johnson said the team will not rush Coby Bryant back. ",
-      "id": 627232,
-      "impact": "Bryant had his practice window opened on Wednesday. He will aim to simulate padded practice reps. He's not expected to be activated in Week 15. ",
-      "link": "https://www.fantasypros.com/nfl/news/627232/coby-bryant-knee-not-being-rushed-back.php",
-      "player_id": 23734,
+      "created": "2026-12-18 00:28:11",
+      "created_formated": "Fri, Dec 18th 12:28am UTC",
+      "desc": "Chop Robinson (knee) practiced in a full capacity on Thursday.",
+      "id": 627393,
+      "impact": "The veteran edge rusher was able to log a full practice session on Thursday after being limited on Wednesday. He should be available to play in a tough matchup against the Packers this week.",
+      "link": "https://www.fantasypros.com/nfl/news/627393/chop-robinson-knee-practices-full-thursday.php",
+      "player_id": 26105,
       "sport_id": "NFL",
-      "team_id": "CHI",
-      "title": "Coby Bryant (knee) not being rushed back"
+      "team_id": "MIA",
+      "title": "Chop Robinson (knee) practices in full Thursday"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Leo Sells",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-17 17:44:27",
-      "created_formated": "Thu, Dec 17th 5:44pm UTC",
-      "desc": "Antonio Williams did not practice on Thursday. ",
-      "id": 627231,
-      "impact": "Williams returned to practice on Wednesday with Thursday's absence being planned. He underwent a minor meniscus surgery shortly after suffering the injury in Week 12. ",
-      "link": "https://www.fantasypros.com/nfl/news/627231/antonio-williams-knee-not-practicing-thursday.php",
-      "player_id": 25418,
+      "created": "2026-12-18 00:26:38",
+      "created_formated": "Fri, Dec 18th 12:26am UTC",
+      "desc": "Ollie Gordon II (ankle) returned to practice as a limited participate at practice on Thursday.",
+      "id": 627392,
+      "impact": "Gordon missed last week's game and Wednesday's practice with an ankle issue, but he was able to make his return to the practice field on Thursday. He only practiced in a limited capacity, however, meaning his availability for Week 15 is still uncertain at this point.",
+      "link": "https://www.fantasypros.com/nfl/news/627392/ollie-gordon-ii-ankle-returns-to-practice-thursday.php",
+      "player_id": 25984,
       "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Antonio Williams (knee) not practicing Thursday "
+      "team_id": "MIA",
+      "title": "Ollie Gordon II (ankle) returns to practice Thursday"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Leo Sells",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-17 17:35:30",
-      "created_formated": "Thu, Dec 17th 5:35pm UTC",
-      "desc": "Packers coach Matt LaFleur said Tucker Kraft is expected to be ready for training camp next year.",
-      "id": 627230,
-      "impact": "Kraft's season is over this year after suffering a torn MCL. LaFleur told reporters he will return at some point during the offseason before being fully cleared for training camp. ",
-      "link": "https://www.fantasypros.com/nfl/news/627230/tucker-kraft-knee-to-be-ready-training-camp-next-year.php",
-      "player_id": 25298,
+      "created": "2026-12-18 00:24:35",
+      "created_formated": "Fri, Dec 18th 12:24am UTC",
+      "desc": "Will Kacmarek (ankle) was a limited participant at practice on Thursday.",
+      "id": 627390,
+      "impact": "Kacmarek was a limited participant at another practice on Thursday as he continues to manage an ankle issue. Greg Dulcich (ankle) was also limited, so Miami may be thin at the tight end position if one or both of those guys are sidelined this week.",
+      "link": "https://www.fantasypros.com/nfl/news/627390/will-kacmarek-ankle-limited-participant-thursday.php",
+      "player_id": 28403,
+      "sport_id": "NFL",
+      "team_id": "MIA",
+      "title": "Will Kacmarek (ankle) limited participant Thursday"
+    },
+    {
+      "author": "Leo Sells",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-18 00:23:19",
+      "created_formated": "Fri, Dec 18th 12:23am UTC",
+      "desc": "Greg Dulcich (ankle) was listed as a limited participant at practice on Thursday.",
+      "id": 627389,
+      "impact": "Dulcich was a limited participant at another practice on Thursday, as he's still recovering from a nagging ankle issue of some kind. Miami's offense will take a considerable hit if the veteran is limited or sidelined in Week 15 as a result of his injury.",
+      "link": "https://www.fantasypros.com/nfl/news/627389/greg-dulcich-ankle-listed-limited-thursday.php",
+      "player_id": 23153,
+      "sport_id": "NFL",
+      "team_id": "MIA",
+      "title": "Greg Dulcich (ankle) listed as limited Thursday"
+    },
+    {
+      "author": "Leo Sells",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-18 00:21:42",
+      "created_formated": "Fri, Dec 18th 12:21am UTC",
+      "desc": "Malik Willis (groin) was limited at practice again on Thursday.",
+      "id": 627388,
+      "impact": "Willis was limited for a second-straight practice on Thursday. He's still ramping up after spending considerable time on injured reserve, and it remains uncertain whether or not he will be well enough to make his return to the lineup this week. Fantasy managers should expect Friday's practice to bring more clarity regarding his status.",
+      "link": "https://www.fantasypros.com/nfl/news/627388/malik-willis-groin-limited-again-thursday.php",
+      "player_id": 23499,
+      "sport_id": "NFL",
+      "team_id": "MIA",
+      "title": "Malik Willis (groin) limited again Thursday"
+    },
+    {
+      "author": "Leo Sells",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-18 00:18:03",
+      "created_formated": "Fri, Dec 18th 12:18am UTC",
+      "desc": "Skyy Moore (rib) was listed as a limited participant at practice on Thursday.",
+      "id": 627387,
+      "impact": "Moore wasn't able to play last week due to a rib injury, and that same issue left him limited at Green Bay's practice on Thursday as well. Friday's practice should tell us more about whether or not he will play this week.",
+      "link": "https://www.fantasypros.com/nfl/news/627387/skyy-moore-rib-listed-limited-thursday.php",
+      "player_id": 23905,
       "sport_id": "NFL",
       "team_id": "GB",
-      "title": "Tucker Kraft (knee) to be ready for training camp next year"
+      "title": "Skyy Moore (rib) listed as limited Thursday"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Leo Sells",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-17 17:33:16",
-      "created_formated": "Thu, Dec 17th 5:33pm UTC",
-      "desc": "Trevor Lawrence was not seen practicing on Thursday. ",
-      "id": 627229,
-      "impact": "Lawrence remains in the concussion protocol. He is trending in the wrong direction to play in Sunday's game against the Texans. ",
-      "link": "https://www.fantasypros.com/nfl/news/627229/trevor-lawrence-concussion-not-seen-practicing-thursday.php",
+      "created": "2026-12-18 00:16:23",
+      "created_formated": "Fri, Dec 18th 12:16am UTC",
+      "desc": "Micah Parsons (knee) was a limited participant at practice on Thursday.",
+      "id": 627386,
+      "impact": "The Packers have been regularly limiting Parsons' workload at practice since his return, so it's no surprise to see him limited again on Thursday. He should play and continue to be a game-changer for Green Bay's defense for the foreseeable future.",
+      "link": "https://www.fantasypros.com/nfl/news/627386/micah-parsons-knee-limited-participant-thursday.php",
+      "player_id": 19784,
+      "sport_id": "NFL",
+      "team_id": "GB",
+      "title": "Micah Parsons (knee) limited participant Thursday"
+    },
+    {
+      "author": "Leo Sells",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-18 00:11:29",
+      "created_formated": "Fri, Dec 18th 12:11am UTC",
+      "desc": "Lukas Van Ness (toe/arm) missed Green Bay's practice on Thursday.",
+      "id": 627385,
+      "impact": "Van Ness wasn't able to practice on Thursday. He's nursing a pair of injuries right now, but since he played through them last week, the expectation is that he will do so again in Week 15. He will probably be cleared to play this weekend if he's able to return to practice on Friday.",
+      "link": "https://www.fantasypros.com/nfl/news/627385/lukas-van-ness-toearm-misses-practice-thursday.php",
+      "player_id": 25291,
+      "sport_id": "NFL",
+      "team_id": "GB",
+      "title": "Lukas Van Ness (toe/arm) misses practice Thursday"
+    },
+    {
+      "author": "Leo Sells",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-18 00:09:51",
+      "created_formated": "Fri, Dec 18th 12:09am UTC",
+      "desc": "Aaron Banks (elbow/shoulder) was limited at practice on Thursday.",
+      "id": 627384,
+      "impact": "Banks was limited at yet another practice on Thursday, as he's currently managing two injuries. Green Bay's offensive front will be much better off if he's available to play this week.",
+      "link": "https://www.fantasypros.com/nfl/news/627384/aaron-banks-elbowshoulder-limited-thursday.php",
+      "player_id": 22804,
+      "sport_id": "NFL",
+      "team_id": "GB",
+      "title": "Aaron Banks (elbow/shoulder) limited Thursday"
+    },
+    {
+      "author": "Leo Sells",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-18 00:06:43",
+      "created_formated": "Fri, Dec 18th 12:06am UTC",
+      "desc": "Parker Washington (shoulder) was upgraded to a full participant at practice on Thursday.",
+      "id": 627383,
+      "impact": "Washington was a full participant at Jacksonville's practice on Thursday after being limited by a lingering shoulder issue on Wednesday. It looks like he's gearing up to play in Week 15, but even if he's active, he may not be worth starting with QB Trevor Lawrence (concussion) seemingly trending towards not playing against the Texans this week.",
+      "link": "https://www.fantasypros.com/nfl/news/627383/parker-washington-shoulder-upgraded-to-full-participant-thursday.php",
+      "player_id": 23106,
+      "sport_id": "NFL",
+      "team_id": "JAC",
+      "title": "Parker Washington (shoulder) upgraded to full participant Thursday"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-18 00:06:00",
+      "created_formated": "Fri, Dec 18th 12:06am UTC",
+      "desc": "Dre Greenlaw (neck) is active for TNF against the Chargers.",
+      "id": 627382,
+      "impact": "Greenlaw was questionable coming into the contest, but is good to go. He'll be a decent IDP start against the struggling Chargers.",
+      "link": "https://www.fantasypros.com/nfl/news/627382/dre-greenlaw-neck-active-tnf.php",
+      "player_id": 18310,
+      "sport_id": "NFL",
+      "team_id": "SF",
+      "title": "Dre Greenlaw (neck) active for TNF"
+    },
+    {
+      "author": "Leo Sells",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-18 00:04:37",
+      "created_formated": "Fri, Dec 18th 12:04am UTC",
+      "desc": "Antonio Johnson (shoulder) was limited at practice on Thursday.",
+      "id": 627381,
+      "impact": "Johnson was limited at Jacksonville's practice on Thursday, which was to be expected, given that he has been managing this shoulder injury for a while. He should play through it and continue to be a key defender for the Jaguars in Week 15, however.",
+      "link": "https://www.fantasypros.com/nfl/news/627381/antonio-johnson-shoulder-limited-thursday.php",
+      "player_id": 24719,
+      "sport_id": "NFL",
+      "team_id": "JAC",
+      "title": "Antonio Johnson (shoulder) limited Thursday"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-18 00:03:53",
+      "created_formated": "Fri, Dec 18th 12:03am UTC",
+      "desc": "Deebo Samuel Sr. (shoulder) is active for Thursday Night Football against the Chargers.",
+      "id": 627380,
+      "impact": "Samuel joins fellow WR Mike Evans to give QB Brock Purdy a healthy receiver room against a struggling Chargers secondary. Deebo should have a decent workload and be a WR3 with upside.",
+      "link": "https://www.fantasypros.com/nfl/news/627380/deebo-samuel-sr-shoulder-active-tnf-against-chargers.php",
+      "player_id": 18244,
+      "sport_id": "NFL",
+      "team_id": "SF",
+      "title": "Deebo Samuel Sr. (shoulder) active for TNF against Chargers"
+    },
+    {
+      "author": "Leo Sells",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-18 00:01:07",
+      "created_formated": "Fri, Dec 18th 12:01am UTC",
+      "desc": "Trevor Lawrence (concussion) was officially a non-participant at practice on Thursday.",
+      "id": 627379,
+      "impact": "To no surprise, Lawrence was again a non-participant at practice on Thursday as he continues to go through the NFL's concussion protocols. It looks unlikely that he will be cleared to play in time for Sunday's game, which would be bad news for the fantasy value of Bhayshul Tuten (ankle/foot) and Parker Washington (shoulder) against the Texans this week.",
+      "link": "https://www.fantasypros.com/nfl/news/627379/trevor-lawrence-concussion-officially-non-participant-thursday.php",
       "player_id": 19780,
       "sport_id": "NFL",
       "team_id": "JAC",
-      "title": "Trevor Lawrence (concussion) not seen practicing Thursday "
+      "title": "Trevor Lawrence (concussion) officially a non-participant Thursday"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Garrett Ball",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-17 07:52:23",
-      "created_formated": "Thu, Dec 17th 7:52am UTC",
-      "desc": "The Jets designated LB Tyler Baron to return from injured reserve. ",
-      "id": 627202,
-      "impact": "Baron will have the next 21 days to be officially activated. ",
-      "link": "https://www.fantasypros.com/nfl/news/627202/tyler-baron-designated-to-return-by-jets.php",
-      "player_id": 27154,
+      "created": "2026-12-17 23:59:19",
+      "created_formated": "Thu, Dec 17th 11:59pm UTC",
+      "desc": "Mike Evans (Achilles) is active for Thursday Night Football against the Chargers.",
+      "id": 627378,
+      "impact": "Evans and fellow WR Deebo Samuel will play on Thursday and give the Niners a healthy receiver room, boosting QB Brock Purdy's floor and ceiling. Evans is a WR2 with WR1 upside.",
+      "link": "https://www.fantasypros.com/nfl/news/627378/mike-evans-achilles-active-tnf.php",
+      "player_id": 12119,
       "sport_id": "NFL",
-      "team_id": "NYJ",
-      "title": "Tyler Baron designated to return by Jets"
+      "team_id": "SF",
+      "title": "Mike Evans (Achilles) active for TNF"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Garrett Ball",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-17 07:51:28",
-      "created_formated": "Thu, Dec 17th 7:51am UTC",
-      "desc": "The Jets designated OL Max Mitchell to return from injured reserve. ",
-      "id": 627201,
-      "impact": "Mitchell will have the next 21 days to be officially activated. ",
-      "link": "https://www.fantasypros.com/nfl/news/627201/max-mitchell-designated-to-return-by-jets.php",
-      "player_id": 23779,
+      "created": "2026-12-17 23:55:58",
+      "created_formated": "Thu, Dec 17th 11:55pm UTC",
+      "desc": "Derwin James Jr. is officially active for the Chargers' Thursday Night game against the Niners.",
+      "id": 627377,
+      "impact": "James will fortify a secondary in desperate need of top end talent, and should make an impact right off the bat.",
+      "link": "https://www.fantasypros.com/nfl/news/627377/derwin-james-jr-active-tnf.php",
+      "player_id": 17310,
       "sport_id": "NFL",
-      "team_id": "NYJ",
-      "title": "Max Mitchell designated to return by Jets"
+      "team_id": "LAC",
+      "title": "Derwin James Jr. active for TNF"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Leo Sells",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-17 07:50:40",
-      "created_formated": "Thu, Dec 17th 7:50am UTC",
-      "desc": "The Titans designated P Tommy Townsend to return from injured reserve. ",
-      "id": 627200,
-      "impact": "Townsend will have the next 21 days to be officially activated. ",
-      "link": "https://www.fantasypros.com/nfl/news/627200/tommy-townsend-designated-to-return-by-titans.php",
-      "player_id": 19413,
+      "created": "2026-12-17 23:53:34",
+      "created_formated": "Thu, Dec 17th 11:53pm UTC",
+      "desc": "TreVeyon Henderson (illness) was officially a limited participant at practice on Thursday.",
+      "id": 627376,
+      "impact": "Henderson has been on injured reserve for an extended period of time, but he was recently designated to return and was able to practice in a limited fashion on Thursday. He could be ready to make his return in time for Monday night's game, but we won't know for sure until later on in the week.",
+      "link": "https://www.fantasypros.com/nfl/news/627376/treveyon-henderson-illness-officially-limited-thursday.php",
+      "player_id": 23065,
       "sport_id": "NFL",
-      "team_id": "TEN",
-      "title": "Tommy Townsend designated to return by Titans"
+      "team_id": "NE",
+      "title": "TreVeyon Henderson (illness) officially limited Thursday"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Leo Sells",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-17 07:50:03",
-      "created_formated": "Thu, Dec 17th 7:50am UTC",
-      "desc": "The Titans designated LB James Williams Sr. to return from injured reserve. ",
-      "id": 627199,
-      "impact": "Williams will have the next 21 days to be officially activated. ",
-      "link": "https://www.fantasypros.com/nfl/news/627199/james-williams-sr-designated-to-return-by-titans.php",
-      "player_id": 26308,
+      "created": "2026-12-17 23:51:57",
+      "created_formated": "Thu, Dec 17th 11:51pm UTC",
+      "desc": "Rhamondre Stevenson (knee) was a limited participant at practice on Thursday.",
+      "id": 627375,
+      "impact": "Stevenson was able to log a limited practice in the team's first official practice of the week on Thursday. He should be available to play on Monday night, but he may see less work than usual if TreVeyon Henderson (illness) makes his return to the lineup in that game.",
+      "link": "https://www.fantasypros.com/nfl/news/627375/rhamondre-stevenson-knee-limited-practice-thursday.php",
+      "player_id": 22726,
       "sport_id": "NFL",
-      "team_id": "TEN",
-      "title": "James Williams Sr. designated to return by Titans"
+      "team_id": "NE",
+      "title": "Rhamondre Stevenson (knee) limited at practice Thursday"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Garrett Ball",
       "categories": [
         "Commentary",
         "News",
         "Injury"
       ],
-      "created": "2026-12-17 07:49:26",
-      "created_formated": "Thu, Dec 17th 7:49am UTC",
-      "desc": "The Titans designated OL Peter Skoronski to return from injured reserve. ",
-      "id": 627198,
-      "impact": "Skoronski will have the next 21 days to be officially activated. ",
-      "link": "https://www.fantasypros.com/nfl/news/627198/peter-skoronski-designated-to-return-by-titans.php",
-      "player_id": 24713,
+      "created": "2026-12-17 23:49:53",
+      "created_formated": "Thu, Dec 17th 11:49pm UTC",
+      "desc": "Tre' Harris (back) is inactive for Thursday Night Football against the Niners due to a back injury.",
+      "id": 627374,
+      "impact": "With Harris out, Brennan Thompson seems next in line for snaps, but Derius Davis could also have some additional work. Neither are playable options for fantasy.",
+      "link": "https://www.fantasypros.com/nfl/news/627374/tre-harris-back-inactive-tnf-vs-niners.php",
+      "player_id": 26215,
       "sport_id": "NFL",
-      "team_id": "TEN",
-      "title": "Peter Skoronski designated to return by Titans"
+      "team_id": "LAC",
+      "title": "Tre' Harris (back) inactive for TNF vs Niners"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Leo Sells",
       "categories": [
         "Commentary",
-        "News"
+        "News",
+        "Injury"
       ],
-      "created": "2026-12-17 07:48:01",
-      "created_formated": "Thu, Dec 17th 7:48am UTC",
-      "desc": "The Texans released DB Jaden Davis. ",
-      "id": 627197,
-      "impact": "Davis will seek another opportunity. ",
-      "link": "https://www.fantasypros.com/nfl/news/627197/jaden-davis-released-by-texans.php",
-      "player_id": 24041,
+      "created": "2026-12-17 23:49:46",
+      "created_formated": "Thu, Dec 17th 11:49pm UTC",
+      "desc": "Morgan Moses (knee) was a limited participant at practice on Thursday.",
+      "id": 627373,
+      "impact": "The veteran was able to practice in a limited fashion on Thursday after being sidelined by a knee issue earlier in the week. It seems likely that he will be ready to play in time for Monday night's game.",
+      "link": "https://www.fantasypros.com/nfl/news/627373/morgan-moses-knee-limited-participant-thursday.php",
+      "player_id": 15324,
       "sport_id": "NFL",
-      "team_id": "FA",
-      "title": "Jaden Davis released by Texans "
+      "team_id": "NE",
+      "title": "Morgan Moses (knee) limited participant Thursday"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Leo Sells",
       "categories": [
         "Commentary",
-        "News"
+        "News",
+        "Injury"
       ],
-      "created": "2026-12-17 07:47:28",
-      "created_formated": "Thu, Dec 17th 7:47am UTC",
-      "desc": "The Texans released RB Dare Ogunbowale. ",
-      "id": 627196,
-      "impact": "Ogunbowale will seek another opportunity. ",
-      "link": "https://www.fantasypros.com/nfl/news/627196/dare-ogunbowale-released-by-texans.php",
-      "player_id": 16879,
+      "created": "2026-12-17 23:47:14",
+      "created_formated": "Thu, Dec 17th 11:47pm UTC",
+      "desc": "DeMario Douglas (ankle/hip) was listed as a limited participant at practice on Thursday.",
+      "id": 627372,
+      "impact": "Douglas was able to practice in a limited fashion on Thursday, which is a big step in the right direction for his Week 15 availability. He is likely to play on Monday night but doesn't project to be a safe fantasy option in a tough road matchup against the Chiefs.",
+      "link": "https://www.fantasypros.com/nfl/news/627372/demario-douglas-anklehip-listed-limited-thursday.php",
+      "player_id": 25304,
       "sport_id": "NFL",
-      "team_id": "FA",
-      "title": "Dare Ogunbowale released by Texans "
+      "team_id": "NE",
+      "title": "DeMario Douglas (ankle/hip) listed as limited Thursday"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Leo Sells",
       "categories": [
         "Commentary",
-        "News"
+        "News",
+        "Injury"
       ],
-      "created": "2026-12-17 07:46:49",
-      "created_formated": "Thu, Dec 17th 7:46am UTC",
-      "desc": "The Texans signed RB Joshua Pitsenberger to their practice squad.  ",
-      "id": 627195,
-      "impact": "Pitsenberger will add depth in the backfield for Houston. ",
-      "link": "https://www.fantasypros.com/nfl/news/627195/joshua-pitsenberger-signs-with-texans.php",
-      "player_id": 28776,
+      "created": "2026-12-17 23:44:55",
+      "created_formated": "Thu, Dec 17th 11:44pm UTC",
+      "desc": "Will Campbell (ankle) was limited at practice on Thursday.",
+      "id": 627371,
+      "impact": "The young left tackle was limited by an ankle injury on Thursday. It seems likely that he will play through it in Week 15, however, which is good news for New England's offense as a whole.",
+      "link": "https://www.fantasypros.com/nfl/news/627371/will-campbell-ankle-limited-thursday.php",
+      "player_id": 27011,
+      "sport_id": "NFL",
+      "team_id": "NE",
+      "title": "Will Campbell (ankle) limited Thursday"
+    },
+    {
+      "author": "Leo Sells",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-17 23:43:39",
+      "created_formated": "Thu, Dec 17th 11:43pm UTC",
+      "desc": "Tommy DeVito (chest) was limited at New England's practice on Thursday.",
+      "id": 627370,
+      "impact": "DeVito was able to log a limited practice session to star the week on Thursday, which is a good sign that he will be available to play on Monday night. Fantasy managers should plan as if he will be New England's starter this week for the time being.",
+      "link": "https://www.fantasypros.com/nfl/news/627370/tommy-devito-chest-limited-practice-thursday.php",
+      "player_id": 25746,
+      "sport_id": "NFL",
+      "team_id": "NE",
+      "title": "Tommy DeVito (chest) limited at practice Thursday"
+    },
+    {
+      "author": "Leo Sells",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-17 23:12:57",
+      "created_formated": "Thu, Dec 17th 11:12pm UTC",
+      "desc": "Trent Brown (finger) returned to Houston's practice on Thursday.",
+      "id": 627367,
+      "impact": "Brown returned to practice in a limited fashion on Thursday after being sidelined by a finger injury on Wednesday. It looks like he will play in Week 15, which is good news for Houston's offense as a whole this week.",
+      "link": "https://www.fantasypros.com/nfl/news/627367/trent-brown-finger-returns-to-practice-thursday.php",
+      "player_id": 15435,
       "sport_id": "NFL",
       "team_id": "HOU",
-      "title": "Joshua Pitsenberger signs with Texans "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-17 07:46:08",
-      "created_formated": "Thu, Dec 17th 7:46am UTC",
-      "desc": "The Texans signed LB John Bullock to their practice squad.  ",
-      "id": 627194,
-      "impact": "Bullock will add depth in the linebacker room for Houston. ",
-      "link": "https://www.fantasypros.com/nfl/news/627194/john-bullock-signs-with-texans.php",
-      "player_id": 27590,
-      "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "John Bullock signs with Texans "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-17 07:45:21",
-      "created_formated": "Thu, Dec 17th 7:45am UTC",
-      "desc": "The Texans placed OL Blake Fisher on injured reserve. ",
-      "id": 627193,
-      "impact": "The season is over for Fisher. ",
-      "link": "https://www.fantasypros.com/nfl/news/627193/blake-fisher-placed-on-ir.php",
-      "player_id": 26138,
-      "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "Blake Fisher placed on IR"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-17 07:44:09",
-      "created_formated": "Thu, Dec 17th 7:44am UTC",
-      "desc": "The Commanders signed WR Malik Heath to their practice squad. ",
-      "id": 627192,
-      "impact": "Heath returns to a depth role in the wide receiver room for Washington. ",
-      "link": "https://www.fantasypros.com/nfl/news/627192/malik-heath-signs-with-commanders.php",
-      "player_id": 25668,
-      "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Malik Heath signs with Commanders "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-17 07:43:13",
-      "created_formated": "Thu, Dec 17th 7:43am UTC",
-      "desc": "The Lions signed OL Colby Sorsdal to their practice squad. ",
-      "id": 627191,
-      "impact": "Sorsdal will add depth on the offensive line for Detroit. ",
-      "link": "https://www.fantasypros.com/nfl/news/627191/colby-sorsdal-signs-with-lions.php",
-      "player_id": 25490,
-      "sport_id": "NFL",
-      "team_id": "DET",
-      "title": "Colby Sorsdal signs with Lions "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-17 07:42:42",
-      "created_formated": "Thu, Dec 17th 7:42am UTC",
-      "desc": "The Lions signed OL Charlie Heck to their practice squad. ",
-      "id": 627190,
-      "impact": "Heck will add depth on the offensive line for Detroit. ",
-      "link": "https://www.fantasypros.com/nfl/news/627190/charlie-heck-signs-with-lions.php",
-      "player_id": 19591,
-      "sport_id": "NFL",
-      "team_id": "DET",
-      "title": "Charlie Heck signs with Lions "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-17 07:41:57",
-      "created_formated": "Thu, Dec 17th 7:41am UTC",
-      "desc": "The Lions signed OL Chris Hubbard to their active roster. ",
-      "id": 627189,
-      "impact": "Hubbard will add depth on the offensive line for Detroit. ",
-      "link": "https://www.fantasypros.com/nfl/news/627189/chris-hubbard-signs-with-lions-active-roster.php",
-      "player_id": 15149,
-      "sport_id": "NFL",
-      "team_id": "DET",
-      "title": "Chris Hubbard signs with Lions active roster "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-17 07:41:16",
-      "created_formated": "Thu, Dec 17th 7:41am UTC",
-      "desc": "The Lions signed OL Kelvin Beachum to their active roster. ",
-      "id": 627188,
-      "impact": "Beachum will add depth on the offensive line for Detroit. ",
-      "link": "https://www.fantasypros.com/nfl/news/627188/kelvin-beachum-signs-with-lions-active-roster.php",
-      "player_id": 15141,
-      "sport_id": "NFL",
-      "team_id": "DET",
-      "title": "Kelvin Beachum signs with Lions active roster "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-17 07:39:37",
-      "created_formated": "Thu, Dec 17th 7:39am UTC",
-      "desc": "The Packers signed TE Tanner Arkin off the Patriots practice squad. ",
-      "id": 627187,
-      "impact": "Arkin will add depth in the tight end room for Green Bay. ",
-      "link": "https://www.fantasypros.com/nfl/news/627187/tanner-arkin-signs-with-packers.php",
-      "player_id": 28166,
-      "sport_id": "NFL",
-      "team_id": "GB",
-      "title": "Tanner Arkin signs with Packers "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-17 07:38:36",
-      "created_formated": "Thu, Dec 17th 7:38am UTC",
-      "desc": "Raiders coach Klint Kubiak said Spencer Burford remains in concussion protocol. ",
-      "id": 627186,
-      "impact": "The status of Burford heading into Week 15 remains uncertain. ",
-      "link": "https://www.fantasypros.com/nfl/news/627186/spencer-burford-remains-concussion-protocol.php",
-      "player_id": 24250,
-      "sport_id": "NFL",
-      "team_id": "LV",
-      "title": "Spencer Burford remains in concussion protocol "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-17 07:37:17",
-      "created_formated": "Thu, Dec 17th 7:37am UTC",
-      "desc": "Panthers coach Dave Canales said Damien Lewis is considered day-to-day. ",
-      "id": 627185,
-      "impact": "Lewis was unable to practice on Wednesday. His status heading into Week 15 remains uncertain. ",
-      "link": "https://www.fantasypros.com/nfl/news/627185/damien-lewis-ankle-considered-day-to-day.php",
-      "player_id": 19371,
-      "sport_id": "NFL",
-      "team_id": "CAR",
-      "title": "Damien Lewis (ankle) considered day-to-day "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-17 07:36:01",
-      "created_formated": "Thu, Dec 17th 7:36am UTC",
-      "desc": "The Vikings signed TE Josh Kattus to their practice squad. ",
-      "id": 627184,
-      "impact": "Kattus will add depth in the tight end room for Minnesota. ",
-      "link": "https://www.fantasypros.com/nfl/news/627184/josh-kattus-signs-with-vikings.php",
-      "player_id": 28589,
-      "sport_id": "NFL",
-      "team_id": "MIN",
-      "title": "Josh Kattus signs with Vikings "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-17 07:35:13",
-      "created_formated": "Thu, Dec 17th 7:35am UTC",
-      "desc": "The Vikings signed TE Devin Culp to their active roster. ",
-      "id": 627183,
-      "impact": "Culp will add depth in the tight end room for Minnesota. ",
-      "link": "https://www.fantasypros.com/nfl/news/627183/devin-culp-signs-with-vikings-active-roster.php",
-      "player_id": 26440,
-      "sport_id": "NFL",
-      "team_id": "MIN",
-      "title": "Devin Culp signs with Vikings' active roster"
+      "title": "Trent Brown (finger) returns to practice Thursday"
     }
   ],
   "public_api": true,
