@@ -1035,18 +1035,6 @@
     {
       "active": true,
       "availability": "available",
-      "avi_id": "AVI-00004144",
-      "c_avi": 12.7,
-      "d_avi": 40.3,
-      "nfl_team": "GB",
-      "player_name": "Jonnu Smith",
-      "position": "TE",
-      "sleeper_id": "4144",
-      "status": "Active"
-    },
-    {
-      "active": true,
-      "availability": "available",
       "avi_id": "AVI-00007521",
       "c_avi": 12.6,
       "d_avi": 49.3,
@@ -2738,8 +2726,8 @@
     }
   ],
   "counts": {
-    "available_players": 228,
-    "rostered_players": 250
+    "available_players": 227,
+    "rostered_players": 251
   },
   "rostered_players": [
     {
@@ -4773,6 +4761,22 @@
       "status": "Active",
       "team_file": "15_Gringo_s_Goblins.md",
       "team_name": "Gringo’s Goblins "
+    },
+    {
+      "active": true,
+      "availability": "rostered",
+      "avi_id": "AVI-00004144",
+      "c_avi": 12.7,
+      "d_avi": 40.3,
+      "nfl_team": "GB",
+      "owner_id": "736994691492519936",
+      "player_name": "Jonnu Smith",
+      "position": "TE",
+      "roster_id": 8,
+      "sleeper_id": "4144",
+      "status": "Active",
+      "team_file": "08_All_Hail_King_Jesus.md",
+      "team_name": "All Hail King Jesus"
     },
     {
       "active": true,
