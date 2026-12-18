@@ -296,12 +296,12 @@
       }
     },
     {
-      "average": 14.3,
+      "average": 14.2,
       "filename": "george-kittle.php",
-      "games": 13,
+      "games": 14,
       "player_id": 16499,
       "player_name": "George Kittle",
-      "points": 185.40000000000003,
+      "points": 199.20000000000005,
       "position_id": "TE",
       "team_id": "SF",
       "weeks": {
@@ -311,6 +311,7 @@
         "12": 13.5,
         "13": 14.8,
         "14": 11,
+        "15": 13.8,
         "2": 18,
         "3": 26.2,
         "4": 17,
@@ -1751,12 +1752,12 @@
       }
     },
     {
-      "average": 4.3,
+      "average": 5.1,
       "filename": "david-njoku.php",
-      "games": 7,
+      "games": 8,
       "player_id": 16399,
       "player_name": "David Njoku",
-      "points": 30,
+      "points": 40.8,
       "position_id": "TE",
       "team_id": "LAC",
       "weeks": {
@@ -1766,16 +1767,17 @@
         "12": 0,
         "13": 8.8,
         "14": 4.4,
+        "15": 10.8,
         "2": 1.9
       }
     },
     {
-      "average": 4.2,
+      "average": 4,
       "filename": "oronde-gadsden-ii.php",
-      "games": 13,
+      "games": 14,
       "player_id": 25997,
       "player_name": "Oronde Gadsden II",
-      "points": 54.400000000000006,
+      "points": 56.10000000000001,
       "position_id": "TE",
       "team_id": "LAC",
       "weeks": {
@@ -1785,6 +1787,7 @@
         "12": 0,
         "13": 0,
         "14": 10.3,
+        "15": 1.7,
         "2": 9.8,
         "3": 0,
         "4": 8.8,
@@ -1795,12 +1798,12 @@
       }
     },
     {
-      "average": 3,
+      "average": 4.1,
       "filename": "charlie-kolar.php",
-      "games": 11,
+      "games": 12,
       "player_id": 22756,
       "player_name": "Charlie Kolar",
-      "points": 33.00000000000001,
+      "points": 49.2,
       "position_id": "TE",
       "team_id": "LAC",
       "weeks": {
@@ -1810,6 +1813,7 @@
         "12": 0,
         "13": 1.6,
         "14": 1.8,
+        "15": 16.2,
         "2": 5.1,
         "5": 4.7,
         "6": 5,

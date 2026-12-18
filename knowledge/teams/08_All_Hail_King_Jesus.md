@@ -13,20 +13,20 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
-- total_players: 22
+- total_players: 21
 - offense: 14
 - kickers: 1
-- idp: 7
+- idp: 6
 - other: 0
 - keepers: 1
 
 ## Raw Team Score Inputs, Not Static Rankings
 - championship_lineup_c_avi_sum: 583.0
 - championship_lineup_c_avi_avg: 72.88
-- offensive_roster_c_avi_sum: 667.4
-- offensive_roster_c_avi_avg: 55.62
-- offensive_roster_d_avi_sum: 906.2
-- offensive_roster_d_avi_avg: 75.52
+- offensive_roster_c_avi_sum: 680.1
+- offensive_roster_c_avi_avg: 52.32
+- offensive_roster_d_avi_sum: 946.5
+- offensive_roster_d_avi_avg: 72.81
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -144,23 +144,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: INACTIVE_UNRANKED
 
-### PLAYER: Salvon Ahmed
-- Player name: Salvon Ahmed
-- Player ID: 6918
-- Current owner team: All Hail King Jesus
-- Current owner roster ID: 8
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: CHI
-- Active: True
-- Status: Active
-- Age: 27.0
-- Championship AVI (C-AVI, 0-100): None
-- Dynasty AVI (D-AVI, 0-100): None
-- Projected PPR points: None
-- Category: offense
-- Valuation status: NOT_IN_AVI_OUTPUT
-
 ### PLAYER: Amon-Ra St. Brown
 - Player name: Amon-Ra St. Brown
 - Player ID: 7547
@@ -260,6 +243,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 37.0
 - Dynasty AVI (D-AVI, 0-100): 54.4
 - Projected PPR points: 122.6
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Jonnu Smith
+- Player name: Jonnu Smith
+- Player ID: 4144
+- Current owner team: All Hail King Jesus
+- Current owner roster ID: 8
+- Position: TE
+- Fantasy positions: ['TE']
+- NFL team: GB
+- Active: True
+- Status: Active
+- Age: 31.0
+- Championship AVI (C-AVI, 0-100): 12.7
+- Dynasty AVI (D-AVI, 0-100): 40.3
+- Projected PPR points: 35.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -376,23 +376,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 29.0
-- Championship AVI (C-AVI, 0-100): None
-- Dynasty AVI (D-AVI, 0-100): None
-- Projected PPR points: None
-- Category: idp
-- Valuation status: EXCLUDED_FROM_AVI
-
-### PLAYER: Joshua Metellus
-- Player name: Joshua Metellus
-- Player ID: 6901
-- Current owner team: All Hail King Jesus
-- Current owner roster ID: 8
-- Position: DB
-- Fantasy positions: ['DB', 'LB']
-- NFL team: MIN
-- Active: True
-- Status: Active
-- Age: 28.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None

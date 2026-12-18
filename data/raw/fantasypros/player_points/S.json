@@ -253,12 +253,12 @@
       }
     },
     {
-      "average": 7.5,
+      "average": 8,
       "filename": "marques-sigle.php",
-      "games": 10,
+      "games": 11,
       "player_id": 27477,
       "player_name": "Marques Sigle",
-      "points": 75,
+      "points": 88,
       "position_id": "S",
       "team_id": "SF",
       "weeks": {
@@ -268,6 +268,7 @@
         "12": 2.3,
         "13": 2.3,
         "14": 13.3,
+        "15": 13,
         "2": 13.3,
         "3": 4.5,
         "4": 7.5,
@@ -277,10 +278,10 @@
     {
       "average": 9.6,
       "filename": "jiayir-brown.php",
-      "games": 13,
+      "games": 14,
       "player_id": 25258,
       "player_name": "Ji'Ayir Brown",
-      "points": 125.25,
+      "points": 134.5,
       "position_id": "S",
       "team_id": "SF",
       "weeks": {
@@ -290,6 +291,7 @@
         "12": 13.3,
         "13": 18.5,
         "14": 16.3,
+        "15": 9.3,
         "2": 14.5,
         "3": 7.5,
         "4": 5.3,
@@ -324,12 +326,12 @@
       }
     },
     {
-      "average": 0.2,
+      "average": 0.5,
       "filename": "ashtyn-davis.php",
-      "games": 13,
+      "games": 14,
       "player_id": 19232,
       "player_name": "Ashtyn Davis",
-      "points": 3,
+      "points": 6.75,
       "position_id": "S",
       "team_id": "SF",
       "weeks": {
@@ -339,6 +341,7 @@
         "12": 0,
         "13": 0,
         "14": 0,
+        "15": 3.8,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -1675,28 +1678,29 @@
       }
     },
     {
-      "average": 6.6,
+      "average": 6.7,
       "filename": "derwin-james.php",
-      "games": 4,
+      "games": 5,
       "player_id": 17310,
       "player_name": "Derwin James Jr.",
-      "points": 26.25,
+      "points": 33.25,
       "position_id": "S",
       "team_id": "LAC",
       "weeks": {
         "1": 14.3,
+        "15": 7,
         "2": 6.8,
         "3": 5.3,
         "9": 0
       }
     },
     {
-      "average": 4.2,
+      "average": 3.9,
       "filename": "genesis-smith.php",
-      "games": 13,
+      "games": 14,
       "player_id": 28194,
       "player_name": "Genesis Smith",
-      "points": 54.25,
+      "points": 55,
       "position_id": "S",
       "team_id": "LAC",
       "weeks": {
@@ -1706,6 +1710,7 @@
         "12": 3.8,
         "13": 2.3,
         "14": 6,
+        "15": 0.8,
         "2": 2.3,
         "3": 18.3,
         "4": 1.5,
@@ -1718,10 +1723,10 @@
     {
       "average": 7,
       "filename": "tony-jefferson.php",
-      "games": 13,
+      "games": 14,
       "player_id": 11769,
       "player_name": "Tony Jefferson II",
-      "points": 91,
+      "points": 97.75,
       "position_id": "S",
       "team_id": "LAC",
       "weeks": {
@@ -1731,6 +1736,7 @@
         "12": 7.5,
         "13": 10.5,
         "14": 9.5,
+        "15": 6.8,
         "2": 6.8,
         "3": 8.5,
         "4": 6.3,
@@ -3550,16 +3556,17 @@
       }
     },
     {
-      "average": 0,
+      "average": 1.9,
       "filename": "jalen-stroman.php",
-      "games": 1,
+      "games": 2,
       "player_id": 28557,
       "player_name": "Jalen Stroman",
-      "points": 0,
+      "points": 3.75,
       "position_id": "S",
       "team_id": "SF",
       "weeks": {
-        "14": 0
+        "14": 0,
+        "15": 3.8
       }
     }
   ],

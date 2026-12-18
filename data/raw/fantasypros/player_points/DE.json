@@ -205,12 +205,12 @@
       }
     },
     {
-      "average": 5.8,
+      "average": 6.8,
       "filename": "nick-bosa.php",
-      "games": 8,
+      "games": 9,
       "player_id": 18199,
       "player_name": "Nick Bosa",
-      "points": 46.5,
+      "points": 61.5,
       "position_id": "DE",
       "team_id": "SF",
       "weeks": {
@@ -220,17 +220,18 @@
         "12": 11.8,
         "13": 8,
         "14": 10.3,
+        "15": 15,
         "2": 2.3,
         "9": 4
       }
     },
     {
-      "average": 4.8,
+      "average": 4.6,
       "filename": "keion-white.php",
-      "games": 13,
+      "games": 14,
       "player_id": 25281,
       "player_name": "Keion White",
-      "points": 62.75,
+      "points": 64.25,
       "position_id": "DE",
       "team_id": "SF",
       "weeks": {
@@ -240,6 +241,7 @@
         "12": 10.3,
         "13": 0.8,
         "14": 0,
+        "15": 1.5,
         "2": 8.8,
         "3": 9.5,
         "4": 0.8,
@@ -250,12 +252,12 @@
       }
     },
     {
-      "average": 6.2,
+      "average": 6.5,
       "filename": "osa-odighizuwa.php",
-      "games": 13,
+      "games": 14,
       "player_id": 22816,
       "player_name": "Osa Odighizuwa",
-      "points": 80,
+      "points": 90.75,
       "position_id": "DE",
       "team_id": "SF",
       "weeks": {
@@ -265,6 +267,7 @@
         "12": 19.5,
         "13": 3.8,
         "14": 8.8,
+        "15": 10.8,
         "2": 1.5,
         "3": 2.3,
         "4": 1.5,
@@ -295,12 +298,12 @@
       }
     },
     {
-      "average": 1.6,
+      "average": 1.5,
       "filename": "romello-height.php",
-      "games": 12,
+      "games": 13,
       "player_id": 28052,
       "player_name": "Romello Height",
-      "points": 18.75,
+      "points": 19.5,
       "position_id": "DE",
       "team_id": "SF",
       "weeks": {
@@ -310,6 +313,7 @@
         "12": 0,
         "13": 0,
         "14": 0.8,
+        "15": 0.8,
         "2": 5.5,
         "4": 3,
         "5": 0,
@@ -1703,12 +1707,12 @@
       }
     },
     {
-      "average": 7.5,
+      "average": 7.3,
       "filename": "tuli-tuipulotu.php",
-      "games": 13,
+      "games": 14,
       "player_id": 25364,
       "player_name": "Tuli Tuipulotu",
-      "points": 97,
+      "points": 102.25,
       "position_id": "DE",
       "team_id": "LAC",
       "weeks": {
@@ -1718,6 +1722,7 @@
         "12": 0,
         "13": 1.5,
         "14": 14.8,
+        "15": 5.3,
         "2": 0.8,
         "3": 16.8,
         "4": 21.8,
@@ -2659,12 +2664,12 @@
       }
     },
     {
-      "average": 2.3,
+      "average": 2.1,
       "filename": "caleb-murphy.php",
-      "games": 10,
+      "games": 11,
       "player_id": 25590,
       "player_name": "Caleb Murphy",
-      "points": 22.5,
+      "points": 23.25,
       "position_id": "DE",
       "team_id": "LAC",
       "weeks": {
@@ -2673,6 +2678,7 @@
         "12": 5.5,
         "13": 1.5,
         "14": 5.8,
+        "15": 0.8,
         "3": 0,
         "4": 0,
         "6": 4,

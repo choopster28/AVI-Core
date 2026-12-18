@@ -101,12 +101,12 @@
       }
     },
     {
-      "average": 23.2,
+      "average": 23.3,
       "filename": "brock-purdy.php",
-      "games": 12,
+      "games": 13,
       "player_id": 19797,
       "player_name": "Brock Purdy",
-      "points": 278.96000000000004,
+      "points": 302.54,
       "position_id": "QB",
       "team_id": "SF",
       "weeks": {
@@ -115,6 +115,7 @@
         "11": 22.2,
         "13": 29.3,
         "14": 19.5,
+        "15": 23.6,
         "2": 28.5,
         "3": 31.3,
         "4": 19.6,
@@ -534,12 +535,12 @@
       }
     },
     {
-      "average": 14.2,
+      "average": 14.9,
       "filename": "justin-herbert.php",
-      "games": 12,
+      "games": 13,
       "player_id": 18635,
       "player_name": "Justin Herbert",
-      "points": 170.88000000000005,
+      "points": 193.32000000000005,
       "position_id": "QB",
       "team_id": "LAC",
       "weeks": {
@@ -548,6 +549,7 @@
         "11": 22.4,
         "13": 7,
         "14": 33.6,
+        "15": 22.4,
         "2": 9.9,
         "3": 13.7,
         "4": 11.6,
@@ -921,17 +923,18 @@
       }
     },
     {
-      "average": 4.4,
+      "average": 3.4,
       "filename": "mac-jones.php",
-      "games": 4,
+      "games": 5,
       "player_id": 20156,
       "player_name": "Mac Jones",
-      "points": 17.400000000000002,
+      "points": 17.200000000000003,
       "position_id": "QB",
       "team_id": "SF",
       "weeks": {
         "11": 0.1,
         "12": 17.8,
+        "15": -0.2,
         "2": -0.2,
         "9": -0.3
       }

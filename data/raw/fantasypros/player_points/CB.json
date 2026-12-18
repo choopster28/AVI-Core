@@ -77,10 +77,10 @@
     {
       "average": 1.5,
       "filename": "avery-smith.php",
-      "games": 9,
+      "games": 10,
       "player_id": 28294,
       "player_name": "Avery Smith",
-      "points": 13.5,
+      "points": 15,
       "position_id": "CB",
       "team_id": "LAC",
       "weeks": {
@@ -88,6 +88,7 @@
         "12": 0,
         "13": 6.5,
         "14": 7,
+        "15": 1.5,
         "2": 0,
         "5": 0,
         "7": 0,
@@ -311,12 +312,12 @@
       }
     },
     {
-      "average": 8.3,
+      "average": 8.6,
       "filename": "renardo-green.php",
-      "games": 13,
+      "games": 14,
       "player_id": 26451,
       "player_name": "Renardo Green",
-      "points": 107.75,
+      "points": 119.75,
       "position_id": "CB",
       "team_id": "SF",
       "weeks": {
@@ -326,6 +327,7 @@
         "12": 6.8,
         "13": 3,
         "14": 7.5,
+        "15": 12,
         "2": 2.3,
         "3": 16.5,
         "4": 4.5,
@@ -382,10 +384,10 @@
     {
       "average": 5.8,
       "filename": "upton-stout.php",
-      "games": 12,
+      "games": 13,
       "player_id": 27246,
       "player_name": "Upton Stout",
-      "points": 70,
+      "points": 75.25,
       "position_id": "CB",
       "team_id": "SF",
       "weeks": {
@@ -395,6 +397,7 @@
         "12": 8.8,
         "13": 4.5,
         "14": 14.5,
+        "15": 5.3,
         "2": 11.3,
         "3": 1.5,
         "4": 7.5,
@@ -406,10 +409,10 @@
     {
       "average": 0.4,
       "filename": "siran-neal.php",
-      "games": 13,
+      "games": 14,
       "player_id": 17531,
       "player_name": "Siran Neal",
-      "points": 5.5,
+      "points": 6.25,
       "position_id": "CB",
       "team_id": "SF",
       "weeks": {
@@ -419,6 +422,7 @@
         "12": 0,
         "13": 0,
         "14": 0,
+        "15": 0.8,
         "2": 0,
         "3": 0,
         "4": 4,
@@ -2304,12 +2308,12 @@
       }
     },
     {
-      "average": 7.8,
+      "average": 8,
       "filename": "cam-hart.php",
-      "games": 13,
+      "games": 14,
       "player_id": 26233,
       "player_name": "Cam Hart",
-      "points": 100.75,
+      "points": 112.5,
       "position_id": "CB",
       "team_id": "LAC",
       "weeks": {
@@ -2319,6 +2323,7 @@
         "12": 10.3,
         "13": 11.5,
         "14": 3.8,
+        "15": 11.8,
         "2": 13.3,
         "3": 4.5,
         "4": 4.5,
@@ -2329,12 +2334,12 @@
       }
     },
     {
-      "average": 6.9,
+      "average": 7.3,
       "filename": "elijah-molden.php",
-      "games": 12,
+      "games": 13,
       "player_id": 22742,
       "player_name": "Elijah Molden",
-      "points": 83,
+      "points": 95,
       "position_id": "CB",
       "team_id": "LAC",
       "weeks": {
@@ -2344,6 +2349,7 @@
         "12": 2.3,
         "13": 11.5,
         "14": 9.5,
+        "15": 12,
         "2": 0,
         "4": 8.5,
         "5": 8.3,
@@ -2355,10 +2361,10 @@
     {
       "average": 6.9,
       "filename": "tarheeb-still.php",
-      "games": 11,
+      "games": 12,
       "player_id": 26467,
       "player_name": "Tarheeb Still",
-      "points": 76.25,
+      "points": 83,
       "position_id": "CB",
       "team_id": "LAC",
       "weeks": {
@@ -2366,6 +2372,7 @@
         "10": 10.8,
         "13": 6,
         "14": 6,
+        "15": 6.8,
         "2": 1.5,
         "3": 7.8,
         "4": 4.5,
@@ -2376,12 +2383,12 @@
       }
     },
     {
-      "average": 3.9,
+      "average": 4.4,
       "filename": "donte-jackson.php",
-      "games": 10,
+      "games": 11,
       "player_id": 17507,
       "player_name": "Donte Jackson",
-      "points": 38.75,
+      "points": 48.5,
       "position_id": "CB",
       "team_id": "LAC",
       "weeks": {
@@ -2391,6 +2398,7 @@
         "12": 3.8,
         "13": 0,
         "14": 3.8,
+        "15": 9.8,
         "2": 14,
         "3": 1.5,
         "4": 1.5,
@@ -5077,18 +5085,19 @@
       }
     },
     {
-      "average": 1,
+      "average": 3.1,
       "filename": "nate-hobbs.php",
-      "games": 3,
+      "games": 4,
       "player_id": 23299,
       "player_name": "Nate Hobbs",
-      "points": 3,
+      "points": 12.25,
       "position_id": "CB",
       "team_id": "SF",
       "weeks": {
         "12": 1.5,
         "13": 0,
-        "14": 1.5
+        "14": 1.5,
+        "15": 9.3
       }
     },
     {

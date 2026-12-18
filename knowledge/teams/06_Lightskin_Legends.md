@@ -21,10 +21,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 477.9
-- championship_lineup_c_avi_avg: 59.74
-- offensive_roster_c_avi_sum: 647.9
-- offensive_roster_c_avi_avg: 38.11
+- championship_lineup_c_avi_sum: 478.0
+- championship_lineup_c_avi_avg: 59.75
+- offensive_roster_c_avi_sum: 648.0
+- offensive_roster_c_avi_avg: 38.12
 - offensive_roster_d_avi_sum: 1147.8
 - offensive_roster_d_avi_avg: 67.52
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
@@ -37,7 +37,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: Ladd McConkey | C-AVI: 57.7 | D-AVI: 84.3
 - TE: Kyle Pitts Sr. | C-AVI: 31.5 | D-AVI: 77.0
 - FLEX: Travis Etienne Jr. | C-AVI: 45.3 | D-AVI: 78.9
-- FLEX: Josh Downs | C-AVI: 30.2 | D-AVI: 74.2
+- FLEX: Josh Downs | C-AVI: 30.3 | D-AVI: 74.2
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -172,7 +172,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 25.0
-- Championship AVI (C-AVI, 0-100): 30.2
+- Championship AVI (C-AVI, 0-100): 30.3
 - Dynasty AVI (D-AVI, 0-100): 74.2
 - Projected PPR points: 172.3
 - Category: offense

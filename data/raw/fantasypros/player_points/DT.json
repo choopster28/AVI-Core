@@ -434,12 +434,12 @@
       }
     },
     {
-      "average": 2.5,
+      "average": 2.4,
       "filename": "james-thompson-jr.php",
-      "games": 10,
+      "games": 11,
       "player_id": 28559,
       "player_name": "James Thompson Jr.",
-      "points": 25.25,
+      "points": 26,
       "position_id": "DT",
       "team_id": "SF",
       "weeks": {
@@ -449,6 +449,7 @@
         "12": 5.5,
         "13": 1.5,
         "14": 0,
+        "15": 0.8,
         "2": 2.3,
         "6": 1.5,
         "7": 5.3,
@@ -1331,12 +1332,12 @@
       }
     },
     {
-      "average": 8,
+      "average": 8.2,
       "filename": "deforest-buckner.php",
-      "games": 13,
+      "games": 14,
       "player_id": 15494,
       "player_name": "DeForest Buckner",
-      "points": 104.5,
+      "points": 115.25,
       "position_id": "DT",
       "team_id": "SF",
       "weeks": {
@@ -1346,6 +1347,7 @@
         "12": 19,
         "13": 1.5,
         "14": 5.3,
+        "15": 10.8,
         "2": 12.5,
         "3": 15.3,
         "4": 8.5,
@@ -2244,12 +2246,12 @@
       }
     },
     {
-      "average": 3.8,
+      "average": 3.9,
       "filename": "jamaree-caldwell.php",
-      "games": 12,
+      "games": 13,
       "player_id": 27192,
       "player_name": "Jamaree Caldwell",
-      "points": 45.75,
+      "points": 50.5,
       "position_id": "DT",
       "team_id": "LAC",
       "weeks": {
@@ -2259,6 +2261,7 @@
         "12": 11,
         "13": 2.3,
         "14": 5,
+        "15": 4.8,
         "2": 1.5,
         "3": 0,
         "4": 4.8,
@@ -2268,12 +2271,12 @@
       }
     },
     {
-      "average": 3.8,
+      "average": 4.3,
       "filename": "dalvin-tomlinson.php",
-      "games": 11,
+      "games": 12,
       "player_id": 16645,
       "player_name": "Dalvin Tomlinson",
-      "points": 42.25,
+      "points": 51,
       "position_id": "DT",
       "team_id": "LAC",
       "weeks": {
@@ -2283,6 +2286,7 @@
         "12": 3,
         "13": 2.3,
         "14": 0.8,
+        "15": 8.8,
         "2": 5,
         "5": 0,
         "6": 0,
@@ -2291,12 +2295,12 @@
       }
     },
     {
-      "average": 4.5,
+      "average": 4.8,
       "filename": "teair-tart.php",
-      "games": 13,
+      "games": 14,
       "player_id": 19561,
       "player_name": "Teair Tart",
-      "points": 58.25,
+      "points": 66.75,
       "position_id": "DT",
       "team_id": "LAC",
       "weeks": {
@@ -2306,6 +2310,7 @@
         "12": 12.5,
         "13": 4.8,
         "14": 8.8,
+        "15": 8.5,
         "2": 4.8,
         "3": 0,
         "4": 6,
@@ -2316,12 +2321,12 @@
       }
     },
     {
-      "average": 4.5,
+      "average": 4.3,
       "filename": "akheem-mesidor.php",
-      "games": 12,
+      "games": 13,
       "player_id": 27078,
       "player_name": "Akheem Mesidor",
-      "points": 54.5,
+      "points": 56,
       "position_id": "DT",
       "team_id": "LAC",
       "weeks": {
@@ -2330,6 +2335,7 @@
         "11": 0,
         "13": 0.8,
         "14": 0.8,
+        "15": 1.5,
         "2": 4.3,
         "3": 10.3,
         "4": 6,
@@ -3927,10 +3933,10 @@
     {
       "average": 2.4,
       "filename": "sebastian-valdez.php",
-      "games": 11,
+      "games": 12,
       "player_id": 27802,
       "player_name": "Sebastian Valdez",
-      "points": 26.75,
+      "points": 28.25,
       "position_id": "DT",
       "team_id": "SF",
       "weeks": {
@@ -3939,6 +3945,7 @@
         "12": 1.5,
         "13": 1.5,
         "14": 3.5,
+        "15": 1.5,
         "3": 3,
         "4": 2.3,
         "5": 10.3,
@@ -4338,12 +4345,12 @@
       }
     },
     {
-      "average": 3.1,
+      "average": 3,
       "filename": "mykel-williams.php",
-      "games": 9,
+      "games": 10,
       "player_id": 27013,
       "player_name": "Mykel Williams",
-      "points": 28.25,
+      "points": 29.75,
       "position_id": "DT",
       "team_id": "SF",
       "weeks": {
@@ -4352,6 +4359,7 @@
         "12": 5.5,
         "13": 2.3,
         "14": 0,
+        "15": 1.5,
         "5": 2.3,
         "6": 10.3,
         "7": 2.3,
@@ -4821,16 +4829,17 @@
       }
     },
     {
-      "average": 4.8,
+      "average": 2.8,
       "filename": "mckinnley-jackson.php",
-      "games": 1,
+      "games": 2,
       "player_id": 26128,
       "player_name": "McKinnley Jackson",
-      "points": 4.75,
+      "points": 5.5,
       "position_id": "DT",
       "team_id": "SF",
       "weeks": {
-        "14": 4.8
+        "14": 4.8,
+        "15": 0.8
       }
     },
     {
