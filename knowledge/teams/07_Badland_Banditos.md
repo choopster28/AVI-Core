@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 737531831641128960
 - Division: 3
 - Waiver position: 16
-- Last updated from Sleeper exports: 2026-12-18
+- Last updated from Sleeper exports: 2026-12-19
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 4
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 562.8
-- championship_lineup_c_avi_avg: 70.35
-- offensive_roster_c_avi_sum: 771.2
-- offensive_roster_c_avi_avg: 45.36
-- offensive_roster_d_avi_sum: 1162.1
-- offensive_roster_d_avi_avg: 68.36
+- championship_lineup_c_avi_sum: 570.3
+- championship_lineup_c_avi_avg: 71.29
+- offensive_roster_c_avi_sum: 778.7
+- offensive_roster_c_avi_avg: 45.81
+- offensive_roster_d_avi_sum: 1163.3
+- offensive_roster_d_avi_avg: 68.43
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -35,7 +35,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Emmett Johnson | C-AVI: 51.1 | D-AVI: 77.8
 - WR: Ja'Marr Chase | C-AVI: 94.5 | D-AVI: 98.7
 - WR: Stefon Diggs | C-AVI: 55.7 | D-AVI: 69.5
-- TE: Brock Bowers | C-AVI: 86.3 | D-AVI: 92.1
+- TE: Brock Bowers | C-AVI: 93.8 | D-AVI: 93.3
 - FLEX: Tre Tucker | C-AVI: 49.3 | D-AVI: 66.9
 - FLEX: Caleb Douglas | C-AVI: 43.4 | D-AVI: 70.9
 
@@ -325,8 +325,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 24.0
-- Championship AVI (C-AVI, 0-100): 86.3
-- Dynasty AVI (D-AVI, 0-100): 92.1
+- Championship AVI (C-AVI, 0-100): 93.8
+- Dynasty AVI (D-AVI, 0-100): 93.3
 - Projected PPR points: 226.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
