@@ -1884,14 +1884,6 @@ Retrieval purpose: identify whether a player is rostered or available. For roste
 - Current owner roster ID: 16
 - Team file: 16_Crimson_Tide_Pods.md
 
-## PLAYER LOOKUP: Tyjae Spears
-- Player name: Tyjae Spears
-- Player ID: 9508
-- Position: RB
-- Current owner team: Ravens Regime 
-- Current owner roster ID: 3
-- Team file: 03_Ravens_Regime.md
-
 ## PLAYER LOOKUP: Tyler Allgeier
 - Player name: Tyler Allgeier
 - Player ID: 8132
@@ -3983,6 +3975,15 @@ Retrieval purpose: identify whether a player is rostered or available. For roste
 - NFL team: LAC
 - Championship AVI (C-AVI, 0-100): 0.0
 - Dynasty AVI (D-AVI, 0-100): 31.6
+- Availability: available
+
+## AVAILABLE PLAYER: Tyjae Spears
+- Player name: Tyjae Spears
+- Player ID: 9508
+- Position: RB
+- NFL team: TEN
+- Championship AVI (C-AVI, 0-100): 0.0
+- Dynasty AVI (D-AVI, 0-100): 60.8
 - Availability: available
 
 ## AVAILABLE PLAYER: Tyler Goodson
