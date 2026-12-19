@@ -1,7 +1,43 @@
 {
-  "count": 25,
+  "count": 24,
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-19 14:27:21",
+      "created_formated": "Sat, Dec 19th 2:27pm UTC",
+      "desc": "Patrick Mahomes II (knee/hamstring) is expected to start at quarterback for the Kansas City Chiefs against the New England Patriots Monday night according to Tom Pelissero.",
+      "id": 627798,
+      "impact": "Mahomes II received multiple opinions on a Grade 1 hamstring strain suffered in a loss to the Cincinnati Bengals according to Pelissero, with the superstar quarterback poised to be behind center barring any setbacks against the Patriots Monday night.",
+      "link": "https://www.fantasypros.com/nfl/news/627798/patrick-mahomes-ii-kneehamstring-expected-to-play-monday.php",
+      "player_id": 16413,
+      "sport_id": "NFL",
+      "team_id": "KC",
+      "title": "Patrick Mahomes II (knee/hamstring) expected to play Monday"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-19 14:23:32",
+      "created_formated": "Sat, Dec 19th 2:23pm UTC",
+      "desc": "Zach Charbonnet (knee) has been cleared and will play for the Seattle Seahawks against the Philadelphia Eagles Saturday according to Tom Pelissero.",
+      "id": 627796,
+      "impact": "Charbonnet entered the weekend carrying a questionable designation, but progressed enough to be cleared to take the field. The running back will likely lead the Seattle backfield attack against an inconsistent Philadelphia Eagles defense Saturday.",
+      "link": "https://www.fantasypros.com/nfl/news/627796/zach-charbonnet-knee-will-play-saturday.php",
+      "player_id": 23152,
+      "sport_id": "NFL",
+      "team_id": "SEA",
+      "title": "Zach Charbonnet (knee) will play Saturday"
+    },
     {
       "author": "Ari Koslow",
       "categories": [
@@ -315,24 +351,6 @@
         "News",
         "Injury"
       ],
-      "created": "2026-12-18 22:19:38",
-      "created_formated": "Fri, Dec 18th 10:19pm UTC",
-      "desc": "Patrick Mahomes II was a full participant in practice on Friday. ",
-      "id": 627683,
-      "impact": "Mahomes should remain a borderline QB1/QB2 play for fantasy managers. ",
-      "link": "https://www.fantasypros.com/nfl/news/627683/patrick-mahomes-ii-kneehamstring-logs-full-practice-friday.php",
-      "player_id": 16413,
-      "sport_id": "NFL",
-      "team_id": "KC",
-      "title": "Patrick Mahomes II (knee/hamstring) logs full practice Friday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
       "created": "2026-12-18 22:18:55",
       "created_formated": "Fri, Dec 18th 10:18pm UTC",
       "desc": "Joshua Ezeudu was a full participant in practice on Friday. ",
@@ -415,42 +433,6 @@
       "sport_id": "NFL",
       "team_id": "DEN",
       "title": "Jonathon Cooper (ankle) ruled out for Week 15"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-18 22:12:50",
-      "created_formated": "Fri, Dec 18th 10:12pm UTC",
-      "desc": "Garett Bolles is off the injury report for Sunday's game against the Raiders. ",
-      "id": 627677,
-      "impact": "Bolles was added to the injury report on Friday. He will still be good to go on Sunday. ",
-      "link": "https://www.fantasypros.com/nfl/news/627677/garett-bolles-illness-off-injury-report-week-15.php",
-      "player_id": 16610,
-      "sport_id": "NFL",
-      "team_id": "DEN",
-      "title": "Garett Bolles (illness) off injury report for Week 15"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-18 22:11:50",
-      "created_formated": "Fri, Dec 18th 10:11pm UTC",
-      "desc": "Luke Wattenberg is off the injury report for Sunday's game against the Raiders. ",
-      "id": 627676,
-      "impact": "Wattenberg will be a full-go for the Broncos on Sunday. ",
-      "link": "https://www.fantasypros.com/nfl/news/627676/luke-wattenberg-elbow-off-injury-report-week-15.php",
-      "player_id": 24092,
-      "sport_id": "NFL",
-      "team_id": "DEN",
-      "title": "Luke Wattenberg (elbow) off injury report for Week 15"
     }
   ],
   "public_api": true,
