@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 259.3
-- championship_lineup_c_avi_avg: 32.41
-- offensive_roster_c_avi_sum: 465.2
-- offensive_roster_c_avi_avg: 29.07
-- offensive_roster_d_avi_sum: 1061.8
-- offensive_roster_d_avi_avg: 66.36
+- championship_lineup_c_avi_sum: 262.3
+- championship_lineup_c_avi_avg: 32.79
+- offensive_roster_c_avi_sum: 468.2
+- offensive_roster_c_avi_avg: 29.26
+- offensive_roster_d_avi_sum: 1062.3
+- offensive_roster_d_avi_avg: 66.39
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -36,7 +36,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: Adonai Mitchell | C-AVI: 39.3 | D-AVI: 69.6
 - WR: Omar Cooper Jr. | C-AVI: 36.1 | D-AVI: 73.7
 - TE: AJ Barner | C-AVI: 18.2 | D-AVI: 66.0
-- FLEX: Denzel Boston | C-AVI: 31.5 | D-AVI: 76.4
+- FLEX: Denzel Boston | C-AVI: 34.5 | D-AVI: 76.9
 - FLEX: Quentin Johnston | C-AVI: 25.5 | D-AVI: 67.0
 
 ## Current Roster — All Player Cards
@@ -155,8 +155,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 23.0
-- Championship AVI (C-AVI, 0-100): 31.5
-- Dynasty AVI (D-AVI, 0-100): 76.4
+- Championship AVI (C-AVI, 0-100): 34.5
+- Dynasty AVI (D-AVI, 0-100): 76.9
 - Projected PPR points: 134.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

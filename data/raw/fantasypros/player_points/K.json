@@ -1,12 +1,12 @@
 {
   "players": [
     {
-      "average": 8.2,
+      "average": 8.7,
       "filename": "jason-myers.php",
-      "games": 13,
+      "games": 14,
       "player_id": 14003,
       "player_name": "Jason Myers",
-      "points": 107,
+      "points": 122,
       "position_id": "K",
       "team_id": "SEA",
       "weeks": {
@@ -15,6 +15,7 @@
         "12": 6,
         "13": 13,
         "14": 8,
+        "15": 15,
         "2": 7,
         "3": 9,
         "4": 6,
@@ -119,12 +120,12 @@
       }
     },
     {
-      "average": 9.5,
+      "average": 9.1,
       "filename": "cairo-santos.php",
-      "games": 13,
+      "games": 14,
       "player_id": 13731,
       "player_name": "Cairo Santos",
-      "points": 123,
+      "points": 127,
       "position_id": "K",
       "team_id": "CHI",
       "weeks": {
@@ -133,6 +134,7 @@
         "12": 8,
         "13": 10,
         "14": 14,
+        "15": 4,
         "2": 5,
         "3": 10,
         "4": 11,
@@ -267,12 +269,12 @@
       }
     },
     {
-      "average": 10.6,
+      "average": 10.5,
       "filename": "tyler-bass.php",
-      "games": 13,
+      "games": 14,
       "player_id": 19760,
       "player_name": "Tyler Bass",
-      "points": 138,
+      "points": 147,
       "position_id": "K",
       "team_id": "BUF",
       "weeks": {
@@ -282,6 +284,7 @@
         "12": 11,
         "13": 7,
         "14": 4,
+        "15": 9,
         "2": 5,
         "3": 6,
         "4": 8,
@@ -609,12 +612,12 @@
       }
     },
     {
-      "average": 6.4,
+      "average": 6.3,
       "filename": "jake-elliott.php",
-      "games": 13,
+      "games": 14,
       "player_id": 16540,
       "player_name": "Jake Elliott",
-      "points": 83,
+      "points": 88,
       "position_id": "K",
       "team_id": "PHI",
       "weeks": {
@@ -623,6 +626,7 @@
         "12": 12,
         "13": 8,
         "14": 0,
+        "15": 5,
         "2": 8,
         "3": 1,
         "4": 10,

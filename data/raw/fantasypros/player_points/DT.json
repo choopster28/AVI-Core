@@ -1,12 +1,12 @@
 {
   "players": [
     {
-      "average": 7.4,
+      "average": 7.1,
       "filename": "leonard-williams.php",
-      "games": 11,
+      "games": 12,
       "player_id": 13892,
       "player_name": "Leonard Williams",
-      "points": 81.25,
+      "points": 85.75,
       "position_id": "DT",
       "team_id": "SEA",
       "weeks": {
@@ -14,6 +14,7 @@
         "12": 2.3,
         "13": 4.8,
         "14": 11.8,
+        "15": 4.5,
         "2": 16.5,
         "3": 12.8,
         "4": 0,
@@ -49,12 +50,12 @@
       }
     },
     {
-      "average": 8.8,
+      "average": 9.6,
       "filename": "byron-murphy-ii.php",
-      "games": 13,
+      "games": 14,
       "player_id": 26221,
       "player_name": "Byron Murphy II",
-      "points": 114.25,
+      "points": 134.75,
       "position_id": "DT",
       "team_id": "SEA",
       "weeks": {
@@ -63,6 +64,7 @@
         "12": 6,
         "13": 15,
         "14": 14.3,
+        "15": 20.5,
         "2": 1.5,
         "3": 6.8,
         "4": 8,
@@ -74,17 +76,18 @@
       }
     },
     {
-      "average": 3.1,
+      "average": 2.9,
       "filename": "jarran-reed.php",
-      "games": 10,
+      "games": 11,
       "player_id": 15540,
       "player_name": "Jarran Reed",
-      "points": 31,
+      "points": 31.75,
       "position_id": "DT",
       "team_id": "SEA",
       "weeks": {
         "1": 1.5,
         "10": 0,
+        "15": 0.8,
         "2": 8,
         "3": 5.3,
         "4": 0,
@@ -616,12 +619,12 @@
       }
     },
     {
-      "average": 3.8,
+      "average": 3.9,
       "filename": "james-lynch.php",
-      "games": 12,
+      "games": 13,
       "player_id": 19290,
       "player_name": "James Lynch",
-      "points": 45.5,
+      "points": 51,
       "position_id": "DT",
       "team_id": "CHI",
       "weeks": {
@@ -630,6 +633,7 @@
         "12": 11.8,
         "13": 0,
         "14": 3.8,
+        "15": 5.5,
         "2": 6.8,
         "3": 0.8,
         "5": 6.3,
@@ -640,12 +644,12 @@
       }
     },
     {
-      "average": 3.4,
+      "average": 3.9,
       "filename": "grady-jarrett.php",
-      "games": 13,
+      "games": 14,
       "player_id": 14045,
       "player_name": "Grady Jarrett",
-      "points": 44.25,
+      "points": 55.25,
       "position_id": "DT",
       "team_id": "CHI",
       "weeks": {
@@ -654,6 +658,7 @@
         "12": 7.8,
         "13": 3,
         "14": 7.8,
+        "15": 11,
         "2": 2.3,
         "3": 0.8,
         "4": 2.3,
@@ -667,10 +672,10 @@
     {
       "average": 1.3,
       "filename": "neville-gallimore.php",
-      "games": 13,
+      "games": 14,
       "player_id": 19227,
       "player_name": "Neville Gallimore",
-      "points": 17.5,
+      "points": 18.25,
       "position_id": "DT",
       "team_id": "CHI",
       "weeks": {
@@ -679,6 +684,7 @@
         "12": 0,
         "13": 0,
         "14": 1.5,
+        "15": 0.8,
         "2": 3,
         "3": 1.5,
         "4": 1.5,
@@ -1190,12 +1196,12 @@
       }
     },
     {
-      "average": 5.3,
+      "average": 5.4,
       "filename": "deone-walker.php",
-      "games": 13,
+      "games": 14,
       "player_id": 27014,
       "player_name": "Deone Walker",
-      "points": 69.25,
+      "points": 75.75,
       "position_id": "DT",
       "team_id": "BUF",
       "weeks": {
@@ -1205,6 +1211,7 @@
         "12": 4.5,
         "13": 0.8,
         "14": 7,
+        "15": 6.5,
         "2": 5.3,
         "3": 4.5,
         "4": 5.5,
@@ -1215,12 +1222,12 @@
       }
     },
     {
-      "average": 4.9,
+      "average": 5.3,
       "filename": "ed-oliver.php",
-      "games": 10,
+      "games": 11,
       "player_id": 18202,
       "player_name": "Ed Oliver",
-      "points": 49,
+      "points": 58.5,
       "position_id": "DT",
       "team_id": "BUF",
       "weeks": {
@@ -1230,6 +1237,7 @@
         "12": 1.5,
         "13": 17.8,
         "14": 3,
+        "15": 9.5,
         "3": 1.5,
         "4": 4.3,
         "8": 0,
@@ -1237,12 +1245,12 @@
       }
     },
     {
-      "average": 3.7,
+      "average": 3.5,
       "filename": "dewayne-carter.php",
-      "games": 13,
+      "games": 14,
       "player_id": 26237,
       "player_name": "DeWayne Carter",
-      "points": 48,
+      "points": 49.5,
       "position_id": "DT",
       "team_id": "BUF",
       "weeks": {
@@ -1252,6 +1260,7 @@
         "12": 0.8,
         "13": 11,
         "14": 0,
+        "15": 1.5,
         "2": 1.5,
         "3": 3,
         "4": 5.3,
@@ -1262,12 +1271,12 @@
       }
     },
     {
-      "average": 1.9,
+      "average": 1.8,
       "filename": "greg-gaines.php",
-      "games": 10,
+      "games": 11,
       "player_id": 18558,
       "player_name": "Greg Gaines",
-      "points": 19.25,
+      "points": 20,
       "position_id": "DT",
       "team_id": "BUF",
       "weeks": {
@@ -1275,6 +1284,7 @@
         "11": 0.8,
         "13": 1.5,
         "14": 0,
+        "15": 0.8,
         "2": 0.8,
         "3": 1.5,
         "4": 6.3,
@@ -1284,9 +1294,9 @@
       }
     },
     {
-      "average": 1.5,
+      "average": 1.4,
       "filename": "michael-hoecht.php",
-      "games": 13,
+      "games": 14,
       "player_id": 20024,
       "player_name": "Michael Hoecht",
       "points": 19.75,
@@ -1299,6 +1309,7 @@
         "12": 0,
         "13": 0.8,
         "14": 0,
+        "15": 0,
         "2": 2.8,
         "3": 0,
         "4": 2.3,
@@ -1309,12 +1320,12 @@
       }
     },
     {
-      "average": 2.8,
+      "average": 2.6,
       "filename": "landon-jackson.php",
-      "games": 11,
+      "games": 12,
       "player_id": 26146,
       "player_name": "Landon Jackson",
-      "points": 30.5,
+      "points": 31.25,
       "position_id": "DT",
       "team_id": "BUF",
       "weeks": {
@@ -1323,6 +1334,7 @@
         "11": 2.3,
         "12": 2.3,
         "13": 1.5,
+        "15": 0.8,
         "2": 2.3,
         "3": 5.3,
         "4": 1.5,
@@ -2094,12 +2106,12 @@
       }
     },
     {
-      "average": 13.2,
+      "average": 12.4,
       "filename": "jeffery-simmons.php",
-      "games": 13,
+      "games": 14,
       "player_id": 18207,
       "player_name": "Jeffery Simmons",
-      "points": 171,
+      "points": 174,
       "position_id": "DT",
       "team_id": "CHI",
       "weeks": {
@@ -2108,6 +2120,7 @@
         "12": 6.3,
         "13": 12,
         "14": 9,
+        "15": 3,
         "2": 14.8,
         "3": 20.3,
         "4": 6,
@@ -2887,12 +2900,12 @@
       }
     },
     {
-      "average": 10.9,
+      "average": 10.4,
       "filename": "jalen-carter.php",
-      "games": 13,
+      "games": 14,
       "player_id": 24703,
       "player_name": "Jalen Carter",
-      "points": 141.5,
+      "points": 145.25,
       "position_id": "DT",
       "team_id": "PHI",
       "weeks": {
@@ -2901,6 +2914,7 @@
         "12": 11,
         "13": 21.8,
         "14": 21.5,
+        "15": 3.8,
         "2": 8,
         "3": 6.3,
         "4": 0.8,
@@ -2912,12 +2926,12 @@
       }
     },
     {
-      "average": 3.4,
+      "average": 3.9,
       "filename": "moro-ojomo.php",
-      "games": 13,
+      "games": 14,
       "player_id": 25434,
       "player_name": "Moro Ojomo",
-      "points": 43.75,
+      "points": 54,
       "position_id": "DT",
       "team_id": "PHI",
       "weeks": {
@@ -2926,6 +2940,7 @@
         "12": 1.5,
         "13": 0.8,
         "14": 3.8,
+        "15": 10.3,
         "2": 7,
         "3": 2.3,
         "4": 4.8,
@@ -2937,12 +2952,12 @@
       }
     },
     {
-      "average": 4.1,
+      "average": 3.9,
       "filename": "byron-young.php",
-      "games": 13,
+      "games": 14,
       "player_id": 23786,
       "player_name": "Byron Young",
-      "points": 53.5,
+      "points": 55,
       "position_id": "DT",
       "team_id": "PHI",
       "weeks": {
@@ -2951,6 +2966,7 @@
         "12": 10.5,
         "13": 5.3,
         "14": 4.5,
+        "15": 1.5,
         "2": 0,
         "3": 3,
         "4": 0,
@@ -4699,19 +4715,20 @@
       }
     },
     {
-      "average": 3.7,
+      "average": 4.6,
       "filename": "gabe-hall.php",
-      "games": 4,
+      "games": 5,
       "player_id": 26338,
       "player_name": "Gabe Hall",
-      "points": 14.75,
+      "points": 22.75,
       "position_id": "DT",
       "team_id": "PHI",
       "weeks": {
         "11": 8,
         "12": 0,
         "13": 0,
-        "14": 6.8
+        "14": 6.8,
+        "15": 8
       }
     },
     {
@@ -4818,14 +4835,15 @@
     {
       "average": 1.5,
       "filename": "jayden-loving.php",
-      "games": 1,
+      "games": 2,
       "player_id": 28594,
       "player_name": "Jayden Loving",
-      "points": 1.5,
+      "points": 3,
       "position_id": "DT",
       "team_id": "CHI",
       "weeks": {
-        "14": 1.5
+        "14": 1.5,
+        "15": 1.5
       }
     },
     {

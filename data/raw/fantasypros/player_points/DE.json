@@ -1,12 +1,12 @@
 {
   "players": [
     {
-      "average": 7.1,
+      "average": 6.7,
       "filename": "derick-hall.php",
-      "games": 13,
+      "games": 14,
       "player_id": 24697,
       "player_name": "Derick Hall",
-      "points": 92,
+      "points": 93.5,
       "position_id": "DE",
       "team_id": "SEA",
       "weeks": {
@@ -15,6 +15,7 @@
         "12": 12.5,
         "13": 0,
         "14": 0.8,
+        "15": 1.5,
         "2": 0.8,
         "3": 11,
         "4": 6.3,
@@ -51,12 +52,12 @@
       }
     },
     {
-      "average": 4.4,
+      "average": 4.2,
       "filename": "dante-fowler.php",
-      "games": 13,
+      "games": 14,
       "player_id": 14020,
       "player_name": "Dante Fowler Jr.",
-      "points": 57.75,
+      "points": 59.25,
       "position_id": "DE",
       "team_id": "SEA",
       "weeks": {
@@ -65,6 +66,7 @@
         "12": 4,
         "13": 16.8,
         "14": 11.8,
+        "15": 1.5,
         "2": 0,
         "3": 0,
         "4": 1.5,
@@ -76,12 +78,12 @@
       }
     },
     {
-      "average": 0.8,
+      "average": 1.1,
       "filename": "connor-otoole.php",
-      "games": 10,
+      "games": 11,
       "player_id": 27785,
       "player_name": "Connor O'Toole",
-      "points": 7.75,
+      "points": 11.75,
       "position_id": "DE",
       "team_id": "SEA",
       "weeks": {
@@ -90,6 +92,7 @@
         "12": 0,
         "13": 1.5,
         "14": 0.8,
+        "15": 4,
         "4": 4,
         "5": 0,
         "6": 0.8,
@@ -384,12 +387,12 @@
       }
     },
     {
-      "average": 5.8,
+      "average": 6.7,
       "filename": "montez-sweat.php",
-      "games": 11,
+      "games": 12,
       "player_id": 18213,
       "player_name": "Montez Sweat",
-      "points": 64,
+      "points": 80.75,
       "position_id": "DE",
       "team_id": "CHI",
       "weeks": {
@@ -398,6 +401,7 @@
         "12": 3,
         "13": 7.5,
         "14": 1.5,
+        "15": 16.8,
         "2": 2.3,
         "3": 8,
         "4": 0.8,
@@ -2025,12 +2029,12 @@
       }
     },
     {
-      "average": 8.6,
+      "average": 8,
       "filename": "nolan-smith.php",
-      "games": 12,
+      "games": 13,
       "player_id": 24711,
       "player_name": "Nolan Smith Jr.",
-      "points": 103,
+      "points": 103.75,
       "position_id": "DE",
       "team_id": "PHI",
       "weeks": {
@@ -2039,6 +2043,7 @@
         "12": 0,
         "13": 29.3,
         "14": 5.3,
+        "15": 0.8,
         "2": 12.8,
         "3": 2.3,
         "4": 9.5,
@@ -2073,18 +2078,19 @@
       }
     },
     {
-      "average": 0.6,
+      "average": 0.9,
       "filename": "aj-epenesa.php",
-      "games": 9,
+      "games": 10,
       "player_id": 19204,
       "player_name": "A.J. Epenesa",
-      "points": 5.25,
+      "points": 9.25,
       "position_id": "DE",
       "team_id": "PHI",
       "weeks": {
         "1": 0.8,
         "11": 0,
         "13": 0,
+        "15": 4,
         "2": 0,
         "4": 0,
         "5": 1.5,
@@ -2427,16 +2433,17 @@
       }
     },
     {
-      "average": 0,
+      "average": 2.9,
       "filename": "mike-danna.php",
-      "games": 2,
+      "games": 3,
       "player_id": 19550,
       "player_name": "Mike Danna",
-      "points": 0,
+      "points": 8.75,
       "position_id": "DE",
       "team_id": "BUF",
       "weeks": {
         "14": 0,
+        "15": 8.8,
         "2": 0
       }
     },
@@ -2729,10 +2736,10 @@
     {
       "average": 1.8,
       "filename": "mike-morris.php",
-      "games": 11,
+      "games": 12,
       "player_id": 25454,
       "player_name": "Mike Morris",
-      "points": 20.25,
+      "points": 21.75,
       "position_id": "DE",
       "team_id": "SEA",
       "weeks": {
@@ -2740,6 +2747,7 @@
         "12": 0.8,
         "13": 1.5,
         "14": 5.5,
+        "15": 1.5,
         "3": 0,
         "4": 0,
         "5": 0,
@@ -2909,15 +2917,16 @@
       }
     },
     {
-      "average": 1.5,
+      "average": 1,
       "filename": "keyshawn-james-newby.php",
-      "games": 2,
+      "games": 3,
       "player_id": 28490,
       "player_name": "Keyshawn James-Newby",
       "points": 3,
       "position_id": "DE",
       "team_id": "PHI",
       "weeks": {
+        "15": 0,
         "6": 1.5,
         "7": 1.5
       }
@@ -3019,18 +3028,19 @@
       }
     },
     {
-      "average": 0.4,
+      "average": 0.8,
       "filename": "mason-reiger.php",
-      "games": 4,
+      "games": 5,
       "player_id": 28534,
       "player_name": "Mason Reiger",
-      "points": 1.5,
+      "points": 3.75,
       "position_id": "DE",
       "team_id": "PHI",
       "weeks": {
         "12": 0,
         "13": 0,
         "14": 1.5,
+        "15": 2.3,
         "8": 0
       }
     },

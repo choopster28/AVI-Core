@@ -25,13 +25,13 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - championship_lineup_c_avi_avg: 71.69
 - offensive_roster_c_avi_sum: 724.7
 - offensive_roster_c_avi_avg: 45.29
-- offensive_roster_d_avi_sum: 1116.5
-- offensive_roster_d_avi_avg: 69.78
+- offensive_roster_d_avi_sum: 1116.9
+- offensive_roster_d_avi_avg: 69.81
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Spencer Rattler | C-AVI: 18.7 | D-AVI: 36.0
-- RB: Christian McCaffrey | C-AVI: 95.1 | D-AVI: 94.2
+- RB: Christian McCaffrey | C-AVI: 95.1 | D-AVI: 94.6
 - RB: James Cook III | C-AVI: 87.1 | D-AVI: 94.9
 - WR: CeeDee Lamb | C-AVI: 97.2 | D-AVI: 98.1
 - WR: Chris Olave | C-AVI: 85.9 | D-AVI: 93.6
@@ -105,7 +105,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 30.0
 - Championship AVI (C-AVI, 0-100): 95.1
-- Dynasty AVI (D-AVI, 0-100): 94.2
+- Dynasty AVI (D-AVI, 0-100): 94.6
 - Projected PPR points: 291.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

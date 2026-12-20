@@ -21,11 +21,11 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 1
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 581.4
-- championship_lineup_c_avi_avg: 72.67
-- offensive_roster_c_avi_sum: 678.6
-- offensive_roster_c_avi_avg: 52.20
-- offensive_roster_d_avi_sum: 946.2
+- championship_lineup_c_avi_sum: 557.1
+- championship_lineup_c_avi_avg: 69.64
+- offensive_roster_c_avi_sum: 678.1
+- offensive_roster_c_avi_avg: 52.16
+- offensive_roster_d_avi_sum: 946.1
 - offensive_roster_d_avi_avg: 72.78
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
@@ -35,7 +35,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Tony Pollard | C-AVI: 75.0 | D-AVI: 81.4
 - WR: Amon-Ra St. Brown | C-AVI: 95.2 | D-AVI: 98.5
 - WR: Tee Higgins | C-AVI: 87.5 | D-AVI: 91.6
-- TE: Darren Waller | C-AVI: 37.0 | D-AVI: 54.4
+- TE: Jonnu Smith | C-AVI: 12.7 | D-AVI: 40.3
 - FLEX: Justin Jefferson | C-AVI: 83.5 | D-AVI: 95.1
 - FLEX: Keenan Allen | C-AVI: 43.3 | D-AVI: 53.5
 
@@ -240,8 +240,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 34.0
-- Championship AVI (C-AVI, 0-100): 37.0
-- Dynasty AVI (D-AVI, 0-100): 54.4
+- Championship AVI (C-AVI, 0-100): 36.5
+- Dynasty AVI (D-AVI, 0-100): 54.3
 - Projected PPR points: 122.6
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

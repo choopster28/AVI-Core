@@ -17,12 +17,12 @@
       }
     },
     {
-      "average": 15.4,
+      "average": 15.5,
       "filename": "sam-darnold.php",
-      "games": 10,
+      "games": 11,
       "player_id": 17236,
       "player_name": "Sam Darnold",
-      "points": 154,
+      "points": 170.74,
       "position_id": "QB",
       "team_id": "SEA",
       "weeks": {
@@ -30,6 +30,7 @@
         "12": 17,
         "13": 6.3,
         "14": 29.4,
+        "15": 16.7,
         "3": 29.7,
         "4": 14.3,
         "5": 10.3,
@@ -166,12 +167,12 @@
       }
     },
     {
-      "average": 19.5,
+      "average": 20.7,
       "filename": "caleb-williams.php",
-      "games": 10,
+      "games": 11,
       "player_id": 23084,
       "player_name": "Caleb Williams",
-      "points": 195.02,
+      "points": 227.56,
       "position_id": "QB",
       "team_id": "CHI",
       "weeks": {
@@ -180,6 +181,7 @@
         "12": 25.3,
         "13": 21.2,
         "14": 17.9,
+        "15": 32.5,
         "2": 8.7,
         "6": 16.5,
         "7": 22.1,
@@ -324,12 +326,12 @@
       }
     },
     {
-      "average": 23.7,
+      "average": 24.4,
       "filename": "josh-allen-qb.php",
-      "games": 13,
+      "games": 14,
       "player_id": 17298,
       "player_name": "Josh Allen",
-      "points": 308.53999999999996,
+      "points": 342.08,
       "position_id": "QB",
       "team_id": "BUF",
       "weeks": {
@@ -339,6 +341,7 @@
         "12": 5.5,
         "13": 22.7,
         "14": 36.1,
+        "15": 33.5,
         "2": 40.8,
         "3": 19.5,
         "4": 19.5,
@@ -1239,16 +1242,17 @@
       }
     },
     {
-      "average": 8.5,
+      "average": 7.2,
       "filename": "tanner-mckee.php",
-      "games": 4,
+      "games": 5,
       "player_id": 24740,
       "player_name": "Tanner McKee",
-      "points": 34.00000000000001,
+      "points": 35.760000000000005,
       "position_id": "QB",
       "team_id": "PHI",
       "weeks": {
         "14": 1.9,
+        "15": 1.8,
         "6": 12.6,
         "7": 11.5,
         "8": 8
@@ -1342,12 +1346,12 @@
       }
     },
     {
-      "average": 13.2,
+      "average": 14.8,
       "filename": "joe-milton.php",
-      "games": 5,
+      "games": 6,
       "player_id": 25967,
       "player_name": "Joe Milton III",
-      "points": 65.99999999999999,
+      "points": 88.79999999999998,
       "position_id": "QB",
       "team_id": "PHI",
       "weeks": {
@@ -1355,6 +1359,7 @@
         "12": 31.7,
         "13": 11.8,
         "14": 3,
+        "15": 22.8,
         "9": 13.2
       }
     },
