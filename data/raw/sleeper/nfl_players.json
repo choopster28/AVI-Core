@@ -12011,10 +12011,10 @@
     "hashtag": "#byronyoung-NFL-PHI-94",
     "height": "75",
     "high_school": "West Jones (MS)",
-    "injury_body_part": null,
+    "injury_body_part": "Pectoral",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "50cfb42d-812e-4998-98d5-48b3aabe7026",
     "last_name": "Young",
     "metadata": {
@@ -12022,7 +12022,7 @@
       "genius_id": "1399000",
       "rookie_year": "2023"
     },
-    "news_updated": 1797395407990,
+    "news_updated": 1797726340556,
     "number": 94,
     "oddsjam_id": "D9C6BE46EA5C",
     "opta_id": null,
@@ -15057,7 +15057,7 @@
       "genius_id": "1399231",
       "rookie_year": "2023"
     },
-    "news_updated": 1797642031791,
+    "news_updated": 1797726040336,
     "number": 39,
     "oddsjam_id": "9E6F475FEDD8",
     "opta_id": null,
@@ -17723,7 +17723,7 @@
       "genius_id": "1080103",
       "rookie_year": "2023"
     },
-    "news_updated": 1797623429855,
+    "news_updated": 1797728140799,
     "number": 94,
     "oddsjam_id": "2C16D4114FF6",
     "opta_id": null,
@@ -45258,7 +45258,7 @@
   },
   "11429": {
     "active": true,
-    "age": 26,
+    "age": 27,
     "birth_city": null,
     "birth_country": null,
     "birth_date": "1999-12-20",
@@ -45947,7 +45947,7 @@
       "genius_id": "1401670",
       "rookie_year": "2023"
     },
-    "news_updated": 1797542724053,
+    "news_updated": 1797728140800,
     "number": 42,
     "oddsjam_id": "C92FD917D2BE",
     "opta_id": null,
@@ -53744,10 +53744,10 @@
     "hashtag": "#joemilton-NFL-PHI-14",
     "height": "77",
     "high_school": "Olympia (FL)",
-    "injury_body_part": null,
+    "injury_body_part": "Ankle",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "d7ec199d-ea3d-4f7d-bf55-5cfd2bb810c0",
     "last_name": "Milton",
     "metadata": {
@@ -53755,7 +53755,7 @@
       "genius_id": "1464123",
       "rookie_year": "2024"
     },
-    "news_updated": 1797560723988,
+    "news_updated": 1797727840401,
     "number": 14,
     "oddsjam_id": "0365907C1878",
     "opta_id": null,
@@ -55077,10 +55077,10 @@
     "hashtag": "#willshipley-NFL-PHI-28",
     "height": "71",
     "high_school": "Weddington (NC)",
-    "injury_body_part": null,
+    "injury_body_part": "Oblique",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "87ff24a9-a6e1-475a-b35f-6b03b97125c8",
     "last_name": "Shipley",
     "metadata": {
@@ -55088,7 +55088,7 @@
       "genius_id": "1463977",
       "rookie_year": "2024"
     },
-    "news_updated": 1797562524269,
+    "news_updated": 1797728142012,
     "number": 28,
     "oddsjam_id": "CDD1580AE7C2",
     "opta_id": null,
@@ -55570,7 +55570,7 @@
       "injury_override_regular_2025_9": "Out",
       "rookie_year": "2024"
     },
-    "news_updated": 1797722439988,
+    "news_updated": 1797723339719,
     "number": 7,
     "oddsjam_id": "A45A1C03F17B",
     "opta_id": null,
@@ -58563,7 +58563,7 @@
       "genius_id": "1463963",
       "rookie_year": "2024"
     },
-    "news_updated": 1797635131373,
+    "news_updated": 1797726640632,
     "number": 81,
     "oddsjam_id": "8761214CCFC6",
     "opta_id": null,
@@ -65625,7 +65625,7 @@
   },
   "11734": {
     "active": true,
-    "age": 25,
+    "age": 26,
     "birth_city": null,
     "birth_country": null,
     "birth_date": "2000-12-20",
@@ -65645,10 +65645,10 @@
     "hashtag": "#tyriceknight-NFL-SEA-48",
     "height": "72",
     "high_school": "Lake Gibson (FL)",
-    "injury_body_part": null,
+    "injury_body_part": "Ankle",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "e4976ff9-e1a8-4b44-abd2-503ba3042247",
     "last_name": "Knight",
     "metadata": {
@@ -65656,7 +65656,7 @@
       "genius_id": "1463969",
       "rookie_year": "2024"
     },
-    "news_updated": 1793498427475,
+    "news_updated": 1797726040336,
     "number": 48,
     "oddsjam_id": "8B849E124958",
     "opta_id": null,
@@ -67408,7 +67408,7 @@
     "injury_body_part": "Oblique",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "kalshi_id": "ec4f58db-c6ff-491e-ab1f-43c475246092",
     "last_name": "Booker",
     "metadata": {
@@ -67416,7 +67416,7 @@
       "genius_id": "1463993",
       "rookie_year": "2024"
     },
-    "news_updated": 1797536723561,
+    "news_updated": 1797725740200,
     "number": 94,
     "oddsjam_id": "21091E4C9129",
     "opta_id": null,
@@ -124530,10 +124530,10 @@
     "hashtag": "#tjsanders-NFL-BUF-98",
     "height": "76",
     "high_school": "Marion (SC)",
-    "injury_body_part": null,
+    "injury_body_part": "Coach's Decision",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Out",
     "kalshi_id": "d5b5ddf2-0c5d-467d-8a81-4c2216fe61f1",
     "last_name": "Sanders",
     "metadata": {
@@ -131232,7 +131232,7 @@
       "genius_id": "1485284",
       "rookie_year": "2025"
     },
-    "news_updated": 1797716439270,
+    "news_updated": 1797724539780,
     "number": 33,
     "oddsjam_id": "655775582EF561A9",
     "opta_id": null,
@@ -156313,7 +156313,7 @@
   },
   "13086": {
     "active": true,
-    "age": 25,
+    "age": 26,
     "birth_city": null,
     "birth_country": null,
     "birth_date": "2000-12-20",
@@ -157427,7 +157427,7 @@
       "genius_id": "1502352",
       "rookie_year": "2025"
     },
-    "news_updated": 1795914636067,
+    "news_updated": 1797726640637,
     "number": 82,
     "oddsjam_id": "BB792F4B79CBC0B8",
     "opta_id": null,
@@ -164703,7 +164703,7 @@
       "genius_id": "1504791",
       "rookie_year": "2025"
     },
-    "news_updated": 1794879940219,
+    "news_updated": 1797727840387,
     "number": 49,
     "oddsjam_id": "3C2F9EBD7A8AB811",
     "opta_id": null,
@@ -177683,10 +177683,10 @@
     "hashtag": "#skylerbell-NFL-BUF-13",
     "height": "71",
     "high_school": "Taft (CT)",
-    "injury_body_part": null,
+    "injury_body_part": "Coach's Decision",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Out",
     "kalshi_id": "5314bda8-6538-4aa8-a4c6-11d41dae6f0e",
     "last_name": "Bell",
     "metadata": {
@@ -178805,7 +178805,7 @@
       "rookie_year": "2026",
       "source_id": "3c0051e0-8947-11ec-b2b8-adecafc94fa4"
     },
-    "news_updated": 1797635431165,
+    "news_updated": 1797724240222,
     "number": 34,
     "oddsjam_id": null,
     "opta_id": null,
@@ -184635,10 +184635,10 @@
     "hashtag": "#judebowry-NFL-BUF-74",
     "height": "77",
     "high_school": "St. Francis (MD)",
-    "injury_body_part": null,
+    "injury_body_part": "Coach's Decision",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Out",
     "kalshi_id": "ccfedb5e-580c-4f72-9f06-d7c58c969438",
     "last_name": "Bowry",
     "metadata": {
@@ -185058,10 +185058,10 @@
     "hashtag": "#jalonkilgore-NFL-BUF-29",
     "height": "73",
     "high_school": "Putnam County (GA)",
-    "injury_body_part": null,
+    "injury_body_part": "Coach's Decision",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Out",
     "kalshi_id": "975a8e9d-a80f-4f0a-a309-1772ca16ab79",
     "last_name": "Kilgore",
     "metadata": {
@@ -186983,10 +186983,10 @@
     "hashtag": "#jordanvandenberg-NFL-CHI-96",
     "height": "75",
     "high_school": "Providence (GA)",
-    "injury_body_part": null,
+    "injury_body_part": "Coach's Decision",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Out",
     "kalshi_id": "74289555-f0c5-4764-9372-548487e4404d",
     "last_name": "van den Berg",
     "metadata": {
@@ -189782,7 +189782,7 @@
       "genius_id": "1746588",
       "rookie_year": "2026"
     },
-    "news_updated": 1788309924388,
+    "news_updated": 1797724844131,
     "number": 83,
     "oddsjam_id": "1BDA939AC9BA2A90",
     "opta_id": null,
@@ -198513,10 +198513,10 @@
     "hashtag": "#haydenlarge-NFL-CHI-43",
     "height": "76",
     "high_school": "Unity Christian (MI)",
-    "injury_body_part": "Abdomen",
+    "injury_body_part": null,
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Questionable",
+    "injury_status": null,
     "kalshi_id": "639e4bb0-76f3-4007-a142-a41da30a846e",
     "last_name": "Large",
     "metadata": {
@@ -198524,7 +198524,7 @@
       "genius_id": "1493068",
       "rookie_year": "2026"
     },
-    "news_updated": 1797716739224,
+    "news_updated": 1797725440188,
     "number": 43,
     "oddsjam_id": null,
     "opta_id": null,
@@ -201728,7 +201728,7 @@
       "genius_id": "1499073",
       "rookie_year": "2026"
     },
-    "news_updated": 1797298851803,
+    "news_updated": 1797727240599,
     "number": 86,
     "oddsjam_id": null,
     "opta_id": null,
@@ -210634,7 +210634,7 @@
   },
   "13894": {
     "active": true,
-    "age": 23,
+    "age": 24,
     "birth_city": null,
     "birth_country": null,
     "birth_date": "2002-12-20",
@@ -244836,10 +244836,10 @@
     "hashtag": "#casekeenum-NFL-CHI-11",
     "height": "73",
     "high_school": "Wylie (TX)",
-    "injury_body_part": null,
+    "injury_body_part": "Coach's Decision",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Out",
     "kalshi_id": "cd2cb06c-eff1-41eb-ae1e-3701607ca7d7",
     "last_name": "Keenum",
     "metadata": {
@@ -244847,7 +244847,7 @@
       "genius_id": "757948",
       "rookie_year": "2012"
     },
-    "news_updated": 1797183901494,
+    "news_updated": 1797725440200,
     "number": 11,
     "oddsjam_id": "F3A965513861",
     "opta_id": null,
@@ -394854,7 +394854,7 @@
   },
   "4058": {
     "active": true,
-    "age": 30,
+    "age": 31,
     "birth_city": null,
     "birth_country": null,
     "birth_date": "1995-12-20",
@@ -400816,7 +400816,7 @@
       "genius_id": "999821",
       "rookie_year": "2017"
     },
-    "news_updated": 1797719139522,
+    "news_updated": 1797723939893,
     "number": 34,
     "oddsjam_id": "192F6515EE16",
     "opta_id": null,
@@ -447669,10 +447669,10 @@
     "hashtag": "#saquonbarkley-NFL-PHI-26",
     "height": "72",
     "high_school": "Whitehall (PA)",
-    "injury_body_part": null,
-    "injury_notes": null,
+    "injury_body_part": "Shoulder",
+    "injury_notes": "Stinger",
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Out",
     "kalshi_id": "e29c0914-7743-4abc-af67-b38a4f1cb5eb",
     "last_name": "Barkley",
     "metadata": {
@@ -447680,7 +447680,7 @@
       "genius_id": "1007964",
       "rookie_year": "2018"
     },
-    "news_updated": 1797561024175,
+    "news_updated": 1797724841353,
     "number": 26,
     "oddsjam_id": "08F1CFA81F52",
     "opta_id": null,
@@ -455164,7 +455164,7 @@
   },
   "4981": {
     "active": true,
-    "age": 31,
+    "age": 32,
     "birth_city": null,
     "birth_country": null,
     "birth_date": "1994-12-20",
@@ -518197,7 +518197,7 @@
       "genius_id": "1007235",
       "rookie_year": "2019"
     },
-    "news_updated": 1797120954802,
+    "news_updated": 1797727840387,
     "number": 5,
     "oddsjam_id": "DA0D9C890BB9",
     "opta_id": null,
@@ -576332,7 +576332,7 @@
       "genius_id": "1007135",
       "rookie_year": "2020"
     },
-    "news_updated": 1796683253976,
+    "news_updated": 1797726940336,
     "number": 18,
     "oddsjam_id": "DC98EEE883D3",
     "opta_id": null,
@@ -581067,10 +581067,10 @@
     "hashtag": "#salvonahmed-NFL-CHI-36",
     "height": "71",
     "high_school": "Juanita (WA)",
-    "injury_body_part": null,
+    "injury_body_part": "Coach's Decision",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Out",
     "kalshi_id": "bcea8876-5fa5-4a1b-a7e5-c182a2a2bc35",
     "last_name": "Ahmed",
     "metadata": {
@@ -581078,7 +581078,7 @@
       "genius_id": "1005727",
       "rookie_year": "2020"
     },
-    "news_updated": 1797388806145,
+    "news_updated": 1797725740205,
     "number": 36,
     "oddsjam_id": "998715B4D91F",
     "opta_id": null,
@@ -590939,7 +590939,7 @@
       "genius_id": "1008883",
       "rookie_year": "2020"
     },
-    "news_updated": 1797298551871,
+    "news_updated": 1797726340573,
     "number": 8,
     "oddsjam_id": "178695F24A5F",
     "opta_id": null,
@@ -594328,7 +594328,7 @@
       "genius_id": "1020986",
       "rookie_year": "2020"
     },
-    "news_updated": 1797632731699,
+    "news_updated": 1797724240222,
     "number": 38,
     "oddsjam_id": "BD22B5F28419",
     "opta_id": null,
@@ -621155,10 +621155,10 @@
     "hashtag": "#devontasmith-NFL-PHI-6",
     "height": "72",
     "high_school": "Amite (LA)",
-    "injury_body_part": null,
+    "injury_body_part": "Back",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "4ea5632b-b3a8-48e9-9ce6-685aacb8af32",
     "last_name": "Smith",
     "metadata": {
@@ -621166,7 +621166,7 @@
       "genius_id": "1014929",
       "rookie_year": "2021"
     },
-    "news_updated": 1797561624115,
+    "news_updated": 1797726640628,
     "number": 6,
     "oddsjam_id": "202FEEE3D21E",
     "opta_id": null,
@@ -627598,7 +627598,7 @@
     "injury_body_part": "Knee",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "kalshi_id": "c9791f78-38c8-448d-8e98-72f5c4e9f266",
     "last_name": "Rousseau",
     "metadata": {
@@ -627606,7 +627606,7 @@
       "genius_id": "1073525",
       "rookie_year": "2021"
     },
-    "news_updated": 1797698136989,
+    "news_updated": 1797725140078,
     "number": 15,
     "oddsjam_id": "AEB5561160EE",
     "opta_id": null,
@@ -628644,7 +628644,7 @@
       "genius_id": "1076514",
       "rookie_year": "2021"
     },
-    "news_updated": 1797632730950,
+    "news_updated": 1797727240571,
     "number": 8,
     "oddsjam_id": "7094FB37EB92",
     "opta_id": null,
@@ -665345,7 +665345,7 @@
       "genius_id": "1074825",
       "rookie_year": "2022"
     },
-    "news_updated": 1796678445498,
+    "news_updated": 1797724844119,
     "number": 36,
     "oddsjam_id": "E48539B2A357",
     "opta_id": null,
@@ -669325,7 +669325,7 @@
       "genius_id": "1074970",
       "rookie_year": "2022"
     },
-    "news_updated": 1797297651668,
+    "news_updated": 1797727540389,
     "number": 83,
     "oddsjam_id": "F8EF4A6DA40E",
     "opta_id": null,
@@ -669831,7 +669831,7 @@
   },
   "8261": {
     "active": true,
-    "age": 28,
+    "age": 29,
     "birth_city": null,
     "birth_country": null,
     "birth_date": "1997-12-20",
@@ -670776,7 +670776,7 @@
       "genius_id": "1081518",
       "rookie_year": "2022"
     },
-    "news_updated": 1796181655237,
+    "news_updated": 1797723940140,
     "number": 29,
     "oddsjam_id": "75C1238D810C",
     "opta_id": null,
@@ -722196,10 +722196,10 @@
     "hashtag": "#zachcharbonnet-NFL-SEA-26",
     "height": "73",
     "high_school": "Oaks Christian (CA)",
-    "injury_body_part": null,
+    "injury_body_part": "Concussion",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Out",
     "kalshi_id": "e4f3e4c7-94a3-487f-8ce1-284bb78b1ec4",
     "last_name": "Charbonnet",
     "metadata": {
@@ -722207,7 +722207,7 @@
       "genius_id": "1398978",
       "rookie_year": "2023"
     },
-    "news_updated": 1797715538855,
+    "news_updated": 1797727541785,
     "number": 26,
     "oddsjam_id": "DD41FF156D28",
     "opta_id": null,
@@ -722449,7 +722449,7 @@
       "injury_override_regular_2025_8": "IR",
       "rookie_year": "2023"
     },
-    "news_updated": 1796775937433,
+    "news_updated": 1797725440187,
     "number": 31,
     "oddsjam_id": "68C54A8E27D7",
     "opta_id": null,

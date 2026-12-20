@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 736992907139158016
 - Division: 4
 - Waiver position: 2
-- Last updated from Sleeper exports: 2026-12-19
+- Last updated from Sleeper exports: 2026-12-20
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -23,7 +23,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Raw Team Score Inputs, Not Static Rankings
 - championship_lineup_c_avi_sum: 499.2
 - championship_lineup_c_avi_avg: 62.40
-- offensive_roster_c_avi_sum: 693.8
+- offensive_roster_c_avi_sum: 693.7
 - offensive_roster_c_avi_avg: 40.81
 - offensive_roster_d_avi_sum: 1226.4
 - offensive_roster_d_avi_avg: 72.14
@@ -274,7 +274,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 24.0
-- Championship AVI (C-AVI, 0-100): 25.7
+- Championship AVI (C-AVI, 0-100): 25.6
 - Dynasty AVI (D-AVI, 0-100): 73.0
 - Projected PPR points: 186.2
 - Category: offense
@@ -331,17 +331,17 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Dominic Zvada
-- Player name: Dominic Zvada
-- Player ID: 13833
+### PLAYER: Spencer Shrader
+- Player name: Spencer Shrader
+- Player ID: 12185
 - Current owner team: Mile High Royal Lions
 - Current owner roster ID: 4
 - Position: K
 - Fantasy positions: ['K']
-- NFL team: NYG
+- NFL team: IND
 - Active: True
 - Status: Active
-- Age: 23.0
+- Age: 27.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None

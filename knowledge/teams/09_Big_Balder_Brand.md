@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 863881053000011776
 - Division: 1
 - Waiver position: 12
-- Last updated from Sleeper exports: 2026-12-19
+- Last updated from Sleeper exports: 2026-12-20
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,20 +21,20 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 1
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 559.4
-- championship_lineup_c_avi_avg: 69.92
-- offensive_roster_c_avi_sum: 736.0
-- offensive_roster_c_avi_avg: 43.29
-- offensive_roster_d_avi_sum: 1270.3
-- offensive_roster_d_avi_avg: 74.72
+- championship_lineup_c_avi_sum: 551.9
+- championship_lineup_c_avi_avg: 68.99
+- offensive_roster_c_avi_sum: 720.9
+- offensive_roster_c_avi_avg: 42.41
+- offensive_roster_d_avi_sum: 1267.9
+- offensive_roster_d_avi_avg: 74.58
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: C.J. Stroud | C-AVI: 71.6 | D-AVI: 79.3
 - RB: Chuba Hubbard | C-AVI: 88.3 | D-AVI: 87.9
 - RB: Bhayshul Tuten | C-AVI: 70.5 | D-AVI: 89.2
-- WR: DeVonta Smith | C-AVI: 86.3 | D-AVI: 90.8
 - WR: Nico Collins | C-AVI: 81.4 | D-AVI: 92.7
+- WR: DeVonta Smith | C-AVI: 78.8 | D-AVI: 89.6
 - TE: Tyler Warren | C-AVI: 63.6 | D-AVI: 86.7
 - FLEX: Rashee Rice | C-AVI: 49.1 | D-AVI: 82.6
 - FLEX: Omarion Hampton | C-AVI: 48.6 | D-AVI: 85.8
@@ -87,8 +87,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 26.0
-- Championship AVI (C-AVI, 0-100): 16.4
-- Dynasty AVI (D-AVI, 0-100): 47.9
+- Championship AVI (C-AVI, 0-100): 8.8
+- Dynasty AVI (D-AVI, 0-100): 46.7
 - Projected PPR points: 12.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -212,23 +212,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: DeVonta Smith
-- Player name: DeVonta Smith
-- Player ID: 7525
-- Current owner team: Big Balder Brand
-- Current owner roster ID: 9
-- Position: WR
-- Fantasy positions: ['WR']
-- NFL team: PHI
-- Active: True
-- Status: Active
-- Age: 28.0
-- Championship AVI (C-AVI, 0-100): 86.3
-- Dynasty AVI (D-AVI, 0-100): 90.8
-- Projected PPR points: 229.2
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
 ### PLAYER: Nico Collins
 - Player name: Nico Collins
 - Player ID: 7569
@@ -243,6 +226,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 81.4
 - Dynasty AVI (D-AVI, 0-100): 92.7
 - Projected PPR points: 262.0
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: DeVonta Smith
+- Player name: DeVonta Smith
+- Player ID: 7525
+- Current owner team: Big Balder Brand
+- Current owner roster ID: 9
+- Position: WR
+- Fantasy positions: ['WR']
+- NFL team: PHI
+- Active: True
+- Status: Active
+- Age: 28.0
+- Championship AVI (C-AVI, 0-100): 78.8
+- Dynasty AVI (D-AVI, 0-100): 89.6
+- Projected PPR points: 229.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 

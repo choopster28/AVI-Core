@@ -2919,7 +2919,7 @@
     {
       "cbs_player_id": "26725939",
       "player_age": "26",
-      "player_bye_week": null,
+      "player_bye_week": "7",
       "player_ecr_delta": null,
       "player_eligibility": "RB",
       "player_filename": "jaleel-mclaughlin.php",
@@ -2932,7 +2932,7 @@
       "player_position_id": "RB",
       "player_positions": "RB",
       "player_short_name": "J. McLaughlin",
-      "player_team_id": "FA",
+      "player_team_id": "LAC",
       "player_yahoo_id": "40696",
       "player_yahoo_positions": "RB",
       "pos_rank": "RB105",

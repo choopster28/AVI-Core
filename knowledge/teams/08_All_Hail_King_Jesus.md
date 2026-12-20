@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 736994691492519936
 - Division: 4
 - Waiver position: 4
-- Last updated from Sleeper exports: 2026-12-19
+- Last updated from Sleeper exports: 2026-12-20
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 1
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 583.0
-- championship_lineup_c_avi_avg: 72.88
-- offensive_roster_c_avi_sum: 680.1
-- offensive_roster_c_avi_avg: 52.32
-- offensive_roster_d_avi_sum: 946.5
-- offensive_roster_d_avi_avg: 72.81
+- championship_lineup_c_avi_sum: 581.4
+- championship_lineup_c_avi_avg: 72.67
+- offensive_roster_c_avi_sum: 678.6
+- offensive_roster_c_avi_avg: 52.20
+- offensive_roster_d_avi_sum: 946.2
+- offensive_roster_d_avi_avg: 72.78
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -37,7 +37,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: Tee Higgins | C-AVI: 87.5 | D-AVI: 91.6
 - TE: Darren Waller | C-AVI: 37.0 | D-AVI: 54.4
 - FLEX: Justin Jefferson | C-AVI: 83.5 | D-AVI: 95.1
-- FLEX: Zach Charbonnet | C-AVI: 44.9 | D-AVI: 78.6
+- FLEX: Keenan Allen | C-AVI: 43.3 | D-AVI: 53.5
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -121,8 +121,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 25.0
-- Championship AVI (C-AVI, 0-100): 44.9
-- Dynasty AVI (D-AVI, 0-100): 78.6
+- Championship AVI (C-AVI, 0-100): 43.4
+- Dynasty AVI (D-AVI, 0-100): 78.3
 - Projected PPR points: 67.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

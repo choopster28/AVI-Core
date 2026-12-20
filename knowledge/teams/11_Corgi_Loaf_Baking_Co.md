@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 986498458162970624
 - Division: 3
 - Waiver position: 8
-- Last updated from Sleeper exports: 2026-12-19
+- Last updated from Sleeper exports: 2026-12-20
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 541.4
-- championship_lineup_c_avi_avg: 67.67
-- offensive_roster_c_avi_sum: 726.1
-- offensive_roster_c_avi_avg: 48.41
-- offensive_roster_d_avi_sum: 1137.2
-- offensive_roster_d_avi_avg: 75.81
+- championship_lineup_c_avi_sum: 532.6
+- championship_lineup_c_avi_avg: 66.58
+- offensive_roster_c_avi_sum: 734.8
+- offensive_roster_c_avi_avg: 48.99
+- offensive_roster_d_avi_sum: 1138.6
+- offensive_roster_d_avi_avg: 75.91
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -37,7 +37,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: Malik Nabers | C-AVI: 77.6 | D-AVI: 94.3
 - TE: Trey McBride | C-AVI: 93.2 | D-AVI: 92.7
 - FLEX: DJ Moore | C-AVI: 57.5 | D-AVI: 81.0
-- FLEX: Saquon Barkley | C-AVI: 45.7 | D-AVI: 81.6
+- FLEX: Michael Mayer | C-AVI: 36.9 | D-AVI: 66.7
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -110,6 +110,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
+### PLAYER: Saquon Barkley
+- Player name: Saquon Barkley
+- Player ID: 4866
+- Current owner team: Corgi Loaf Baking Co. 
+- Current owner roster ID: 11
+- Position: RB
+- Fantasy positions: ['RB']
+- NFL team: PHI
+- Active: True
+- Status: Active
+- Age: 29.0
+- Championship AVI (C-AVI, 0-100): 54.4
+- Dynasty AVI (D-AVI, 0-100): 83.0
+- Projected PPR points: 246.7
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
 ### PLAYER: Cam Skattebo
 - Player name: Cam Skattebo
 - Player ID: 12481
@@ -124,23 +141,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 48.7
 - Dynasty AVI (D-AVI, 0-100): 81.1
 - Projected PPR points: 201.2
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Saquon Barkley
-- Player name: Saquon Barkley
-- Player ID: 4866
-- Current owner team: Corgi Loaf Baking Co. 
-- Current owner roster ID: 11
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: PHI
-- Active: True
-- Status: Active
-- Age: 29.0
-- Championship AVI (C-AVI, 0-100): 45.7
-- Dynasty AVI (D-AVI, 0-100): 81.6
-- Projected PPR points: 246.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
