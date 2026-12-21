@@ -9134,10 +9134,11 @@
   {
     "active": true,
     "aliases": [
+      "Pierre Strong",
       "Pierre Strong Jr."
     ],
     "avi_id": "AVI-00008116",
-    "canonical_name": "Pierre Strong Jr.",
+    "canonical_name": "Pierre Strong",
     "match": {
       "confidence": "review",
       "method": "exact_name_position"

@@ -23,10 +23,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Raw Team Score Inputs, Not Static Rankings
 - championship_lineup_c_avi_sum: 553.9
 - championship_lineup_c_avi_avg: 69.24
-- offensive_roster_c_avi_sum: 731.9
-- offensive_roster_c_avi_avg: 43.05
-- offensive_roster_d_avi_sum: 1270.5
-- offensive_roster_d_avi_avg: 74.74
+- offensive_roster_c_avi_sum: 726.5
+- offensive_roster_c_avi_avg: 42.74
+- offensive_roster_d_avi_sum: 1269.5
+- offensive_roster_d_avi_avg: 74.68
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -87,7 +87,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 26.0
-- Championship AVI (C-AVI, 0-100): 8.8
+- Championship AVI (C-AVI, 0-100): 8.9
 - Dynasty AVI (D-AVI, 0-100): 46.7
 - Projected PPR points: 12.4
 - Category: offense
@@ -274,8 +274,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 26.0
-- Championship AVI (C-AVI, 0-100): 14.6
-- Dynasty AVI (D-AVI, 0-100): 42.9
+- Championship AVI (C-AVI, 0-100): 9.1
+- Dynasty AVI (D-AVI, 0-100): 41.9
 - Projected PPR points: 34.8
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

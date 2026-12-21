@@ -1654,12 +1654,12 @@
       }
     },
     {
-      "average": 3.6,
+      "average": 3.9,
       "filename": "andre-cisco.php",
-      "games": 14,
+      "games": 15,
       "player_id": 22715,
       "player_name": "Andre Cisco",
-      "points": 49.75,
+      "points": 57.75,
       "position_id": "S",
       "team_id": "DET",
       "weeks": {
@@ -1669,6 +1669,7 @@
         "12": 6,
         "13": 2.3,
         "14": 3.8,
+        "15": 8,
         "2": 14.8,
         "3": 14.8,
         "4": 0,
@@ -1978,10 +1979,10 @@
     {
       "average": 7.8,
       "filename": "josh-metellus.php",
-      "games": 13,
+      "games": 14,
       "player_id": 19580,
       "player_name": "Joshua Metellus",
-      "points": 101,
+      "points": 109.25,
       "position_id": "S",
       "team_id": "MIN",
       "weeks": {
@@ -1991,6 +1992,7 @@
         "12": 12.8,
         "13": 3,
         "14": 2.3,
+        "15": 8.3,
         "2": 9.8,
         "3": 13.3,
         "4": 7.5,
@@ -2001,12 +2003,12 @@
       }
     },
     {
-      "average": 3.9,
+      "average": 4,
       "filename": "harrison-smith.php",
-      "games": 13,
+      "games": 14,
       "player_id": 11260,
       "player_name": "Harrison Smith",
-      "points": 51,
+      "points": 55.5,
       "position_id": "S",
       "team_id": "MIN",
       "weeks": {
@@ -2016,6 +2018,7 @@
         "12": 1.5,
         "13": 1.5,
         "14": 4.5,
+        "15": 4.5,
         "2": 4.5,
         "3": 1.5,
         "4": 3,
@@ -2775,12 +2778,12 @@
       }
     },
     {
-      "average": 3.9,
+      "average": 3.8,
       "filename": "christian-izien.php",
-      "games": 12,
+      "games": 13,
       "player_id": 25867,
       "player_name": "Christian Izien",
-      "points": 47,
+      "points": 49.25,
       "position_id": "S",
       "team_id": "DET",
       "weeks": {
@@ -2789,6 +2792,7 @@
         "12": 0.8,
         "13": 0,
         "14": 0,
+        "15": 2.3,
         "2": 2.3,
         "3": 24,
         "4": 18.5,
@@ -3496,12 +3500,12 @@
       }
     },
     {
-      "average": 10.5,
+      "average": 11.3,
       "filename": "brian-branch.php",
-      "games": 8,
+      "games": 9,
       "player_id": 25235,
       "player_name": "Brian Branch",
-      "points": 84.25,
+      "points": 102,
       "position_id": "S",
       "team_id": "DET",
       "weeks": {
@@ -3510,6 +3514,7 @@
         "12": 13.3,
         "13": 10.5,
         "14": 20,
+        "15": 17.8,
         "7": 10.3,
         "8": 3.8,
         "9": 8.3
@@ -3589,19 +3594,20 @@
       }
     },
     {
-      "average": 10.4,
+      "average": 8.8,
       "filename": "kerby-joseph.php",
-      "games": 4,
+      "games": 5,
       "player_id": 23800,
       "player_name": "Kerby Joseph",
-      "points": 41.5,
+      "points": 43.75,
       "position_id": "S",
       "team_id": "DET",
       "weeks": {
         "11": 3,
         "12": 10.5,
         "13": 11,
-        "14": 17
+        "14": 17,
+        "15": 2.3
       }
     },
     {

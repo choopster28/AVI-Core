@@ -21,22 +21,21 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 1
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 557.1
-- championship_lineup_c_avi_avg: 69.64
-- offensive_roster_c_avi_sum: 678.1
-- offensive_roster_c_avi_avg: 52.16
-- offensive_roster_d_avi_sum: 946.1
-- offensive_roster_d_avi_avg: 72.78
+- championship_lineup_c_avi_sum: 461.9
+- championship_lineup_c_avi_avg: 65.99
+- offensive_roster_c_avi_sum: 649.6
+- offensive_roster_c_avi_avg: 49.97
+- offensive_roster_d_avi_sum: 941.3
+- offensive_roster_d_avi_avg: 72.41
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Brock Purdy | C-AVI: 80.1 | D-AVI: 86.4
 - RB: D'Andre Swift | C-AVI: 79.8 | D-AVI: 88.1
 - RB: Tony Pollard | C-AVI: 75.0 | D-AVI: 81.4
-- WR: Amon-Ra St. Brown | C-AVI: 95.2 | D-AVI: 98.5
 - WR: Tee Higgins | C-AVI: 87.5 | D-AVI: 91.6
+- WR: Justin Jefferson | C-AVI: 83.5 | D-AVI: 95.1
 - TE: Jonnu Smith | C-AVI: 12.7 | D-AVI: 40.3
-- FLEX: Justin Jefferson | C-AVI: 83.5 | D-AVI: 95.1
 - FLEX: Keenan Allen | C-AVI: 43.3 | D-AVI: 53.5
 
 ## Current Roster — All Player Cards
@@ -144,23 +143,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: INACTIVE_UNRANKED
 
-### PLAYER: Amon-Ra St. Brown
-- Player name: Amon-Ra St. Brown
-- Player ID: 7547
-- Current owner team: All Hail King Jesus
-- Current owner roster ID: 8
-- Position: WR
-- Fantasy positions: ['WR']
-- NFL team: DET
-- Active: True
-- Status: Active
-- Age: 27.0
-- Championship AVI (C-AVI, 0-100): 95.2
-- Dynasty AVI (D-AVI, 0-100): 98.5
-- Projected PPR points: 280.5
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
 ### PLAYER: Tee Higgins
 - Player name: Tee Higgins
 - Player ID: 6801
@@ -192,6 +174,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 83.5
 - Dynasty AVI (D-AVI, 0-100): 95.1
 - Projected PPR points: 250.4
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Amon-Ra St. Brown
+- Player name: Amon-Ra St. Brown
+- Player ID: 7547
+- Current owner team: All Hail King Jesus
+- Current owner roster ID: 8
+- Position: WR
+- Fantasy positions: ['WR']
+- NFL team: DET
+- Active: True
+- Status: Active
+- Age: 27.0
+- Championship AVI (C-AVI, 0-100): 66.7
+- Dynasty AVI (D-AVI, 0-100): 93.7
+- Projected PPR points: 280.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
