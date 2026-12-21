@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 736992907139158016
 - Division: 4
 - Waiver position: 2
-- Last updated from Sleeper exports: 2026-12-20
+- Last updated from Sleeper exports: 2026-12-21
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,23 +21,23 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 499.2
-- championship_lineup_c_avi_avg: 62.40
-- offensive_roster_c_avi_sum: 693.8
-- offensive_roster_c_avi_avg: 40.81
-- offensive_roster_d_avi_sum: 1226.4
-- offensive_roster_d_avi_avg: 72.14
+- championship_lineup_c_avi_sum: 470.0
+- championship_lineup_c_avi_avg: 58.75
+- offensive_roster_c_avi_sum: 674.6
+- offensive_roster_c_avi_avg: 39.68
+- offensive_roster_d_avi_sum: 1223.3
+- offensive_roster_d_avi_avg: 71.96
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Matthew Stafford | C-AVI: 23.8 | D-AVI: 59.9
 - RB: Jahmyr Gibbs | C-AVI: 99.0 | D-AVI: 98.4
 - RB: Jonah Coleman | C-AVI: 69.7 | D-AVI: 86.5
-- WR: Drake London | C-AVI: 85.8 | D-AVI: 95.1
 - WR: Garrett Wilson | C-AVI: 70.5 | D-AVI: 87.7
+- WR: Jakobi Meyers | C-AVI: 58.1 | D-AVI: 75.0
 - TE: Dalton Schultz | C-AVI: 35.2 | D-AVI: 65.4
-- FLEX: Jakobi Meyers | C-AVI: 58.1 | D-AVI: 75.0
 - FLEX: Pat Bryant | C-AVI: 57.1 | D-AVI: 74.9
+- FLEX: Deebo Samuel Sr. | C-AVI: 56.6 | D-AVI: 67.9
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -144,23 +144,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Drake London
-- Player name: Drake London
-- Player ID: 8112
-- Current owner team: Mile High Royal Lions
-- Current owner roster ID: 4
-- Position: WR
-- Fantasy positions: ['WR']
-- NFL team: ATL
-- Active: True
-- Status: Active
-- Age: 25.0
-- Championship AVI (C-AVI, 0-100): 85.8
-- Dynasty AVI (D-AVI, 0-100): 95.1
-- Projected PPR points: 250.2
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
 ### PLAYER: Garrett Wilson
 - Player name: Garrett Wilson
 - Player ID: 8146
@@ -175,6 +158,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 70.5
 - Dynasty AVI (D-AVI, 0-100): 87.7
 - Projected PPR points: 224.9
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Drake London
+- Player name: Drake London
+- Player ID: 8112
+- Current owner team: Mile High Royal Lions
+- Current owner roster ID: 4
+- Position: WR
+- Fantasy positions: ['WR']
+- NFL team: ATL
+- Active: True
+- Status: Active
+- Age: 25.0
+- Championship AVI (C-AVI, 0-100): 66.7
+- Dynasty AVI (D-AVI, 0-100): 92.0
+- Projected PPR points: 250.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -274,7 +274,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 24.0
-- Championship AVI (C-AVI, 0-100): 25.7
+- Championship AVI (C-AVI, 0-100): 25.6
 - Dynasty AVI (D-AVI, 0-100): 73.0
 - Projected PPR points: 186.2
 - Category: offense

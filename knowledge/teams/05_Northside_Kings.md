@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 872351659366539264
 - Division: 1
 - Waiver position: 6
-- Last updated from Sleeper exports: 2026-12-20
+- Last updated from Sleeper exports: 2026-12-21
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 333.9
-- championship_lineup_c_avi_avg: 41.74
-- offensive_roster_c_avi_sum: 429.2
-- offensive_roster_c_avi_avg: 28.61
-- offensive_roster_d_avi_sum: 995.1
-- offensive_roster_d_avi_avg: 66.34
+- championship_lineup_c_avi_sum: 336.9
+- championship_lineup_c_avi_avg: 42.11
+- offensive_roster_c_avi_sum: 432.2
+- offensive_roster_c_avi_avg: 28.81
+- offensive_roster_d_avi_sum: 995.6
+- offensive_roster_d_avi_avg: 66.37
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -35,7 +35,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Tyrone Tracy Jr. | C-AVI: 19.7 | D-AVI: 63.8
 - WR: Khalil Shakir | C-AVI: 54.1 | D-AVI: 71.3
 - WR: Jordan Addison | C-AVI: 23.7 | D-AVI: 73.8
-- TE: T.J. Hockenson | C-AVI: 67.4 | D-AVI: 81.4
+- TE: T.J. Hockenson | C-AVI: 70.4 | D-AVI: 81.9
 - FLEX: Kenyon Sadiq | C-AVI: 21.8 | D-AVI: 74.7
 - FLEX: Xavier Worthy | C-AVI: 21.3 | D-AVI: 67.3
 
@@ -291,8 +291,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 29.0
-- Championship AVI (C-AVI, 0-100): 67.4
-- Dynasty AVI (D-AVI, 0-100): 81.4
+- Championship AVI (C-AVI, 0-100): 70.4
+- Dynasty AVI (D-AVI, 0-100): 81.9
 - Projected PPR points: 155.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

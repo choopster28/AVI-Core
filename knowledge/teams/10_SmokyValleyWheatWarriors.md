@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 308805697879937024
 - Division: 2
 - Waiver position: 15
-- Last updated from Sleeper exports: 2026-12-20
+- Last updated from Sleeper exports: 2026-12-21
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -348,17 +348,17 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Chris Boswell
-- Player name: Chris Boswell
-- Player ID: 1945
+### PLAYER: Trey Smack
+- Player name: Trey Smack
+- Player ID: 13545
 - Current owner team: SmokyValleyWheatWarriors
 - Current owner roster ID: 10
 - Position: K
 - Fantasy positions: ['K']
-- NFL team: PIT
+- NFL team: GB
 - Active: True
 - Status: Active
-- Age: 35.0
+- Age: 23.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None

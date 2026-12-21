@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 1178861684281753600
 - Division: 2
 - Waiver position: 3
-- Last updated from Sleeper exports: 2026-12-20
+- Last updated from Sleeper exports: 2026-12-21
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,18 +21,18 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 262.3
-- championship_lineup_c_avi_avg: 32.79
-- offensive_roster_c_avi_sum: 468.2
-- offensive_roster_c_avi_avg: 29.26
-- offensive_roster_d_avi_sum: 1062.3
-- offensive_roster_d_avi_avg: 66.39
+- championship_lineup_c_avi_sum: 257.8
+- championship_lineup_c_avi_avg: 32.23
+- offensive_roster_c_avi_sum: 463.7
+- offensive_roster_c_avi_avg: 28.98
+- offensive_roster_d_avi_sum: 1061.6
+- offensive_roster_d_avi_avg: 66.35
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Caleb Williams | C-AVI: 71.2 | D-AVI: 85.5
 - RB: J.K. Dobbins | C-AVI: 21.8 | D-AVI: 63.5
-- RB: Jaylen Wright | C-AVI: 15.7 | D-AVI: 59.1
+- RB: Jaylen Wright | C-AVI: 11.2 | D-AVI: 58.4
 - WR: Adonai Mitchell | C-AVI: 39.3 | D-AVI: 69.6
 - WR: Omar Cooper Jr. | C-AVI: 36.1 | D-AVI: 73.7
 - TE: AJ Barner | C-AVI: 18.2 | D-AVI: 66.0
@@ -104,8 +104,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 23.0
-- Championship AVI (C-AVI, 0-100): 15.7
-- Dynasty AVI (D-AVI, 0-100): 59.1
+- Championship AVI (C-AVI, 0-100): 11.2
+- Dynasty AVI (D-AVI, 0-100): 58.4
 - Projected PPR points: 44.1
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

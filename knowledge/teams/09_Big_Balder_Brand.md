@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 863881053000011776
 - Division: 1
 - Waiver position: 12
-- Last updated from Sleeper exports: 2026-12-20
+- Last updated from Sleeper exports: 2026-12-21
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 1
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 551.9
-- championship_lineup_c_avi_avg: 68.99
-- offensive_roster_c_avi_sum: 721.0
-- offensive_roster_c_avi_avg: 42.41
-- offensive_roster_d_avi_sum: 1268.7
-- offensive_roster_d_avi_avg: 74.63
+- championship_lineup_c_avi_sum: 553.9
+- championship_lineup_c_avi_avg: 69.24
+- offensive_roster_c_avi_sum: 731.9
+- offensive_roster_c_avi_avg: 43.05
+- offensive_roster_d_avi_sum: 1270.5
+- offensive_roster_d_avi_avg: 74.74
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -35,7 +35,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Bhayshul Tuten | C-AVI: 70.5 | D-AVI: 89.6
 - WR: Nico Collins | C-AVI: 81.4 | D-AVI: 92.7
 - WR: DeVonta Smith | C-AVI: 78.8 | D-AVI: 89.6
-- TE: Tyler Warren | C-AVI: 63.6 | D-AVI: 86.7
+- TE: Tyler Warren | C-AVI: 65.6 | D-AVI: 87.0
 - FLEX: Rashee Rice | C-AVI: 49.1 | D-AVI: 82.6
 - FLEX: Omarion Hampton | C-AVI: 48.6 | D-AVI: 86.2
 
@@ -70,8 +70,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 26.0
-- Championship AVI (C-AVI, 0-100): 46.2
-- Dynasty AVI (D-AVI, 0-100): 78.9
+- Championship AVI (C-AVI, 0-100): 55.2
+- Dynasty AVI (D-AVI, 0-100): 80.4
 - Projected PPR points: 308.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -87,7 +87,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 26.0
-- Championship AVI (C-AVI, 0-100): 8.9
+- Championship AVI (C-AVI, 0-100): 8.8
 - Dynasty AVI (D-AVI, 0-100): 46.7
 - Projected PPR points: 12.4
 - Category: offense
@@ -308,8 +308,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 24.0
-- Championship AVI (C-AVI, 0-100): 63.6
-- Dynasty AVI (D-AVI, 0-100): 86.7
+- Championship AVI (C-AVI, 0-100): 65.6
+- Dynasty AVI (D-AVI, 0-100): 87.0
 - Projected PPR points: 201.1
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
