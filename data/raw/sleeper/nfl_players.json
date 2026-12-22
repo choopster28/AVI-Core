@@ -2434,7 +2434,7 @@
       "genius_id": "1399234",
       "rookie_year": "2023"
     },
-    "news_updated": 1795499723471,
+    "news_updated": 1797968747079,
     "number": 31,
     "oddsjam_id": "95DB319D1946",
     "opta_id": null,
@@ -54306,10 +54306,10 @@
     "metadata": {
       "channel_id": "1113708795525099520",
       "genius_id": "1463678",
-      "injury_return_date": "2027-01-03",
+      "injury_return_date": "2027-01-10",
       "rookie_year": "2024"
     },
-    "news_updated": 1797960006061,
+    "news_updated": 1797968747098,
     "number": 10,
     "oddsjam_id": "6D0BFFA64D78",
     "opta_id": null,
@@ -69159,15 +69159,16 @@
     "hashtag": "#cedricjohnson-NFL-CIN-52",
     "height": "75",
     "high_school": "Davidson (AL)",
-    "injury_body_part": null,
+    "injury_body_part": "Undisclosed",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Out",
     "kalshi_id": "fa620b5e-ab07-4565-939e-588214da4540",
     "last_name": "Johnson",
     "metadata": {
       "channel_id": "1113708805343965184",
       "genius_id": "1021051",
+      "injury_return_date": "2026-12-31",
       "rookie_year": "2024"
     },
     "news_updated": 1794144018079,
@@ -100643,13 +100644,13 @@
     "injury_body_part": "Neck",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "kalshi_id": "1a770078-bfe7-41e0-805d-a33a3be05b14",
     "last_name": "Bozeman",
     "metadata": {
       "channel_id": "1113708749853323264",
       "genius_id": "1483126",
-      "injury_return_date": "2026-12-26",
+      "injury_return_date": "2026-12-31",
       "rookie_year": "2024"
     },
     "news_updated": 1797877859713,
@@ -118986,7 +118987,7 @@
       "rookie_year": "2025",
       "source_id": "2fcac8b2-522e-4da1-8f8a-e2d14333f7ab"
     },
-    "news_updated": 1797961506593,
+    "news_updated": 1797968446507,
     "number": 32,
     "oddsjam_id": "E55F1CC467FCBE9A",
     "opta_id": null,
@@ -131881,7 +131882,7 @@
       "genius_id": "1500811",
       "rookie_year": "2025"
     },
-    "news_updated": 1797842155481,
+    "news_updated": 1797968146492,
     "number": 4,
     "oddsjam_id": "08365AC19CE59ADA",
     "opta_id": null,
@@ -176933,7 +176934,7 @@
       "rookie_year": "2026",
       "source_id": "07c04280-a70c-11ed-9c28-875d22de9ca9"
     },
-    "news_updated": 1797961207516,
+    "news_updated": 1797968147249,
     "number": 53,
     "oddsjam_id": null,
     "opta_id": null,
@@ -215831,7 +215832,7 @@
     "first_name": "Jacob",
     "full_name": "Jacob Rizy",
     "gsis_id": null,
-    "hashtag": "#jacobrizy-NFL-FA-69",
+    "hashtag": "#jacobrizy-NFL-CHI-69",
     "height": "77",
     "high_school": "Staples (CT)",
     "injury_body_part": null,
@@ -215866,7 +215867,7 @@
     "stats_id": null,
     "status": "Active",
     "swish_id": null,
-    "team": null,
+    "team": "CHI",
     "team_abbr": null,
     "team_changed_at": null,
     "weight": "306",
@@ -402595,7 +402596,7 @@
       "injury_return_date": "2027-02-15",
       "rookie_year": "2017"
     },
-    "news_updated": 1797961207506,
+    "news_updated": 1797967846923,
     "number": 90,
     "oddsjam_id": "E21791501794",
     "opta_id": null,
@@ -571728,7 +571729,7 @@
       "injury_return_date": "2026-12-26",
       "rookie_year": "2020"
     },
-    "news_updated": 1797964206369,
+    "news_updated": 1797966646686,
     "number": 9,
     "oddsjam_id": "26DF8843FD11",
     "opta_id": null,
@@ -600642,7 +600643,7 @@
       "injury_return_date": "2026-12-27",
       "rookie_year": "2020"
     },
-    "news_updated": 1797911401702,
+    "news_updated": 1797966946776,
     "number": 44,
     "oddsjam_id": "F0759E00A8F8",
     "opta_id": null,
@@ -716984,7 +716985,7 @@
       "injury_return_date": "2026-12-26",
       "rookie_year": "2023"
     },
-    "news_updated": 1797963006970,
+    "news_updated": 1797966946453,
     "number": 30,
     "oddsjam_id": "584E3945E8BF",
     "opta_id": null,
