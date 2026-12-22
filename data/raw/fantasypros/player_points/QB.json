@@ -766,12 +766,12 @@
       }
     },
     {
-      "average": 18.8,
+      "average": 17.9,
       "filename": "patrick-mahomes.php",
-      "games": 13,
+      "games": 14,
       "player_id": 16413,
       "player_name": "Patrick Mahomes II",
-      "points": 244.63999999999996,
+      "points": 251.09999999999997,
       "position_id": "QB",
       "team_id": "KC",
       "weeks": {
@@ -781,6 +781,7 @@
         "12": 7.2,
         "13": 15.2,
         "14": 15.9,
+        "15": 6.5,
         "2": 29,
         "3": 16.9,
         "4": 17,
@@ -1063,12 +1064,12 @@
       }
     },
     {
-      "average": 8.8,
+      "average": 9.9,
       "filename": "tommy-devito.php",
-      "games": 6,
+      "games": 7,
       "player_id": 25746,
       "player_name": "Tommy DeVito",
-      "points": 52.62,
+      "points": 69.02,
       "position_id": "QB",
       "team_id": "NE",
       "weeks": {
@@ -1076,6 +1077,7 @@
         "12": 15.7,
         "13": 21.7,
         "14": 4.8,
+        "15": 16.4,
         "3": 1.4,
         "9": 0.8
       }
@@ -1600,14 +1602,28 @@
     {
       "average": 0,
       "filename": "matthew-caldwell.php",
-      "games": 1,
+      "games": 2,
       "player_id": 28514,
       "player_name": "Matthew Caldwell",
       "points": 0,
       "position_id": "QB",
       "team_id": "LAR",
       "weeks": {
-        "14": 0
+        "14": 0,
+        "15": 0
+      }
+    },
+    {
+      "average": 0,
+      "filename": "clayton-tune.php",
+      "games": 1,
+      "player_id": 25227,
+      "player_name": "Clayton Tune",
+      "points": 0,
+      "position_id": "QB",
+      "team_id": "BUF",
+      "weeks": {
+        "15": 0
       }
     }
   ],

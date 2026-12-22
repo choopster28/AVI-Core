@@ -30,7 +30,11 @@
     },
     "stats_week_15": {
       "status": "sleeper",
-      "valid_players": 391
+      "valid_players": 394
+    },
+    "stats_week_16": {
+      "reason": "ValueError",
+      "status": "fantasypros_fallback"
     },
     "stats_week_2": {
       "status": "sleeper",

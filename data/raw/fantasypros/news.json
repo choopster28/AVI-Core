@@ -3,454 +3,450 @@
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
     {
-      "author": "Garrett Ball",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
-        "Results"
+        "Injury"
       ],
-      "created": "2026-12-22 02:56:11",
-      "created_formated": "Tue, Dec 22nd 2:56am UTC",
-      "desc": "The Houston Texans' D/ST picked up a sack and an interception in the team's 16-10 loss to the Jaguars on Sunday.",
-      "id": 628396,
-      "impact": "The Texans' defense largely held their ground on Sunday, but were put in difficult situations due to offensive turnovers leading to short fields and quick points by the Jaguars' offense. They will look to keep up the pressure and notch a win against the Eagles on Thursday.",
-      "link": "https://www.fantasypros.com/nfl/news/628396/houston-texans-dst-contain-jags-offense-despite-loss.php",
-      "player_id": 8120,
+      "created": "2026-12-22 17:38:53",
+      "created_formated": "Tue, Dec 22nd 5:38pm UTC",
+      "desc": "The Colts placed DT Grover Stewart on injured reserve. ",
+      "id": 628526,
+      "impact": "Stewart will miss the rest of the season after suffering a calf injury. ",
+      "link": "https://www.fantasypros.com/nfl/news/628526/grover-stewart-calf-placed-on-ir.php",
+      "player_id": 16580,
+      "sport_id": "NFL",
+      "team_id": "IND",
+      "title": "Grover Stewart (calf) placed on IR"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-22 17:37:48",
+      "created_formated": "Tue, Dec 22nd 5:37pm UTC",
+      "desc": "The Colts placed LB CJ Allen on injured reserve. ",
+      "id": 628525,
+      "impact": "Allen will be sidelined for the rest of the season. ",
+      "link": "https://www.fantasypros.com/nfl/news/628525/cj-allen-hamstring-placed-on-ir.php",
+      "player_id": 27970,
+      "sport_id": "NFL",
+      "team_id": "IND",
+      "title": "CJ Allen (hamstring) placed on IR"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-22 17:34:37",
+      "created_formated": "Tue, Dec 22nd 5:34pm UTC",
+      "desc": "Tommy Togiai did not practice on Tuesday. ",
+      "id": 628524,
+      "impact": "Togiai remains uncertain heading into Thursday's game against the Eagles. ",
+      "link": "https://www.fantasypros.com/nfl/news/628524/tommy-togiai-hip-not-practicing-tuesday.php",
+      "player_id": 22784,
       "sport_id": "NFL",
       "team_id": "HOU",
-      "title": "Houston Texans D/ST contain Jags offense despite loss"
+      "title": "Tommy Togiai (hip) not practicing Tuesday "
     },
     {
-      "author": "Garrett Ball",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
-        "Results"
+        "Injury"
       ],
-      "created": "2026-12-22 02:52:31",
-      "created_formated": "Tue, Dec 22nd 2:52am UTC",
-      "desc": "Ka'imi Fairbairn hit his only field goal attempt and made his only PAT in the Texans' 16-10 loss to the Jaguars on Sunday.",
-      "id": 628395,
-      "impact": "Fairbairn has seen his kicking points go from 14, to 4, 13, and back to 4 in his last four games. It appears he could be in a bounce-back spot on Thursday night against a struggling Eagles defense, keeping up the pattern he has going.",
-      "link": "https://www.fantasypros.com/nfl/news/628395/kaimi-fairbairn-quiet-loss-to-jaguars.php",
-      "player_id": 15756,
+      "created": "2026-12-22 17:33:41",
+      "created_formated": "Tue, Dec 22nd 5:33pm UTC",
+      "desc": "Ed Ingram is not practicing on Tuesday. ",
+      "id": 628523,
+      "impact": "Ingram remains uncertain heading into Thursday's game against the Eagles. ",
+      "link": "https://www.fantasypros.com/nfl/news/628523/ed-ingram-ankle-not-practicing-tuesday.php",
+      "player_id": 23810,
       "sport_id": "NFL",
       "team_id": "HOU",
-      "title": "Ka'imi Fairbairn quiet in loss to Jaguars"
+      "title": "Ed Ingram (ankle) not practicing Tuesday "
     },
     {
-      "author": "Garrett Ball",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
-        "Results"
+        "Injury"
       ],
-      "created": "2026-12-22 02:50:21",
-      "created_formated": "Tue, Dec 22nd 2:50am UTC",
-      "desc": "Dalton Schultz caught five of eight targets in the Texans' 16-10 loss to the Jaguars on Sunday.",
-      "id": 628394,
-      "impact": "Schultz has 15 targets over the last two games, but only 67 yards to show for it. He's been a low-ceiling option at tight end for the majority of this year, with his 140-yard outburst in Week 2 feeling like it was in a different lifetime. It will be tough starting him even against the Eagles in Week 16. ",
-      "link": "https://www.fantasypros.com/nfl/news/628394/dalton-schultz-snags-five-passes-loss-to-jacksonville.php",
-      "player_id": 17349,
+      "created": "2026-12-22 17:32:53",
+      "created_formated": "Tue, Dec 22nd 5:32pm UTC",
+      "desc": "Marlin Klein is not practicing on Tuesday. ",
+      "id": 628522,
+      "impact": "Klein remains uncertain heading into Thursday's game against the Eagles. ",
+      "link": "https://www.fantasypros.com/nfl/news/628522/marlin-klein-concussion-not-practicing-tuesday.php",
+      "player_id": 28157,
       "sport_id": "NFL",
       "team_id": "HOU",
-      "title": "Dalton Schultz snags five passes in loss to Jacksonville"
+      "title": "Marlin Klein (concussion) not practicing Tuesday "
     },
     {
-      "author": "Garrett Ball",
+      "author": "Ari Koslow",
       "categories": [
         "Commentary",
         "News",
-        "Results"
+        "Injury"
       ],
-      "created": "2026-12-22 02:43:48",
-      "created_formated": "Tue, Dec 22nd 2:43am UTC",
-      "desc": "Tank Dell caught five of seven targets for 68 yards in the Texans' 16-10 loss to the Jaguars on Sunday.",
-      "id": 628393,
-      "impact": "Dell led the Texans in receiving yards, putting up 11.8 PPR points in the process, not bad for a flex option. He's been a bit up and down in the last month, with two games of 60+ yards and two below 30. He's a boom-bust option for fantasy, but is a decent option against the Eagles' struggling defense on Thursday,",
-      "link": "https://www.fantasypros.com/nfl/news/628393/tank-dell-leads-texans-wrs-loss-to-jaguars.php",
-      "player_id": 25361,
+      "created": "2026-12-22 17:32:14",
+      "created_formated": "Tue, Dec 22nd 5:32pm UTC",
+      "desc": "Henry To'oTo'o is not practicing on Tuesday. ",
+      "id": 628521,
+      "impact": "To'oTo'o remains uncertain heading into Thursday's game against the Eagles. ",
+      "link": "https://www.fantasypros.com/nfl/news/628521/henry-tootoo-handshoulder-not-practicing-tuesday.php",
+      "player_id": 23766,
       "sport_id": "NFL",
       "team_id": "HOU",
-      "title": "Tank Dell leads Texans WRs in loss to Jaguars"
+      "title": "Henry To'oTo'o (hand/shoulder) not practicing Tuesday "
     },
     {
-      "author": "Garrett Ball",
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-22 17:28:23",
+      "created_formated": "Tue, Dec 22nd 5:28pm UTC",
+      "desc": "Colts coach Shane Steichen said Alec Pierce will not return to practice this week. ",
+      "id": 628520,
+      "impact": "Pierce remains unlikely to return at this point in the season. ",
+      "link": "https://www.fantasypros.com/nfl/news/628520/alec-pierce-heel-will-not-practice-this-week.php",
+      "player_id": 23791,
+      "sport_id": "NFL",
+      "team_id": "IND",
+      "title": "Alec Pierce (heel) will not practice this week"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-22 17:19:47",
+      "created_formated": "Tue, Dec 22nd 5:19pm UTC",
+      "desc": "Lions coach Dan Campbell said Sione Vaki has cleared concussion protocol. ",
+      "id": 628519,
+      "impact": "Vaki will return to a backup role in the Lions backfield behind Jahmyr Gibbs. ",
+      "link": "https://www.fantasypros.com/nfl/news/628519/sione-vaki-clears-concussion-protocol.php",
+      "player_id": 26309,
+      "sport_id": "NFL",
+      "team_id": "DET",
+      "title": "Sione Vaki clears concussion protocol "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-22 17:18:23",
+      "created_formated": "Tue, Dec 22nd 5:18pm UTC",
+      "desc": "Lions coach Dan Campbell said he's not sure if Isiah Pacheco's ankle injury will clear up in time for Week 16. ",
+      "id": 628518,
+      "impact": "Pacheco remains week-to-week. ",
+      "link": "https://www.fantasypros.com/nfl/news/628518/isiah-pacheco-ankle-uncertain-week-16.php",
+      "player_id": 24333,
+      "sport_id": "NFL",
+      "team_id": "DET",
+      "title": "Isiah Pacheco (ankle) uncertain for Week 16"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-22 17:13:14",
+      "created_formated": "Tue, Dec 22nd 5:13pm UTC",
+      "desc": "Giants CB Paulson Adebo has a shoulder injury. ",
+      "id": 628517,
+      "impact": "Adebo is undergoing further testing to determine the extent of the injury. Duggan notes that it is not believed to be season-ending and there's a chance he may not miss time. ",
+      "link": "https://www.fantasypros.com/nfl/news/628517/paulson-adebo-dealing-with-shoulder-injury.php",
+      "player_id": 19237,
+      "sport_id": "NFL",
+      "team_id": "NYG",
+      "title": "Paulson Adebo dealing with shoulder injury"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-22 17:10:54",
+      "created_formated": "Tue, Dec 22nd 5:10pm UTC",
+      "desc": "The Colts signed K Spencer Shrader to a three-year, $15.6 million contract extension.",
+      "id": 628516,
+      "impact": "Shrader remains one of the most reliable kickers in football. The deal makes him the tenth highest paid kicker in the NFL. ",
+      "link": "https://www.fantasypros.com/nfl/news/628516/spencer-shrader-signs-three-year-extension-with-colts.php",
+      "player_id": 26763,
+      "sport_id": "NFL",
+      "team_id": "IND",
+      "title": "Spencer Shrader signs three-year extension with Colts"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-22 17:09:16",
+      "created_formated": "Tue, Dec 22nd 5:09pm UTC",
+      "desc": "The Ravens placed WR Rashod Bateman on the commissioner's exempt list.",
+      "id": 628515,
+      "impact": "Bateman was indicted in a domestic violence case involving the mother of his child last week. He can't practice with the team or attend games while on the list.",
+      "link": "https://www.fantasypros.com/nfl/news/628515/rashod-bateman-placed-on-commissioners-exempt-list.php",
+      "player_id": 19794,
+      "sport_id": "NFL",
+      "team_id": "BAL",
+      "title": "Rashod Bateman placed on commissioner's exempt list"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-22 17:07:11",
+      "created_formated": "Tue, Dec 22nd 5:07pm UTC",
+      "desc": "Daniel Jones will start in Week 16 against the Buccaneers. ",
+      "id": 628514,
+      "impact": "The Falcons will turn to their fourth quarterback this season despite Andy Dalton leading the team to a win last week. Palmer notes that Jones \"has a chance to be a part of Atlanta's plans in 2027 and now the staff is going to get a look at him on the field.\" ",
+      "link": "https://www.fantasypros.com/nfl/news/628514/daniel-jones-to-start-falcons-week-16.php",
+      "player_id": 18232,
+      "sport_id": "NFL",
+      "team_id": "ATL",
+      "title": "Daniel Jones to start for Falcons in Week 16"
+    },
+    {
+      "author": "Nate Miller",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-22 15:57:36",
+      "created_formated": "Tue, Dec 22nd 3:57pm UTC",
+      "desc": "Chase Brown (ankle) in doubt for Sunday's game against the Colts. ",
+      "id": 628502,
+      "impact": "Brown sustained an ankle sprain in this past Sunday's game against the Panthers. He seems unlikely to play in Week 16, but the injury is not considered long-term. Samaje Perine would run as the Bengals' RB1 if Brown sits out. ",
+      "link": "https://www.fantasypros.com/nfl/news/628502/chase-brown-ankle-status-week-16-doubt.php",
+      "player_id": 25324,
+      "sport_id": "NFL",
+      "team_id": "CIN",
+      "title": "Chase Brown (ankle) status for Week 16 in doubt"
+    },
+    {
+      "author": "Nate Miller",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-22 15:35:02",
+      "created_formated": "Tue, Dec 22nd 3:35pm UTC",
+      "desc": "Darius Slayton came to terms with the Vikings on Tuesday. ",
+      "id": 628494,
+      "impact": "Slayton had a visit with the Vikings last week, and he'll join to team at practice some point soon. The seven-year vet spent some time with the Colts earlier this season, but never got on the field. Slayton went over 500 receiving yards each of the last four seasons with the Giants. ",
+      "link": "https://www.fantasypros.com/nfl/news/628494/darius-slayton-signs-with-vikings.php",
+      "player_id": 18706,
+      "sport_id": "NFL",
+      "team_id": "FA",
+      "title": "Darius Slayton signs with Vikings "
+    },
+    {
+      "author": "Nate Miller",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury",
+        "Breaking"
+      ],
+      "created": "2026-12-22 15:04:08",
+      "created_formated": "Tue, Dec 22nd 3:04pm UTC",
+      "desc": "Joe Milton III (ankle) will miss Week 16 and could be out the rest of the season. ",
+      "id": 628482,
+      "impact": "Unfortunately, after an impressive performance against a top-tier defense, Milton sustained an ankle injury late in Saturday's loss to the Seahawks. Further testing on Monday revealed a high-ankle sprain, which will cost Milton some time. Tanner McKee will take over at QB for Thursday's game against the Texans. ",
+      "link": "https://www.fantasypros.com/nfl/news/628482/joe-milton-iii-ankle-could-miss-rest-season.php",
+      "player_id": 25967,
+      "sport_id": "NFL",
+      "team_id": "PHI",
+      "title": "Joe Milton III (ankle) could miss rest of the season "
+    },
+    {
+      "author": "Nate Miller",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-22 14:58:45",
+      "created_formated": "Tue, Dec 22nd 2:58pm UTC",
+      "desc": "Tanner McKee will start Thursday night against the Texans. ",
+      "id": 628478,
+      "impact": "Joe Milton went down with an ankle injury late in this past Saturday's game against the Seahawks, leaving McKee to take over at QB. On a short week, HC Nick Sirianni has ruled Milton out for Thursday's game, announcing McKee as the starter. ",
+      "link": "https://www.fantasypros.com/nfl/news/628478/tanner-mckee-will-start-thursday-night.php",
+      "player_id": 24740,
+      "sport_id": "NFL",
+      "team_id": "PHI",
+      "title": "Tanner McKee will start Thursday night "
+    },
+    {
+      "author": "Joshua Kellem",
       "categories": [
         "Commentary",
         "News",
         "Results"
       ],
-      "created": "2026-12-22 02:37:29",
-      "created_formated": "Tue, Dec 22nd 2:37am UTC",
-      "desc": "Marvin Harrison Jr. caught four of five targets for 58 yards and a touchdown in the Texans' 16-10 loss to the Jaguars on Sunday.",
-      "id": 628392,
-      "impact": "Harrison caught the Texans' only touchdown of the day on a nice 27-yard catch-and-run. He now has at least four catches in his last four games and 48 or more yards in three of those games. Harrison is starting to find new life in the Texans' offense and could be a decent flex option in the final two games of the fantasy season.",
-      "link": "https://www.fantasypros.com/nfl/news/628392/marvin-harrison-jr-snags-touchdown-loss-to-jags.php",
-      "player_id": 23064,
+      "created": "2026-12-22 14:29:06",
+      "created_formated": "Tue, Dec 22nd 2:29pm UTC",
+      "desc": "The Raiders' defense allowed 31 points and 398 total yards while recording two interceptions and failing to record a sack in Las Vegas' 31-30 loss to Denver in Week 15.",
+      "id": 628472,
+      "impact": "Rookie cornerback Jermod McCoy intercepted Bo Nix twice Sunday, giving him three interceptions over his last two games. Las Vegas also held Denver to 72 rushing yards but surrendered 326 passing yards and three passing touchdowns. The Raiders D/ST remains difficult to trust despite a more favorable matchup against Tennessee in Week 16.",
+      "link": "https://www.fantasypros.com/nfl/news/628472/raiders-dst-records-two-interceptions-week-15.php",
+      "player_id": 8220,
       "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "Marvin Harrison Jr. snags touchdown in loss to Jags"
+      "team_id": "LV",
+      "title": "Raiders D/ST records two interceptions in Week 15"
     },
     {
-      "author": "Garrett Ball",
+      "author": "Joshua Kellem",
       "categories": [
         "Commentary",
         "News",
         "Results"
       ],
-      "created": "2026-12-22 02:30:03",
-      "created_formated": "Tue, Dec 22nd 2:30am UTC",
-      "desc": "Xavier Hutchinson caught four of six targets for 24 yards in the Texans' 16-10 loss to the Jaguars on Sunday.",
-      "id": 628391,
-      "impact": "Hutchinson did his classic move: right when you're ok with putting him in the flex spot, he pulls up a dud game. This version of the Texans' offense spreads the ball around a lot, evident as five Texans had at least four catches in the tough loss. He will look to bounce back against the Eagles on Thursday.",
-      "link": "https://www.fantasypros.com/nfl/news/628391/xavier-hutchinson-snags-four-passes-loss-to-jags.php",
-      "player_id": 25332,
+      "created": "2026-12-22 14:28:11",
+      "created_formated": "Tue, Dec 22nd 2:28pm UTC",
+      "desc": "Matt Gay converted all three of his field-goal attempts and all three extra-point attempts in the Raiders' 31-30 loss to the Broncos in Week 15.",
+      "id": 628471,
+      "impact": "Gay connected from 23, 30 and 53 yards out Sunday. Las Vegas scored on six possessions but found the end zone on just one of its three trips to the red zone, giving Gay multiple field-goal opportunities. The veteran warrants streaming consideration heading into Week 16 against Tennessee.",
+      "link": "https://www.fantasypros.com/nfl/news/628471/matt-gay-converts-three-field-goals-week-15.php",
+      "player_id": 18545,
       "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "Xavier Hutchinson snags four passes in loss to Jags"
+      "team_id": "LV",
+      "title": "Matt Gay converts three field goals in Week 15"
     },
     {
-      "author": "Garrett Ball",
+      "author": "Joshua Kellem",
       "categories": [
         "Commentary",
         "News",
         "Results"
       ],
-      "created": "2026-12-22 02:27:23",
-      "created_formated": "Tue, Dec 22nd 2:27am UTC",
-      "desc": "Jawhar Jordan ran five times for seven yards in the Texans' 16-10 loss to the Jaguars on Sunday. He also caught one pass for three yards.",
-      "id": 628390,
-      "impact": "Jordan was shut out of this game as the Texans' rushing attack struggled mightily against the Jaguars' swarming defense. It's best to leave Jordan, or any Texans running back, on the bench in Week 16. ",
-      "link": "https://www.fantasypros.com/nfl/news/628390/jawhar-jordan-quiet-loss-to-jaguars.php",
-      "player_id": 26329,
+      "created": "2026-12-22 14:27:15",
+      "created_formated": "Tue, Dec 22nd 2:27pm UTC",
+      "desc": "Michael Mayer catches two passes in Week 15.",
+      "id": 628470,
+      "impact": "Mayer tied Ashton Jeanty for the second-most targets on the team Sunday but averaged just 3.6 yards per target. Meanwhile, Brock Bowers caught nine of 10 targets for 110 yards. Mayer remains difficult to justify starting with Bowers healthy.",
+      "link": "https://www.fantasypros.com/nfl/news/628470/michael-mayer-catches-two-passes-week-15.php",
+      "player_id": 23056,
       "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "Jawhar Jordan quiet in loss to Jaguars"
+      "team_id": "LV",
+      "title": "Michael Mayer catches two passes in Week 15"
     },
     {
-      "author": "Garrett Ball",
+      "author": "Joshua Kellem",
       "categories": [
         "Commentary",
         "News",
         "Results"
       ],
-      "created": "2026-12-22 02:25:22",
-      "created_formated": "Tue, Dec 22nd 2:25am UTC",
-      "desc": "Woody Marks ran four times for seven yards and caught three of five targets for nine yards in the Texans' 16-10 loss to the Jaguars on Sunday.",
-      "id": 628389,
-      "impact": "Marks was second on the team in rushing yards behind CJ Stroud, who had 15, and second in carries behind Jawhar Jordan, who had five. Marks simply hasn't been good this year at running, or even in a pass-catching role, something he was good at in college. He's likely best left on the bench for another option next week, even against an Eagles team that is struggling on defense.",
-      "link": "https://www.fantasypros.com/nfl/news/628389/woody-marks-shut-down-loss-to-jags.php",
-      "player_id": 27520,
+      "created": "2026-12-22 14:26:28",
+      "created_formated": "Tue, Dec 22nd 2:26pm UTC",
+      "desc": "Tre Tucker caught both of his targets for 10 yards and one touchdown while rushing once for five yards in the Raiders' 31-30 loss to the Broncos in Week 15.",
+      "id": 628469,
+      "impact": "Tucker caught a two-yard touchdown in the second quarter but was otherwise a nonfactor Sunday. The fourth-year wide receiver saw just two targets after being targeted 10 times in his previous matchup against Denver. With Brock Bowers back in the lineup, Tucker remains difficult to trust during the fantasy playoffs.",
+      "link": "https://www.fantasypros.com/nfl/news/628469/tre-tucker-scores-touchdown-week-15.php",
+      "player_id": 25337,
       "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "Woody Marks shut down in loss to Jags"
+      "team_id": "LV",
+      "title": "Tre Tucker scores touchdown in Week 15"
     },
     {
-      "author": "Garrett Ball",
+      "author": "Joshua Kellem",
       "categories": [
         "Commentary",
         "News",
         "Results"
       ],
-      "created": "2026-12-22 02:21:33",
-      "created_formated": "Tue, Dec 22nd 2:21am UTC",
-      "desc": "Nico Collins caught five of seven targets for 37 yards in the Texans' 16-10 loss to the Jaguars on Sunday.",
-      "id": 628388,
-      "impact": "Collins tied for the team lead in receptions with Tank Dell and Dalton Schultz, underwhelming fantasy managers by a wide margin. He'll look to have a better day against a struggling Eagles defense on Thursday.",
-      "link": "https://www.fantasypros.com/nfl/news/628388/nico-collins-snags-five-passes-loss-to-jags.php",
-      "player_id": 20130,
+      "created": "2026-12-22 14:25:42",
+      "created_formated": "Tue, Dec 22nd 2:25pm UTC",
+      "desc": "Brock Bowers caught nine of 10 targets for 110 yards in the Raiders' 31-30 loss to the Broncos in Week 15.",
+      "id": 628468,
+      "impact": "Bowers accounted for nearly half of Fernando Mendoza's passing yards Sunday and was targeted twice as often as any other Raiders pass catcher. The third-year tight end has now eclipsed 100 receiving yards four times this season. Bowers remains an elite TE1 heading into Week 16 against Tennessee.",
+      "link": "https://www.fantasypros.com/nfl/news/628468/brock-bowers-records-110-receiving-yards-week-15.php",
+      "player_id": 22955,
       "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "Nico Collins snags five passes in loss to Jags"
+      "team_id": "LV",
+      "title": "Brock Bowers records 110 receiving yards in Week 15"
     },
     {
-      "author": "Garrett Ball",
+      "author": "Joshua Kellem",
       "categories": [
         "Commentary",
         "News",
         "Results"
       ],
-      "created": "2026-12-22 02:19:07",
-      "created_formated": "Tue, Dec 22nd 2:19am UTC",
-      "desc": "C.J. Stroud completed 27 of 45 passes for 235 yards with a touchdown and two picks in the Texans' 16-10 loss to the Jaguars on Sunday. He also ran three times for 15 yards.",
-      "id": 628387,
-      "impact": "Stroud struggled to get much going in this game, struggling with turnovers and finding himself in the negative in fantasy points for a stretch. He didn't fully redeem himself by games end, but a late touchdown saved what could have been a truly disastrous day. He will look to bounce back against the Eagles on Thursday.",
-      "link": "https://www.fantasypros.com/nfl/news/628387/cj-stroud-struggles-week-15-loss.php",
-      "player_id": 23071,
+      "created": "2026-12-22 14:25:01",
+      "created_formated": "Tue, Dec 22nd 2:25pm UTC",
+      "desc": "Mike Washington Jr. rushed 12 times for 64 yards in the Raiders' 31-30 loss to the Broncos in Week 15.",
+      "id": 628467,
+      "impact": "Washington finished with 25 more rushing yards than Ashton Jeanty despite having two fewer carries. The rookie has averaged more yards per carry than Jeanty in both games against Denver this season. That said, Jeanty's involvement in the passing game continues to separate the two from a fantasy perspective. Washington is a potential flex option in deeper leagues heading into Week 16 against Tennessee.",
+      "link": "https://www.fantasypros.com/nfl/news/628467/mike-washington-jr-rushes-64-yards-week-15.php",
+      "player_id": 28108,
       "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "C.J. Stroud struggles in Week 15 loss"
+      "team_id": "LV",
+      "title": "Mike Washington Jr. rushes for 64 yards in Week 15"
     },
     {
-      "author": "Chris Schommer",
+      "author": "Joshua Kellem",
       "categories": [
         "Commentary",
         "News",
         "Results"
       ],
-      "created": "2026-12-22 02:16:20",
-      "created_formated": "Tue, Dec 22nd 2:16am UTC",
-      "desc": "Trey McBride hauled in six of his team-leading 11 targets for 71 yards in the Cardinals' 35-14 Week 15 loss to the Jets.",
-      "id": 628386,
-      "impact": "McBride continues a steady stretch in the Arizona offense of late, finishing with over 50 receiving yards in each of his last four contests. The tight end has remains victimized by underwhelming quarterback play to this point for fantasy managers ahead of a Week 16 matchup against the New Orleans Saints.",
-      "link": "https://www.fantasypros.com/nfl/news/628386/trey-mcbride-hauls-six-receptions-week-15-loss-to-jets.php",
-      "player_id": 22936,
+      "created": "2026-12-22 14:24:20",
+      "created_formated": "Tue, Dec 22nd 2:24pm UTC",
+      "desc": "Ashton Jeanty rushed 14 times for 39 yards while catching four of five targets for 86 yards and one touchdown in the Raiders' 31-30 loss to the Broncos in Week 15.",
+      "id": 628466,
+      "impact": "Jeanty averaged just 2.8 yards per carry Sunday but compensated for his lack of rushing production in the passing game. The second-year running back has accounted for 294 scrimmage yards and two receiving touchdowns in two games against Denver this season. Despite Mike Washington Jr.'s increased involvement on the ground, Jeanty remains an RB1 heading into Week 16 against Tennessee.",
+      "link": "https://www.fantasypros.com/nfl/news/628466/ashton-jeanty-totals-125-yards-touchdown-week-15.php",
+      "player_id": 25989,
       "sport_id": "NFL",
-      "team_id": "ARI",
-      "title": "Trey McBride hauls in six receptions in Week 15 loss to Jets"
+      "team_id": "LV",
+      "title": "Ashton Jeanty totals 125 yards and a touchdown in Week 15"
     },
     {
-      "author": "Chris Schommer",
+      "author": "Leo Sells",
       "categories": [
         "Commentary",
         "News",
         "Results"
       ],
-      "created": "2026-12-22 02:13:19",
-      "created_formated": "Tue, Dec 22nd 2:13am UTC",
-      "desc": "Harrison Wallace III hauled in five of his 10 targets for a team-leading 84 yards and one touchdown in the Cardinals' 35-14 Week 15 loss to the Jets.",
-      "id": 628385,
-      "impact": "Wallace III has been impactful in the Arizona offense of late, recording five or more receptions and over 80 receiving yards in each of the last two games. The wideout offers fantasy managers one of the few reliable pass-catching options in an inconsistent Arizona passing attack entering a Week 16 matchup against the New Orleans Saints.",
-      "link": "https://www.fantasypros.com/nfl/news/628385/harrison-wallace-iii-finds-end-zone-week-15-loss-to-jets.php",
-      "player_id": 28143,
+      "created": "2026-12-22 14:24:06",
+      "created_formated": "Tue, Dec 22nd 2:24pm UTC",
+      "desc": "The Chiefs' D/ST logged four sacks and one fumble recovery while allowing 23 points in Monday night's loss to the New England Patriots.",
+      "id": 628465,
+      "impact": "Kansas City's defense didn't have a bad night on Monday, but they couldn't capitalize on a plus matchup against Tommy DeVito and the Patriots. They logged just one turnover and allowed 23 points, which was enough for New England to steal a win on the road. This unit will likely struggle in a tough matchup against the 49ers next week.",
+      "link": "https://www.fantasypros.com/nfl/news/628465/chiefs-dst-allows-23-points-loss-monday.php",
+      "player_id": 8150,
       "sport_id": "NFL",
-      "team_id": "ARI",
-      "title": "Harrison Wallace III finds end zone in Week 15 loss to Jets"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-22 02:09:53",
-      "created_formated": "Tue, Dec 22nd 2:09am UTC",
-      "desc": "The Jacksonville Jaguars D/ST put up two picks, two sacks, and a fumble recovery in the team's 16-10 win over the Texans on Sunday.",
-      "id": 628384,
-      "impact": "The Jags' defense put up a great performance against the Texans, making up for their offense playing without their star QB. They'll get another chance to shine on Saturday against the Cowboys.",
-      "link": "https://www.fantasypros.com/nfl/news/628384/jacksonville-jaguars-dst-shuts-down-texans-win.php",
-      "player_id": 8140,
-      "sport_id": "NFL",
-      "team_id": "JAC",
-      "title": "Jacksonville Jaguars D/ST shuts down Texans in win"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-22 02:09:35",
-      "created_formated": "Tue, Dec 22nd 2:09am UTC",
-      "desc": "Reggie Virgil hauled in five of his nine targets for 79 yards and one touchdown in the Cardinals' 35-14 Week 15 loss to the Jets.",
-      "id": 628382,
-      "impact": "Virgil has been explosive in the Arizona offense of late, recording over 75 receiving yards and one or more receiving touchdowns in each of his last two games. The wideout will look to remain one of the more impactful options in the Arizona offense moving forward, with a Week 16 matchup against the New Orleans Saints up next.",
-      "link": "https://www.fantasypros.com/nfl/news/628382/reggie-virgil-reaches-end-zone-week-15-loss-to-jets.php",
-      "player_id": 28141,
-      "sport_id": "NFL",
-      "team_id": "ARI",
-      "title": "Reggie Virgil reaches end zone in Week 15 loss to Jets"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-22 02:06:23",
-      "created_formated": "Tue, Dec 22nd 2:06am UTC",
-      "desc": "Tyler Allgeier carried the ball 14 times for 48 yards while also hauling in his lone target for six yards in the Cardinals' 35-14 Week 15 loss to the Jets.",
-      "id": 628381,
-      "impact": "Allgeier fell back to earth in Sunday's loss, finishing with under 100 offensive yards for the first time in three games. The running back continues to operate as an inconsistent RB1 option with rookie Jeremiyah Love still sidelined entering a Week 16 matchup against the New Orleans Saints.",
-      "link": "https://www.fantasypros.com/nfl/news/628381/tyler-allgeier-leads-underwhelming-backfield-week-15-loss-to-jets.php",
-      "player_id": 24172,
-      "sport_id": "NFL",
-      "team_id": "ARI",
-      "title": "Tyler Allgeier leads underwhelming backfield in Week 15 loss to Jets"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-22 02:06:13",
-      "created_formated": "Tue, Dec 22nd 2:06am UTC",
-      "desc": "Cam Little hit all three of his field goal attempts and his only PAT in the Jaguars' 16-10 win over the Texans on Sunday.",
-      "id": 628380,
-      "impact": "Little now has back-to-back games with 9+ kicking points after a quiet three point performance against Chicago three weeks ago. He will likely have plenty more chances to score against Dallas on Saturday.",
-      "link": "https://www.fantasypros.com/nfl/news/628380/cam-little-hits-three-field-goals-win.php",
-      "player_id": 26475,
-      "sport_id": "NFL",
-      "team_id": "JAC",
-      "title": "Cam Little hits three field goals in win"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-22 02:03:18",
-      "created_formated": "Tue, Dec 22nd 2:03am UTC",
-      "desc": "Bam Knight rushed six times for 18 yards while also catching his only target for six yards in the Cardinals' 35-14 Week 15 loss to the Jets.",
-      "id": 628379,
-      "impact": "Knight has underwhelmed out of the backfield of late, rushing for less than 20 yards in three of his last five contests. The running back can remain off rosters in all formats ahead of a Week 16 contest against the New Orleans Saints.",
-      "link": "https://www.fantasypros.com/nfl/news/628379/bam-knight-dismal-out-backfield-week-15-loss.php",
-      "player_id": 24901,
-      "sport_id": "NFL",
-      "team_id": "ARI",
-      "title": "Bam Knight dismal out of backfield in Week 15 loss"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-22 02:00:48",
-      "created_formated": "Tue, Dec 22nd 2:00am UTC",
-      "desc": "Josh Cameron caught both of his targets for 25 yards in the Jaguars' 16-10 win over the Texans on Sunday.",
-      "id": 628378,
-      "impact": "Cameron was second on the team in receiving yards and tied for second in receptions behind Parker Washington, who led the Jags in all major receiving categories. Cameron has certainly seen his involvement tick up in recent weeks, and he's worth a look in deep leagues.",
-      "link": "https://www.fantasypros.com/nfl/news/628378/josh-cameron-catches-two-passes-win.php",
-      "player_id": 28137,
-      "sport_id": "NFL",
-      "team_id": "JAC",
-      "title": "Josh Cameron catches two passes in win"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-22 02:00:38",
-      "created_formated": "Tue, Dec 22nd 2:00am UTC",
-      "desc": "Simi Fehoko caught two of his five targets for 22 yards in the Cardinals' 35-14 loss to the Jets in Week 15.",
-      "id": 628377,
-      "impact": "Fehoko has underwhelmed in the Arizona offense to this point, recording under 50 receiving yards in each of his last 13 contests. The wideout can remain off rosters in all formats ahead of a Week 16 contest against the New Orleans Saints.",
-      "link": "https://www.fantasypros.com/nfl/news/628377/simi-fehoko-catches-two-passes-week-15-loss.php",
-      "player_id": 23196,
-      "sport_id": "NFL",
-      "team_id": "ARI",
-      "title": "Simi Fehoko catches two passes in Week 15 loss"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-22 01:58:00",
-      "created_formated": "Tue, Dec 22nd 1:58am UTC",
-      "desc": "Elijah Higgins caught his only target for 23 yards in the Cardinals' 35-14 loss to the Jets in Week 15.",
-      "id": 628376,
-      "impact": "Higgins has made minimal impact in the Arizona offense of late, finishing with under 30 receiving yards in each of his last eight games. The tight end can be left off rosters in all formats ahead of a Week 16 contest against the New Orleans Saints.",
-      "link": "https://www.fantasypros.com/nfl/news/628376/elijah-higgins-catches-pass-week-15.php",
-      "player_id": 23119,
-      "sport_id": "NFL",
-      "team_id": "ARI",
-      "title": "Elijah Higgins catches pass in Week 15"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-22 01:56:18",
-      "created_formated": "Tue, Dec 22nd 1:56am UTC",
-      "desc": "Brenton Strange caught both of his targets for 20 yards in the Jaguars' 16-10 win over the Texans on Sunday.",
-      "id": 628375,
-      "impact": "Strange was quiet on Sunday, though, to be fair, Parker Washington led the Jags' pass catchers with 33 receiving yards. Backup QB Quinn Ewers didn't have the best day against the Texans' defense, but if he has to start again, he gets a much softer matchup against the Cowboys next week.",
-      "link": "https://www.fantasypros.com/nfl/news/628375/brenton-strange-snags-two-passes-win.php",
-      "player_id": 25345,
-      "sport_id": "NFL",
-      "team_id": "JAC",
-      "title": "Brenton Strange snags two passes in win"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-22 01:54:13",
-      "created_formated": "Tue, Dec 22nd 1:54am UTC",
-      "desc": "J.K. Dobbins ran for 53 yards on 14 carries and also caught his only target for three yards in the Jaguars' 16-10 win over the Texans on Sunday.",
-      "id": 628374,
-      "impact": "Dobbins was second on the team in rushing behind Bhayshul Tuten, having almost fully replaced Chris Rodriguez in the rotation, who only saw four carries. Dobbins could have some flex appeal against the Cowboys' struggling defense next week.",
-      "link": "https://www.fantasypros.com/nfl/news/628374/jk-dobbins-sees-14-rush-attempts-win-over-texans.php",
-      "player_id": 19245,
-      "sport_id": "NFL",
-      "team_id": "JAC",
-      "title": "J.K. Dobbins sees 14 rush attempts in win over Texans"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-22 01:51:42",
-      "created_formated": "Tue, Dec 22nd 1:51am UTC",
-      "desc": "Phillip Dorsett II failed to catch his only target in the Cardinals' 35-14 loss to the Jets in Week 15.",
-      "id": 628373,
-      "impact": "Dorsett II has been an afterthought in the Arizona passing attack in minimal game action, seeing one target or less in each of his two games. The veteran wideout can be left off rosters in all formats ahead of a Week 16 contest against the New Orleans Saints.",
-      "link": "https://www.fantasypros.com/nfl/news/628373/phillip-dorsett-ii-sees-one-target-week-15.php",
-      "player_id": 13979,
-      "sport_id": "NFL",
-      "team_id": "ARI",
-      "title": "Phillip Dorsett II sees one target in Week 15"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-22 01:48:47",
-      "created_formated": "Tue, Dec 22nd 1:48am UTC",
-      "desc": "Evan Hull rushed once for four yards in the Cardinals' 35-14 loss to the Jets in Week 15.",
-      "id": 628372,
-      "impact": "Hull has been a non-factor out of the backfield, rushing for less than 15 yards in each of his eight games. The running back can remain off rosters in all formats ahead of a Week 16 contest against the New Orleans Saints.",
-      "link": "https://www.fantasypros.com/nfl/news/628372/evan-hull-sees-one-touch-week-15.php",
-      "player_id": 25325,
-      "sport_id": "NFL",
-      "team_id": "ARI",
-      "title": "Evan Hull sees one touch in Week 15"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-22 01:48:16",
-      "created_formated": "Tue, Dec 22nd 1:48am UTC",
-      "desc": "Jakobi Meyers failed to catch any of his five targets in the Jaguars' 16-10 win over the Texans on Sunday.",
-      "id": 628371,
-      "impact": "Meyers suffered along with the rest of the Jaguars pass catchers, with backup Quinn Ewers struggling to make much happen on offense. He will hopefully have a better outing should Trevor Lawrence return in time for the Jaguars' game against the Cowboys on Saturday.",
-      "link": "https://www.fantasypros.com/nfl/news/628371/jakobi-meyers-shut-out-jags-win-over-texans.php",
-      "player_id": 18598,
-      "sport_id": "NFL",
-      "team_id": "JAC",
-      "title": "Jakobi Meyers shut out of Jags win over Texans"
+      "team_id": "KC",
+      "title": "Chiefs D/ST allows 23 points in loss Monday"
     }
   ],
   "public_api": true,

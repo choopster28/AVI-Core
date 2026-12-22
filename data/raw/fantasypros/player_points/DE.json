@@ -103,10 +103,10 @@
     {
       "average": 9.6,
       "filename": "elijah-ponder-de.php",
-      "games": 13,
+      "games": 14,
       "player_id": 27734,
       "player_name": "Elijah Ponder",
-      "points": 125,
+      "points": 135,
       "position_id": "DE",
       "team_id": "NE",
       "weeks": {
@@ -115,6 +115,7 @@
         "12": 14.3,
         "13": 3,
         "14": 5.3,
+        "15": 10,
         "2": 27.5,
         "3": 4.3,
         "4": 15,
@@ -352,9 +353,9 @@
       }
     },
     {
-      "average": 4.3,
+      "average": 4,
       "filename": "trevis-gipson.php",
-      "games": 13,
+      "games": 14,
       "player_id": 19310,
       "player_name": "Trevis Gipson",
       "points": 56.25,
@@ -367,6 +368,7 @@
         "12": 11,
         "13": 16.5,
         "14": 0,
+        "15": 0,
         "2": 0.8,
         "3": 8,
         "4": 0,
@@ -1041,9 +1043,9 @@
       }
     },
     {
-      "average": 1.1,
+      "average": 1,
       "filename": "dominique-robinson.php",
-      "games": 13,
+      "games": 14,
       "player_id": 24052,
       "player_name": "Dominique Robinson",
       "points": 14,
@@ -1056,6 +1058,7 @@
         "12": 0,
         "13": 0,
         "14": 0.8,
+        "15": 0,
         "2": 0,
         "3": 1.5,
         "4": 0,
@@ -1417,7 +1420,7 @@
     {
       "average": 1,
       "filename": "derek-barnett.php",
-      "games": 11,
+      "games": 12,
       "player_id": 16386,
       "player_name": "Derek Barnett",
       "points": 11.5,
@@ -1427,6 +1430,7 @@
         "1": 0,
         "10": 0,
         "14": 0,
+        "15": 0,
         "2": 5.5,
         "3": 3,
         "4": 0,
@@ -1725,9 +1729,9 @@
       }
     },
     {
-      "average": 5.3,
+      "average": 4.9,
       "filename": "jowon-briggs.php",
-      "games": 13,
+      "games": 14,
       "player_id": 26485,
       "player_name": "Jowon Briggs",
       "points": 68.5,
@@ -1739,6 +1743,7 @@
         "11": 11.5,
         "12": 4.3,
         "14": 8,
+        "15": 0,
         "2": 11.8,
         "3": 3.8,
         "4": 7,
@@ -1908,7 +1913,7 @@
     {
       "average": 0.1,
       "filename": "patrick-johnson.php",
-      "games": 9,
+      "games": 10,
       "player_id": 22775,
       "player_name": "Patrick Johnson",
       "points": 0.75,
@@ -1918,6 +1923,7 @@
         "1": 0,
         "12": 0,
         "14": 0,
+        "15": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -2103,9 +2109,9 @@
       }
     },
     {
-      "average": 2.7,
+      "average": 2.5,
       "filename": "arnold-ebiketie.php",
-      "games": 12,
+      "games": 13,
       "player_id": 23720,
       "player_name": "Arnold Ebiketie",
       "points": 32.25,
@@ -2116,6 +2122,7 @@
         "11": 3,
         "13": 2.3,
         "14": 3,
+        "15": 0,
         "2": 2.3,
         "3": 1.5,
         "4": 0.8,
@@ -2364,12 +2371,12 @@
       }
     },
     {
-      "average": 3.3,
+      "average": 3.4,
       "filename": "felix-anudike-uzomah.php",
-      "games": 13,
+      "games": 14,
       "player_id": 25244,
       "player_name": "Felix Anudike-Uzomah",
-      "points": 43.5,
+      "points": 47.75,
       "position_id": "DE",
       "team_id": "KC",
       "weeks": {
@@ -2379,6 +2386,7 @@
         "12": 5.3,
         "13": 4,
         "14": 0,
+        "15": 4.3,
         "2": 0,
         "3": 0.8,
         "4": 6.3,
@@ -2389,12 +2397,12 @@
       }
     },
     {
-      "average": 1.7,
+      "average": 1.8,
       "filename": "r-mason-thomas.php",
-      "games": 13,
+      "games": 14,
       "player_id": 28021,
       "player_name": "R Mason Thomas",
-      "points": 21.75,
+      "points": 24.75,
       "position_id": "DE",
       "team_id": "KC",
       "weeks": {
@@ -2404,6 +2412,7 @@
         "12": 0,
         "13": 0,
         "14": 0.8,
+        "15": 3,
         "2": 0,
         "3": 1.5,
         "4": 0,
@@ -2414,12 +2423,12 @@
       }
     },
     {
-      "average": 12.7,
+      "average": 12.2,
       "filename": "george-karlaftis-iii.php",
-      "games": 13,
+      "games": 14,
       "player_id": 23501,
       "player_name": "George Karlaftis III",
-      "points": 165.25,
+      "points": 170.75,
       "position_id": "DE",
       "team_id": "KC",
       "weeks": {
@@ -2429,6 +2438,7 @@
         "12": 3.8,
         "13": 12.8,
         "14": 15.3,
+        "15": 5.5,
         "2": 5.3,
         "3": 11.3,
         "4": 9.3,
@@ -2619,7 +2629,7 @@
     {
       "average": 0.2,
       "filename": "tyrus-wheat.php",
-      "games": 7,
+      "games": 8,
       "player_id": 25943,
       "player_name": "Tyrus Wheat",
       "points": 1.5,
@@ -2628,6 +2638,7 @@
       "weeks": {
         "13": 0,
         "14": 0,
+        "15": 0,
         "2": 1.5,
         "3": 0,
         "4": 0,
@@ -2704,7 +2715,7 @@
     {
       "average": 0,
       "filename": "max-llewellyn.php",
-      "games": 5,
+      "games": 6,
       "player_id": 28211,
       "player_name": "Max Llewellyn",
       "points": 0,
@@ -2713,6 +2724,7 @@
       "weeks": {
         "11": 0,
         "14": 0,
+        "15": 0,
         "2": 0,
         "7": 0,
         "8": 0
@@ -2843,9 +2855,9 @@
       }
     },
     {
-      "average": 0.5,
+      "average": 0.4,
       "filename": "trace-ford.php",
-      "games": 10,
+      "games": 11,
       "player_id": 23787,
       "player_name": "Trace Ford",
       "points": 4.5,
@@ -2857,6 +2869,7 @@
         "12": 0.8,
         "13": 0,
         "14": 0,
+        "15": 0,
         "4": 0,
         "5": 1.5,
         "6": 1.5,
@@ -3190,9 +3203,9 @@
       }
     },
     {
-      "average": 1.1,
+      "average": 0.9,
       "filename": "eric-watts.php",
-      "games": 4,
+      "games": 5,
       "player_id": 26361,
       "player_name": "Eric Watts",
       "points": 4.5,
@@ -3202,7 +3215,8 @@
         "11": 0,
         "12": 3,
         "13": 1.5,
-        "14": 0
+        "14": 0,
+        "15": 0
       }
     },
     {

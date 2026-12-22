@@ -27,12 +27,12 @@
       }
     },
     {
-      "average": 7.4,
+      "average": 7.9,
       "filename": "andres-borregales.php",
-      "games": 13,
+      "games": 14,
       "player_id": 27291,
       "player_name": "Andy Borregales",
-      "points": 96,
+      "points": 110,
       "position_id": "K",
       "team_id": "NE",
       "weeks": {
@@ -41,6 +41,7 @@
         "12": 5,
         "13": 17,
         "14": 12,
+        "15": 14,
         "2": 9,
         "3": 7,
         "4": 3,
@@ -923,17 +924,18 @@
       }
     },
     {
-      "average": 9.5,
+      "average": 9.3,
       "filename": "justin-tucker.php",
-      "games": 2,
+      "games": 3,
       "player_id": 11465,
       "player_name": "Justin Tucker",
-      "points": 19,
+      "points": 28,
       "position_id": "K",
       "team_id": "KC",
       "weeks": {
         "13": 10,
-        "14": 9
+        "14": 9,
+        "15": 9
       }
     },
     {
