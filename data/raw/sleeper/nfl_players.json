@@ -1699,6 +1699,7 @@
     "metadata": {
       "channel_id": "1113708832116207616",
       "genius_id": "1079225",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1797315654689,
@@ -1762,7 +1763,7 @@
       "genius_id": "1399027",
       "rookie_year": "2023"
     },
-    "news_updated": 1797888658794,
+    "news_updated": 1797950106688,
     "number": 1,
     "oddsjam_id": "5B9229CE1E0B",
     "opta_id": null,
@@ -1821,6 +1822,7 @@
     "metadata": {
       "channel_id": "1113708701136482304",
       "genius_id": "1399236",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2023"
     },
     "news_updated": 1795943439589,
@@ -2065,6 +2067,7 @@
     "metadata": {
       "channel_id": "1113708787660779521",
       "genius_id": "1399255",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2023"
     },
     "news_updated": 1797907502577,
@@ -2244,6 +2247,7 @@
     "metadata": {
       "channel_id": "1113708777388929024",
       "genius_id": "1073514",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1797720039542,
@@ -2366,6 +2370,7 @@
     "metadata": {
       "channel_id": "1113708797341233152",
       "genius_id": "1074928",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1791672607496,
@@ -2415,7 +2420,7 @@
     "first_name": "Eric",
     "full_name": "Eric Gray",
     "gsis_id": null,
-    "hashtag": "#ericgray-NFL-IND-31",
+    "hashtag": "#ericgray-NFL-FA-31",
     "height": "70",
     "high_school": "Lausanne Collegiate School (TN)",
     "injury_body_part": null,
@@ -2450,7 +2455,7 @@
     "stats_id": null,
     "status": "Active",
     "swish_id": 1161798,
-    "team": "IND",
+    "team": null,
     "team_abbr": null,
     "team_changed_at": null,
     "weight": "211",
@@ -2732,6 +2737,7 @@
     "metadata": {
       "channel_id": "1113708807826993153",
       "genius_id": "1008904",
+      "injury_return_date": "2027-01-10",
       "rookie_year": "2023"
     },
     "news_updated": 1797034547092,
@@ -2795,7 +2801,7 @@
       "genius_id": "1398981",
       "rookie_year": "2023"
     },
-    "news_updated": 1797917102526,
+    "news_updated": 1797948906573,
     "number": 4,
     "oddsjam_id": "D5BE2AF21C8F",
     "opta_id": null,
@@ -3035,6 +3041,7 @@
     "metadata": {
       "channel_id": "1113708848750817280",
       "genius_id": "1075269",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1794468033062,
@@ -3134,7 +3141,7 @@
     "birth_state": null,
     "college": "TCU",
     "competitions": [],
-    "depth_chart_order": 4,
+    "depth_chart_order": 5,
     "depth_chart_position": "SWR",
     "espn_id": null,
     "fantasy_data_id": 24121,
@@ -8076,6 +8083,7 @@
     "metadata": {
       "channel_id": "1113708723286601728",
       "genius_id": "1072717",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1787423424538,
@@ -8434,6 +8442,7 @@
     "metadata": {
       "channel_id": "1113708747538067456",
       "genius_id": "1398604",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2023"
     },
     "news_updated": 1797915002276,
@@ -8496,6 +8505,7 @@
     "metadata": {
       "channel_id": "1113708719285235712",
       "genius_id": "1398603",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2023"
     },
     "news_updated": 1797902161650,
@@ -8557,6 +8567,7 @@
     "metadata": {
       "channel_id": "1113708686041182208",
       "genius_id": "1398602",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1786179629177,
@@ -8680,6 +8691,7 @@
     "metadata": {
       "channel_id": "1113708892107337728",
       "genius_id": "1398600",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1792805453452,
@@ -8802,6 +8814,7 @@
     "metadata": {
       "channel_id": "1113708681544888320",
       "genius_id": "1398597",
+      "injury_return_date": "2026-12-28",
       "rookie_year": "2023"
     },
     "news_updated": 1797794448429,
@@ -8986,6 +8999,7 @@
     "metadata": {
       "channel_id": "1113708809991254016",
       "genius_id": "1398591",
+      "injury_return_date": "2026-12-28",
       "rookie_year": "2023"
     },
     "news_updated": 1796085345917,
@@ -9475,6 +9489,7 @@
     "metadata": {
       "channel_id": "1113708714310791168",
       "genius_id": "1398583",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2023"
     },
     "news_updated": 1797901861847,
@@ -9655,6 +9670,7 @@
     "metadata": {
       "channel_id": "1113708848612405248",
       "genius_id": "1398581",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1791333302108,
@@ -9778,6 +9794,7 @@
     "metadata": {
       "channel_id": "1113708787199406081",
       "genius_id": "1398558",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2023"
     },
     "news_updated": 1796872526024,
@@ -10440,6 +10457,7 @@
     "metadata": {
       "channel_id": "1113708819889811456",
       "genius_id": "1398976",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2023"
     },
     "news_updated": 1797899760293,
@@ -10562,6 +10580,7 @@
     "metadata": {
       "channel_id": "1113708700490559488",
       "genius_id": "1076049",
+      "injury_return_date": "2026-12-26",
       "rookie_year": "2023"
     },
     "news_updated": 1797925504096,
@@ -11290,6 +11309,7 @@
     "metadata": {
       "channel_id": "1113708691963539456",
       "genius_id": "1013544",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2023"
     },
     "news_updated": 1797467714294,
@@ -11351,6 +11371,7 @@
     "metadata": {
       "channel_id": "1113708696296255488",
       "genius_id": "1399028",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2023"
     },
     "news_updated": 1762305625200,
@@ -12020,6 +12041,7 @@
     "metadata": {
       "channel_id": "1113708773110738944",
       "genius_id": "1399000",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2023"
     },
     "news_updated": 1797902461990,
@@ -12142,6 +12164,7 @@
     "metadata": {
       "channel_id": "1113708807378202624",
       "genius_id": "1399024",
+      "injury_return_date": "2026-12-26",
       "rookie_year": "2023"
     },
     "news_updated": 1797800749164,
@@ -12265,6 +12288,7 @@
     "metadata": {
       "channel_id": "1113708825887666177",
       "genius_id": "1398998",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2023"
     },
     "news_updated": 1788917422197,
@@ -13113,6 +13137,7 @@
     "metadata": {
       "channel_id": "1113708894128992257",
       "genius_id": "1074143",
+      "injury_return_date": "2026-12-28",
       "rookie_year": "2023"
     },
     "news_updated": 1797647732402,
@@ -13297,6 +13322,7 @@
     "metadata": {
       "channel_id": "1113708866761158656",
       "genius_id": "1399130",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1792875359808,
@@ -13965,6 +13991,7 @@
     "metadata": {
       "channel_id": "1113708860683612161",
       "genius_id": "1399070",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2023"
     },
     "news_updated": 1797536721820,
@@ -14209,6 +14236,7 @@
     "metadata": {
       "channel_id": "1113708787094548480",
       "genius_id": "1080788",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1787705142202,
@@ -14270,6 +14298,7 @@
     "metadata": {
       "channel_id": "1113708723861221376",
       "genius_id": "1399067",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1796867425283,
@@ -14449,6 +14478,7 @@
     "metadata": {
       "channel_id": "1113708776055140352",
       "genius_id": "1399066",
+      "injury_return_date": "2027-01-17",
       "rookie_year": "2023"
     },
     "news_updated": 1797384905804,
@@ -14510,6 +14540,7 @@
     "metadata": {
       "channel_id": "1113708713551622144",
       "genius_id": "1399065",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2023"
     },
     "news_updated": 1797557724320,
@@ -14632,6 +14663,7 @@
     "metadata": {
       "channel_id": "1113708686737436672",
       "genius_id": "1084906",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1778717729178,
@@ -14693,6 +14725,7 @@
     "metadata": {
       "channel_id": "1113708706563911680",
       "genius_id": "1399235",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1797472815273,
@@ -15055,9 +15088,10 @@
     "metadata": {
       "channel_id": "1113708787966963712",
       "genius_id": "1399231",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2023"
     },
-    "news_updated": 1797800149036,
+    "news_updated": 1797961207545,
     "number": 39,
     "oddsjam_id": "9E6F475FEDD8",
     "opta_id": null,
@@ -15542,6 +15576,7 @@
     "metadata": {
       "channel_id": "1113708877490188289",
       "genius_id": "1399226",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2023"
     },
     "news_updated": 1797797448602,
@@ -17236,6 +17271,7 @@
     "metadata": {
       "channel_id": "1113708745755488256",
       "genius_id": "1074127",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1786232414391,
@@ -17417,6 +17453,7 @@
     "metadata": {
       "channel_id": "1113708778911461377",
       "genius_id": "1081570",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2023"
     },
     "news_updated": 1787623844180,
@@ -17721,6 +17758,7 @@
     "metadata": {
       "channel_id": "1113708801405513729",
       "genius_id": "1080103",
+      "injury_return_date": "2027-01-16",
       "rookie_year": "2023"
     },
     "news_updated": 1797728140799,
@@ -18750,6 +18788,7 @@
     "last_name": "DuBose",
     "metadata": {
       "channel_id": "1113708797890686976",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2023"
     },
     "news_updated": 1756330824041,
@@ -18872,6 +18911,7 @@
     "metadata": {
       "channel_id": "1113708679313518592",
       "genius_id": "1013281",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1786931719440,
@@ -19420,6 +19460,7 @@
     "metadata": {
       "channel_id": "1113708853507158016",
       "genius_id": "1399282",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1793138408560,
@@ -19603,6 +19644,7 @@
     "metadata": {
       "channel_id": "1113708818530856961",
       "genius_id": "1074072",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2023"
     },
     "news_updated": 1778695828648,
@@ -20386,6 +20428,7 @@
     "metadata": {
       "channel_id": "1113708862076121088",
       "genius_id": "1076511",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2023"
     },
     "news_updated": 1791074738754,
@@ -20565,6 +20608,7 @@
     "metadata": {
       "channel_id": "1113708704429010945",
       "genius_id": "1399266",
+      "injury_return_date": "2027-01-10",
       "rookie_year": "2023"
     },
     "news_updated": 1796759135529,
@@ -20746,6 +20790,7 @@
     "last_name": "Bell",
     "metadata": {
       "channel_id": "1113708809139810304",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2023"
     },
     "news_updated": 1789087830657,
@@ -20867,6 +20912,7 @@
     "metadata": {
       "channel_id": "1113708783659413504",
       "genius_id": "1401579",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2023"
     },
     "news_updated": 1797362404786,
@@ -20985,6 +21031,7 @@
     "metadata": {
       "channel_id": "1113708682794790912",
       "genius_id": "1082088",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1792448411206,
@@ -21282,6 +21329,7 @@
     "metadata": {
       "channel_id": "1113708786599620608",
       "genius_id": "1401581",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1788218415169,
@@ -25226,6 +25274,7 @@
     "metadata": {
       "channel_id": "1113708689723781120",
       "genius_id": "1407984",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1785477929804,
@@ -25825,6 +25874,7 @@
     "last_name": "Wilson",
     "metadata": {
       "channel_id": "1113708844078362624",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2023"
     },
     "news_updated": 1752716141050,
@@ -28122,7 +28172,7 @@
     "birth_state": null,
     "college": "Florida A&M",
     "competitions": [],
-    "depth_chart_order": 4,
+    "depth_chart_order": 3,
     "depth_chart_position": "SWR",
     "espn_id": null,
     "fantasy_data_id": 24743,
@@ -29156,6 +29206,7 @@
     "metadata": {
       "channel_id": "1113708782883467264",
       "genius_id": "1408630",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1788235216474,
@@ -30290,6 +30341,7 @@
     "last_name": "Slade",
     "metadata": {
       "channel_id": "1113708820590260224",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2023"
     },
     "news_updated": 1754092851860,
@@ -32312,6 +32364,7 @@
     "metadata": {
       "channel_id": "1113708721000706048",
       "genius_id": "1407989",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2023"
     },
     "news_updated": 1797556224135,
@@ -32611,6 +32664,7 @@
     "metadata": {
       "channel_id": "1113708808095428608",
       "genius_id": "1005768",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2023"
     },
     "news_updated": 1763234413215,
@@ -32912,6 +32966,7 @@
     "metadata": {
       "channel_id": "1113708750725738496",
       "genius_id": "1408198",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1797299451740,
@@ -33273,6 +33328,7 @@
     "metadata": {
       "channel_id": "1113708720094736384",
       "genius_id": "1077934",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2023"
     },
     "news_updated": 1796329557693,
@@ -34946,6 +35002,7 @@
     "metadata": {
       "channel_id": "1113708714038161408",
       "genius_id": "1080659",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2023"
     },
     "news_updated": 1795555849564,
@@ -36202,7 +36259,7 @@
       "genius_id": "1017694",
       "rookie_year": "2023"
     },
-    "news_updated": 1797917702444,
+    "news_updated": 1797946205834,
     "number": 16,
     "oddsjam_id": "E5C9338241FE",
     "opta_id": null,
@@ -36620,6 +36677,7 @@
     "metadata": {
       "channel_id": "1113708776638148608",
       "genius_id": "1017949",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2023"
     },
     "news_updated": 1793913946151,
@@ -37094,6 +37152,7 @@
     "metadata": {
       "channel_id": "1113708884138160128",
       "genius_id": "1408202",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2023"
     },
     "news_updated": 1795054256357,
@@ -37336,6 +37395,7 @@
     "last_name": "Dean",
     "metadata": {
       "channel_id": "1113708752793530368",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2023"
     },
     "news_updated": 1789519254788,
@@ -37994,6 +38054,7 @@
     "metadata": {
       "channel_id": "1113708748649558016",
       "genius_id": "1407990",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2023"
     },
     "news_updated": 1797647132333,
@@ -38769,6 +38830,7 @@
     "metadata": {
       "channel_id": "1113708683298107392",
       "genius_id": "1408292",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1787614241816,
@@ -41459,6 +41521,7 @@
     "metadata": {
       "channel_id": "1113708737207496704",
       "genius_id": "1401598",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1780442450470,
@@ -45166,6 +45229,7 @@
     "metadata": {
       "channel_id": "1113708730261729280",
       "genius_id": "1076089",
+      "injury_return_date": "2026-12-28",
       "rookie_year": "2023"
     },
     "news_updated": 1797825052525,
@@ -45287,6 +45351,7 @@
     "metadata": {
       "channel_id": "1113708733080301568",
       "genius_id": "1078459",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2023"
     },
     "news_updated": 1797787847295,
@@ -47922,6 +47987,7 @@
     "metadata": {
       "channel_id": "1113708864378793984",
       "genius_id": "1002834",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2022"
     },
     "news_updated": 1788396636394,
@@ -50539,6 +50605,7 @@
     "metadata": {
       "channel_id": "1113708852504719360",
       "genius_id": "1016289",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1786078510328,
@@ -51079,6 +51146,7 @@
     "metadata": {
       "channel_id": "1113708856715800576",
       "genius_id": "1399799",
+      "injury_return_date": "2027-01-16",
       "rookie_year": "2023"
     },
     "news_updated": 1796692521493,
@@ -52206,7 +52274,7 @@
       "genius_id": "1412504",
       "rookie_year": "2023"
     },
-    "news_updated": 1797912301731,
+    "news_updated": 1797952807327,
     "number": 17,
     "oddsjam_id": "872D94B3727D",
     "opta_id": null,
@@ -53753,9 +53821,10 @@
     "metadata": {
       "channel_id": "1113708792589086720",
       "genius_id": "1464123",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2024"
     },
-    "news_updated": 1797901861803,
+    "news_updated": 1797951907133,
     "number": 14,
     "oddsjam_id": "0365907C1878",
     "opta_id": null,
@@ -53875,6 +53944,7 @@
     "metadata": {
       "channel_id": "1113708859957997569",
       "genius_id": "1463663",
+      "injury_return_date": "2027-01-10",
       "rookie_year": "2024"
     },
     "news_updated": 1797183001413,
@@ -54177,7 +54247,7 @@
       "genius_id": "1463652",
       "rookie_year": "2024"
     },
-    "news_updated": 1797822351406,
+    "news_updated": 1797957006397,
     "number": 10,
     "oddsjam_id": "AC5A5CA4A398",
     "opta_id": null,
@@ -54236,9 +54306,10 @@
     "metadata": {
       "channel_id": "1113708795525099520",
       "genius_id": "1463678",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
-    "news_updated": 1797692736442,
+    "news_updated": 1797960006061,
     "number": 10,
     "oddsjam_id": "6D0BFFA64D78",
     "opta_id": null,
@@ -55086,9 +55157,10 @@
     "metadata": {
       "channel_id": "1113708716571521024",
       "genius_id": "1463977",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2024"
     },
-    "news_updated": 1797902161664,
+    "news_updated": 1797961206200,
     "number": 28,
     "oddsjam_id": "CDD1580AE7C2",
     "opta_id": null,
@@ -55360,7 +55432,7 @@
     "birth_state": null,
     "college": "USC",
     "competitions": [],
-    "depth_chart_order": 4,
+    "depth_chart_order": 3,
     "depth_chart_position": "RB",
     "espn_id": null,
     "fantasy_data_id": 23211,
@@ -55568,6 +55640,7 @@
       "genius_id": "1463975",
       "injury_override_regular_2025_10": "Out",
       "injury_override_regular_2025_9": "Out",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2024"
     },
     "news_updated": 1797894359332,
@@ -55866,6 +55939,7 @@
       "channel_id": "1113708844208386048",
       "genius_id": "1463718",
       "injury_override_regular_2025_5": "IR",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1791662105911,
@@ -56106,6 +56180,7 @@
       "channel_id": "1113708804966477824",
       "genius_id": "1463966",
       "injury_override_pre_2025_0": "IR",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1793214623245,
@@ -56285,6 +56360,7 @@
     "metadata": {
       "channel_id": "1113708751111614464",
       "genius_id": "1463980",
+      "injury_return_date": "2027-01-02",
       "rookie_year": "2024"
     },
     "news_updated": 1795050655879,
@@ -56468,6 +56544,7 @@
     "metadata": {
       "channel_id": "1113708805209747456",
       "genius_id": "1082568",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2024"
     },
     "news_updated": 1787617842174,
@@ -56949,7 +57026,7 @@
       "injury_override_regular_2025_7": "Out",
       "rookie_year": "2024"
     },
-    "news_updated": 1797826551958,
+    "news_updated": 1797950106697,
     "number": 89,
     "oddsjam_id": "890CB831F75E",
     "opta_id": null,
@@ -57364,6 +57441,7 @@
     "metadata": {
       "channel_id": "1113708740332253184",
       "genius_id": "1464111",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1796159753278,
@@ -57898,6 +57976,7 @@
     "metadata": {
       "channel_id": "1113708790953308161",
       "genius_id": "1463720",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1785722759191,
@@ -58195,6 +58274,7 @@
     "metadata": {
       "channel_id": "1113708703946665984",
       "genius_id": "1464144",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2024"
     },
     "news_updated": 1794468033074,
@@ -58258,7 +58338,7 @@
       "genius_id": "1463654",
       "rookie_year": "2024"
     },
-    "news_updated": 1797217505563,
+    "news_updated": 1797949506465,
     "number": 1,
     "oddsjam_id": "BE9B03378DEB",
     "opta_id": null,
@@ -58378,6 +58458,7 @@
     "metadata": {
       "channel_id": "1113708880820465664",
       "genius_id": "1463648",
+      "injury_return_date": "2027-01-16",
       "rookie_year": "2024"
     },
     "news_updated": 1797528921177,
@@ -58417,7 +58498,7 @@
     "birth_state": null,
     "college": "Oregon",
     "competitions": [],
-    "depth_chart_order": 4,
+    "depth_chart_order": 5,
     "depth_chart_position": "SWR",
     "espn_id": null,
     "fantasy_data_id": 24973,
@@ -58441,7 +58522,7 @@
       "genius_id": "1463733",
       "rookie_year": "2024"
     },
-    "news_updated": 1797825052540,
+    "news_updated": 1797949506441,
     "number": 11,
     "oddsjam_id": "63B7DC65FD9D",
     "opta_id": null,
@@ -58561,6 +58642,7 @@
     "metadata": {
       "channel_id": "1113708871093874688",
       "genius_id": "1463963",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1797881158341,
@@ -59041,6 +59123,7 @@
     "metadata": {
       "channel_id": "1113708719138435073",
       "genius_id": "1464112",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1787436026537,
@@ -59165,6 +59248,7 @@
       "genius_id": "1463655",
       "injury_override_regular_2025_5": "Out",
       "injury_override_regular_2025_6": "Out",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1791081638912,
@@ -59522,6 +59606,7 @@
     "metadata": {
       "channel_id": "1113708739791187968",
       "genius_id": "1463971",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2024"
     },
     "news_updated": 1797894959391,
@@ -59766,6 +59851,7 @@
     "metadata": {
       "channel_id": "1113708694576590849",
       "genius_id": "1464108",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2024"
     },
     "news_updated": 1797457513030,
@@ -59827,6 +59913,7 @@
     "metadata": {
       "channel_id": "1113708776873029633",
       "genius_id": "1484100",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2024"
     },
     "news_updated": 1797891660506,
@@ -60006,6 +60093,7 @@
     "metadata": {
       "channel_id": "1113708696770211840",
       "genius_id": "1463914",
+      "injury_return_date": "2027-01-10",
       "rookie_year": "2024"
     },
     "news_updated": 1797143458125,
@@ -60067,6 +60155,7 @@
     "metadata": {
       "channel_id": "1113708880111628288",
       "genius_id": "1075225",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2024"
     },
     "news_updated": 1795134903914,
@@ -60372,6 +60461,7 @@
     "metadata": {
       "channel_id": "1113708873052614656",
       "genius_id": "1463697",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2024"
     },
     "news_updated": 1797634231135,
@@ -60738,6 +60828,7 @@
     "metadata": {
       "channel_id": "1113708814386884608",
       "genius_id": "1463689",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
     "news_updated": 1788036348655,
@@ -61895,6 +61986,7 @@
     "metadata": {
       "channel_id": "1113708729590640640",
       "genius_id": "1463717",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1795482020129,
@@ -62196,6 +62288,7 @@
     "metadata": {
       "channel_id": "1113708770300555264",
       "genius_id": "1463715",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1796090147565,
@@ -62257,6 +62350,7 @@
     "metadata": {
       "channel_id": "1113708788092792833",
       "genius_id": "1463716",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1797386408270,
@@ -62440,6 +62534,7 @@
     "metadata": {
       "channel_id": "1113708798305923072",
       "genius_id": "1463661",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1791329101784,
@@ -62562,6 +62657,7 @@
     "metadata": {
       "channel_id": "1113708814693068800",
       "genius_id": "1463656",
+      "injury_return_date": "2026-12-28",
       "rookie_year": "2024"
     },
     "news_updated": 1797811550373,
@@ -62804,6 +62900,7 @@
     "metadata": {
       "channel_id": "1113708839233941504",
       "genius_id": "1463725",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2024"
     },
     "news_updated": 1797645932442,
@@ -63048,6 +63145,7 @@
     "metadata": {
       "channel_id": "1113708868992528384",
       "genius_id": "1463722",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2024"
     },
     "news_updated": 1797901560697,
@@ -63592,6 +63690,7 @@
     "metadata": {
       "channel_id": "1113708718119219200",
       "genius_id": "1463729",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1797380405220,
@@ -64320,6 +64419,7 @@
     "metadata": {
       "channel_id": "1113708827817046017",
       "genius_id": "1467582",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2024"
     },
     "news_updated": 1795567204192,
@@ -64442,6 +64542,7 @@
     "metadata": {
       "channel_id": "1113708845084995585",
       "genius_id": "1463901",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2024"
     },
     "news_updated": 1793054111718,
@@ -65048,6 +65149,7 @@
     "metadata": {
       "channel_id": "1113708894728777728",
       "genius_id": "1463911",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1796438713048,
@@ -65294,7 +65396,7 @@
       "genius_id": "1463981",
       "rookie_year": "2024"
     },
-    "news_updated": 1797630930245,
+    "news_updated": 1797960007591,
     "number": 33,
     "oddsjam_id": "D074211D7313",
     "opta_id": null,
@@ -65471,6 +65573,7 @@
     "metadata": {
       "channel_id": "1113708879033692160",
       "genius_id": "1463974",
+      "injury_return_date": "2027-01-10",
       "rookie_year": "2024"
     },
     "news_updated": 1796772337091,
@@ -65593,6 +65696,7 @@
     "metadata": {
       "channel_id": "1113708821840162816",
       "genius_id": "1080056",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
     "news_updated": 1797472214771,
@@ -65654,6 +65758,7 @@
     "metadata": {
       "channel_id": "1113708725148872705",
       "genius_id": "1463969",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2024"
     },
     "news_updated": 1797726040336,
@@ -66444,6 +66549,7 @@
     "metadata": {
       "channel_id": "1113708814823092224",
       "genius_id": "1463976",
+      "injury_return_date": "2026-12-28",
       "rookie_year": "2024"
     },
     "news_updated": 1797648332735,
@@ -66808,6 +66914,7 @@
     "metadata": {
       "channel_id": "1113708701014847489",
       "genius_id": "1078653",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1786821302777,
@@ -66869,6 +66976,7 @@
     "metadata": {
       "channel_id": "1113708713920720896",
       "genius_id": "1464004",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2024"
     },
     "news_updated": 1797902461892,
@@ -66930,6 +67038,7 @@
     "metadata": {
       "channel_id": "1113708719939547136",
       "genius_id": "1463986",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2024"
     },
     "news_updated": 1797573626733,
@@ -67174,6 +67283,7 @@
     "metadata": {
       "channel_id": "1113708758149656576",
       "genius_id": "1077419",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1788225015802,
@@ -67414,6 +67524,7 @@
     "metadata": {
       "channel_id": "1113708766219497472",
       "genius_id": "1463993",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2024"
     },
     "news_updated": 1797725740200,
@@ -68081,6 +68192,7 @@
     "metadata": {
       "channel_id": "1113708865330900992",
       "genius_id": "1463992",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2024"
     },
     "news_updated": 1788219314515,
@@ -68509,6 +68621,7 @@
     "metadata": {
       "channel_id": "1113708781860057089",
       "genius_id": "1464000",
+      "injury_return_date": "2026-12-26",
       "rookie_year": "2024"
     },
     "news_updated": 1794990051404,
@@ -68810,6 +68923,7 @@
     "metadata": {
       "channel_id": "1113708754462863360",
       "genius_id": "1464154",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1778037039856,
@@ -69416,6 +69530,7 @@
     "metadata": {
       "channel_id": "1113708840089579520",
       "genius_id": "1079581",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2024"
     },
     "news_updated": 1790123410660,
@@ -69891,7 +70006,7 @@
     "first_name": "Zion",
     "full_name": "Zion Logue",
     "gsis_id": null,
-    "hashtag": "#zionlogue-NFL-CLE-69",
+    "hashtag": "#zionlogue-NFL-IND-69",
     "height": "78",
     "high_school": "Lebanon (OH)",
     "injury_body_part": null,
@@ -69926,7 +70041,7 @@
     "stats_id": null,
     "status": "Active",
     "swish_id": 1172046,
-    "team": "CLE",
+    "team": "IND",
     "team_abbr": null,
     "team_changed_at": null,
     "weight": "325",
@@ -70199,6 +70314,7 @@
     "metadata": {
       "channel_id": "1113708721541771264",
       "genius_id": "1464122",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2024"
     },
     "news_updated": 1788308424171,
@@ -70321,6 +70437,7 @@
     "metadata": {
       "channel_id": "1113708717368438784",
       "genius_id": "1464117",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2024"
     },
     "news_updated": 1794882340436,
@@ -70868,6 +70985,7 @@
     "metadata": {
       "channel_id": "1113708817092210688",
       "genius_id": "1464105",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1786693252652,
@@ -70990,6 +71108,7 @@
     "metadata": {
       "channel_id": "1113708726314889216",
       "genius_id": "1464136",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2024"
     },
     "news_updated": 1792885860923,
@@ -71172,6 +71291,7 @@
     "metadata": {
       "channel_id": "1113708696803766272",
       "genius_id": "1075380",
+      "injury_return_date": "2026-12-26",
       "rookie_year": "2024"
     },
     "news_updated": 1792452011929,
@@ -72023,6 +72143,7 @@
     "metadata": {
       "channel_id": "1113708788679995393",
       "genius_id": "1078757",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1788225015806,
@@ -72322,6 +72443,7 @@
     "metadata": {
       "channel_id": "1113708823517884416",
       "genius_id": "1464218",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2024"
     },
     "news_updated": 1788219015500,
@@ -72444,6 +72566,7 @@
     "metadata": {
       "channel_id": "1113708835115134976",
       "genius_id": "1465753",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1795357805467,
@@ -72803,6 +72926,7 @@
     "metadata": {
       "channel_id": "1113708870162739200",
       "genius_id": "1464169",
+      "injury_return_date": "2026-12-26",
       "rookie_year": "2024"
     },
     "news_updated": 1790458229869,
@@ -73230,6 +73354,7 @@
     "metadata": {
       "channel_id": "1113708830996328448",
       "genius_id": "1464204",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2024"
     },
     "news_updated": 1797493818794,
@@ -74132,6 +74257,7 @@
     "metadata": {
       "channel_id": "1113708820867084289",
       "genius_id": "1483907",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
     "news_updated": 1789006535595,
@@ -74912,6 +75038,7 @@
     "metadata": {
       "channel_id": "1113708693779673088",
       "genius_id": "1483366",
+      "injury_return_date": "2026-12-28",
       "rookie_year": "2024"
     },
     "news_updated": 1797641732100,
@@ -76408,6 +76535,7 @@
     "metadata": {
       "channel_id": "1113708685525282816",
       "genius_id": "1483776",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2024"
     },
     "news_updated": 1788201914889,
@@ -76650,6 +76778,7 @@
     "metadata": {
       "channel_id": "1113708687081369600",
       "genius_id": "1483772",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1783545942071,
@@ -78026,6 +78155,7 @@
     "metadata": {
       "channel_id": "1113708842488721408",
       "genius_id": "1482896",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
     "news_updated": 1786665046856,
@@ -78208,6 +78338,7 @@
     "metadata": {
       "channel_id": "1113708850558562305",
       "genius_id": "1465493",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
     "news_updated": 1788305423771,
@@ -78692,6 +78823,7 @@
     "metadata": {
       "channel_id": "1113708713018945536",
       "genius_id": "1483707",
+      "injury_return_date": "2026-12-26",
       "rookie_year": "2024"
     },
     "news_updated": 1795334703828,
@@ -79296,6 +79428,7 @@
     "metadata": {
       "channel_id": "1113708700654137344",
       "genius_id": "1078619",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1787430926282,
@@ -80973,6 +81106,7 @@
     "metadata": {
       "channel_id": "1113708869575536640",
       "genius_id": "1482730",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
     "news_updated": 1794610218900,
@@ -82655,6 +82789,7 @@
     "last_name": "Williams",
     "metadata": {
       "channel_id": "1113708728659505153",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
     "news_updated": 1754355018531,
@@ -83012,6 +83147,7 @@
     "metadata": {
       "channel_id": "1113708731251585024",
       "genius_id": "1484019",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1797884758668,
@@ -85527,6 +85663,7 @@
     "metadata": {
       "channel_id": "1113708744258121729",
       "genius_id": "1483830",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1791409801347,
@@ -86673,6 +86810,7 @@
     "metadata": {
       "channel_id": "1113708723680866304",
       "genius_id": "1484031",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
     "news_updated": 1797906600659,
@@ -88177,6 +88315,7 @@
     "metadata": {
       "channel_id": "1113708714705055744",
       "genius_id": "1078625",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
     "news_updated": 1788217815166,
@@ -89739,6 +89878,7 @@
     "metadata": {
       "channel_id": "1113708675366678528",
       "genius_id": "1483420",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2024"
     },
     "news_updated": 1789006835631,
@@ -90334,6 +90474,7 @@
     "metadata": {
       "channel_id": "1113708717498462208",
       "genius_id": "1483900",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1788234615481,
@@ -90875,6 +91016,7 @@
     "metadata": {
       "channel_id": "1113708828253253632",
       "genius_id": "1483402",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2024"
     },
     "news_updated": 1788218714545,
@@ -90936,6 +91078,7 @@
     "metadata": {
       "channel_id": "1113708828802707457",
       "genius_id": "1483397",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1787358929892,
@@ -91058,6 +91201,7 @@
     "metadata": {
       "channel_id": "1113708829524127744",
       "genius_id": "1483432",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1788218115003,
@@ -92260,6 +92404,7 @@
     "metadata": {
       "channel_id": "1113708815389323264",
       "genius_id": "1482939",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1797558624572,
@@ -92321,6 +92466,7 @@
     "metadata": {
       "channel_id": "1113708702625460224",
       "genius_id": "1464741",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2024"
     },
     "news_updated": 1797872758525,
@@ -92861,6 +93007,7 @@
     "metadata": {
       "channel_id": "1113708705452421120",
       "genius_id": "1464751",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2024"
     },
     "news_updated": 1797872758540,
@@ -94191,6 +94338,7 @@
     "last_name": "Norris",
     "metadata": {
       "channel_id": "1113708814198140929",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
     "news_updated": 1754993418273,
@@ -94252,6 +94400,7 @@
     "metadata": {
       "channel_id": "1113708815263494144",
       "genius_id": "1482942",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2024"
     },
     "news_updated": 1787184917551,
@@ -94914,6 +95063,7 @@
     "metadata": {
       "channel_id": "1113708783932043265",
       "genius_id": "1508380",
+      "injury_return_date": "2027-01-04",
       "rookie_year": "2024"
     },
     "news_updated": 1790988041324,
@@ -95819,7 +95969,7 @@
       "genius_id": "1484098",
       "rookie_year": "2024"
     },
-    "news_updated": 1797811851386,
+    "news_updated": 1797959707318,
     "number": 3,
     "oddsjam_id": "D6A81DABFF9B",
     "opta_id": null,
@@ -97552,6 +97702,7 @@
     "metadata": {
       "channel_id": "1113708808804265984",
       "genius_id": "1509651",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024",
       "years_exp_shift": "1"
     },
@@ -98998,6 +99149,7 @@
     "metadata": {
       "channel_id": "1113708824876838912",
       "genius_id": "1567993",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
     "news_updated": 1786492845743,
@@ -100497,6 +100649,7 @@
     "metadata": {
       "channel_id": "1113708749853323264",
       "genius_id": "1483126",
+      "injury_return_date": "2026-12-26",
       "rookie_year": "2024"
     },
     "news_updated": 1797877859713,
@@ -102284,7 +102437,7 @@
     "first_name": "C.J.",
     "full_name": "C.J. Ravenell",
     "gsis_id": null,
-    "hashtag": "#cjravenell-NFL-CAR-60",
+    "hashtag": "#cjravenell-NFL-IND-60",
     "height": "77",
     "high_school": "Golden Valley (CA)",
     "injury_body_part": null,
@@ -102319,7 +102472,7 @@
     "stats_id": null,
     "status": "Active",
     "swish_id": null,
-    "team": "CAR",
+    "team": "IND",
     "team_abbr": null,
     "team_changed_at": null,
     "weight": "292",
@@ -109012,6 +109165,7 @@
     "metadata": {
       "channel_id": "1113708680009773056",
       "genius_id": "1483418",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
     "news_updated": 1777331719938,
@@ -109314,6 +109468,7 @@
     "metadata": {
       "channel_id": "1113708736523825152",
       "genius_id": "1483391",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
     "news_updated": 1780453851076,
@@ -111288,6 +111443,7 @@
     "metadata": {
       "channel_id": "1113708739619221504",
       "genius_id": "1072563",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
     "news_updated": 1778039140098,
@@ -112854,6 +113010,7 @@
     "metadata": {
       "channel_id": "1128430703550144512",
       "genius_id": "1510987",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
     "news_updated": 1776835247609,
@@ -113814,6 +113971,7 @@
     "metadata": {
       "channel_id": "1222002212301963265",
       "genius_id": "1514709",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025",
       "source_id": "e8220506-af35-4002-9adc-d837016b73d8"
     },
@@ -115491,6 +115649,7 @@
     "metadata": {
       "channel_id": "1222002207403016192",
       "genius_id": "1486856",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025",
       "source_id": "a929a8a0-b3c7-4809-920b-815ffdcd41d1"
     },
@@ -115677,6 +115836,7 @@
     "metadata": {
       "channel_id": "1221670009407819776",
       "genius_id": "1504857",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025",
       "source_id": "3e3ccfa6-6ba3-46dc-9037-4f4a5e57a653"
     },
@@ -115741,6 +115901,7 @@
       "genius_id": "1493623",
       "injury_override_pre_2026_1": "IR",
       "injury_override_pre_2026_2": "IR",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025",
       "source_id": "7139f9a8-332b-42bc-a555-93deaf7f4cd7"
     },
@@ -115927,6 +116088,7 @@
     "metadata": {
       "channel_id": "1221669998037061632",
       "genius_id": "1500354",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025",
       "source_id": "c0821d6e-e31d-4ccc-b006-9837720c7d6f"
     },
@@ -116053,7 +116215,7 @@
       "rookie_year": "2025",
       "source_id": "94c3c50f-def5-4f33-9fca-807558d19c6e"
     },
-    "news_updated": 1797821151744,
+    "news_updated": 1797949506489,
     "number": 12,
     "oddsjam_id": "946284FA139C8D43",
     "opta_id": null,
@@ -116234,7 +116396,7 @@
       "rookie_year": "2025",
       "source_id": "baf88b8e-6f4b-4621-84e6-f600596017be"
     },
-    "news_updated": 1797037847406,
+    "news_updated": 1797947106291,
     "number": 9,
     "oddsjam_id": "1B777F4CD9C6CB48",
     "opta_id": null,
@@ -116296,7 +116458,7 @@
       "rookie_year": "2025",
       "source_id": "e7af373f-e0f6-4e57-99f4-c7981087250e"
     },
-    "news_updated": 1797820851252,
+    "news_updated": 1797949506479,
     "number": 13,
     "oddsjam_id": "35DF24DDDDAB32DD",
     "opta_id": null,
@@ -116479,6 +116641,7 @@
     "metadata": {
       "channel_id": "1221972004819709952",
       "genius_id": "1500304",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025",
       "source_id": "b25ba780-89c0-11ec-9eae-b94e7e2a33e8"
     },
@@ -116519,7 +116682,7 @@
     "birth_state": null,
     "college": "Maryland",
     "competitions": [],
-    "depth_chart_order": 3,
+    "depth_chart_order": 4,
     "depth_chart_position": "RWR",
     "espn_id": null,
     "fantasy_data_id": 25924,
@@ -116948,7 +117111,7 @@
     "birth_state": null,
     "college": "Texas",
     "competitions": [],
-    "depth_chart_order": 2,
+    "depth_chart_order": 1,
     "depth_chart_position": "RWR",
     "espn_id": null,
     "fantasy_data_id": 25922,
@@ -117035,7 +117198,7 @@
       "rookie_year": "2025",
       "source_id": "231e3d24-a5eb-42d3-9cae-b1a2f92a86c9"
     },
-    "news_updated": 1797815750822,
+    "news_updated": 1797960006059,
     "number": 84,
     "oddsjam_id": "66B28B7BD1BA0685",
     "opta_id": null,
@@ -117072,7 +117235,7 @@
     "birth_state": null,
     "college": "Texas",
     "competitions": [],
-    "depth_chart_order": 4,
+    "depth_chart_order": 5,
     "depth_chart_position": "SWR",
     "espn_id": null,
     "fantasy_data_id": 26034,
@@ -117134,7 +117297,7 @@
     "birth_state": null,
     "college": "Iowa",
     "competitions": [],
-    "depth_chart_order": 3,
+    "depth_chart_order": 4,
     "depth_chart_position": "RB",
     "espn_id": null,
     "fantasy_data_id": 26040,
@@ -117218,6 +117381,7 @@
     "metadata": {
       "channel_id": "1221926684530323456",
       "genius_id": "1506173",
+      "injury_return_date": "2027-01-02",
       "rookie_year": "2025",
       "source_id": "68330e20-1983-11ed-b2f8-9f2ef14bd4d3"
     },
@@ -117408,6 +117572,7 @@
       "genius_id": "1496684",
       "injury_override_regular_2025_10": "Out",
       "injury_override_regular_2025_11": "Out",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025",
       "source_id": "092d193d-8f4c-41c5-9e14-1475427dd64b"
     },
@@ -117470,6 +117635,7 @@
     "metadata": {
       "channel_id": "1221669996703272960",
       "genius_id": "1627572",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025",
       "source_id": "7a751562-a506-4844-813c-c399196e02d9"
     },
@@ -117714,6 +117880,7 @@
       "channel_id": "1221670014654894080",
       "genius_id": "1500024",
       "injury_override_regular_2025_1": "NA",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025",
       "source_id": "b0c3a640-863a-11ec-ac3f-2f01cb0af5e4"
     },
@@ -118019,10 +118186,11 @@
     "metadata": {
       "channel_id": "1221352962912165888",
       "genius_id": "1496947",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2025",
       "source_id": "1b06fda0-8a81-11ec-9b75-81689e0737c4"
     },
-    "news_updated": 1797539121975,
+    "news_updated": 1797953105524,
     "number": 84,
     "oddsjam_id": "FF9DCBB08A70EF89",
     "opta_id": null,
@@ -118265,7 +118433,7 @@
       "rookie_year": "2025",
       "source_id": "1e5af5f6-e423-4787-9981-06fef3d6ad8c"
     },
-    "news_updated": 1797816050956,
+    "news_updated": 1797952807329,
     "number": 87,
     "oddsjam_id": "740AA7B465D446F4",
     "opta_id": null,
@@ -118324,6 +118492,7 @@
     "metadata": {
       "channel_id": "1221670000255848448",
       "genius_id": "1496351",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025",
       "source_id": "371cfdbc-6113-418d-8861-2b7ef21dacb7"
     },
@@ -118694,7 +118863,7 @@
       "rookie_year": "2025",
       "source_id": "792d3cd0-8f56-11ec-9f33-1965c9c46e44"
     },
-    "news_updated": 1797824751709,
+    "news_updated": 1797949506343,
     "number": 2,
     "oddsjam_id": "68B73F2163030874",
     "opta_id": null,
@@ -118813,10 +118982,11 @@
     "metadata": {
       "channel_id": "1221670011328811008",
       "genius_id": "1499902",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025",
       "source_id": "2fcac8b2-522e-4da1-8f8a-e2d14333f7ab"
     },
-    "news_updated": 1797913201276,
+    "news_updated": 1797961506593,
     "number": 32,
     "oddsjam_id": "E55F1CC467FCBE9A",
     "opta_id": null,
@@ -119059,6 +119229,7 @@
     "metadata": {
       "channel_id": "1225188136359833600",
       "genius_id": "1495571",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2025",
       "source_id": "d48f0e00-c116-4c7d-875b-7c355383830d"
     },
@@ -119307,6 +119478,7 @@
     "metadata": {
       "channel_id": "1221700200775557120",
       "genius_id": "1493646",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025",
       "source_id": "0f227552-6b61-4c2d-8cd4-06b51a378ce6"
     },
@@ -119491,6 +119663,7 @@
     "metadata": {
       "channel_id": "1221926682978430976",
       "genius_id": "1491280",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025",
       "source_id": "549ad9e5-ee50-4814-a34c-a1237425560f"
     },
@@ -119612,6 +119785,7 @@
     "metadata": {
       "channel_id": "1221926708928589824",
       "genius_id": "1490800",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025",
       "source_id": "e3bbf093-6abe-491d-94f5-77b60900af0a"
     },
@@ -119652,7 +119826,7 @@
     "birth_state": null,
     "college": "Tennessee",
     "competitions": [],
-    "depth_chart_order": 4,
+    "depth_chart_order": 5,
     "depth_chart_position": "SWR",
     "espn_id": null,
     "fantasy_data_id": 26102,
@@ -119860,6 +120034,7 @@
     "metadata": {
       "channel_id": "1222002213807718400",
       "genius_id": "1502752",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025",
       "source_id": "0bcf17c0-89da-11ec-846d-43cbfaabacfd"
     },
@@ -119922,6 +120097,7 @@
     "metadata": {
       "channel_id": "1221669996707467264",
       "genius_id": "1495495",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2025",
       "source_id": "955838b0-0ec5-46ce-a31a-d532fabd6264"
     },
@@ -120472,6 +120648,7 @@
     "metadata": {
       "channel_id": "1221352959577694208",
       "genius_id": "1516341",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025",
       "source_id": "0f7390b9-1964-4950-8f43-a4d1b1f21293"
     },
@@ -120596,6 +120773,7 @@
     "metadata": {
       "channel_id": "1221352948689281024",
       "genius_id": "1516340",
+      "injury_return_date": "2027-01-16",
       "rookie_year": "2025",
       "source_id": "db568d81-01dc-49aa-91b0-20552d7c5277"
     },
@@ -120845,6 +121023,7 @@
     "metadata": {
       "channel_id": "1221700208514048002",
       "genius_id": "1490465",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025",
       "source_id": "4a042440-9033-11ec-8556-6fa97bcffaf0"
     },
@@ -121026,6 +121205,7 @@
     "metadata": {
       "channel_id": "1221352976518488064",
       "genius_id": "1496662",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2025",
       "source_id": "f7d212ea-e83f-47fd-a3b1-7e3d10b5d743"
     },
@@ -121088,6 +121268,7 @@
     "metadata": {
       "channel_id": "1221670017947422720",
       "genius_id": "1504953",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025",
       "source_id": "dd1cf140-1cf9-11ee-9920-a906605b21a5"
     },
@@ -121274,6 +121455,7 @@
     "metadata": {
       "channel_id": "1221670015648944128",
       "genius_id": "1516418",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025",
       "source_id": "50f28200-8a80-11ec-9b75-81689e0737c4"
     },
@@ -121336,6 +121518,7 @@
     "metadata": {
       "channel_id": "1221352950593495041",
       "genius_id": "1484924",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2025",
       "source_id": "b79fedc0-8e8c-11ec-8d02-85ead82574a9"
     },
@@ -121461,6 +121644,7 @@
     "metadata": {
       "channel_id": "1221352989080428544",
       "genius_id": "1491432",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025",
       "source_id": "c15b2910-84a5-11ec-a2e6-affc80bcd2fc"
     },
@@ -122016,6 +122200,7 @@
     "metadata": {
       "channel_id": "1221670000524283904",
       "genius_id": "1499974",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025",
       "source_id": "cd47b690-8954-11ec-a69b-29b9a26b6a2e"
     },
@@ -122140,6 +122325,7 @@
     "metadata": {
       "channel_id": "1221670014667476992",
       "genius_id": "1486828",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025",
       "source_id": "7f9a6679-3289-427b-abcb-817689dee163"
     },
@@ -122202,6 +122388,7 @@
     "metadata": {
       "channel_id": "1221700207184453633",
       "genius_id": "1500227",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025",
       "source_id": "6dd36abe-b632-476a-bebe-b42a56f8ec32"
     },
@@ -122321,6 +122508,7 @@
     "metadata": {
       "channel_id": "1221700199051698176",
       "genius_id": "1485868",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2025",
       "source_id": "66358096-df96-4828-a649-4a7fdc72d362"
     },
@@ -123000,6 +123188,7 @@
     "metadata": {
       "channel_id": "1221670017947422721",
       "genius_id": "1514740",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025",
       "source_id": "7686a732-efa6-49d6-a33e-7f89dbf2fdb4"
     },
@@ -123186,6 +123375,7 @@
     "metadata": {
       "channel_id": "1221926705111773184",
       "genius_id": "1499901",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025",
       "source_id": "3fc06dd6-5c0d-4400-88a8-f0ad232de31e"
     },
@@ -123496,6 +123686,7 @@
     "metadata": {
       "channel_id": "1221670001631580160",
       "genius_id": "1485431",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025",
       "source_id": "3a93d5d0-91e8-11ec-9587-0f8fa2cff168"
     },
@@ -124106,6 +124297,7 @@
     "metadata": {
       "channel_id": "1221670004307546112",
       "genius_id": "1486145",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025",
       "source_id": "dd0ca56d-b538-4bae-a519-9f4940624ff7"
     },
@@ -124230,6 +124422,7 @@
     "metadata": {
       "channel_id": "1222651497330778112",
       "genius_id": "1486168",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025",
       "source_id": "e02d34d8-7e36-46d1-96a4-89df4f4e9af1"
     },
@@ -124725,6 +124918,7 @@
     "metadata": {
       "channel_id": "1221670019549646849",
       "genius_id": "1503799",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025"
     },
     "news_updated": 1797899160432,
@@ -125394,6 +125588,7 @@
     "metadata": {
       "channel_id": "1221700217988980736",
       "genius_id": "1496408",
+      "injury_return_date": "2026-12-26",
       "rookie_year": "2025"
     },
     "news_updated": 1797924605051,
@@ -125577,6 +125772,7 @@
     "metadata": {
       "channel_id": "1221700220904022016",
       "genius_id": "1494968",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2025"
     },
     "news_updated": 1795766124196,
@@ -126186,6 +126382,7 @@
     "metadata": {
       "channel_id": "1221926688787542016",
       "genius_id": "1513330",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025"
     },
     "news_updated": 1788224415963,
@@ -126371,7 +126568,7 @@
       "genius_id": "719237",
       "rookie_year": "2012"
     },
-    "news_updated": 1797636930825,
+    "news_updated": 1797949506370,
     "number": 25,
     "oddsjam_id": "37DEAB30F68A",
     "opta_id": null,
@@ -126491,6 +126688,7 @@
     "metadata": {
       "channel_id": "1221926670659760128",
       "genius_id": "1515324",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025"
     },
     "news_updated": 1792630252992,
@@ -126858,6 +127056,7 @@
     "metadata": {
       "channel_id": "1221926717765988352",
       "genius_id": "1500212",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025"
     },
     "news_updated": 1797645632212,
@@ -126980,6 +127179,7 @@
     "metadata": {
       "channel_id": "1221926721616359424",
       "genius_id": "1492850",
+      "injury_return_date": "2027-01-10",
       "rookie_year": "2025"
     },
     "news_updated": 1796862024710,
@@ -127403,6 +127603,7 @@
     "metadata": {
       "channel_id": "1221956884538335233",
       "genius_id": "1496288",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025"
     },
     "news_updated": 1797647432402,
@@ -127464,6 +127665,7 @@
     "metadata": {
       "channel_id": "1221956877848420352",
       "genius_id": "1484867",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025"
     },
     "news_updated": 1786750245438,
@@ -127707,6 +127909,7 @@
     "last_name": "Zuerlein",
     "metadata": {
       "channel_id": "1113708744417505280",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2012"
     },
     "news_updated": 1747434624752,
@@ -127951,6 +128154,7 @@
     "metadata": {
       "channel_id": "1221956871984783360",
       "genius_id": "1486259",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2025"
     },
     "news_updated": 1797713138805,
@@ -128012,6 +128216,7 @@
     "metadata": {
       "channel_id": "1221956909242785792",
       "genius_id": "1487259",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025"
     },
     "news_updated": 1797733541228,
@@ -128134,6 +128339,7 @@
     "metadata": {
       "channel_id": "1221956884508975104",
       "genius_id": "1496315",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025"
     },
     "news_updated": 1792869959432,
@@ -128317,6 +128523,7 @@
     "metadata": {
       "channel_id": "1221956899302285312",
       "genius_id": "1500249",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2025"
     },
     "news_updated": 1797648632605,
@@ -128417,7 +128624,7 @@
     "birth_state": null,
     "college": "Auburn",
     "competitions": [],
-    "depth_chart_order": 5,
+    "depth_chart_order": 4,
     "depth_chart_position": "LWR",
     "espn_id": null,
     "fantasy_data_id": 26059,
@@ -128622,6 +128829,7 @@
     "metadata": {
       "channel_id": "1221956882445377537",
       "genius_id": "1495854",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025"
     },
     "news_updated": 1797786947317,
@@ -128988,6 +129196,7 @@
     "metadata": {
       "channel_id": "1221956882709618688",
       "genius_id": "1516582",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025"
     },
     "news_updated": 1795029953871,
@@ -129228,6 +129437,7 @@
     "metadata": {
       "channel_id": "1221956924107399168",
       "genius_id": "1516544",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025"
     },
     "news_updated": 1791940833364,
@@ -129411,6 +129621,7 @@
     "metadata": {
       "channel_id": "1221972008112238592",
       "genius_id": "1494037",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025"
     },
     "news_updated": 1797812450693,
@@ -129533,6 +129744,7 @@
     "metadata": {
       "channel_id": "1221972009953538048",
       "genius_id": "1506546",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025"
     },
     "news_updated": 1781536858949,
@@ -129655,6 +129867,7 @@
     "metadata": {
       "channel_id": "1221972011773865984",
       "genius_id": "1595880",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025"
     },
     "news_updated": 1797798348821,
@@ -130018,6 +130231,7 @@
     "metadata": {
       "channel_id": "1221987068670914560",
       "genius_id": "1513966",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025"
     },
     "news_updated": 1797560424658,
@@ -130323,6 +130537,7 @@
     "metadata": {
       "channel_id": "1221987117450670081",
       "genius_id": "1490748",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2025"
     },
     "news_updated": 1796438412834,
@@ -130500,6 +130715,7 @@
     "metadata": {
       "channel_id": "1221987074761043968",
       "genius_id": "1500780",
+      "injury_return_date": "2027-01-16",
       "rookie_year": "2025"
     },
     "news_updated": 1797380106261,
@@ -130683,6 +130899,7 @@
     "metadata": {
       "channel_id": "1221987069694324736",
       "genius_id": "1500671",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025"
     },
     "news_updated": 1794872739529,
@@ -130744,6 +130961,7 @@
     "metadata": {
       "channel_id": "1221987097032798209",
       "genius_id": "1519698",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2025"
     },
     "news_updated": 1797648332740,
@@ -130805,6 +131023,7 @@
     "metadata": {
       "channel_id": "1221987091873804288",
       "genius_id": "1490773",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025"
     },
     "news_updated": 1786860910169,
@@ -130988,6 +131207,7 @@
     "metadata": {
       "channel_id": "1221987122492223488",
       "genius_id": "1485730",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025"
     },
     "news_updated": 1797366604989,
@@ -131354,7 +131574,7 @@
       "genius_id": "1496344",
       "rookie_year": "2025"
     },
-    "news_updated": 1797038447654,
+    "news_updated": 1797947406318,
     "number": 8,
     "oddsjam_id": "92B0B6D72DFF9292",
     "opta_id": null,
@@ -131413,6 +131633,7 @@
     "metadata": {
       "channel_id": "1221987116523728896",
       "genius_id": "1507579",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025"
     },
     "news_updated": 1797732341344,
@@ -131535,6 +131756,7 @@
     "metadata": {
       "channel_id": "1222002216521433088",
       "genius_id": "1520709",
+      "injury_return_date": "2026-12-28",
       "rookie_year": "2025"
     },
     "news_updated": 1797732941334,
@@ -131718,6 +131940,7 @@
     "metadata": {
       "channel_id": "1222002219390337024",
       "genius_id": "1492837",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025"
     },
     "news_updated": 1787703342048,
@@ -131838,6 +132061,7 @@
     "metadata": {
       "channel_id": "1222002220367609856",
       "genius_id": "1491689",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025"
     },
     "news_updated": 1794990651639,
@@ -132143,6 +132367,7 @@
     "metadata": {
       "channel_id": "1222002225014898689",
       "genius_id": "1492823",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025"
     },
     "news_updated": 1786571721342,
@@ -132751,6 +132976,7 @@
     "metadata": {
       "channel_id": "1222002233487392768",
       "genius_id": "1487987",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025"
     },
     "news_updated": 1797646832532,
@@ -132812,6 +133038,7 @@
     "metadata": {
       "channel_id": "1222002234405945344",
       "genius_id": "1521482",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025"
     },
     "news_updated": 1796861424529,
@@ -133601,6 +133828,7 @@
     "metadata": {
       "channel_id": "1222017316443660289",
       "genius_id": "1499063",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2025"
     },
     "news_updated": 1788644425243,
@@ -134807,6 +135035,7 @@
     "metadata": {
       "channel_id": "1222047517496061952",
       "genius_id": "1498139",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2025"
     },
     "news_updated": 1797534022741,
@@ -140235,6 +140464,7 @@
     "last_name": "Cypress",
     "metadata": {
       "channel_id": "1222409930791714816",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "0"
     },
     "news_updated": 1754361618871,
@@ -140959,6 +141189,7 @@
     "last_name": "Harmon",
     "metadata": {
       "channel_id": "1222591148451704832",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "0"
     },
     "news_updated": 1755828625505,
@@ -141258,6 +141489,7 @@
     "metadata": {
       "channel_id": "1222606262710054912",
       "genius_id": "1496406",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025"
     },
     "news_updated": 1787703942026,
@@ -143315,6 +143547,7 @@
     "metadata": {
       "channel_id": "1222711902384173056",
       "genius_id": "1515320",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2025"
     },
     "news_updated": 1780551607939,
@@ -143496,6 +143729,7 @@
     "metadata": {
       "channel_id": "1222711905198551041",
       "genius_id": "1493550",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2025"
     },
     "news_updated": 1789174515996,
@@ -144040,6 +144274,7 @@
     "metadata": {
       "channel_id": "1222742096037806080",
       "genius_id": "1500231",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025"
     },
     "news_updated": 1785297906579,
@@ -144583,6 +144818,7 @@
     "metadata": {
       "channel_id": "1222772292707172352",
       "genius_id": "1485263",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025"
     },
     "news_updated": 1796265350320,
@@ -145357,7 +145593,7 @@
     "first_name": "Ja'Markis",
     "full_name": "Ja'Markis Weston",
     "gsis_id": null,
-    "hashtag": "#jamarkisweston-NFL-CAR-47",
+    "hashtag": "#jamarkisweston-NFL-FA-47",
     "height": "74",
     "high_school": "Clewiston (FL)",
     "injury_body_part": null,
@@ -145392,7 +145628,7 @@
     "stats_id": null,
     "status": "Active",
     "swish_id": null,
-    "team": "CAR",
+    "team": null,
     "team_abbr": null,
     "team_changed_at": null,
     "weight": "235",
@@ -145913,6 +146149,7 @@
     "metadata": {
       "channel_id": "1222968593428250624",
       "genius_id": "1496326",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025"
     },
     "news_updated": 1786157724964,
@@ -145974,6 +146211,7 @@
     "metadata": {
       "channel_id": "1222968594363580416",
       "genius_id": "1498029",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025"
     },
     "news_updated": 1786415733257,
@@ -146035,6 +146273,7 @@
     "metadata": {
       "channel_id": "1222968595286327296",
       "genius_id": "1512530",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025"
     },
     "news_updated": 1787619642718,
@@ -147482,6 +147721,7 @@
     "metadata": {
       "channel_id": "1222983684668272640",
       "genius_id": "1486302",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025"
     },
     "news_updated": 1787616642307,
@@ -149112,6 +149352,7 @@
     "metadata": {
       "channel_id": "1223044090224975872",
       "genius_id": "1519106",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "0"
     },
     "news_updated": 1788308124173,
@@ -149293,6 +149534,7 @@
     "metadata": {
       "channel_id": "1223044092171132928",
       "genius_id": "1499880",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2025"
     },
     "news_updated": 1785880209281,
@@ -150728,6 +150970,7 @@
     "metadata": {
       "channel_id": "1223089391199584256",
       "genius_id": "1505835",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2025"
     },
     "news_updated": 1768541417282,
@@ -150970,6 +151213,7 @@
     "last_name": "Torres",
     "metadata": {
       "channel_id": "1223089394940903424",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2025"
     },
     "news_updated": 1755649544353,
@@ -152419,6 +152663,7 @@
     "metadata": {
       "channel_id": "1223104486457737217",
       "genius_id": "1514612",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2025"
     },
     "news_updated": 1788396036042,
@@ -153746,6 +153991,7 @@
     "metadata": {
       "channel_id": "1223119598996430848",
       "genius_id": "1497117",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025"
     },
     "news_updated": 1796572540694,
@@ -154049,6 +154295,7 @@
     "metadata": {
       "channel_id": "1223119602884550657",
       "genius_id": "1495084",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025"
     },
     "news_updated": 1787416524208,
@@ -155595,7 +155842,7 @@
     "birth_state": null,
     "college": "Indiana",
     "competitions": [],
-    "depth_chart_order": 4,
+    "depth_chart_order": 3,
     "depth_chart_position": "SWR",
     "espn_id": null,
     "fantasy_data_id": 26430,
@@ -158508,6 +158755,7 @@
     "metadata": {
       "channel_id": "1223466894091100160",
       "genius_id": "1636947",
+      "injury_return_date": "2027-01-16",
       "rookie_year": "2025"
     },
     "news_updated": 1797493218578,
@@ -158931,6 +159179,7 @@
     "metadata": {
       "channel_id": "1223482007225384960",
       "genius_id": "1489998",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2025"
     },
     "news_updated": 1792540247123,
@@ -160376,6 +160625,7 @@
     "metadata": {
       "channel_id": "1223527304664199168",
       "genius_id": "1507337",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025"
     },
     "news_updated": 1786231815562,
@@ -160496,6 +160746,7 @@
     "metadata": {
       "channel_id": "1223527306484527104",
       "genius_id": "1785444",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025"
     },
     "news_updated": 1788916222248,
@@ -160652,7 +160903,7 @@
     "birth_state": null,
     "college": "Tarleton State",
     "competitions": [],
-    "depth_chart_order": 3,
+    "depth_chart_order": 2,
     "depth_chart_position": "RWR",
     "espn_id": null,
     "fantasy_data_id": 25307,
@@ -160674,6 +160925,7 @@
     "metadata": {
       "channel_id": "1224086047088975872",
       "genius_id": "1504226",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2025"
     },
     "news_updated": 1797901861831,
@@ -161098,6 +161350,7 @@
     "metadata": {
       "channel_id": "1224871010034008064",
       "genius_id": "1504258",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025"
     },
     "news_updated": 1781058943489,
@@ -162118,6 +162371,7 @@
     "metadata": {
       "channel_id": "1225550573160378368",
       "genius_id": "1495031",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2025"
     },
     "news_updated": 1797645932454,
@@ -162179,6 +162433,7 @@
     "metadata": {
       "channel_id": "1225610954587242496",
       "genius_id": "1513258",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025"
     },
     "news_updated": 1788198314766,
@@ -162361,6 +162616,7 @@
     "metadata": {
       "channel_id": "1226381134846246912",
       "genius_id": "1486655",
+      "injury_return_date": "2027-01-02",
       "rookie_year": "2025"
     },
     "news_updated": 1796545539808,
@@ -164341,6 +164597,7 @@
     "last_name": "Deal",
     "metadata": {
       "channel_id": "1227755060105056256",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "0"
     },
     "news_updated": 1753796421725,
@@ -165484,6 +165741,7 @@
     "last_name": "Lemonious-Craig",
     "metadata": {
       "channel_id": "1233130470078693376",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "0"
     },
     "news_updated": 1754248507441,
@@ -167882,6 +168140,7 @@
     "metadata": {
       "channel_id": "1263294335479205888",
       "genius_id": "1486700",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2025"
     },
     "news_updated": 1787789459411,
@@ -168551,7 +168810,7 @@
       "rookie_year": "2026",
       "source_id": "e41043f0-8946-11ec-b2b8-adecafc94fa4"
     },
-    "news_updated": 1797869156911,
+    "news_updated": 1797949506356,
     "number": 15,
     "oddsjam_id": null,
     "opta_id": null,
@@ -168647,7 +168906,7 @@
     "birth_state": null,
     "college": "Miami (FL)",
     "competitions": [],
-    "depth_chart_order": 3,
+    "depth_chart_order": 2,
     "depth_chart_position": "LWR",
     "espn_id": null,
     "fantasy_data_id": 26849,
@@ -169101,6 +169360,7 @@
     "metadata": {
       "channel_id": "1354228514613661696",
       "genius_id": "1652132",
+      "injury_return_date": "2027-01-10",
       "rookie_year": "2026",
       "source_id": "70b64ed0-0a2f-11ed-9382-f5ae1ffe784e"
     },
@@ -169225,6 +169485,7 @@
     "metadata": {
       "channel_id": "1353246943203057664",
       "genius_id": "1500050",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026",
       "source_id": "9f49c9b0-9d24-11ed-83ea-ab152886418a"
     },
@@ -169653,7 +169914,7 @@
       "rookie_year": "2026",
       "source_id": "cb10f601-710f-425c-810a-e86b1e8a8bea"
     },
-    "news_updated": 1797908101420,
+    "news_updated": 1797956405699,
     "number": 88,
     "oddsjam_id": null,
     "opta_id": null,
@@ -169712,6 +169973,7 @@
     "metadata": {
       "channel_id": "1353246904355414016",
       "genius_id": "1499979",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026",
       "source_id": "0d044fc0-8953-11ec-a69b-29b9a26b6a2e"
     },
@@ -169774,6 +170036,7 @@
     "metadata": {
       "channel_id": "1353246949020557312",
       "genius_id": "1500054",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026",
       "source_id": "34ee4830-92c4-11ed-8165-1b7b8311cdae"
     },
@@ -170078,6 +170341,7 @@
     "metadata": {
       "channel_id": "1354213421842731008",
       "genius_id": "1490206",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026",
       "source_id": "c3fa1566-e5fb-4cdb-a86a-e67c1b54a583"
     },
@@ -170242,7 +170506,7 @@
     "birth_state": null,
     "college": "USC",
     "competitions": [],
-    "depth_chart_order": 2,
+    "depth_chart_order": 3,
     "depth_chart_position": "SWR",
     "espn_id": null,
     "fantasy_data_id": 26748,
@@ -170391,7 +170655,7 @@
       "rookie_year": "2026",
       "source_id": "4ea9b240-8e98-11ec-8d02-85ead82574a9"
     },
-    "news_updated": 1797906301160,
+    "news_updated": 1797955205658,
     "number": 7,
     "oddsjam_id": null,
     "opta_id": null,
@@ -170490,7 +170754,7 @@
     "birth_state": null,
     "college": "Texas A&M",
     "competitions": [],
-    "depth_chart_order": 1,
+    "depth_chart_order": 2,
     "depth_chart_position": "SWR",
     "espn_id": null,
     "fantasy_data_id": 26762,
@@ -170750,6 +171014,7 @@
     "metadata": {
       "channel_id": "1354198320905469952",
       "genius_id": "1504912",
+      "injury_return_date": "2027-02-15",
       "source_id": "9a6337c0-850f-11ec-b84d-a909c14fc4b8"
     },
     "news_updated": 1778697028344,
@@ -171059,7 +171324,7 @@
       "rookie_year": "2026",
       "source_id": "6a695fd0-4b04-4185-8bb8-06d4f54a5739"
     },
-    "news_updated": 1797825652310,
+    "news_updated": 1797949506782,
     "number": 4,
     "oddsjam_id": null,
     "opta_id": null,
@@ -171180,10 +171445,11 @@
     "metadata": {
       "channel_id": "1353579167156822016",
       "genius_id": "1496941",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2026",
       "source_id": "c5da0750-8a80-11ec-9b75-81689e0737c4"
     },
-    "news_updated": 1797901560691,
+    "news_updated": 1797961207533,
     "number": 83,
     "oddsjam_id": null,
     "opta_id": null,
@@ -171303,6 +171569,7 @@
     "last_name": "Anderson",
     "metadata": {
       "channel_id": "1354605958709415936",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2026",
       "source_id": "2e69bd10-8e8c-11ec-8d02-85ead82574a9"
     },
@@ -171732,6 +171999,7 @@
     "metadata": {
       "channel_id": "1354681462913241088",
       "genius_id": "1501338",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2026",
       "source_id": "1ea81290-94dc-11ec-9a13-bdad2320c674"
     },
@@ -172161,6 +172429,7 @@
     "metadata": {
       "channel_id": "1354681462858715137",
       "genius_id": "1502651",
+      "injury_return_date": "2027-01-16",
       "rookie_year": "2026",
       "source_id": "bd200911-9ac6-47ad-b0a5-4e90308e5953"
     },
@@ -172468,6 +172737,7 @@
     "metadata": {
       "channel_id": "1354711661365194752",
       "genius_id": "1507212",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026",
       "source_id": "515148d0-a7ee-11ed-9f7f-ff14da67b43d"
     },
@@ -172530,6 +172800,7 @@
     "metadata": {
       "channel_id": "1354892854949838848",
       "genius_id": "1507322",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026",
       "source_id": "6aa64e50-9a5e-11ec-aa2d-1dee8c2946d2"
     },
@@ -173203,7 +173474,7 @@
       "rookie_year": "2026",
       "source_id": "e092f2e0-8ebe-11ec-8d02-85ead82574a9"
     },
-    "news_updated": 1797711338280,
+    "news_updated": 1797949506502,
     "number": 10,
     "oddsjam_id": null,
     "opta_id": null,
@@ -173570,6 +173841,7 @@
     "last_name": "Gyllenborg",
     "metadata": {
       "channel_id": "1354651250922115072",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026",
       "source_id": "525bd280-b824-4df6-87ee-f4c6e62df775"
     },
@@ -173756,7 +174028,7 @@
       "rookie_year": "2026",
       "source_id": "fa469cc0-91e6-11ec-9587-0f8fa2cff168"
     },
-    "news_updated": 1797820551144,
+    "news_updated": 1797948906866,
     "number": 20,
     "oddsjam_id": null,
     "opta_id": null,
@@ -173793,7 +174065,7 @@
     "birth_state": null,
     "college": "Washington",
     "competitions": [],
-    "depth_chart_order": 2,
+    "depth_chart_order": 1,
     "depth_chart_position": "LWR",
     "espn_id": null,
     "fantasy_data_id": 26747,
@@ -173877,6 +174149,7 @@
     "metadata": {
       "channel_id": "1353881190557315072",
       "genius_id": "1507135",
+      "injury_return_date": "2026-12-26",
       "rookie_year": "2026",
       "source_id": "c915add0-8921-11ec-a1ad-e7bb44b6038f"
     },
@@ -174001,6 +174274,7 @@
     "metadata": {
       "channel_id": "1353579161838444544",
       "genius_id": "1515176",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2026",
       "source_id": "0426e0ff-e19f-4cfb-a25c-649718f06a4d"
     },
@@ -174241,6 +174515,7 @@
     "metadata": {
       "channel_id": "1358531911059804160",
       "genius_id": "1502641",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026",
       "source_id": "e93e32c7-3c14-43e6-b094-9fd73fc9c217"
     },
@@ -174303,6 +174578,7 @@
     "metadata": {
       "channel_id": "1353609385615585280",
       "genius_id": "1514546",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026",
       "source_id": "0ce29a20-8957-11ec-b4c8-9f80462526e1"
     },
@@ -174363,6 +174639,7 @@
     "kalshi_id": null,
     "last_name": "McAlister",
     "metadata": {
+      "injury_return_date": "2026-12-27",
       "source_id": "e0015cd3-f7c3-4ebd-b531-83b1b140564f"
     },
     "news_updated": 1785186349948,
@@ -174610,6 +174887,7 @@
     "metadata": {
       "channel_id": "1354605952086609920",
       "genius_id": "1503173",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026",
       "source_id": "6e07bd00-850e-11ec-b84d-a909c14fc4b8"
     },
@@ -175041,6 +175319,7 @@
     "metadata": {
       "channel_id": "1353579170113806336",
       "genius_id": "1504865",
+      "injury_return_date": "2026-12-26",
       "rookie_year": "2026",
       "source_id": "d7edec4a-0e7d-46c5-bc9b-4a311c486356"
     },
@@ -175351,6 +175630,7 @@
     "metadata": {
       "channel_id": "1353579168800989184",
       "genius_id": "1499178",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2026",
       "source_id": "58387e60-9dcc-11ed-9ec1-d7898d8b70ab"
     },
@@ -175473,6 +175753,7 @@
     "metadata": {
       "channel_id": "1353246908985925632",
       "genius_id": "1009196",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026",
       "source_id": "c2a8f460-8abc-11ec-accc-5b87d3320078"
     },
@@ -175535,6 +175816,7 @@
     "metadata": {
       "channel_id": "1353246922663550976",
       "genius_id": "1500987",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2026",
       "source_id": "39321280-9d2f-11ed-8e2e-51b4dbc4aa23"
     },
@@ -175658,6 +175940,7 @@
     "metadata": {
       "channel_id": "1353881193631739904",
       "genius_id": "1500007",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026",
       "source_id": "67375b80-8ec7-11ec-8d02-85ead82574a9"
     },
@@ -176150,6 +176433,7 @@
     "metadata": {
       "channel_id": "1353835844661710848",
       "genius_id": "1500228",
+      "injury_return_date": "2027-01-02",
       "rookie_year": "2026",
       "source_id": "745c17a0-8f54-11ec-9f33-1965c9c46e44"
     },
@@ -176582,6 +176866,7 @@
     "metadata": {
       "channel_id": "1353579157707055104",
       "genius_id": "1491490",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026",
       "source_id": "03560ef0-84a3-11ec-a2e6-affc80bcd2fc"
     },
@@ -176638,16 +176923,17 @@
     "injury_body_part": "Hamstring",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Questionable",
+    "injury_status": "IR",
     "kalshi_id": "eada552c-4f87-453f-a379-8d6794210f61",
     "last_name": "Allen",
     "metadata": {
       "channel_id": "1353579167089713152",
       "genius_id": "1492077",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026",
       "source_id": "07c04280-a70c-11ed-9c28-875d22de9ca9"
     },
-    "news_updated": 1797924605027,
+    "news_updated": 1797961207516,
     "number": 53,
     "oddsjam_id": null,
     "opta_id": null,
@@ -176666,7 +176952,7 @@
     "sport": "nfl",
     "sportradar_id": "0b551444-1410-470d-afc3-0ba370d70bbd",
     "stats_id": null,
-    "status": "Active",
+    "status": "Inactive",
     "swish_id": null,
     "team": "IND",
     "team_abbr": null,
@@ -176953,6 +177239,7 @@
     "metadata": {
       "channel_id": "1354183214201065472",
       "genius_id": "1495406",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026",
       "source_id": "c5496790-11ad-11ed-963e-9fdac5a7ac39"
     },
@@ -177201,6 +177488,7 @@
     "metadata": {
       "channel_id": "1353609371950542848",
       "genius_id": "1487062",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2026",
       "source_id": "f159abed-037e-4a25-bfff-fcf382712309"
     },
@@ -177507,6 +177795,7 @@
     "metadata": {
       "channel_id": "1113708714981879808",
       "genius_id": "756586",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2013"
     },
     "news_updated": 1791723014541,
@@ -177881,7 +178170,7 @@
       "rookie_year": "2026",
       "source_id": "7a008ea0-851f-11ec-b344-83aa305ae234"
     },
-    "news_updated": 1797825951824,
+    "news_updated": 1797960608093,
     "number": 30,
     "oddsjam_id": null,
     "opta_id": null,
@@ -178002,6 +178291,7 @@
     "metadata": {
       "channel_id": "1339733015118483456",
       "genius_id": "1779303",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1787124054406,
@@ -178244,6 +178534,7 @@
     "metadata": {
       "channel_id": "1354666362470952960",
       "genius_id": "1486324",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026",
       "source_id": "79a5347c-961f-468e-8e40-fc82b47ea690"
     },
@@ -178368,6 +178659,7 @@
     "metadata": {
       "channel_id": "1353866079100760064",
       "genius_id": "1484966",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026",
       "source_id": "77346c60-8e8d-11ec-8d02-85ead82574a9"
     },
@@ -178433,7 +178725,7 @@
       "rookie_year": "2026",
       "source_id": "5b175e40-9516-11ec-a8cc-21afd89fadd3"
     },
-    "news_updated": 1797606628227,
+    "news_updated": 1797949506419,
     "number": 13,
     "oddsjam_id": null,
     "opta_id": null,
@@ -178678,6 +178970,7 @@
     "metadata": {
       "channel_id": "1353579174127755264",
       "genius_id": "1500210",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026",
       "source_id": "f0f9f984-0feb-4e43-9881-f075ca2b64e4"
     },
@@ -178986,7 +179279,7 @@
       "rookie_year": "2026",
       "source_id": "7895bca0-8954-11ec-a69b-29b9a26b6a2e"
     },
-    "news_updated": 1797917102523,
+    "news_updated": 1797946805928,
     "number": 82,
     "oddsjam_id": null,
     "opta_id": null,
@@ -179045,6 +179338,7 @@
     "metadata": {
       "channel_id": "1353911396294733824",
       "genius_id": "1500294",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026",
       "source_id": "b611ae10-8925-11ec-9b6c-05a07848f429"
     },
@@ -179478,6 +179772,7 @@
     "metadata": {
       "channel_id": "1353866051124752384",
       "genius_id": "1497287",
+      "injury_return_date": "2027-01-10",
       "rookie_year": "2026",
       "source_id": "2f4467f4-299b-4f99-9f61-818e8915d1fe"
     },
@@ -179540,6 +179835,7 @@
     "metadata": {
       "channel_id": "1113708738646142977",
       "genius_id": "756598",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2013"
     },
     "news_updated": 1770140738318,
@@ -179765,7 +180061,7 @@
     "birth_state": null,
     "college": "Indiana",
     "competitions": [],
-    "depth_chart_order": 4,
+    "depth_chart_order": 5,
     "depth_chart_position": "RB",
     "espn_id": null,
     "fantasy_data_id": 28064,
@@ -179911,6 +180207,7 @@
     "metadata": {
       "channel_id": "1353866089846566912",
       "genius_id": "1519126",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026",
       "source_id": "77dd89ec-37d6-4154-8ec1-f6e3fdbba13f"
     },
@@ -180035,6 +180332,7 @@
     "metadata": {
       "channel_id": "1354907981451378688",
       "genius_id": "1500280",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2026",
       "source_id": "4abe93f2-0e34-4191-8317-27235b4858fe"
     },
@@ -180338,6 +180636,7 @@
     "metadata": {
       "channel_id": "1353246931433840640",
       "genius_id": "1506060",
+      "injury_return_date": "2027-01-16",
       "rookie_year": "2026"
     },
     "news_updated": 1797898860440,
@@ -180643,6 +180942,7 @@
     "metadata": {
       "channel_id": "1353246935544258560",
       "genius_id": "1488762",
+      "injury_return_date": "2027-01-16",
       "rookie_year": "2026"
     },
     "news_updated": 1797901560682,
@@ -180826,6 +181126,7 @@
     "metadata": {
       "channel_id": "1353246889209782272",
       "genius_id": "1496471",
+      "injury_return_date": "2026-12-28",
       "rookie_year": "2026"
     },
     "news_updated": 1797648332720,
@@ -181068,6 +181369,7 @@
     "metadata": {
       "channel_id": "1353579178494025729",
       "genius_id": "1504785",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1787936429015,
@@ -181496,6 +181798,7 @@
     "metadata": {
       "channel_id": "1353579186966519808",
       "genius_id": "1505027",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1786824011059,
@@ -181983,6 +182286,7 @@
     "metadata": {
       "channel_id": "1353609393668648960",
       "genius_id": "1485454",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1788301824143,
@@ -182044,6 +182348,7 @@
     "metadata": {
       "channel_id": "1353609394905968640",
       "genius_id": "1504850",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026"
     },
     "news_updated": 1797804049844,
@@ -182954,6 +183259,7 @@
     "metadata": {
       "channel_id": "1353835902496968704",
       "genius_id": "1518535",
+      "injury_return_date": "2027-01-10",
       "rookie_year": "2026"
     },
     "news_updated": 1796692217867,
@@ -183196,6 +183502,7 @@
     "metadata": {
       "channel_id": "1353835854841286656",
       "genius_id": "1004127",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026"
     },
     "news_updated": 1797732341343,
@@ -183861,6 +184168,7 @@
     "metadata": {
       "channel_id": "1353835888991309824",
       "genius_id": "1496971",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1793950251037,
@@ -184400,6 +184708,7 @@
     "metadata": {
       "channel_id": "1353835911695077376",
       "genius_id": "1500282",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1794696314417,
@@ -184522,6 +184831,7 @@
     "metadata": {
       "channel_id": "1353835898646597632",
       "genius_id": "1811214",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1784935558153,
@@ -184705,6 +185015,7 @@
     "metadata": {
       "channel_id": "1353866058024382464",
       "genius_id": "1500926",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2026"
     },
     "news_updated": 1797925503985,
@@ -185613,6 +185924,7 @@
     "last_name": "Woods",
     "metadata": {
       "channel_id": "1113708785240666112",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2013"
     },
     "news_updated": 1771372535235,
@@ -186516,6 +186828,7 @@
     "metadata": {
       "channel_id": "1353881201424756736",
       "genius_id": "1494610",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026"
     },
     "news_updated": 1797639631730,
@@ -186874,6 +187187,7 @@
     "metadata": {
       "channel_id": "1353881208714457088",
       "genius_id": "1496368",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026"
     },
     "news_updated": 1797122755163,
@@ -187419,6 +187733,7 @@
     "metadata": {
       "channel_id": "1353881218189389825",
       "genius_id": "1499392",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1795663513059,
@@ -187718,6 +188033,7 @@
     "metadata": {
       "channel_id": "1353881223520350208",
       "genius_id": "1492903",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026"
     },
     "news_updated": 1797813050858,
@@ -187779,6 +188095,7 @@
     "metadata": {
       "channel_id": "1353881224988356608",
       "genius_id": "1507757",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1793414717732,
@@ -188145,6 +188462,7 @@
     "metadata": {
       "channel_id": "1353911400333848577",
       "genius_id": "1484837",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1795917036333,
@@ -189174,6 +189492,7 @@
     "metadata": {
       "channel_id": "1353911418038005760",
       "genius_id": "1486289",
+      "injury_return_date": "2027-01-16",
       "rookie_year": "2026"
     },
     "news_updated": 1790388023913,
@@ -189719,6 +190038,7 @@
     "metadata": {
       "channel_id": "1353911427370332160",
       "genius_id": "1713348",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1797903060660,
@@ -190085,6 +190405,7 @@
     "metadata": {
       "channel_id": "1353911435519864832",
       "genius_id": "1492865",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1787014238254,
@@ -190146,6 +190467,7 @@
     "metadata": {
       "channel_id": "1353911436627161088",
       "genius_id": "1507069",
+      "injury_return_date": "2027-01-02",
       "rookie_year": "2026"
     },
     "news_updated": 1788131759423,
@@ -190327,6 +190649,7 @@
     "metadata": {
       "channel_id": "1354183220354109440",
       "genius_id": "1498250",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026"
     },
     "news_updated": 1788219015501,
@@ -190691,6 +191014,7 @@
     "metadata": {
       "channel_id": "1354183228285538304",
       "genius_id": "1492861",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1785798910318,
@@ -190752,6 +191076,7 @@
     "metadata": {
       "channel_id": "1354198325137522688",
       "genius_id": "1491185",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1788042350424,
@@ -191293,6 +191618,7 @@
     "metadata": {
       "channel_id": "1354213424640331776",
       "genius_id": "1487527",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1788479416085,
@@ -191894,6 +192220,7 @@
     "metadata": {
       "channel_id": "1354213436149501952",
       "genius_id": "1504837",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1791333902371,
@@ -193222,6 +193549,7 @@
     "metadata": {
       "channel_id": "1354228529406971904",
       "genius_id": "1491807",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026"
     },
     "news_updated": 1795308959727,
@@ -194612,6 +194940,7 @@
     "last_name": "Marshall",
     "metadata": {
       "channel_id": "1354258735236673536",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026"
     },
     "news_updated": 1787875254839,
@@ -194794,7 +195123,8 @@
     "last_name": "Bullock",
     "metadata": {
       "channel_id": "1354273830964592640",
-      "genius_id": "1497734"
+      "genius_id": "1497734",
+      "injury_return_date": "2027-02-15"
     },
     "news_updated": 1779173118823,
     "number": 45,
@@ -194916,6 +195246,7 @@
     "metadata": {
       "channel_id": "1354273833330180096",
       "genius_id": "1486835",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1786228832634,
@@ -195281,6 +195612,7 @@
     "metadata": {
       "channel_id": "1354304049062608896",
       "genius_id": "1503764",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026"
     },
     "news_updated": 1797899160431,
@@ -195821,6 +196153,7 @@
     "metadata": {
       "channel_id": "1354545630973788160",
       "genius_id": "1650648",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026"
     },
     "news_updated": 1797797148584,
@@ -196063,6 +196396,7 @@
     "metadata": {
       "channel_id": "1354560662465970176",
       "genius_id": "1514845",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1790307338536,
@@ -196602,6 +196936,7 @@
     "metadata": {
       "channel_id": "1354560671861211136",
       "genius_id": "1504866",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1786414233219,
@@ -199370,6 +199705,7 @@
     "metadata": {
       "channel_id": "1354590882057166848",
       "genius_id": "1486652",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026"
     },
     "news_updated": 1788852048246,
@@ -200519,6 +200855,7 @@
     "metadata": {
       "channel_id": "1354605965260918784",
       "genius_id": "1503827",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026"
     },
     "news_updated": 1786414832838,
@@ -201488,6 +201825,7 @@
     "metadata": {
       "channel_id": "1354605985582321664",
       "genius_id": "1500216",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1787703642510,
@@ -201704,7 +202042,7 @@
     "birth_state": null,
     "college": "UNLV",
     "competitions": [],
-    "depth_chart_order": 5,
+    "depth_chart_order": 4,
     "depth_chart_position": "RWR",
     "espn_id": null,
     "fantasy_data_id": 26811,
@@ -205165,6 +205503,7 @@
     "metadata": {
       "channel_id": "1354681468818821120",
       "genius_id": "1497251",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026"
     },
     "news_updated": 1786414832803,
@@ -205226,6 +205565,7 @@
     "metadata": {
       "channel_id": "1354681470035169280",
       "genius_id": "1485670",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1780642241371,
@@ -205409,6 +205749,7 @@
     "metadata": {
       "channel_id": "1354696573031813120",
       "genius_id": "1495529",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1785993045518,
@@ -205772,6 +206113,7 @@
     "metadata": {
       "channel_id": "1354711662610903040",
       "genius_id": "1503092",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1778040640034,
@@ -206137,6 +206479,7 @@
     "last_name": "Lacy",
     "metadata": {
       "channel_id": "1354711669305012224",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026"
     },
     "news_updated": 1787955639708,
@@ -207823,6 +208166,7 @@
     "metadata": {
       "channel_id": "1354892873329278976",
       "genius_id": "1489421",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1787185217626,
@@ -207994,7 +208338,7 @@
     "first_name": "Malik",
     "full_name": "Malik Spencer",
     "gsis_id": null,
-    "hashtag": "#malikspencer-NFL-FA-36",
+    "hashtag": "#malikspencer-NFL-WAS-36",
     "height": "73",
     "high_school": "Buford (GA)",
     "injury_body_part": null,
@@ -208027,9 +208371,9 @@
     "sport": "nfl",
     "sportradar_id": "6191b2c0-4327-11f1-b5e1-7db6378af8cd",
     "stats_id": null,
-    "status": "Inactive",
+    "status": "Active",
     "swish_id": null,
-    "team": null,
+    "team": "WAS",
     "team_abbr": null,
     "team_changed_at": null,
     "weight": "191",
@@ -208553,6 +208897,7 @@
     "metadata": {
       "channel_id": "1354907994566967296",
       "genius_id": "1488996",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1791330902939,
@@ -208916,6 +209261,7 @@
     "metadata": {
       "channel_id": "1354923074335551488",
       "genius_id": "1507179",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1778803536166,
@@ -209399,6 +209745,7 @@
     "last_name": "Brown",
     "metadata": {
       "channel_id": "1354923082589941760",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1787358929894,
@@ -210001,7 +210348,8 @@
     "last_name": "Lindberg",
     "metadata": {
       "channel_id": "1354983462754340864",
-      "genius_id": "1491265"
+      "genius_id": "1491265",
+      "injury_return_date": "2026-12-27"
     },
     "news_updated": 1781731212339,
     "number": 66,
@@ -210421,6 +210769,7 @@
     "metadata": {
       "channel_id": "1355693268418957312",
       "genius_id": "1487180",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026"
     },
     "news_updated": 1793230824958,
@@ -210661,6 +211010,7 @@
     "metadata": {
       "channel_id": "1355768645426384896",
       "genius_id": "1489299",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1786665346653,
@@ -211302,8 +211652,8 @@
     "birth_state": null,
     "college": "Louisiana-Monroe",
     "competitions": [],
-    "depth_chart_order": 3,
-    "depth_chart_position": "LCB",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 28512,
     "fantasy_positions": [
@@ -212106,6 +212456,7 @@
     "metadata": {
       "channel_id": "1356689608619855872",
       "genius_id": "1520268",
+      "injury_return_date": "2027-01-16",
       "rookie_year": "2026"
     },
     "news_updated": 1791393908689,
@@ -212589,6 +212940,7 @@
     "metadata": {
       "channel_id": "1358124277429186560",
       "genius_id": "1498930",
+      "injury_return_date": "2027-01-04",
       "rookie_year": "2026"
     },
     "news_updated": 1788308124172,
@@ -213374,6 +213726,7 @@
     "metadata": {
       "channel_id": "1358516820696379392",
       "genius_id": "1651104",
+      "injury_return_date": "2027-01-10",
       "rookie_year": "2026"
     },
     "news_updated": 1796778637717,
@@ -213977,7 +214330,8 @@
     "last_name": "White",
     "metadata": {
       "channel_id": "1358531915136667648",
-      "genius_id": "1503858"
+      "genius_id": "1503858",
+      "injury_return_date": "2027-02-15"
     },
     "news_updated": 1778538644675,
     "number": 26,
@@ -215366,6 +215720,7 @@
     "metadata": {
       "channel_id": "1358592320693370880",
       "genius_id": "1487613",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1786662646055,
@@ -215549,6 +215904,7 @@
     "metadata": {
       "channel_id": "1358592325038669824",
       "genius_id": "1491378",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2026"
     },
     "news_updated": 1788450007238,
@@ -215610,6 +215966,7 @@
     "metadata": {
       "channel_id": "1358622530151137281",
       "genius_id": "1492990",
+      "injury_return_date": "2027-01-23",
       "rookie_year": "2026"
     },
     "news_updated": 1797890759244,
@@ -216091,6 +216448,7 @@
     "last_name": "Brockington",
     "metadata": {
       "channel_id": "1358622540196495360",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1787015439070,
@@ -219229,6 +219587,7 @@
     "metadata": {
       "channel_id": "1359588757216428032",
       "genius_id": "1487869",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1787700641698,
@@ -219893,6 +220252,7 @@
     "last_name": "Hudson",
     "metadata": {
       "channel_id": "1359679492758446080",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1786914916279,
@@ -220802,6 +221162,7 @@
     "metadata": {
       "channel_id": "1362487908371554304",
       "genius_id": "1652226",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1791357605925,
@@ -221830,6 +222191,7 @@
     "last_name": "Cotton",
     "metadata": {
       "channel_id": "1373404926285201408",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1785706857998,
@@ -222370,7 +222732,8 @@
     "last_name": "Hulstein",
     "metadata": {
       "channel_id": "1390754213125976064",
-      "genius_id": "1501229"
+      "genius_id": "1501229",
+      "injury_return_date": "2027-01-03"
     },
     "news_updated": 1788479116095,
     "number": 49,
@@ -222613,7 +222976,8 @@
     "last_name": "Rickert",
     "metadata": {
       "channel_id": "1391539316915712000",
-      "genius_id": "1504201"
+      "genius_id": "1504201",
+      "injury_return_date": "2027-02-15"
     },
     "news_updated": 1787706042401,
     "number": 40,
@@ -222673,7 +223037,8 @@
     "last_name": "Butler",
     "metadata": {
       "channel_id": "1391559439508606976",
-      "genius_id": "1502288"
+      "genius_id": "1502288",
+      "injury_return_date": "2027-01-03"
     },
     "news_updated": 1788449707038,
     "number": 30,
@@ -222733,7 +223098,8 @@
     "last_name": "Taylor",
     "metadata": {
       "channel_id": "1391831295155269632",
-      "genius_id": "1651765"
+      "genius_id": "1651765",
+      "injury_return_date": "2027-01-03"
     },
     "news_updated": 1787457028540,
     "number": null,
@@ -227392,7 +227758,7 @@
       "genius_id": "758163",
       "rookie_year": "2013"
     },
-    "news_updated": 1797922502217,
+    "news_updated": 1797947706311,
     "number": 87,
     "oddsjam_id": "A7EC5CA607D1",
     "opta_id": null,
@@ -229075,6 +229441,7 @@
     "metadata": {
       "channel_id": "1113708723861221377",
       "genius_id": "757518",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2013"
     },
     "news_updated": 1785444325512,
@@ -230764,6 +231131,7 @@
     "metadata": {
       "channel_id": "1113708714449203200",
       "genius_id": "757806",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2013"
     },
     "news_updated": 1773697526275,
@@ -241721,6 +242089,7 @@
     "metadata": {
       "channel_id": "1113708881655132160",
       "genius_id": "796795",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2013"
     },
     "news_updated": 1768415702261,
@@ -258222,6 +258591,7 @@
     "metadata": {
       "channel_id": "1113708817796853760",
       "genius_id": "839324",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2014"
     },
     "news_updated": 1797887158661,
@@ -258341,6 +258711,7 @@
     "metadata": {
       "channel_id": "1113708880543641601",
       "genius_id": "796942",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2014"
     },
     "news_updated": 1791410702281,
@@ -263639,6 +264010,7 @@
     "metadata": {
       "channel_id": "1113708686318006272",
       "injury_override_regular_2024_6": "Out",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2014"
     },
     "news_updated": 1786466440581,
@@ -265961,6 +266333,7 @@
     "metadata": {
       "channel_id": "1113708852156592128",
       "genius_id": "796702",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2014"
     },
     "news_updated": 1797878459508,
@@ -270272,6 +270645,7 @@
     "metadata": {
       "channel_id": "1113708865607725056",
       "genius_id": "835650",
+      "injury_return_date": "2026-12-26",
       "rookie_year": "2014"
     },
     "news_updated": 1797900960835,
@@ -270447,6 +270821,7 @@
     "metadata": {
       "channel_id": "1113708773697941505",
       "genius_id": "796224",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2014"
     },
     "news_updated": 1797875157449,
@@ -271671,6 +272046,7 @@
     "metadata": {
       "channel_id": "1116852783841017856",
       "genius_id": "796794",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2014"
     },
     "news_updated": 1786300229642,
@@ -275777,6 +276153,7 @@
       "channel_id": "1113708732782505984",
       "genius_id": "796895",
       "injury_override_regular_2025_4": "Out",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2014"
     },
     "news_updated": 1797626130113,
@@ -279017,6 +279394,7 @@
     "last_name": "Ward",
     "metadata": {
       "channel_id": "1113708783336452096",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2014"
     },
     "news_updated": 1772586626554,
@@ -283833,6 +284211,7 @@
     "metadata": {
       "channel_id": "1113708789598547968",
       "genius_id": "835915",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2015"
     },
     "news_updated": 1790817630872,
@@ -284662,6 +285041,7 @@
     "metadata": {
       "channel_id": "1113708692227780608",
       "genius_id": "835957",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2015"
     },
     "news_updated": 1797300051864,
@@ -284903,6 +285283,7 @@
     "metadata": {
       "channel_id": "1113708673064005632",
       "genius_id": "835854",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2015"
     },
     "news_updated": 1767810056004,
@@ -292121,6 +292502,7 @@
     "metadata": {
       "channel_id": "1113708861799297025",
       "genius_id": "835970",
+      "injury_return_date": "2027-01-10",
       "rookie_year": "2015"
     },
     "news_updated": 1796778937749,
@@ -292357,6 +292739,7 @@
     "metadata": {
       "channel_id": "1113708826273542145",
       "genius_id": "835657",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2015"
     },
     "news_updated": 1794732617858,
@@ -294563,6 +294946,7 @@
     "metadata": {
       "channel_id": "1116852810739089408",
       "genius_id": "835484",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2015"
     },
     "news_updated": 1797786046969,
@@ -301792,6 +302176,7 @@
     "metadata": {
       "channel_id": "1113708826592309249",
       "genius_id": "1131495",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2015"
     },
     "news_updated": 1797811250445,
@@ -310390,7 +310775,7 @@
     "birth_state": null,
     "college": "Sacramento State",
     "competitions": [],
-    "depth_chart_order": 5,
+    "depth_chart_order": 4,
     "depth_chart_position": "SWR",
     "espn_id": 2580216,
     "fantasy_data_id": 17218,
@@ -310412,6 +310797,7 @@
     "metadata": {
       "channel_id": "1113708764722130944",
       "genius_id": "999499",
+      "injury_return_date": "2026-12-28",
       "rookie_year": "2015"
     },
     "news_updated": 1797722439996,
@@ -325598,6 +325984,7 @@
     "metadata": {
       "channel_id": "1113708739216568320",
       "genius_id": "835685",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2015"
     },
     "news_updated": 1786758953463,
@@ -336574,6 +336961,7 @@
     "metadata": {
       "channel_id": "1113708785949503488",
       "genius_id": "941262",
+      "injury_return_date": "2027-01-16",
       "rookie_year": "2016"
     },
     "news_updated": 1796845822522,
@@ -336753,6 +337141,7 @@
     "metadata": {
       "channel_id": "1113708752961302528",
       "genius_id": "941605",
+      "injury_return_date": "2026-12-26",
       "rookie_year": "2016"
     },
     "news_updated": 1797804649512,
@@ -338773,6 +339162,7 @@
     "metadata": {
       "channel_id": "1113708726344249344",
       "genius_id": "941550",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2016"
     },
     "news_updated": 1753395358410,
@@ -338834,6 +339224,7 @@
     "metadata": {
       "channel_id": "1113708838000816128",
       "genius_id": "941535",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2016"
     },
     "news_updated": 1755202244349,
@@ -340249,7 +340640,7 @@
       "genius_id": "941690",
       "rookie_year": "2016"
     },
-    "news_updated": 1797917702449,
+    "news_updated": 1797946506118,
     "number": 85,
     "oddsjam_id": "A615AF6BB3D2",
     "opta_id": null,
@@ -340728,7 +341119,8 @@
     "last_name": "Martin",
     "metadata": {
       "channel_id": "1116852839100973056",
-      "genius_id": "999159"
+      "genius_id": "999159",
+      "injury_return_date": "2026-12-27"
     },
     "news_updated": 1791849905341,
     "number": 60,
@@ -342459,6 +342851,7 @@
     "metadata": {
       "channel_id": "1113708817889128448",
       "genius_id": "941588",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2016"
     },
     "news_updated": 1797813050860,
@@ -342992,6 +343385,7 @@
     "metadata": {
       "channel_id": "1113708875095240704",
       "genius_id": "941558",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2016"
     },
     "news_updated": 1792288849647,
@@ -343761,6 +344155,7 @@
     "metadata": {
       "channel_id": "1113708783088988160",
       "genius_id": "941274",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2016"
     },
     "news_updated": 1793769632931,
@@ -344832,6 +345227,7 @@
     "metadata": {
       "channel_id": "1113708751241637888",
       "genius_id": "940919",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2016"
     },
     "news_updated": 1754965814193,
@@ -347316,6 +347712,7 @@
       "genius_id": "941269",
       "injury_override_regular_2026_10": "Active",
       "injury_override_regular_2026_9": "Active",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2016"
     },
     "news_updated": 1796851524365,
@@ -353424,6 +353821,7 @@
     "metadata": {
       "channel_id": "1113708791414681600",
       "genius_id": "941283",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2016"
     },
     "news_updated": 1797712838803,
@@ -360636,6 +361034,7 @@
     "metadata": {
       "channel_id": "1113708889305542656",
       "genius_id": "999625",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2016"
     },
     "news_updated": 1785996945485,
@@ -361928,6 +362327,7 @@
     "metadata": {
       "channel_id": "1113708806992326656",
       "genius_id": "998378",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2016"
     },
     "news_updated": 1759871458082,
@@ -370487,7 +370887,7 @@
       "genius_id": "942820",
       "rookie_year": "2016"
     },
-    "news_updated": 1797905701017,
+    "news_updated": 1797949506382,
     "number": 3,
     "oddsjam_id": "62EC7DE5A76E",
     "opta_id": null,
@@ -380447,6 +380847,7 @@
     "metadata": {
       "channel_id": "1113708710942765056",
       "genius_id": "964173",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2016"
     },
     "news_updated": 1770863403177,
@@ -392244,6 +392645,7 @@
       "channel_id": "1113708843218530304",
       "genius_id": "999172",
       "injury_override_pre_2025_0": "IR",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2017"
     },
     "news_updated": 1796590242710,
@@ -394113,7 +394515,7 @@
       "genius_id": "998871",
       "rookie_year": "2017"
     },
-    "news_updated": 1797924603215,
+    "news_updated": 1797947706338,
     "number": 15,
     "oddsjam_id": "B671C99CB711",
     "opta_id": null,
@@ -394641,6 +395043,7 @@
     "metadata": {
       "channel_id": "1113708778781437952",
       "genius_id": "998406",
+      "injury_return_date": "2026-12-26",
       "rookie_year": "2017"
     },
     "news_updated": 1794733217596,
@@ -394944,6 +395347,7 @@
     "metadata": {
       "channel_id": "1113708684539621376",
       "genius_id": "998870",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2017"
     },
     "news_updated": 1772833809321,
@@ -395423,7 +395827,7 @@
       "injury_override_regular_2024_15": "IR",
       "rookie_year": "2017"
     },
-    "news_updated": 1797908101406,
+    "news_updated": 1797949506396,
     "number": 1,
     "oddsjam_id": "96FE42308EDC",
     "opta_id": null,
@@ -396148,6 +396552,7 @@
     "metadata": {
       "channel_id": "1116852922945110016",
       "genius_id": "998892",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2017"
     },
     "news_updated": 1787007637195,
@@ -396269,6 +396674,7 @@
     "last_name": "King",
     "metadata": {
       "channel_id": "1113708862805929984",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2017"
     },
     "news_updated": 1753395359339,
@@ -398006,6 +398412,7 @@
     "metadata": {
       "channel_id": "1113708886285643776",
       "genius_id": "998789",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2017"
     },
     "news_updated": 1793064926372,
@@ -398424,6 +398831,7 @@
     "metadata": {
       "channel_id": "1116852926514462720",
       "genius_id": "999144",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2017"
     },
     "news_updated": 1761176129391,
@@ -399264,6 +399672,7 @@
     "metadata": {
       "channel_id": "1113708839636594688",
       "genius_id": "998941",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2017"
     },
     "news_updated": 1791074738761,
@@ -399325,6 +399734,7 @@
     "metadata": {
       "channel_id": "1116852927932137472",
       "genius_id": "999494",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2017"
     },
     "news_updated": 1785900328473,
@@ -400041,6 +400451,7 @@
     "metadata": {
       "channel_id": "1113708804584796160",
       "genius_id": "998859",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2017"
     },
     "news_updated": 1797881758271,
@@ -400163,6 +400574,7 @@
     "metadata": {
       "channel_id": "1113708844774617089",
       "genius_id": "998368",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2017"
     },
     "news_updated": 1795038054599,
@@ -400816,7 +401228,7 @@
       "genius_id": "999821",
       "rookie_year": "2017"
     },
-    "news_updated": 1797869158450,
+    "news_updated": 1797954605404,
     "number": 34,
     "oddsjam_id": "192F6515EE16",
     "opta_id": null,
@@ -402174,15 +402586,16 @@
     "injury_body_part": "Calf",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Questionable",
+    "injury_status": "IR",
     "kalshi_id": "fb9d8930-ef00-415c-9415-18726ccd7c83",
     "last_name": "Stewart",
     "metadata": {
       "channel_id": "1113708782803775488",
       "genius_id": "998436",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2017"
     },
-    "news_updated": 1797924605001,
+    "news_updated": 1797961207506,
     "number": 90,
     "oddsjam_id": "E21791501794",
     "opta_id": null,
@@ -402201,7 +402614,7 @@
     "sport": "nfl",
     "sportradar_id": "fae57441-a198-4674-8a37-401b64d17961",
     "stats_id": null,
-    "status": "Active",
+    "status": "Inactive",
     "swish_id": 1049773,
     "team": "IND",
     "team_abbr": null,
@@ -402783,7 +403196,7 @@
       "genius_id": "999696",
       "rookie_year": "2017"
     },
-    "news_updated": 1797918003328,
+    "news_updated": 1797946805943,
     "number": 13,
     "oddsjam_id": "6A0496C3BF9A",
     "opta_id": null,
@@ -404154,6 +404567,7 @@
     "metadata": {
       "channel_id": "1116852935557382144",
       "genius_id": "999739",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2017"
     },
     "news_updated": 1766526013946,
@@ -405577,6 +405991,7 @@
     "metadata": {
       "channel_id": "1113708696006848512",
       "genius_id": "999580",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2017"
     },
     "news_updated": 1793816737972,
@@ -419687,6 +420102,7 @@
     "metadata": {
       "channel_id": "1116852966507151360",
       "genius_id": "1067320",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2017"
     },
     "news_updated": 1786407632022,
@@ -420931,6 +421347,7 @@
     "metadata": {
       "channel_id": "1113708791838306304",
       "genius_id": "999463",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2017"
     },
     "news_updated": 1793742029456,
@@ -430265,6 +430682,7 @@
     "metadata": {
       "channel_id": "1113708859026862080",
       "genius_id": "999772",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2017"
     },
     "news_updated": 1781623223149,
@@ -431208,6 +431626,7 @@
     "last_name": "Hardee",
     "metadata": {
       "channel_id": "1113708838411857920",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2017"
     },
     "news_updated": 1745007014538,
@@ -447678,6 +448097,7 @@
     "metadata": {
       "channel_id": "1113708717460713472",
       "genius_id": "1007964",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2018"
     },
     "news_updated": 1797902760230,
@@ -448648,6 +449068,7 @@
       "genius_id": "1012102",
       "injury_override_regular_2026_5": "Out",
       "injury_override_regular_2026_6": "Out",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2018"
     },
     "news_updated": 1797385805747,
@@ -453151,6 +453572,7 @@
       "channel_id": "1113708894410010624",
       "genius_id": "1013757",
       "injury_override_regular_2024_9": "IR",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2018"
     },
     "news_updated": 1795107903146,
@@ -454161,6 +454583,7 @@
     "metadata": {
       "channel_id": "1113708827707994112",
       "genius_id": "1009885",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2018"
     },
     "news_updated": 1797807649827,
@@ -454286,6 +454709,7 @@
     "metadata": {
       "channel_id": "1113708764235591681",
       "genius_id": "1014752",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2018"
     },
     "news_updated": 1792884960915,
@@ -454590,6 +455014,7 @@
     "metadata": {
       "channel_id": "1113708835152883712",
       "genius_id": "1013636",
+      "injury_return_date": "2027-01-10",
       "rookie_year": "2018"
     },
     "news_updated": 1797896159514,
@@ -454833,6 +455258,7 @@
     "metadata": {
       "channel_id": "1113708695025381376",
       "genius_id": "1068277",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2018"
     },
     "news_updated": 1793820037057,
@@ -455920,6 +456346,7 @@
     "metadata": {
       "channel_id": "1113708761173749761",
       "genius_id": "1005698",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2018"
     },
     "news_updated": 1791506747378,
@@ -457048,6 +457475,7 @@
     "metadata": {
       "channel_id": "1113708738071523328",
       "genius_id": "1009894",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2018"
     },
     "news_updated": 1791415201773,
@@ -457225,6 +457653,7 @@
     "metadata": {
       "channel_id": "1113708689878970368",
       "genius_id": "1005799",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2018"
     },
     "news_updated": 1772660433138,
@@ -458011,6 +458440,7 @@
     "metadata": {
       "channel_id": "1113708719138435072",
       "genius_id": "1068264",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2018"
     },
     "news_updated": 1797907500605,
@@ -458195,6 +458625,7 @@
     "metadata": {
       "channel_id": "1113708779788070913",
       "genius_id": "1014944",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2018"
     },
     "news_updated": 1796161253329,
@@ -458497,6 +458928,7 @@
     "metadata": {
       "channel_id": "1113708676289425408",
       "genius_id": "504292",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2009"
     },
     "news_updated": 1774912523407,
@@ -458559,6 +458991,7 @@
     "metadata": {
       "channel_id": "1113708832149762048",
       "genius_id": "1015487",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2018"
     },
     "news_updated": 1797362104054,
@@ -458620,6 +459053,7 @@
     "metadata": {
       "channel_id": "1113708717846589440",
       "genius_id": "1015411",
+      "injury_return_date": "2026-12-26",
       "rookie_year": "2018"
     },
     "news_updated": 1797731441032,
@@ -459529,7 +459963,7 @@
       "genius_id": "1009133",
       "rookie_year": "2018"
     },
-    "news_updated": 1797828052764,
+    "news_updated": 1797949506429,
     "number": 14,
     "oddsjam_id": "8EC2956310D2",
     "opta_id": null,
@@ -459949,6 +460383,7 @@
     "metadata": {
       "channel_id": "1113708819847868416",
       "genius_id": "1016858",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2018"
     },
     "news_updated": 1797560724643,
@@ -460981,6 +461416,7 @@
     "metadata": {
       "channel_id": "1113708834234331137",
       "genius_id": "1016922",
+      "injury_return_date": "2026-12-26",
       "rookie_year": "2018"
     },
     "news_updated": 1797633331041,
@@ -461274,6 +461710,7 @@
     "metadata": {
       "channel_id": "1113708819461992448",
       "genius_id": "1007129",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2018"
     },
     "news_updated": 1796327457381,
@@ -461395,6 +461832,7 @@
     "metadata": {
       "channel_id": "1113708830455263232",
       "genius_id": "1006499",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2018"
     },
     "news_updated": 1792715715833,
@@ -462891,6 +463329,7 @@
     "metadata": {
       "channel_id": "1113708865284763648",
       "genius_id": "1006701",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2018"
     },
     "news_updated": 1788852647992,
@@ -464606,6 +465045,7 @@
     "metadata": {
       "channel_id": "1113708735580106752",
       "genius_id": "1016754",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2018"
     },
     "news_updated": 1792012808392,
@@ -471463,6 +471903,7 @@
     "metadata": {
       "channel_id": "1113708689065275392",
       "genius_id": "1007241",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2018"
     },
     "news_updated": 1792540247120,
@@ -476058,6 +476499,7 @@
     "metadata": {
       "channel_id": "1113708740021874688",
       "genius_id": "1066956",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2018"
     },
     "news_updated": 1794376223493,
@@ -476119,6 +476561,7 @@
     "metadata": {
       "channel_id": "1113708689476317184",
       "genius_id": "1015013",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2018"
     },
     "news_updated": 1771884637825,
@@ -476473,6 +476916,7 @@
     "metadata": {
       "channel_id": "1113708844015448064",
       "genius_id": "1020735",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2018"
     },
     "news_updated": 1772757958897,
@@ -478553,6 +478997,7 @@
     "last_name": "Jewell",
     "metadata": {
       "channel_id": "1113708885102850048",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2018"
     },
     "news_updated": 1753226121963,
@@ -479206,6 +479651,7 @@
     "last_name": "Armstrong",
     "metadata": {
       "channel_id": "1113708767658143744",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2018"
     },
     "news_updated": 1760144458274,
@@ -479686,6 +480132,7 @@
     "metadata": {
       "channel_id": "1113708740546162688",
       "genius_id": "1014933",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2018"
     },
     "news_updated": 1789604725219,
@@ -480340,6 +480787,7 @@
     "metadata": {
       "channel_id": "1113708717250998272",
       "genius_id": "1016536",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2018"
     },
     "news_updated": 1790123710102,
@@ -481003,6 +481451,7 @@
     "metadata": {
       "channel_id": "1113708864659812352",
       "genius_id": "1021121",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2018"
     },
     "news_updated": 1793854840836,
@@ -481365,6 +481814,7 @@
     "metadata": {
       "channel_id": "1116853092541792256",
       "genius_id": "1005465",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2018"
     },
     "news_updated": 1757365257430,
@@ -483488,6 +483938,7 @@
     "metadata": {
       "channel_id": "1113708803985010688",
       "genius_id": "1067284",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2018"
     },
     "news_updated": 1792454732329,
@@ -485256,6 +485707,7 @@
     "last_name": "Moseley",
     "metadata": {
       "channel_id": "1113708814110060544",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2018"
     },
     "news_updated": 1736030730914,
@@ -487219,6 +487671,7 @@
     "metadata": {
       "channel_id": "1113708828379082752",
       "genius_id": "1072023",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2018"
     },
     "news_updated": 1797799248803,
@@ -489991,6 +490444,7 @@
     "metadata": {
       "channel_id": "1113708780962476032",
       "genius_id": "1013415",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2018"
     },
     "news_updated": 1770428753104,
@@ -491164,6 +491618,7 @@
     "metadata": {
       "channel_id": "1113708704781332481",
       "genius_id": "1031917",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2018"
     },
     "news_updated": 1772921417733,
@@ -497006,6 +497461,7 @@
     "metadata": {
       "channel_id": "1113708749714911232",
       "genius_id": "1012975",
+      "injury_return_date": "2027-01-11",
       "rookie_year": "2018"
     },
     "news_updated": 1796919339014,
@@ -498946,6 +499402,7 @@
     "last_name": "Gates",
     "metadata": {
       "channel_id": "1116853137584422912",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2018"
     },
     "news_updated": 1739932520438,
@@ -506029,6 +506486,7 @@
     "metadata": {
       "channel_id": "1113708865569976320",
       "genius_id": "1005520",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2018"
     },
     "news_updated": 1773272450774,
@@ -511872,6 +512330,7 @@
     "metadata": {
       "channel_id": "1113708841431756800",
       "genius_id": "1007789",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2019"
     },
     "news_updated": 1797439212757,
@@ -512356,6 +512815,7 @@
       "genius_id": "1014931",
       "injury_override_regular_2025_11": "Out",
       "injury_override_regular_2025_12": "Out",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2019"
     },
     "news_updated": 1797820251168,
@@ -512595,6 +513055,7 @@
     "metadata": {
       "channel_id": "1113708677480607744",
       "genius_id": "1014418",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2019"
     },
     "news_updated": 1796431511952,
@@ -512901,6 +513362,7 @@
       "channel_id": "1113708717729148928",
       "genius_id": "1014073",
       "injury_override_regular_2024_3": "Out",
+      "injury_return_date": "2027-01-16",
       "rookie_year": "2019"
     },
     "news_updated": 1797374104110,
@@ -513079,6 +513541,7 @@
     "metadata": {
       "channel_id": "1113708847974871040",
       "genius_id": "1017237",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2019"
     },
     "news_updated": 1797903360903,
@@ -513141,6 +513604,7 @@
     "metadata": {
       "channel_id": "1113708680865411072",
       "genius_id": "1015266",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2019"
     },
     "news_updated": 1790725506679,
@@ -513686,7 +514150,7 @@
       "genius_id": "1013987",
       "rookie_year": "2019"
     },
-    "news_updated": 1797909601468,
+    "news_updated": 1797959408233,
     "number": 6,
     "oddsjam_id": "B3AC44EEA976",
     "opta_id": null,
@@ -513806,6 +514270,7 @@
     "metadata": {
       "channel_id": "1113708876399669248",
       "genius_id": "1013413",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2019"
     },
     "news_updated": 1797631230564,
@@ -513927,6 +514392,7 @@
     "metadata": {
       "channel_id": "1113708858884255744",
       "genius_id": "1005763",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2019"
     },
     "news_updated": 1775690736210,
@@ -514349,6 +514815,7 @@
     "metadata": {
       "channel_id": "1113708718685450240",
       "genius_id": "1005416",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2019"
     },
     "news_updated": 1779919232638,
@@ -514531,6 +514998,7 @@
     "metadata": {
       "channel_id": "1113708787513978880",
       "genius_id": "1015058",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2019"
     },
     "news_updated": 1785858918986,
@@ -515072,6 +515540,7 @@
     "metadata": {
       "channel_id": "1113708674158718976",
       "genius_id": "1015690",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2019"
     },
     "news_updated": 1755740117174,
@@ -515133,6 +515602,7 @@
     "metadata": {
       "channel_id": "1113708809991254017",
       "genius_id": "1016052",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2019"
     },
     "news_updated": 1796836544175,
@@ -515497,6 +515967,7 @@
     "metadata": {
       "channel_id": "1113708697462272000",
       "genius_id": "1017503",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2019"
     },
     "news_updated": 1786665046862,
@@ -515796,6 +516267,7 @@
     "metadata": {
       "channel_id": "1113708786427654145",
       "genius_id": "1081811",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2019"
     },
     "news_updated": 1797903360900,
@@ -515916,6 +516388,7 @@
     "metadata": {
       "channel_id": "1113708716537966592",
       "genius_id": "1015624",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2019"
     },
     "news_updated": 1784149850621,
@@ -517120,6 +517593,7 @@
     "metadata": {
       "channel_id": "1113708787069382656",
       "genius_id": "1007124",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2019"
     },
     "news_updated": 1763585453828,
@@ -517479,6 +517953,7 @@
       "genius_id": "1005455",
       "injury_override_regular_2025_5": "Out",
       "injury_override_regular_2025_6": "Out",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2019"
     },
     "news_updated": 1793380513095,
@@ -517955,6 +518430,7 @@
     "metadata": {
       "channel_id": "1113708753221349377",
       "genius_id": "1007239",
+      "injury_return_date": "2026-12-26",
       "rookie_year": "2019"
     },
     "news_updated": 1797643531989,
@@ -519391,6 +519867,7 @@
     "last_name": "Prince",
     "metadata": {
       "channel_id": "1116853181540728832",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2019"
     },
     "news_updated": 1756762554915,
@@ -520538,6 +521015,7 @@
     "metadata": {
       "channel_id": "1113708712628875264",
       "genius_id": "1004667",
+      "injury_return_date": "2027-01-16",
       "rookie_year": "2019"
     },
     "news_updated": 1797027046448,
@@ -521732,6 +522210,7 @@
     "metadata": {
       "channel_id": "1113708768891269120",
       "genius_id": "1006877",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2019"
     },
     "news_updated": 1797899760264,
@@ -523165,6 +523644,7 @@
     "metadata": {
       "channel_id": "1113708773135904768",
       "genius_id": "1023281",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2019"
     },
     "news_updated": 1795011952083,
@@ -523226,6 +523706,7 @@
     "metadata": {
       "channel_id": "1113708762847277056",
       "genius_id": "1016773",
+      "injury_return_date": "2027-01-16",
       "rookie_year": "2019"
     },
     "news_updated": 1797456014213,
@@ -525069,6 +525550,7 @@
     "metadata": {
       "channel_id": "1113708674603315201",
       "genius_id": "1008874",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2019"
     },
     "news_updated": 1754165759355,
@@ -526373,6 +526855,7 @@
     "metadata": {
       "channel_id": "1113708850277543936",
       "genius_id": "1009584",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2019"
     },
     "news_updated": 1797646532353,
@@ -527384,6 +527867,7 @@
     "last_name": "Hollins",
     "metadata": {
       "channel_id": "1116853198905147392",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2019"
     },
     "news_updated": 1755653423322,
@@ -527864,7 +528348,7 @@
       "genius_id": "1017196",
       "rookie_year": "2019"
     },
-    "news_updated": 1797905101470,
+    "news_updated": 1797950106668,
     "number": 14,
     "oddsjam_id": "0B60B7F466E8",
     "opta_id": null,
@@ -527924,6 +528408,7 @@
     "metadata": {
       "channel_id": "1113708843604406273",
       "genius_id": "1005479",
+      "injury_return_date": "2027-01-10",
       "rookie_year": "2019"
     },
     "news_updated": 1797902760817,
@@ -528576,6 +529061,7 @@
     "metadata": {
       "channel_id": "1113708823543050240",
       "genius_id": "1009874",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2019"
     },
     "news_updated": 1788219015516,
@@ -529581,6 +530067,7 @@
     "metadata": {
       "channel_id": "1113708737907945472",
       "genius_id": "1017481",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2019"
     },
     "news_updated": 1792095031411,
@@ -530354,6 +530841,7 @@
     "last_name": "Wilkins",
     "metadata": {
       "channel_id": "1113708770027925504",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2019"
     },
     "news_updated": 1774056640689,
@@ -530478,6 +530966,7 @@
     "metadata": {
       "channel_id": "1113708844489404417",
       "genius_id": "1015011",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2019"
     },
     "news_updated": 1763781016496,
@@ -530719,6 +531208,7 @@
     "last_name": "Smith",
     "metadata": {
       "channel_id": "1113708753091325952",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2019"
     },
     "news_updated": 1759181743096,
@@ -531675,6 +532165,7 @@
     "metadata": {
       "channel_id": "1116853207000154112",
       "genius_id": "1005316",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2019"
     },
     "news_updated": 1761698121827,
@@ -532203,7 +532694,7 @@
     "first_name": "Darius",
     "full_name": "Darius Slayton",
     "gsis_id": " 00-0035535",
-    "hashtag": "#dariusslayton-NFL-FA-11",
+    "hashtag": "#dariusslayton-NFL-MIN-11",
     "height": "73",
     "high_school": "Greater Atlanta Christian (GA)",
     "injury_body_part": null,
@@ -532217,7 +532708,7 @@
       "genius_id": "1014783",
       "rookie_year": "2019"
     },
-    "news_updated": 1797382805236,
+    "news_updated": 1797960306390,
     "number": 11,
     "oddsjam_id": "64C58E059552",
     "opta_id": null,
@@ -532238,7 +532729,7 @@
     "stats_id": 880557,
     "status": "Active",
     "swish_id": 880557,
-    "team": null,
+    "team": "MIN",
     "team_abbr": null,
     "team_changed_at": null,
     "weight": "198",
@@ -534476,6 +534967,7 @@
     "metadata": {
       "channel_id": "1113708710137458688",
       "genius_id": "1017478",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2019"
     },
     "news_updated": 1797439212800,
@@ -536131,6 +536623,7 @@
     "metadata": {
       "channel_id": "1113708791221743616",
       "genius_id": "1003063",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2019"
     },
     "news_updated": 1786693853248,
@@ -536254,6 +536747,7 @@
     "metadata": {
       "channel_id": "1113708743868051456",
       "genius_id": "1083879",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2019"
     },
     "news_updated": 1797882658572,
@@ -536497,6 +536991,7 @@
     "metadata": {
       "channel_id": "1113708782036217856",
       "genius_id": "1131106",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2019"
     },
     "news_updated": 1788195913675,
@@ -536737,6 +537232,7 @@
     "metadata": {
       "channel_id": "1113708734124683264",
       "genius_id": "1015449",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2019"
     },
     "news_updated": 1797646532335,
@@ -538869,6 +539365,7 @@
     "metadata": {
       "channel_id": "1113708878102556672",
       "genius_id": "1022563",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2019"
     },
     "news_updated": 1786664746668,
@@ -539915,7 +540412,7 @@
     "birth_state": null,
     "college": "Virginia",
     "competitions": [],
-    "depth_chart_order": 4,
+    "depth_chart_order": 5,
     "depth_chart_position": "SWR",
     "espn_id": 3917914,
     "fantasy_data_id": 21142,
@@ -540951,6 +541448,7 @@
     "metadata": {
       "channel_id": "1113708889917911040",
       "genius_id": "1017042",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2019"
     },
     "news_updated": 1767899151676,
@@ -541485,6 +541983,7 @@
     "metadata": {
       "channel_id": "1113708860683612160",
       "genius_id": "1022793",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2019"
     },
     "news_updated": 1797796848884,
@@ -541547,6 +542046,7 @@
     "metadata": {
       "channel_id": "1113708680005578752",
       "genius_id": "1022281",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2019"
     },
     "news_updated": 1776113722412,
@@ -542263,6 +542763,7 @@
     "metadata": {
       "channel_id": "1113708759261147136",
       "genius_id": "1008975",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2019"
     },
     "news_updated": 1797537022193,
@@ -548833,6 +549334,7 @@
     "metadata": {
       "channel_id": "1113708890509307905",
       "genius_id": "1007092",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2019"
     },
     "news_updated": 1794991251389,
@@ -551088,6 +551590,7 @@
     "metadata": {
       "channel_id": "1113708760624295936",
       "genius_id": "1130571",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2019"
     },
     "news_updated": 1797439212743,
@@ -551210,6 +551713,7 @@
     "metadata": {
       "channel_id": "1113708775128199168",
       "genius_id": "1011724",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2019"
     },
     "news_updated": 1788196813756,
@@ -553047,6 +553551,7 @@
     "metadata": {
       "channel_id": "1113708788973596672",
       "genius_id": "1005278",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2019"
     },
     "news_updated": 1796084745818,
@@ -557004,6 +557509,7 @@
     "metadata": {
       "channel_id": "1116853269440757760",
       "genius_id": "1446035",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2019"
     },
     "news_updated": 1763445637245,
@@ -559379,6 +559885,7 @@
     "metadata": {
       "channel_id": "1113708814852452352",
       "genius_id": "1130742",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2019"
     },
     "news_updated": 1792202139013,
@@ -560915,6 +561422,7 @@
     "metadata": {
       "channel_id": "1113708879323099136",
       "genius_id": "1012548",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2019"
     },
     "news_updated": 1788576925100,
@@ -562397,6 +562905,7 @@
     "metadata": {
       "channel_id": "1113708678906671105",
       "genius_id": "1007036",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2019"
     },
     "news_updated": 1754965214300,
@@ -566586,6 +567095,7 @@
     "metadata": {
       "channel_id": "1113708676171984897",
       "genius_id": "1151412",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2019"
     },
     "news_updated": 1780359341535,
@@ -569284,6 +569794,7 @@
     "metadata": {
       "channel_id": "1113708718521872384",
       "genius_id": "1140758",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2019"
     },
     "news_updated": 1792456533392,
@@ -571204,16 +571715,17 @@
     "hashtag": "#joeburrow-NFL-CIN-9",
     "height": "76",
     "high_school": "Athens (OH)",
-    "injury_body_part": null,
-    "injury_notes": null,
+    "injury_body_part": "Undisclosed",
+    "injury_notes": "Soreness",
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "f0410f05-05ab-4a8d-bc7a-3b7fa686d1ad",
     "last_name": "Burrow",
     "metadata": {
       "channel_id": "1113708804110839808",
       "genius_id": "1005320",
       "injury_override_regular_2025_3": "IR",
+      "injury_return_date": "2026-12-26",
       "rookie_year": "2020"
     },
     "news_updated": 1797869158505,
@@ -571911,6 +572423,7 @@
     "metadata": {
       "channel_id": "1113708679296741376",
       "genius_id": "1006675",
+      "injury_return_date": "2027-01-16",
       "rookie_year": "2020"
     },
     "news_updated": 1795309260203,
@@ -572640,6 +573153,7 @@
     "metadata": {
       "channel_id": "1113708741963837440",
       "genius_id": "1013524",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2020"
     },
     "news_updated": 1793816138381,
@@ -572702,6 +573216,7 @@
     "metadata": {
       "channel_id": "1113708733793333248",
       "genius_id": "1007020",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2020"
     },
     "news_updated": 1797885358819,
@@ -573008,6 +573523,7 @@
     "metadata": {
       "channel_id": "1113708789766320128",
       "genius_id": "1017003",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2020"
     },
     "news_updated": 1797883258567,
@@ -574222,6 +574738,7 @@
     "metadata": {
       "channel_id": "1113708716173062144",
       "genius_id": "1017495",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2020"
     },
     "news_updated": 1795306859688,
@@ -574949,6 +575466,7 @@
     "metadata": {
       "channel_id": "1113708760787873792",
       "genius_id": "1029377",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2020"
     },
     "news_updated": 1797398706670,
@@ -575547,6 +576065,7 @@
     "metadata": {
       "channel_id": "1113708700889018368",
       "genius_id": "1017501",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2020"
     },
     "news_updated": 1787506532074,
@@ -576210,6 +576729,7 @@
     "metadata": {
       "channel_id": "1113708808221257728",
       "genius_id": "1017095",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2020"
     },
     "news_updated": 1753890931286,
@@ -576732,7 +577252,7 @@
     "birth_state": null,
     "college": "Florida",
     "competitions": [],
-    "depth_chart_order": 4,
+    "depth_chart_order": 3,
     "depth_chart_position": "LWR",
     "espn_id": 3930066,
     "fantasy_data_id": 21739,
@@ -577235,6 +577755,7 @@
     "metadata": {
       "channel_id": "1113708807990571008",
       "genius_id": "1078281",
+      "injury_return_date": "2026-12-26",
       "rookie_year": "2020"
     },
     "news_updated": 1794733217608,
@@ -577782,7 +578303,7 @@
       "genius_id": "1233466",
       "rookie_year": "2020"
     },
-    "news_updated": 1797872757612,
+    "news_updated": 1797949506409,
     "number": 82,
     "oddsjam_id": "39B73E7D7AAB",
     "opta_id": null,
@@ -578617,6 +579138,7 @@
     "metadata": {
       "channel_id": "1113708718278602752",
       "genius_id": "1009778",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2020"
     },
     "news_updated": 1781819422838,
@@ -578740,6 +579262,7 @@
     "metadata": {
       "channel_id": "1113708751111614465",
       "genius_id": "1017075",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2020"
     },
     "news_updated": 1754961913858,
@@ -579042,6 +579565,7 @@
     "metadata": {
       "channel_id": "1113708727938084864",
       "genius_id": "1010093",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2020"
     },
     "news_updated": 1797639631730,
@@ -579103,6 +579627,7 @@
     "metadata": {
       "channel_id": "1113708874096996352",
       "genius_id": "1015689",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2020"
     },
     "news_updated": 1795662612545,
@@ -579936,6 +580461,7 @@
     "metadata": {
       "channel_id": "1113708711773237248",
       "genius_id": "1012154",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2020"
     },
     "news_updated": 1797380106250,
@@ -580180,6 +580706,7 @@
     "metadata": {
       "channel_id": "1113708715887849472",
       "genius_id": "1014921",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2020"
     },
     "news_updated": 1797008125521,
@@ -581917,6 +582444,7 @@
     "metadata": {
       "channel_id": "1113708848310415361",
       "genius_id": "1014495",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2020"
     },
     "news_updated": 1785887109630,
@@ -582698,6 +583226,7 @@
     "metadata": {
       "channel_id": "1113708738373513216",
       "genius_id": "1003884",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2020"
     },
     "news_updated": 1788221416227,
@@ -582759,6 +583288,7 @@
     "metadata": {
       "channel_id": "1113708893692784640",
       "genius_id": "1008870",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2020"
     },
     "news_updated": 1768327817472,
@@ -584083,6 +584613,7 @@
     "metadata": {
       "channel_id": "1113708880342315008",
       "genius_id": "1028378",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2020"
     },
     "news_updated": 1787956840017,
@@ -584206,6 +584737,7 @@
     "metadata": {
       "channel_id": "1116853318077906944",
       "genius_id": "1016846",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2020"
     },
     "news_updated": 1791850505212,
@@ -584446,6 +584978,7 @@
     "metadata": {
       "channel_id": "1113708880686247936",
       "genius_id": "1016533",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2020"
     },
     "news_updated": 1785271861160,
@@ -584683,6 +585216,7 @@
     "metadata": {
       "channel_id": "1113708892275109888",
       "genius_id": "1005374",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2020"
     },
     "news_updated": 1793769632949,
@@ -585215,6 +585749,7 @@
     "metadata": {
       "channel_id": "1113708673890283520",
       "genius_id": "1008250",
+      "injury_return_date": "2026-12-28",
       "rookie_year": "2020"
     },
     "news_updated": 1797901260461,
@@ -585634,6 +586169,7 @@
     "metadata": {
       "channel_id": "1113708838822899712",
       "genius_id": "1014898",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2020"
     },
     "news_updated": 1785705057476,
@@ -586764,7 +587300,7 @@
       "genius_id": "1008015",
       "rookie_year": "2020"
     },
-    "news_updated": 1797840055442,
+    "news_updated": 1797962706360,
     "number": 83,
     "oddsjam_id": "EF80F08FBD39",
     "opta_id": null,
@@ -587003,6 +587539,7 @@
     "metadata": {
       "channel_id": "1113708786427654144",
       "genius_id": "1016865",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2020"
     },
     "news_updated": 1755567336169,
@@ -587540,6 +588077,7 @@
     "metadata": {
       "channel_id": "1113708807826993152",
       "genius_id": "1007321",
+      "injury_return_date": "2027-01-10",
       "rookie_year": "2020"
     },
     "news_updated": 1797144058125,
@@ -588084,6 +588622,7 @@
     "metadata": {
       "channel_id": "1113708687106535424",
       "genius_id": "1012592",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2020"
     },
     "news_updated": 1759947042073,
@@ -588618,6 +589157,7 @@
     "last_name": "Toohill",
     "metadata": {
       "channel_id": "1113708757193355264",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2020"
     },
     "news_updated": 1789247445949,
@@ -590579,6 +591119,7 @@
     "metadata": {
       "channel_id": "1113708875573391360",
       "genius_id": "1233326",
+      "injury_return_date": "2026-12-28",
       "rookie_year": "2020"
     },
     "news_updated": 1792210240058,
@@ -592068,6 +592609,7 @@
     "metadata": {
       "channel_id": "1113708839959556096",
       "genius_id": "1017093",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2020"
     },
     "news_updated": 1793916046362,
@@ -592545,6 +593087,7 @@
       "genius_id": "1011063",
       "injury_override_regular_2025_5": "Out",
       "injury_override_regular_2025_6": "Out",
+      "injury_return_date": "2026-12-28",
       "rookie_year": "2020"
     },
     "news_updated": 1797636030814,
@@ -594387,6 +594930,7 @@
     "metadata": {
       "channel_id": "1113708775925116928",
       "genius_id": "1006948",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2020"
     },
     "news_updated": 1787787658587,
@@ -594747,6 +595291,7 @@
     "metadata": {
       "channel_id": "1113708790823284736",
       "genius_id": "1008075",
+      "injury_return_date": "2027-01-16",
       "rookie_year": "2020"
     },
     "news_updated": 1790123410657,
@@ -600094,6 +600639,7 @@
     "metadata": {
       "channel_id": "1113708755595325440",
       "genius_id": "1009489",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2020"
     },
     "news_updated": 1797911401702,
@@ -601996,6 +602542,7 @@
     "metadata": {
       "channel_id": "1113708845890301953",
       "genius_id": "1005694",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2020"
     },
     "news_updated": 1778196603677,
@@ -606137,6 +606684,7 @@
     "metadata": {
       "channel_id": "1116853364135559168",
       "genius_id": "1014507",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2020"
     },
     "news_updated": 1754015144371,
@@ -606846,6 +607394,7 @@
     "metadata": {
       "channel_id": "1113708789153951744",
       "genius_id": "1007559",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2020"
     },
     "news_updated": 1797733541243,
@@ -610114,6 +610663,7 @@
     "metadata": {
       "channel_id": "1113708847559634945",
       "genius_id": "1077893",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2020"
     },
     "news_updated": 1788031848588,
@@ -610883,6 +611433,7 @@
     "metadata": {
       "channel_id": "1113708765099618304",
       "genius_id": "1081349",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2020"
     },
     "news_updated": 1795943439599,
@@ -614198,6 +614749,7 @@
     "metadata": {
       "channel_id": "1113708697554546688",
       "genius_id": "1076640",
+      "injury_return_date": "2026-12-26",
       "rookie_year": "2020"
     },
     "news_updated": 1797900060430,
@@ -614731,6 +615283,7 @@
     "last_name": "Mabry",
     "metadata": {
       "channel_id": "1113708724372926464",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2020"
     },
     "news_updated": 1756171206536,
@@ -620904,7 +621457,7 @@
     "birth_state": null,
     "college": "Alcorn State",
     "competitions": [],
-    "depth_chart_order": 5,
+    "depth_chart_order": 4,
     "depth_chart_position": "LWR",
     "espn_id": null,
     "fantasy_data_id": 22488,
@@ -621046,6 +621599,7 @@
     "metadata": {
       "channel_id": "1113708892392550400",
       "genius_id": "1072633",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2021"
     },
     "news_updated": 1797878157852,
@@ -621164,6 +621718,7 @@
     "metadata": {
       "channel_id": "1113708714856050688",
       "genius_id": "1014929",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2021"
     },
     "news_updated": 1797906900723,
@@ -621227,7 +621782,7 @@
       "genius_id": "1081537",
       "rookie_year": "2021"
     },
-    "news_updated": 1797821452382,
+    "news_updated": 1797949506454,
     "number": 17,
     "oddsjam_id": "100F669A3109",
     "opta_id": null,
@@ -621586,6 +622141,7 @@
     "metadata": {
       "channel_id": "1116853402970619904",
       "genius_id": "1007470",
+      "injury_return_date": "2027-01-16",
       "rookie_year": "2021"
     },
     "news_updated": 1797728440600,
@@ -622552,9 +623108,10 @@
     "metadata": {
       "channel_id": "1113708810284855296",
       "genius_id": "1078519",
+      "injury_return_date": "2026-12-28",
       "rookie_year": "2021"
     },
-    "news_updated": 1797898861644,
+    "news_updated": 1797952805809,
     "number": 14,
     "oddsjam_id": "D8CD5325EF95",
     "opta_id": null,
@@ -623550,7 +624107,7 @@
     "birth_state": null,
     "college": "Louisville",
     "competitions": [],
-    "depth_chart_order": 2,
+    "depth_chart_order": 4,
     "depth_chart_position": "RWR",
     "espn_id": null,
     "fantasy_data_id": 22602,
@@ -623872,6 +624429,7 @@
     "metadata": {
       "channel_id": "1113708718920331264",
       "genius_id": "1085741",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2021"
     },
     "news_updated": 1796248203661,
@@ -624163,18 +624721,19 @@
     "hashtag": "#rashodbateman-NFL-BAL-7",
     "height": "73",
     "high_school": "Tift County (GA)",
-    "injury_body_part": null,
+    "injury_body_part": "Personal",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "NA",
     "kalshi_id": "59583d27-3b05-4ec2-beae-a9cee7cfb52f",
     "last_name": "Bateman",
     "metadata": {
       "channel_id": "1113708872729653248",
       "genius_id": "1073946",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2021"
     },
-    "news_updated": 1797898559725,
+    "news_updated": 1797959408220,
     "number": 7,
     "oddsjam_id": "E9EA7C70CBBD",
     "opta_id": null,
@@ -625073,6 +625632,7 @@
     "metadata": {
       "channel_id": "1113708695457394688",
       "genius_id": "1073570",
+      "injury_return_date": "2027-01-16",
       "rookie_year": "2021"
     },
     "news_updated": 1797717939430,
@@ -625374,6 +625934,7 @@
     "metadata": {
       "channel_id": "1113708780807286784",
       "genius_id": "1013864",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2021"
     },
     "news_updated": 1787182516868,
@@ -625476,7 +626037,7 @@
     "birth_state": null,
     "college": "Oklahoma State",
     "competitions": [],
-    "depth_chart_order": 5,
+    "depth_chart_order": 4,
     "depth_chart_position": "RWR",
     "espn_id": null,
     "fantasy_data_id": 22604,
@@ -625620,6 +626181,7 @@
     "metadata": {
       "channel_id": "1113708744572694528",
       "genius_id": "1009802",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2021"
     },
     "news_updated": 1796176254656,
@@ -626522,6 +627084,7 @@
     "metadata": {
       "channel_id": "1113708853565878272",
       "genius_id": "1297985",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2021"
     },
     "news_updated": 1791935733816,
@@ -626586,7 +627149,7 @@
       "injury_override_regular_2024_6": "Out",
       "rookie_year": "2021"
     },
-    "news_updated": 1797921302083,
+    "news_updated": 1797946205819,
     "number": 38,
     "oddsjam_id": "A0E1810E494A",
     "opta_id": null,
@@ -627480,6 +628043,7 @@
     "metadata": {
       "channel_id": "1113708731062841344",
       "genius_id": "1584755",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2021"
     },
     "news_updated": 1781677830713,
@@ -627604,6 +628168,7 @@
     "metadata": {
       "channel_id": "1113708758619418624",
       "genius_id": "1073525",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2021"
     },
     "news_updated": 1797725140078,
@@ -627726,6 +628291,7 @@
     "metadata": {
       "channel_id": "1113708685525282817",
       "genius_id": "1011165",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2021"
     },
     "news_updated": 1787876455103,
@@ -627844,6 +628410,7 @@
     "metadata": {
       "channel_id": "1113708837950484480",
       "genius_id": "1074445",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2021"
     },
     "news_updated": 1795592707409,
@@ -628399,6 +628966,7 @@
     "metadata": {
       "channel_id": "1113708691141455873",
       "genius_id": "1008299",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2021"
     },
     "news_updated": 1797385805765,
@@ -628642,6 +629210,7 @@
     "metadata": {
       "channel_id": "1113708884482093057",
       "genius_id": "1076514",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2021"
     },
     "news_updated": 1797886258922,
@@ -628704,6 +629273,7 @@
     "metadata": {
       "channel_id": "1113708814072311809",
       "genius_id": "1079835",
+      "injury_return_date": "2027-01-10",
       "rookie_year": "2021"
     },
     "news_updated": 1797136555963,
@@ -628948,6 +629518,7 @@
     "metadata": {
       "channel_id": "1113708682144673792",
       "genius_id": "1005415",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2021"
     },
     "news_updated": 1797640231711,
@@ -629070,6 +629641,7 @@
     "metadata": {
       "channel_id": "1113708779691601920",
       "genius_id": "1015393",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2021"
     },
     "news_updated": 1794940547105,
@@ -629188,6 +629760,7 @@
     "metadata": {
       "channel_id": "1113708833139617793",
       "genius_id": "1290371",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2021"
     },
     "news_updated": 1786579212439,
@@ -629249,6 +629822,7 @@
     "metadata": {
       "channel_id": "1113708839095529472",
       "genius_id": "1031904",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2021"
     },
     "news_updated": 1778263540307,
@@ -629434,6 +630008,7 @@
     "metadata": {
       "channel_id": "1113708877305638912",
       "genius_id": "1009886",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2021"
     },
     "news_updated": 1797787847304,
@@ -629616,6 +630191,7 @@
     "metadata": {
       "channel_id": "1113708890052128768",
       "genius_id": "1003439",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2021"
     },
     "news_updated": 1796438713079,
@@ -629854,6 +630430,7 @@
     "metadata": {
       "channel_id": "1113708740957204480",
       "genius_id": "1009890",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2021"
     },
     "news_updated": 1772491218124,
@@ -630038,6 +630615,7 @@
     "metadata": {
       "channel_id": "1113708761341521920",
       "genius_id": "1013723",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2021"
     },
     "news_updated": 1792868159237,
@@ -630160,6 +630738,7 @@
     "metadata": {
       "channel_id": "1113708716135313408",
       "genius_id": "1015239",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2021"
     },
     "news_updated": 1793056512014,
@@ -630282,6 +630861,7 @@
     "metadata": {
       "channel_id": "1113708892254138368",
       "genius_id": "1077807",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2021"
     },
     "news_updated": 1797886858977,
@@ -630394,18 +630974,19 @@
     "hashtag": "#paulsonadebo-NFL-NYG-21",
     "height": "73",
     "high_school": "Mansfield (TX)",
-    "injury_body_part": null,
+    "injury_body_part": "Shoulder",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "d892cff0-d1c2-49a2-9cc4-ba0da3e6154e",
     "last_name": "Adebo",
     "metadata": {
       "channel_id": "1113708682119507968",
       "genius_id": "1003024",
+      "injury_return_date": "2026-12-28",
       "rookie_year": "2021"
     },
-    "news_updated": 1794529226250,
+    "news_updated": 1797959707303,
     "number": 21,
     "oddsjam_id": "F893942E58D0",
     "opta_id": null,
@@ -630521,6 +631102,7 @@
     "metadata": {
       "channel_id": "1113708691556691968",
       "genius_id": "1016267",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2021"
     },
     "news_updated": 1797387005292,
@@ -630765,6 +631347,7 @@
     "metadata": {
       "channel_id": "1113708709860634624",
       "genius_id": "1026865",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2021"
     },
     "news_updated": 1797645032113,
@@ -630948,6 +631531,7 @@
     "metadata": {
       "channel_id": "1113708774155120640",
       "genius_id": "1014403",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2021"
     },
     "news_updated": 1796545539774,
@@ -632044,6 +632628,7 @@
     "metadata": {
       "channel_id": "1113708855981797376",
       "genius_id": "1006963",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2021"
     },
     "news_updated": 1797192303051,
@@ -632289,6 +632874,7 @@
     "metadata": {
       "channel_id": "1113708882573684736",
       "genius_id": "1002770",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2021"
     },
     "news_updated": 1795572304486,
@@ -633012,6 +633598,7 @@
     "metadata": {
       "channel_id": "1113708719914381312",
       "genius_id": "1013866",
+      "injury_return_date": "2027-11-15",
       "rookie_year": "2021"
     },
     "news_updated": 1793769332477,
@@ -633313,9 +633900,10 @@
     "metadata": {
       "channel_id": "1113708859303686144",
       "genius_id": "1075403",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2021"
     },
-    "news_updated": 1770428753113,
+    "news_updated": 1797961207524,
     "number": 72,
     "oddsjam_id": "39011CCA1B6A",
     "opta_id": null,
@@ -633679,6 +634267,7 @@
     "metadata": {
       "channel_id": "1113708714830884864",
       "genius_id": "1007948",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2021"
     },
     "news_updated": 1788645625301,
@@ -634221,6 +634810,7 @@
     "metadata": {
       "channel_id": "1113708863988723713",
       "genius_id": "1003455",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2021"
     },
     "news_updated": 1772607928146,
@@ -634466,6 +635056,7 @@
     "last_name": "Fitzpatrick",
     "metadata": {
       "channel_id": "1113708821861134336",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2021"
     },
     "news_updated": 1755823531409,
@@ -634633,7 +635224,7 @@
     "first_name": "Jay",
     "full_name": "Jay Tufele",
     "gsis_id": null,
-    "hashtag": "#jaytufele-NFL-FA-57",
+    "hashtag": "#jaytufele-NFL-IND-57",
     "height": "75",
     "high_school": "Bingham (UT)",
     "injury_body_part": null,
@@ -634668,7 +635259,7 @@
     "stats_id": null,
     "status": "Active",
     "swish_id": 1066375,
-    "team": null,
+    "team": "IND",
     "team_abbr": null,
     "team_changed_at": null,
     "weight": "320",
@@ -636319,6 +636910,7 @@
     "metadata": {
       "channel_id": "1113708784955453440",
       "genius_id": "1008319",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2021"
     },
     "news_updated": 1795737020922,
@@ -636860,6 +637452,7 @@
     "metadata": {
       "channel_id": "1113708825665368064",
       "genius_id": "1005305",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2021"
     },
     "news_updated": 1797643832099,
@@ -638179,6 +638772,7 @@
     "metadata": {
       "channel_id": "1113708893428543489",
       "genius_id": "1017511",
+      "injury_return_date": "2027-01-16",
       "rookie_year": "2021"
     },
     "news_updated": 1797903360874,
@@ -640107,6 +640701,7 @@
     "metadata": {
       "channel_id": "1113708687882481664",
       "genius_id": "1011314",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2021"
     },
     "news_updated": 1787789459415,
@@ -640473,6 +641068,7 @@
     "metadata": {
       "channel_id": "1113708879507648512",
       "genius_id": "1012469",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2021"
     },
     "news_updated": 1797640231675,
@@ -641012,6 +641608,7 @@
     "metadata": {
       "channel_id": "1113708697428717568",
       "genius_id": "1011479",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2021"
     },
     "news_updated": 1780015824534,
@@ -641497,6 +642094,7 @@
     "metadata": {
       "channel_id": "1113708874596118528",
       "genius_id": "1011768",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2021"
     },
     "news_updated": 1797898860455,
@@ -641619,6 +642217,7 @@
     "metadata": {
       "channel_id": "1113708842534858752",
       "genius_id": "1012362",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2021"
     },
     "news_updated": 1788218115003,
@@ -651673,6 +652272,7 @@
     "metadata": {
       "channel_id": "1113708767788167168",
       "genius_id": "1008110",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2021"
     },
     "news_updated": 1786489244508,
@@ -652738,6 +653338,7 @@
     "last_name": "Bootle",
     "metadata": {
       "channel_id": "1113708882984726528",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2021"
     },
     "news_updated": 1756083951648,
@@ -655416,6 +656017,7 @@
     "last_name": "Dunn",
     "metadata": {
       "channel_id": "1116853456590602240",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2021"
     },
     "news_updated": 1755828925816,
@@ -657312,6 +657914,7 @@
     "metadata": {
       "channel_id": "1113708794153562113",
       "genius_id": "1007916",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2021"
     },
     "news_updated": 1755303307369,
@@ -659379,6 +659982,7 @@
     "metadata": {
       "channel_id": "1113708861241454592",
       "genius_id": "1357096",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2021"
     },
     "news_updated": 1797363005509,
@@ -659558,6 +660162,7 @@
     "metadata": {
       "channel_id": "1113708703372046336",
       "genius_id": "1357157",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1787096450285,
@@ -659796,6 +660401,7 @@
     "metadata": {
       "channel_id": "1113708857487552512",
       "genius_id": "1017521",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2022"
     },
     "news_updated": 1797798648587,
@@ -659859,7 +660465,7 @@
       "genius_id": "1005785",
       "rookie_year": "2022"
     },
-    "news_updated": 1797899760311,
+    "news_updated": 1797963306389,
     "number": 88,
     "oddsjam_id": "ADB06F248814",
     "opta_id": null,
@@ -659918,6 +660524,7 @@
     "metadata": {
       "channel_id": "1113708859333046272",
       "genius_id": "1343211",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2022"
     },
     "news_updated": 1797878757994,
@@ -660521,7 +661128,7 @@
       "genius_id": "1085245",
       "rookie_year": "2022"
     },
-    "news_updated": 1797770745270,
+    "news_updated": 1797946506132,
     "number": 87,
     "oddsjam_id": "E00598C28F10",
     "opta_id": null,
@@ -660759,6 +661366,7 @@
     "metadata": {
       "channel_id": "1113708820309241856",
       "genius_id": "1006254",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1787873754443,
@@ -660820,6 +661428,7 @@
     "metadata": {
       "channel_id": "1113708675781914624",
       "genius_id": "1343494",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1795026655145,
@@ -661399,7 +662008,7 @@
     "birth_state": null,
     "college": "Arkansas",
     "competitions": [],
-    "depth_chart_order": 3,
+    "depth_chart_order": 5,
     "depth_chart_position": "RWR",
     "espn_id": null,
     "fantasy_data_id": 23119,
@@ -661421,6 +662030,7 @@
     "metadata": {
       "channel_id": "1113708831159906304",
       "genius_id": "1343244",
+      "injury_return_date": "2026-12-26",
       "rookie_year": "2022"
     },
     "news_updated": 1797900059896,
@@ -661545,7 +662155,7 @@
       "genius_id": "1343382",
       "rookie_year": "2022"
     },
-    "news_updated": 1797842155585,
+    "news_updated": 1797953105303,
     "number": 3,
     "oddsjam_id": "FB08B18652D1",
     "opta_id": null,
@@ -661901,9 +662511,10 @@
     "metadata": {
       "channel_id": "1113708780241055745",
       "genius_id": "1079211",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2022"
     },
-    "news_updated": 1797441611125,
+    "news_updated": 1797960607295,
     "number": 14,
     "oddsjam_id": "1FEBF6F68F3D",
     "opta_id": null,
@@ -662389,6 +663000,7 @@
     "metadata": {
       "channel_id": "1116853469446144000",
       "genius_id": "578424",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2011"
     },
     "news_updated": 1785198651974,
@@ -662513,7 +663125,7 @@
       "genius_id": "1343381",
       "rookie_year": "2022"
     },
-    "news_updated": 1797920702096,
+    "news_updated": 1797947706324,
     "number": 9,
     "oddsjam_id": "59696B50F9E5",
     "opta_id": null,
@@ -663510,7 +664122,7 @@
     "birth_state": null,
     "college": "North Dakota State",
     "competitions": [],
-    "depth_chart_order": 1,
+    "depth_chart_order": 2,
     "depth_chart_position": "LWR",
     "espn_id": null,
     "fantasy_data_id": 23395,
@@ -664135,6 +664747,7 @@
     "metadata": {
       "channel_id": "1113708877158838272",
       "genius_id": "1343509",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2022"
     },
     "news_updated": 1789788051759,
@@ -664923,6 +665536,7 @@
     "metadata": {
       "channel_id": "1113708792689750016",
       "genius_id": "1072592",
+      "injury_return_date": "2027-01-17",
       "rookie_year": "2022"
     },
     "news_updated": 1796678745139,
@@ -665945,6 +666559,7 @@
     "metadata": {
       "channel_id": "1113708839573680128",
       "genius_id": "1357136",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2022"
     },
     "news_updated": 1782443431262,
@@ -666129,9 +666744,10 @@
       "channel_id": "1113708748368539649",
       "genius_id": "1076107",
       "injury_override_regular_2024_3": "IR",
+      "injury_return_date": "2026-12-28",
       "rookie_year": "2022"
     },
-    "news_updated": 1797631830567,
+    "news_updated": 1797960007605,
     "number": 10,
     "oddsjam_id": "64F1AACEA46E",
     "opta_id": null,
@@ -666190,6 +666806,7 @@
     "metadata": {
       "channel_id": "1113708737396240385",
       "genius_id": "1013285",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1786562720771,
@@ -666251,6 +666868,7 @@
     "metadata": {
       "channel_id": "1113708776738811904",
       "genius_id": "1357162",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2022"
     },
     "news_updated": 1794687013584,
@@ -666736,6 +667354,7 @@
     "metadata": {
       "channel_id": "1113708701014847488",
       "genius_id": "1085275",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1787874054706,
@@ -667581,6 +668200,7 @@
     "metadata": {
       "channel_id": "1113708782946381824",
       "genius_id": "1075435",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2022"
     },
     "news_updated": 1797796848921,
@@ -667823,6 +668443,7 @@
     "metadata": {
       "channel_id": "1113708711223783424",
       "genius_id": "1344064",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1787697641245,
@@ -669118,7 +669739,7 @@
     "birth_state": null,
     "college": "Oklahoma State",
     "competitions": [],
-    "depth_chart_order": 4,
+    "depth_chart_order": 5,
     "depth_chart_position": "LWR",
     "espn_id": null,
     "fantasy_data_id": 23659,
@@ -670042,6 +670663,7 @@
     "metadata": {
       "channel_id": "1113708876143816704",
       "genius_id": "1006020",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1787323238879,
@@ -670713,6 +671335,7 @@
     "metadata": {
       "channel_id": "1113708885576806400",
       "genius_id": "1015025",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1785916829244,
@@ -670774,6 +671397,7 @@
     "metadata": {
       "channel_id": "1113708715489390593",
       "genius_id": "1081518",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2022"
     },
     "news_updated": 1797878459491,
@@ -671017,6 +671641,7 @@
     "metadata": {
       "channel_id": "1116853480451997696",
       "genius_id": "1343510",
+      "injury_return_date": "2027-10-06",
       "rookie_year": "2022"
     },
     "news_updated": 1796864725156,
@@ -671257,6 +671882,7 @@
     "metadata": {
       "channel_id": "1113708828970479616",
       "genius_id": "1076574",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2022"
     },
     "news_updated": 1796088646595,
@@ -671683,6 +672309,7 @@
     "metadata": {
       "channel_id": "1113708815632592896",
       "genius_id": "1080625",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1795039554785,
@@ -671746,7 +672373,7 @@
       "genius_id": "577806",
       "rookie_year": "2011"
     },
-    "news_updated": 1797881158048,
+    "news_updated": 1797957906113,
     "number": 13,
     "oddsjam_id": "0A6134E0E378",
     "opta_id": null,
@@ -671805,6 +672432,7 @@
     "metadata": {
       "channel_id": "1113708744706912256",
       "genius_id": "1343206",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1797466814145,
@@ -671986,6 +672614,7 @@
     "metadata": {
       "channel_id": "1113708725794795521",
       "genius_id": "1011463",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2022"
     },
     "news_updated": 1797717039208,
@@ -673009,6 +673638,7 @@
     "metadata": {
       "channel_id": "1113708785978863616",
       "genius_id": "1343205",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2022"
     },
     "news_updated": 1772763659526,
@@ -673070,6 +673700,7 @@
     "metadata": {
       "channel_id": "1113708855210045441",
       "genius_id": "1080258",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1787936128780,
@@ -674277,6 +674908,7 @@
     "last_name": "Barno",
     "metadata": {
       "channel_id": "1113708885765550080",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2022"
     },
     "news_updated": 1753850427667,
@@ -674338,6 +674970,7 @@
     "metadata": {
       "channel_id": "1113708683176472576",
       "genius_id": "1013534",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1787702441968,
@@ -674399,6 +675032,7 @@
     "metadata": {
       "channel_id": "1113708891553689600",
       "genius_id": "1017123",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2022"
     },
     "news_updated": 1797618030995,
@@ -674761,6 +675395,7 @@
     "metadata": {
       "channel_id": "1113708812470087680",
       "genius_id": "1013668",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2022"
     },
     "news_updated": 1796520935772,
@@ -676513,6 +677148,7 @@
     "metadata": {
       "channel_id": "1113708734330204160",
       "genius_id": "1080855",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2022"
     },
     "news_updated": 1797789047847,
@@ -676635,6 +677271,7 @@
     "metadata": {
       "channel_id": "1113708752130830336",
       "genius_id": "1075217",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1790724607434,
@@ -676818,6 +677455,7 @@
     "metadata": {
       "channel_id": "1113708764000710656",
       "genius_id": "1077396",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2022"
     },
     "news_updated": 1797880558215,
@@ -677304,6 +677942,7 @@
     "metadata": {
       "channel_id": "1113708858078949377",
       "genius_id": "1021336",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1785883208696,
@@ -677365,6 +678004,7 @@
     "metadata": {
       "channel_id": "1113708750318891008",
       "genius_id": "1075080",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1794115516628,
@@ -677426,6 +678066,7 @@
     "metadata": {
       "channel_id": "1113708725295673344",
       "genius_id": "1011798",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2022"
     },
     "news_updated": 1797902161636,
@@ -677487,6 +678128,7 @@
     "metadata": {
       "channel_id": "1113708879792861185",
       "genius_id": "1009037",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1793147408018,
@@ -677548,6 +678190,7 @@
     "metadata": {
       "channel_id": "1113708837778518016",
       "genius_id": "1343501",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1787510432622,
@@ -677908,6 +678551,7 @@
     "metadata": {
       "channel_id": "1113708702206029824",
       "genius_id": "1344053",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2022"
     },
     "news_updated": 1797811250425,
@@ -678213,6 +678857,7 @@
     "metadata": {
       "channel_id": "1113708823148785664",
       "genius_id": "1016537",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1786520450026,
@@ -678335,6 +678980,7 @@
     "metadata": {
       "channel_id": "1113708859807002624",
       "genius_id": "1343498",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2022"
     },
     "news_updated": 1786434337166,
@@ -678396,6 +679042,7 @@
     "metadata": {
       "channel_id": "1113708711316058112",
       "genius_id": "1014216",
+      "injury_return_date": "2027-01-16",
       "rookie_year": "2022"
     },
     "news_updated": 1793319606304,
@@ -678514,6 +679161,7 @@
     "metadata": {
       "channel_id": "1113708841129766912",
       "genius_id": "1343493",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2022"
     },
     "news_updated": 1797640531695,
@@ -678575,6 +679223,7 @@
     "metadata": {
       "channel_id": "1113708760787873793",
       "genius_id": "1010024",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1797901560656,
@@ -678596,7 +679245,7 @@
     "sport": "nfl",
     "sportradar_id": "0642a1f6-70cc-4540-8fb4-d45d85513b33",
     "stats_id": null,
-    "status": "Active",
+    "status": "Inactive",
     "swish_id": 1049508,
     "team": "HOU",
     "team_abbr": null,
@@ -679599,6 +680248,7 @@
     "metadata": {
       "channel_id": "1113708719633362944",
       "genius_id": "1013150",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2022"
     },
     "news_updated": 1797547223114,
@@ -680083,6 +680733,7 @@
     "metadata": {
       "channel_id": "1113708749714911233",
       "genius_id": "1003945",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2022"
     },
     "news_updated": 1788852048167,
@@ -680266,6 +680917,7 @@
     "metadata": {
       "channel_id": "1113708826864939008",
       "genius_id": "1011372",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2022"
     },
     "news_updated": 1785448824297,
@@ -680744,6 +681396,7 @@
     "metadata": {
       "channel_id": "1113708768891269121",
       "genius_id": "1013992",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1788193513409,
@@ -682111,6 +682764,7 @@
     "metadata": {
       "channel_id": "1113708685911158784",
       "genius_id": "1084111",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2022"
     },
     "news_updated": 1791690009890,
@@ -682591,6 +683245,7 @@
     "metadata": {
       "channel_id": "1113708885593583616",
       "genius_id": "1343209",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2022"
     },
     "news_updated": 1797903960831,
@@ -682650,6 +683305,7 @@
     "metadata": {
       "channel_id": "1113708711060205569",
       "genius_id": "1016941",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2022"
     },
     "news_updated": 1797647732403,
@@ -683015,6 +683671,7 @@
     "metadata": {
       "channel_id": "1113708770136977408",
       "genius_id": "1005977",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2022"
     },
     "news_updated": 1797803749498,
@@ -683379,6 +684036,7 @@
     "metadata": {
       "channel_id": "1113708800440823808",
       "genius_id": "1007601",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1790641809708,
@@ -683744,6 +684402,7 @@
     "metadata": {
       "channel_id": "1113708867826511872",
       "genius_id": "1073952",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2022"
     },
     "news_updated": 1797799848920,
@@ -684226,6 +684885,7 @@
     "metadata": {
       "channel_id": "1113708853125476352",
       "genius_id": "1344063",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2022"
     },
     "news_updated": 1795470318788,
@@ -684287,6 +684947,7 @@
     "metadata": {
       "channel_id": "1113708856879378432",
       "genius_id": "1082218",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1787358929908,
@@ -684409,6 +685070,7 @@
     "metadata": {
       "channel_id": "1113708761043726336",
       "genius_id": "1082561",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1793850340339,
@@ -684588,6 +685250,7 @@
     "metadata": {
       "channel_id": "1113708694329126913",
       "genius_id": "1007346",
+      "injury_return_date": "2026-12-26",
       "rookie_year": "2022"
     },
     "news_updated": 1788216914341,
@@ -685075,6 +685738,7 @@
     "metadata": {
       "channel_id": "1113708777254711297",
       "genius_id": "1081830",
+      "injury_return_date": "2026-12-26",
       "rookie_year": "2022"
     },
     "news_updated": 1797633331025,
@@ -685314,6 +685978,7 @@
     "metadata": {
       "channel_id": "1113708790206722048",
       "genius_id": "1345647",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2022"
     },
     "news_updated": 1786437037402,
@@ -685497,6 +686162,7 @@
     "metadata": {
       "channel_id": "1113708823941509120",
       "genius_id": "1017528",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1786339237722,
@@ -685903,7 +686569,7 @@
     "first_name": "John",
     "full_name": "John FitzPatrick",
     "gsis_id": null,
-    "hashtag": "#johnfitzpatrick-NFL-KC-82",
+    "hashtag": "#johnfitzpatrick-NFL-FA-82",
     "height": "79",
     "high_school": "Marist (GA)",
     "injury_body_part": null,
@@ -685938,7 +686604,7 @@
     "stats_id": null,
     "status": "Active",
     "swish_id": 1131017,
-    "team": "KC",
+    "team": null,
     "team_abbr": null,
     "team_changed_at": null,
     "weight": "250",
@@ -685976,6 +686642,7 @@
     "metadata": {
       "channel_id": "1113708876437417984",
       "genius_id": "1344076",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1788221715583,
@@ -686037,6 +686704,7 @@
     "metadata": {
       "channel_id": "1113708886898012160",
       "genius_id": "1077823",
+      "injury_return_date": "2026-12-28",
       "rookie_year": "2022"
     },
     "news_updated": 1795309260197,
@@ -686463,6 +687131,7 @@
     "metadata": {
       "channel_id": "1113708763971350528",
       "genius_id": "1008770",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2022"
     },
     "news_updated": 1797803749515,
@@ -687126,6 +687795,7 @@
     "metadata": {
       "channel_id": "1113708691841904640",
       "genius_id": "1345642",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2022"
     },
     "news_updated": 1795719918048,
@@ -687648,7 +688318,7 @@
     "birth_state": null,
     "college": "Lenoir-Rhyne",
     "competitions": [],
-    "depth_chart_order": 5,
+    "depth_chart_order": 4,
     "depth_chart_position": "LWR",
     "espn_id": null,
     "fantasy_data_id": 23624,
@@ -688562,6 +689232,7 @@
     "metadata": {
       "channel_id": "1113708875871186944",
       "genius_id": "1345686",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2022"
     },
     "news_updated": 1795647911184,
@@ -688982,6 +689653,7 @@
     "last_name": "Hinish",
     "metadata": {
       "channel_id": "1113708789292363776",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2022"
     },
     "news_updated": 1773438611087,
@@ -691370,6 +692042,7 @@
     "metadata": {
       "channel_id": "1113708691015626752",
       "genius_id": "1357245",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2022"
     },
     "news_updated": 1794382224294,
@@ -697159,6 +697832,7 @@
     "metadata": {
       "channel_id": "1113708846490087424",
       "genius_id": "1015956",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1786338636882,
@@ -698114,6 +698788,7 @@
     "metadata": {
       "channel_id": "1113708877775400960",
       "genius_id": "1078561",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1789589721151,
@@ -699251,6 +699926,7 @@
     "metadata": {
       "channel_id": "1113708765762318336",
       "genius_id": "1014002",
+      "injury_return_date": "2027-01-10",
       "rookie_year": "2022"
     },
     "news_updated": 1797053450033,
@@ -700505,6 +701181,7 @@
     "metadata": {
       "channel_id": "1113708701300060160",
       "genius_id": "1016056",
+      "injury_return_date": "2027-01-04",
       "rookie_year": "2022"
     },
     "news_updated": 1796500833920,
@@ -700866,6 +701543,7 @@
     "metadata": {
       "channel_id": "1113708703225245696",
       "genius_id": "1013419",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2022"
     },
     "news_updated": 1792718115810,
@@ -703321,6 +703999,7 @@
     "metadata": {
       "channel_id": "1113708754072793088",
       "genius_id": "1075106",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1791409803570,
@@ -703864,6 +704543,7 @@
     "metadata": {
       "channel_id": "1113708806564507648",
       "genius_id": "1015461",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1797472214801,
@@ -705002,6 +705682,7 @@
     "metadata": {
       "channel_id": "1113708854241161216",
       "genius_id": "1007493",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1796430912355,
@@ -705063,6 +705744,7 @@
     "metadata": {
       "channel_id": "1113708674460708864",
       "genius_id": "1344418",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2022"
     },
     "news_updated": 1788147608040,
@@ -707148,6 +707830,7 @@
     "metadata": {
       "channel_id": "1113708776608788480",
       "genius_id": "1345675",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1786340737008,
@@ -708167,6 +708850,7 @@
     "metadata": {
       "channel_id": "1113708736918089728",
       "genius_id": "1084156",
+      "injury_return_date": "2027-01-10",
       "rookie_year": "2022"
     },
     "news_updated": 1796766036522,
@@ -716297,9 +716981,10 @@
     "metadata": {
       "channel_id": "1113708808128983040",
       "genius_id": "1014223",
+      "injury_return_date": "2026-12-26",
       "rookie_year": "2023"
     },
-    "news_updated": 1797869158477,
+    "news_updated": 1797963006970,
     "number": 30,
     "oddsjam_id": "584E3945E8BF",
     "opta_id": null,
@@ -716419,6 +717104,7 @@
     "metadata": {
       "channel_id": "1113708739082350592",
       "genius_id": "1399017",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1794422726617,
@@ -716722,7 +717408,7 @@
       "genius_id": "1399248",
       "rookie_year": "2023"
     },
-    "news_updated": 1797810649798,
+    "news_updated": 1797951606326,
     "number": 16,
     "oddsjam_id": "EA1A329780B4",
     "opta_id": null,
@@ -718512,6 +719198,7 @@
     "metadata": {
       "channel_id": "1113708799316750336",
       "genius_id": "1398972",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1795356605855,
@@ -718577,7 +719264,7 @@
       "injury_override_regular_2025_5": "Out",
       "rookie_year": "2023"
     },
-    "news_updated": 1797903960856,
+    "news_updated": 1797950106677,
     "number": 87,
     "oddsjam_id": "DFF6D22BAB57",
     "opta_id": null,
@@ -718697,6 +719384,7 @@
     "metadata": {
       "channel_id": "1113708797760663552",
       "genius_id": "1399007",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1797529522533,
@@ -718815,6 +719503,7 @@
     "metadata": {
       "channel_id": "1113708802848354304",
       "genius_id": "1399228",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2023"
     },
     "news_updated": 1795297558351,
@@ -719299,6 +719988,7 @@
     "metadata": {
       "channel_id": "1113708701430083584",
       "genius_id": "1399238",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1797289849997,
@@ -719338,7 +720028,7 @@
     "birth_state": null,
     "college": "Oklahoma",
     "competitions": [],
-    "depth_chart_order": 5,
+    "depth_chart_order": 4,
     "depth_chart_position": "SWR",
     "espn_id": null,
     "fantasy_data_id": 23165,
@@ -719662,6 +720352,7 @@
     "metadata": {
       "channel_id": "1113708681641357312",
       "genius_id": "1077175",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2023"
     },
     "news_updated": 1778606453510,
@@ -719841,7 +720532,7 @@
       "genius_id": "1399008",
       "rookie_year": "2023"
     },
-    "news_updated": 1797923703295,
+    "news_updated": 1797948906542,
     "number": 12,
     "oddsjam_id": "ABFB4947D508",
     "opta_id": null,
@@ -719902,7 +720593,7 @@
       "genius_id": "1399258",
       "rookie_year": "2023"
     },
-    "news_updated": 1797901259931,
+    "news_updated": 1797946506144,
     "number": 3,
     "oddsjam_id": "CF2E0926A725",
     "opta_id": null,
@@ -719962,6 +720653,7 @@
       "channel_id": "1113708783609081857",
       "genius_id": "1398999",
       "injury_override_pre_2025_0": "IR",
+      "injury_return_date": "2026-12-24",
       "rookie_year": "2023"
     },
     "news_updated": 1797908100767,
@@ -720327,6 +721019,7 @@
       "channel_id": "1113708834314022912",
       "genius_id": "1399010",
       "injury_override_regular_2025_1": "IR",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2023"
     },
     "news_updated": 1795293358322,
@@ -720388,6 +721081,7 @@
     "metadata": {
       "channel_id": "1113708865150545921",
       "genius_id": "1398582",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2023"
     },
     "news_updated": 1797879357967,
@@ -720484,7 +721178,7 @@
     "birth_state": null,
     "college": "Central Michigan",
     "competitions": [],
-    "depth_chart_order": 5,
+    "depth_chart_order": 4,
     "depth_chart_position": "RB",
     "espn_id": null,
     "fantasy_data_id": 24215,
@@ -722205,6 +722899,7 @@
     "metadata": {
       "channel_id": "1113708723169161217",
       "genius_id": "1398978",
+      "injury_return_date": "2026-12-25",
       "rookie_year": "2023"
     },
     "news_updated": 1797880258067,
@@ -722268,7 +722963,7 @@
       "genius_id": "1398594",
       "rookie_year": "2023"
     },
-    "news_updated": 1797609329976,
+    "news_updated": 1797954605404,
     "number": 1,
     "oddsjam_id": "4756EE52951F",
     "opta_id": null,
