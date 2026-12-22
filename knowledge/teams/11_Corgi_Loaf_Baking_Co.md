@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 986498458162970624
 - Division: 3
 - Waiver position: 8
-- Last updated from Sleeper exports: 2026-12-21
+- Last updated from Sleeper exports: 2026-12-22
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -23,10 +23,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Raw Team Score Inputs, Not Static Rankings
 - championship_lineup_c_avi_sum: 525.1
 - championship_lineup_c_avi_avg: 65.64
-- offensive_roster_c_avi_sum: 717.0
-- offensive_roster_c_avi_avg: 47.80
-- offensive_roster_d_avi_sum: 1133.3
-- offensive_roster_d_avi_avg: 75.55
+- offensive_roster_c_avi_sum: 729.5
+- offensive_roster_c_avi_avg: 48.63
+- offensive_roster_d_avi_sum: 1135.4
+- offensive_roster_d_avi_avg: 75.69
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -274,8 +274,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 27.0
-- Championship AVI (C-AVI, 0-100): 0.0
-- Dynasty AVI (D-AVI, 0-100): 55.0
+- Championship AVI (C-AVI, 0-100): 12.5
+- Dynasty AVI (D-AVI, 0-100): 57.1
 - Projected PPR points: 51.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

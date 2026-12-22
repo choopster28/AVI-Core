@@ -875,7 +875,7 @@
     {
       "cbs_player_id": "2865368",
       "player_age": "27",
-      "player_bye_week": null,
+      "player_bye_week": "7",
       "player_ecr_delta": null,
       "player_eligibility": "K",
       "player_filename": "riley-patterson.php",
@@ -888,7 +888,7 @@
       "player_position_id": "K",
       "player_positions": "K",
       "player_short_name": "R. Patterson",
-      "player_team_id": "FA",
+      "player_team_id": "WAS",
       "player_yahoo_id": "33781",
       "player_yahoo_positions": "K",
       "pos_rank": "K32",
