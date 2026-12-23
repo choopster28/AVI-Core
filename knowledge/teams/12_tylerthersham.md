@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 1002040303710224384
 - Division: 4
 - Waiver position: 5
-- Last updated from Sleeper exports: 2026-12-22
+- Last updated from Sleeper exports: 2026-12-23
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 231.2
-- championship_lineup_c_avi_avg: 28.90
-- offensive_roster_c_avi_sum: 301.8
-- offensive_roster_c_avi_avg: 21.56
-- offensive_roster_d_avi_sum: 882.3
-- offensive_roster_d_avi_avg: 63.02
+- championship_lineup_c_avi_sum: 226.7
+- championship_lineup_c_avi_avg: 28.34
+- offensive_roster_c_avi_sum: 297.3
+- offensive_roster_c_avi_avg: 21.24
+- offensive_roster_d_avi_sum: 881.6
+- offensive_roster_d_avi_avg: 62.97
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -34,7 +34,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Jacory Croskey-Merritt | C-AVI: 32.7 | D-AVI: 72.9
 - RB: Rachaad White | C-AVI: 20.1 | D-AVI: 64.9
 - WR: Jalen Coker | C-AVI: 57.7 | D-AVI: 79.6
-- WR: Antonio Williams | C-AVI: 39.5 | D-AVI: 72.1
+- WR: Antonio Williams | C-AVI: 35.0 | D-AVI: 71.4
 - TE: Brenton Strange | C-AVI: 25.7 | D-AVI: 74.1
 - FLEX: Jauan Jennings | C-AVI: 18.8 | D-AVI: 58.3
 - FLEX: Keaton Mitchell | C-AVI: 18.3 | D-AVI: 62.8
@@ -189,8 +189,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 22.0
-- Championship AVI (C-AVI, 0-100): 39.5
-- Dynasty AVI (D-AVI, 0-100): 72.1
+- Championship AVI (C-AVI, 0-100): 35.0
+- Dynasty AVI (D-AVI, 0-100): 71.4
 - Projected PPR points: 75.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

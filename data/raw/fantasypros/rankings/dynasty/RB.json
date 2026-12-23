@@ -1266,7 +1266,7 @@
     },
     {
       "cbs_player_id": "3171045",
-      "player_age": "25",
+      "player_age": "26",
       "player_bye_week": "8",
       "player_ecr_delta": null,
       "player_eligibility": "RB",
@@ -3086,7 +3086,7 @@
     },
     {
       "cbs_player_id": "26700820",
-      "player_age": "23",
+      "player_age": "24",
       "player_bye_week": null,
       "player_ecr_delta": null,
       "player_eligibility": "RB",
@@ -4318,7 +4318,7 @@
     },
     {
       "cbs_player_id": "2815163",
-      "player_age": "27",
+      "player_age": "28",
       "player_bye_week": "10",
       "player_ecr_delta": -21,
       "player_eligibility": "RB",
@@ -4431,7 +4431,7 @@
     {
       "cbs_player_id": "3121308",
       "player_age": "26",
-      "player_bye_week": "8",
+      "player_bye_week": null,
       "player_ecr_delta": null,
       "player_eligibility": "RB",
       "player_filename": "sincere-mccormick.php",
@@ -4444,7 +4444,7 @@
       "player_position_id": "RB",
       "player_positions": "RB",
       "player_short_name": "S. McCormick",
-      "player_team_id": "SF",
+      "player_team_id": "FA",
       "player_yahoo_id": "34551",
       "player_yahoo_positions": "RB",
       "pos_rank": "RB159",

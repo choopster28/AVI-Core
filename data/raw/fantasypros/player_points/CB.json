@@ -2222,7 +2222,7 @@
       "player_name": "Erick Hallett II",
       "points": 0.75,
       "position_id": "CB",
-      "team_id": "FA",
+      "team_id": "TEN",
       "weeks": {
         "1": 0,
         "12": 0,
@@ -4665,7 +4665,7 @@
       "player_name": "Art Green",
       "points": 0,
       "position_id": "CB",
-      "team_id": "NYG",
+      "team_id": "SF",
       "weeks": {
         "5": 0,
         "6": 0
@@ -5118,7 +5118,7 @@
       "player_name": "Tavierre Thomas",
       "points": 0,
       "position_id": "CB",
-      "team_id": "NYG",
+      "team_id": "FA",
       "weeks": {
         "11": 0,
         "12": 0,
