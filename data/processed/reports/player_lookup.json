@@ -3,18 +3,6 @@
     {
       "active": true,
       "availability": "available",
-      "avi_id": "AVI-00008154",
-      "c_avi": 25.9,
-      "d_avi": 66.4,
-      "nfl_team": "ATL",
-      "player_name": "Brian Robinson Jr.",
-      "position": "RB",
-      "sleeper_id": "8154",
-      "status": "Active"
-    },
-    {
-      "active": true,
-      "availability": "available",
       "avi_id": "AVI-00006149",
       "c_avi": 25.1,
       "d_avi": 45.4,
@@ -399,18 +387,6 @@
     {
       "active": true,
       "availability": "available",
-      "avi_id": "AVI-00008161",
-      "c_avi": 15.8,
-      "d_avi": 59.8,
-      "nfl_team": "MIA",
-      "player_name": "Malik Willis",
-      "position": "QB",
-      "sleeper_id": "8161",
-      "status": "Active"
-    },
-    {
-      "active": true,
-      "availability": "available",
       "avi_id": "AVI-00011597",
       "c_avi": 15.5,
       "d_avi": 60.5,
@@ -538,6 +514,18 @@
       "player_name": "Trevor Etienne",
       "position": "RB",
       "sleeper_id": "12531",
+      "status": "Active"
+    },
+    {
+      "active": true,
+      "availability": "available",
+      "avi_id": "AVI-00006130",
+      "c_avi": 14.7,
+      "d_avi": 55.4,
+      "nfl_team": "NYG",
+      "player_name": "Devin Singletary",
+      "position": "RB",
+      "sleeper_id": "6130",
       "status": "Active"
     },
     {
@@ -2415,6 +2403,18 @@
     {
       "active": true,
       "availability": "available",
+      "avi_id": "AVI-00004972",
+      "c_avi": 0.0,
+      "d_avi": 33.5,
+      "nfl_team": "PIT",
+      "player_name": "Mason Rudolph",
+      "position": "QB",
+      "sleeper_id": "4972",
+      "status": "Active"
+    },
+    {
+      "active": true,
+      "availability": "available",
       "avi_id": "AVI-00013324",
       "c_avi": 0.0,
       "d_avi": 52.3,
@@ -3093,6 +3093,22 @@
       "status": "Active",
       "team_file": "12_tylerthersham.md",
       "team_name": "tylerthersham"
+    },
+    {
+      "active": true,
+      "availability": "rostered",
+      "avi_id": "AVI-00008154",
+      "c_avi": 25.9,
+      "d_avi": 66.4,
+      "nfl_team": "ATL",
+      "owner_id": "737531831641128960",
+      "player_name": "Brian Robinson Jr.",
+      "position": "RB",
+      "roster_id": 7,
+      "sleeper_id": "8154",
+      "status": "Active",
+      "team_file": "07_Badland_Banditos.md",
+      "team_name": "Badland Banditos "
     },
     {
       "active": true,
@@ -3893,22 +3909,6 @@
       "status": "Active",
       "team_file": "01_Conquistadors.md",
       "team_name": "Conquistadors"
-    },
-    {
-      "active": true,
-      "availability": "rostered",
-      "avi_id": "AVI-00006130",
-      "c_avi": 14.7,
-      "d_avi": 55.4,
-      "nfl_team": "NYG",
-      "owner_id": "737531831641128960",
-      "player_name": "Devin Singletary",
-      "position": "RB",
-      "roster_id": 7,
-      "sleeper_id": "6130",
-      "status": "Active",
-      "team_file": "07_Badland_Banditos.md",
-      "team_name": "Badland Banditos "
     },
     {
       "active": true,
@@ -5417,6 +5417,22 @@
     {
       "active": true,
       "availability": "rostered",
+      "avi_id": "AVI-00008161",
+      "c_avi": 15.8,
+      "d_avi": 59.8,
+      "nfl_team": "MIA",
+      "owner_id": "998253660243054592",
+      "player_name": "Malik Willis",
+      "position": "QB",
+      "roster_id": 13,
+      "sleeper_id": "8161",
+      "status": "Active",
+      "team_file": "13_Southside_Savages.md",
+      "team_name": "Southside Savages"
+    },
+    {
+      "active": true,
+      "availability": "rostered",
       "avi_id": "AVI-00011581",
       "c_avi": 11.1,
       "d_avi": 59.4,
@@ -5461,22 +5477,6 @@
       "status": "Active",
       "team_file": "04_Mile_High_Royal_Lions.md",
       "team_name": "Mile High Royal Lions"
-    },
-    {
-      "active": true,
-      "availability": "rostered",
-      "avi_id": "AVI-00004972",
-      "c_avi": 0.0,
-      "d_avi": 33.5,
-      "nfl_team": "PIT",
-      "owner_id": "998253660243054592",
-      "player_name": "Mason Rudolph",
-      "position": "QB",
-      "roster_id": 13,
-      "sleeper_id": "4972",
-      "status": "Active",
-      "team_file": "13_Southside_Savages.md",
-      "team_name": "Southside Savages"
     },
     {
       "active": true,

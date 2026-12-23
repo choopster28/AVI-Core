@@ -180,6 +180,14 @@ Retrieval purpose: identify whether a player is rostered or available. For roste
 - Current owner roster ID: 12
 - Team file: 12_tylerthersham.md
 
+## PLAYER LOOKUP: Brian Robinson Jr.
+- Player name: Brian Robinson Jr.
+- Player ID: 8154
+- Position: RB
+- Current owner team: Badland Banditos 
+- Current owner roster ID: 7
+- Team file: 07_Badland_Banditos.md
+
 ## PLAYER LOOKUP: Brian Thomas Jr.
 - Player name: Brian Thomas Jr.
 - Player ID: 11631
@@ -579,14 +587,6 @@ Retrieval purpose: identify whether a player is rostered or available. For roste
 - Current owner team: Conquistadors
 - Current owner roster ID: 1
 - Team file: 01_Conquistadors.md
-
-## PLAYER LOOKUP: Devin Singletary
-- Player name: Devin Singletary
-- Player ID: 6130
-- Position: RB
-- Current owner team: Badland Banditos 
-- Current owner roster ID: 7
-- Team file: 07_Badland_Banditos.md
 
 ## PLAYER LOOKUP: Drake London
 - Player name: Drake London
@@ -1340,6 +1340,14 @@ Retrieval purpose: identify whether a player is rostered or available. For roste
 - Current owner roster ID: 5
 - Team file: 05_Northside_Kings.md
 
+## PLAYER LOOKUP: Malik Willis
+- Player name: Malik Willis
+- Player ID: 8161
+- Position: QB
+- Current owner team: Southside Savages
+- Current owner roster ID: 13
+- Team file: 13_Southside_Savages.md
+
 ## PLAYER LOOKUP: MarShawn Lloyd
 - Player name: MarShawn Lloyd
 - Player ID: 11581
@@ -1363,14 +1371,6 @@ Retrieval purpose: identify whether a player is rostered or available. For roste
 - Current owner team: Mile High Royal Lions
 - Current owner roster ID: 4
 - Team file: 04_Mile_High_Royal_Lions.md
-
-## PLAYER LOOKUP: Mason Rudolph
-- Player name: Mason Rudolph
-- Player ID: 4972
-- Position: QB
-- Current owner team: Southside Savages
-- Current owner roster ID: 13
-- Team file: 13_Southside_Savages.md
 
 ## PLAYER LOOKUP: Matthew Golden
 - Player name: Matthew Golden
@@ -2006,15 +2006,6 @@ Retrieval purpose: identify whether a player is rostered or available. For roste
 
 ## Available Player Board
 
-## AVAILABLE PLAYER: Brian Robinson Jr.
-- Player name: Brian Robinson Jr.
-- Player ID: 8154
-- Position: RB
-- NFL team: ATL
-- Championship AVI (C-AVI, 0-100): 25.9
-- Dynasty AVI (D-AVI, 0-100): 66.4
-- Availability: available
-
 ## AVAILABLE PLAYER: Darius Slayton
 - Player name: Darius Slayton
 - Player ID: 6149
@@ -2303,15 +2294,6 @@ Retrieval purpose: identify whether a player is rostered or available. For roste
 - Dynasty AVI (D-AVI, 0-100): 28.0
 - Availability: available
 
-## AVAILABLE PLAYER: Malik Willis
-- Player name: Malik Willis
-- Player ID: 8161
-- Position: QB
-- NFL team: MIA
-- Championship AVI (C-AVI, 0-100): 15.8
-- Dynasty AVI (D-AVI, 0-100): 59.8
-- Availability: available
-
 ## AVAILABLE PLAYER: Theo Johnson
 - Player name: Theo Johnson
 - Player ID: 11597
@@ -2409,6 +2391,15 @@ Retrieval purpose: identify whether a player is rostered or available. For roste
 - NFL team: CAR
 - Championship AVI (C-AVI, 0-100): 14.8
 - Dynasty AVI (D-AVI, 0-100): 49.9
+- Availability: available
+
+## AVAILABLE PLAYER: Devin Singletary
+- Player name: Devin Singletary
+- Player ID: 6130
+- Position: RB
+- NFL team: NYG
+- Championship AVI (C-AVI, 0-100): 14.7
+- Dynasty AVI (D-AVI, 0-100): 55.4
 - Availability: available
 
 ## AVAILABLE PLAYER: John Metchie III
@@ -3813,6 +3804,15 @@ Retrieval purpose: identify whether a player is rostered or available. For roste
 - NFL team: DAL
 - Championship AVI (C-AVI, 0-100): 0.0
 - Dynasty AVI (D-AVI, 0-100): 0.0
+- Availability: available
+
+## AVAILABLE PLAYER: Mason Rudolph
+- Player name: Mason Rudolph
+- Player ID: 4972
+- Position: QB
+- NFL team: PIT
+- Championship AVI (C-AVI, 0-100): 0.0
+- Dynasty AVI (D-AVI, 0-100): 33.5
 - Availability: available
 
 ## AVAILABLE PLAYER: Matt Hibner
