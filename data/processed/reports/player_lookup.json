@@ -87,18 +87,6 @@
     {
       "active": true,
       "availability": "available",
-      "avi_id": "AVI-00013272",
-      "c_avi": 20.5,
-      "d_avi": 51.4,
-      "nfl_team": "ARI",
-      "player_name": "Carson Beck",
-      "position": "QB",
-      "sleeper_id": "13272",
-      "status": "Active"
-    },
-    {
-      "active": true,
-      "availability": "available",
       "avi_id": "AVI-00005848",
       "c_avi": 20.2,
       "d_avi": 41.3,
@@ -387,6 +375,18 @@
     {
       "active": true,
       "availability": "available",
+      "avi_id": "AVI-00013405",
+      "c_avi": 15.8,
+      "d_avi": 58.8,
+      "nfl_team": "MIA",
+      "player_name": "Kaytron Allen",
+      "position": "RB",
+      "sleeper_id": "13405",
+      "status": "Active"
+    },
+    {
+      "active": true,
+      "availability": "available",
       "avi_id": "AVI-00011597",
       "c_avi": 15.5,
       "d_avi": 60.5,
@@ -646,18 +646,6 @@
       "player_name": "Riley Leonard",
       "position": "QB",
       "sleeper_id": "12470",
-      "status": "Active"
-    },
-    {
-      "active": true,
-      "availability": "available",
-      "avi_id": "AVI-00013338",
-      "c_avi": 14.2,
-      "d_avi": 39.0,
-      "nfl_team": "MIA",
-      "player_name": "Kevin Coleman Jr.",
-      "position": "WR",
-      "sleeper_id": "13338",
       "status": "Active"
     },
     {
@@ -2738,8 +2726,8 @@
     }
   ],
   "counts": {
-    "available_players": 228,
-    "rostered_players": 250
+    "available_players": 227,
+    "rostered_players": 251
   },
   "rostered_players": [
     {
@@ -3301,6 +3289,22 @@
       "status": "Active",
       "team_file": "03_Ravens_Regime.md",
       "team_name": "Ravens Regime "
+    },
+    {
+      "active": true,
+      "availability": "rostered",
+      "avi_id": "AVI-00013272",
+      "c_avi": 20.5,
+      "d_avi": 51.4,
+      "nfl_team": "ARI",
+      "owner_id": "986498458162970624",
+      "player_name": "Carson Beck",
+      "position": "QB",
+      "roster_id": 11,
+      "sleeper_id": "13272",
+      "status": "Active",
+      "team_file": "11_Corgi_Loaf_Baking_Co.md",
+      "team_name": "Corgi Loaf Baking Co. "
     },
     {
       "active": true,
@@ -5065,22 +5069,6 @@
     {
       "active": true,
       "availability": "rostered",
-      "avi_id": "AVI-00013405",
-      "c_avi": 15.8,
-      "d_avi": 58.8,
-      "nfl_team": "MIA",
-      "owner_id": "986498458162970624",
-      "player_name": "Kaytron Allen",
-      "position": "RB",
-      "roster_id": 11,
-      "sleeper_id": "13405",
-      "status": "Active",
-      "team_file": "11_Corgi_Loaf_Baking_Co.md",
-      "team_name": "Corgi Loaf Baking Co. "
-    },
-    {
-      "active": true,
-      "availability": "rostered",
       "avi_id": "AVI-00009511",
       "c_avi": 18.3,
       "d_avi": 62.8,
@@ -5173,6 +5161,22 @@
       "status": "Active",
       "team_file": "06_Lightskin_Legends.md",
       "team_name": "Lightskin Legends ✊🏽"
+    },
+    {
+      "active": true,
+      "availability": "rostered",
+      "avi_id": "AVI-00013338",
+      "c_avi": 14.2,
+      "d_avi": 39.0,
+      "nfl_team": "MIA",
+      "owner_id": "986498458162970624",
+      "player_name": "Kevin Coleman Jr.",
+      "position": "WR",
+      "roster_id": 11,
+      "sleeper_id": "13338",
+      "status": "Active",
+      "team_file": "11_Corgi_Loaf_Baking_Co.md",
+      "team_name": "Corgi Loaf Baking Co. "
     },
     {
       "active": true,
