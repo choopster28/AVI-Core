@@ -8,7 +8,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner display name: IcebergSlim69
 - Owner ID: 737531831641128960
 - Division: 3
-- Waiver position: 16
+- Waiver position: 15
 - Last updated from Sleeper exports: 2026-12-23
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
@@ -21,23 +21,23 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 4
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 561.5
-- championship_lineup_c_avi_avg: 70.19
-- offensive_roster_c_avi_sum: 743.4
-- offensive_roster_c_avi_avg: 43.73
-- offensive_roster_d_avi_sum: 1155.9
-- offensive_roster_d_avi_avg: 67.99
+- championship_lineup_c_avi_sum: 594.3
+- championship_lineup_c_avi_avg: 74.29
+- offensive_roster_c_avi_sum: 777.4
+- offensive_roster_c_avi_avg: 45.73
+- offensive_roster_d_avi_sum: 1171.3
+- offensive_roster_d_avi_avg: 68.90
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Joe Burrow | C-AVI: 86.0 | D-AVI: 89.8
 - RB: Kenneth Walker III | C-AVI: 92.7 | D-AVI: 96.3
-- RB: Emmett Johnson | C-AVI: 48.7 | D-AVI: 77.4
+- RB: Bucky Irving | C-AVI: 62.5 | D-AVI: 86.8
 - WR: Ja'Marr Chase | C-AVI: 95.9 | D-AVI: 99.0
-- WR: Tre Tucker | C-AVI: 51.5 | D-AVI: 67.3
+- WR: Mike Evans | C-AVI: 60.3 | D-AVI: 78.1
 - TE: Brock Bowers | C-AVI: 94.1 | D-AVI: 93.4
+- FLEX: Tre Tucker | C-AVI: 51.5 | D-AVI: 67.3
 - FLEX: Stefon Diggs | C-AVI: 51.3 | D-AVI: 68.8
-- FLEX: Caleb Douglas | C-AVI: 41.3 | D-AVI: 70.5
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -104,8 +104,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 24.0
-- Championship AVI (C-AVI, 0-100): 50.0
-- Dynasty AVI (D-AVI, 0-100): 84.7
+- Championship AVI (C-AVI, 0-100): 62.5
+- Dynasty AVI (D-AVI, 0-100): 86.8
 - Projected PPR points: 197.3
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -127,6 +127,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
+### PLAYER: Brian Robinson Jr.
+- Player name: Brian Robinson Jr.
+- Player ID: 8154
+- Current owner team: Badland Banditos 
+- Current owner roster ID: 7
+- Position: RB
+- Fantasy positions: ['RB']
+- NFL team: ATL
+- Active: True
+- Status: Active
+- Age: 27.0
+- Championship AVI (C-AVI, 0-100): 25.9
+- Dynasty AVI (D-AVI, 0-100): 66.4
+- Projected PPR points: 69.9
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
 ### PLAYER: Seth McGowan
 - Player name: Seth McGowan
 - Player ID: 13424
@@ -141,23 +158,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 15.3
 - Dynasty AVI (D-AVI, 0-100): 62.2
 - Projected PPR points: 36.3
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Devin Singletary
-- Player name: Devin Singletary
-- Player ID: 6130
-- Current owner team: Badland Banditos 
-- Current owner roster ID: 7
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: NYG
-- Active: True
-- Status: Active
-- Age: 29.0
-- Championship AVI (C-AVI, 0-100): 14.7
-- Dynasty AVI (D-AVI, 0-100): 55.4
-- Projected PPR points: 30.6
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -195,6 +195,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
+### PLAYER: Mike Evans
+- Player name: Mike Evans
+- Player ID: 2216
+- Current owner team: Badland Banditos 
+- Current owner roster ID: 7
+- Position: WR
+- Fantasy positions: ['WR']
+- NFL team: SF
+- Active: True
+- Status: Active
+- Age: 33.0
+- Championship AVI (C-AVI, 0-100): 60.3
+- Dynasty AVI (D-AVI, 0-100): 78.1
+- Projected PPR points: 222.2
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
 ### PLAYER: Tre Tucker
 - Player name: Tre Tucker
 - Player ID: 10213
@@ -226,23 +243,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 51.3
 - Dynasty AVI (D-AVI, 0-100): 68.8
 - Projected PPR points: 157.3
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Mike Evans
-- Player name: Mike Evans
-- Player ID: 2216
-- Current owner team: Badland Banditos 
-- Current owner roster ID: 7
-- Position: WR
-- Fantasy positions: ['WR']
-- NFL team: SF
-- Active: True
-- Status: Active
-- Age: 33.0
-- Championship AVI (C-AVI, 0-100): 50.0
-- Dynasty AVI (D-AVI, 0-100): 76.3
-- Projected PPR points: 222.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -343,7 +343,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 27.0
 - Championship AVI (C-AVI, 0-100): 19.8
-- Dynasty AVI (D-AVI, 0-100): 63.5
+- Dynasty AVI (D-AVI, 0-100): 64.0
 - Projected PPR points: 122.3
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

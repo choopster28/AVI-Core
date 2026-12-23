@@ -8,7 +8,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner display name: GGEZGoNext
 - Owner ID: 998253660243054592
 - Division: 2
-- Waiver position: 7
+- Waiver position: 16
 - Last updated from Sleeper exports: 2026-12-23
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
@@ -21,20 +21,21 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 364.0
-- championship_lineup_c_avi_avg: 52.00
-- offensive_roster_c_avi_sum: 474.9
-- offensive_roster_c_avi_avg: 29.68
-- offensive_roster_d_avi_sum: 1001.6
-- offensive_roster_d_avi_avg: 62.60
+- championship_lineup_c_avi_sum: 381.4
+- championship_lineup_c_avi_avg: 47.67
+- offensive_roster_c_avi_sum: 501.2
+- offensive_roster_c_avi_avg: 31.32
+- offensive_roster_d_avi_sum: 1029.6
+- offensive_roster_d_avi_avg: 64.35
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
+- QB: Malik Willis | C-AVI: 15.8 | D-AVI: 59.8
 - RB: Emanuel Wilson | C-AVI: 37.8 | D-AVI: 63.7
-- RB: Justice Hill | C-AVI: 31.9 | D-AVI: 60.8
+- RB: Justice Hill | C-AVI: 33.5 | D-AVI: 61.1
 - WR: Tetairoa McMillan | C-AVI: 88.9 | D-AVI: 94.2
 - WR: Luther Burden III | C-AVI: 70.7 | D-AVI: 88.1
-- TE: Pat Freiermuth | C-AVI: 56.9 | D-AVI: 72.9
+- TE: Pat Freiermuth | C-AVI: 56.9 | D-AVI: 72.3
 - FLEX: DK Metcalf | C-AVI: 49.1 | D-AVI: 76.2
 - FLEX: Mack Hollins | C-AVI: 28.7 | D-AVI: 44.0
 
@@ -58,20 +59,20 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Mason Rudolph
-- Player name: Mason Rudolph
-- Player ID: 4972
+### PLAYER: Malik Willis
+- Player name: Malik Willis
+- Player ID: 8161
 - Current owner team: Southside Savages
 - Current owner roster ID: 13
 - Position: QB
 - Fantasy positions: ['QB']
-- NFL team: PIT
+- NFL team: MIA
 - Active: True
 - Status: Active
-- Age: 31.0
-- Championship AVI (C-AVI, 0-100): 0.0
-- Dynasty AVI (D-AVI, 0-100): 33.5
-- Projected PPR points: 11.7
+- Age: 27.0
+- Championship AVI (C-AVI, 0-100): 15.8
+- Dynasty AVI (D-AVI, 0-100): 59.8
+- Projected PPR points: 270.1
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -103,26 +104,9 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 29.0
-- Championship AVI (C-AVI, 0-100): 31.9
-- Dynasty AVI (D-AVI, 0-100): 60.8
+- Championship AVI (C-AVI, 0-100): 33.5
+- Dynasty AVI (D-AVI, 0-100): 61.1
 - Projected PPR points: 67.7
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Zonovan Knight
-- Player name: Zonovan Knight
-- Player ID: 8122
-- Current owner team: Southside Savages
-- Current owner roster ID: 13
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: ARI
-- Active: True
-- Status: Active
-- Age: 25.0
-- Championship AVI (C-AVI, 0-100): 13.2
-- Dynasty AVI (D-AVI, 0-100): 52.5
-- Projected PPR points: 10.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -140,6 +124,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 13.1
 - Dynasty AVI (D-AVI, 0-100): 51.1
 - Projected PPR points: 15.1
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Zonovan Knight
+- Player name: Zonovan Knight
+- Player ID: 8122
+- Current owner team: Southside Savages
+- Current owner roster ID: 13
+- Position: RB
+- Fantasy positions: ['RB']
+- NFL team: ARI
+- Active: True
+- Status: Active
+- Age: 25.0
+- Championship AVI (C-AVI, 0-100): 13.1
+- Dynasty AVI (D-AVI, 0-100): 52.4
+- Projected PPR points: 10.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -256,8 +257,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 24.0
-- Championship AVI (C-AVI, 0-100): 16.7
-- Dynasty AVI (D-AVI, 0-100): 56.3
+- Championship AVI (C-AVI, 0-100): 25.7
+- Dynasty AVI (D-AVI, 0-100): 57.8
 - Projected PPR points: 125.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -291,7 +292,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 28.0
 - Championship AVI (C-AVI, 0-100): 56.9
-- Dynasty AVI (D-AVI, 0-100): 72.9
+- Dynasty AVI (D-AVI, 0-100): 72.3
 - Projected PPR points: 128.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -308,7 +309,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 27.0
 - Championship AVI (C-AVI, 0-100): 17.9
-- Dynasty AVI (D-AVI, 0-100): 58.7
+- Dynasty AVI (D-AVI, 0-100): 59.3
 - Projected PPR points: 76.3
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

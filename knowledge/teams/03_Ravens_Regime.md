@@ -8,7 +8,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner display name: Mentomorii
 - Owner ID: 992908759074680832
 - Division: 3
-- Waiver position: 11
+- Waiver position: 10
 - Last updated from Sleeper exports: 2026-12-23
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 496.1
-- championship_lineup_c_avi_avg: 62.01
-- offensive_roster_c_avi_sum: 670.2
-- offensive_roster_c_avi_avg: 39.42
-- offensive_roster_d_avi_sum: 1260.4
-- offensive_roster_d_avi_avg: 74.14
+- championship_lineup_c_avi_sum: 542.0
+- championship_lineup_c_avi_avg: 67.75
+- offensive_roster_c_avi_sum: 696.9
+- offensive_roster_c_avi_avg: 40.99
+- offensive_roster_d_avi_sum: 1264.8
+- offensive_roster_d_avi_avg: 74.40
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -34,10 +34,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Derrick Henry | C-AVI: 76.7 | D-AVI: 85.0
 - RB: Blake Corum | C-AVI: 63.1 | D-AVI: 85.3
 - WR: Zay Flowers | C-AVI: 81.0 | D-AVI: 91.6
-- WR: KC Concepcion Jr. | C-AVI: 53.6 | D-AVI: 82.9
+- WR: Carnell Tate | C-AVI: 67.8 | D-AVI: 88.8
 - TE: Travis Kelce | C-AVI: 79.3 | D-AVI: 81.3
 - FLEX: Kyle Monangai | C-AVI: 54.9 | D-AVI: 79.3
-- FLEX: Jordyn Tyson | C-AVI: 21.9 | D-AVI: 76.0
+- FLEX: KC Concepcion Jr. | C-AVI: 53.6 | D-AVI: 82.9
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -144,23 +144,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Mike Washington Jr.
-- Player name: Mike Washington Jr.
-- Player ID: 13305
-- Current owner team: Ravens Regime 
-- Current owner roster ID: 3
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: LV
-- Active: True
-- Status: Active
-- Age: 23.0
-- Championship AVI (C-AVI, 0-100): 18.5
-- Dynasty AVI (D-AVI, 0-100): 69.4
-- Projected PPR points: 97.5
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
 ### PLAYER: Adam Randall
 - Player name: Adam Randall
 - Player ID: 13302
@@ -172,9 +155,26 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 22.0
-- Championship AVI (C-AVI, 0-100): 12.9
-- Dynasty AVI (D-AVI, 0-100): 57.5
+- Championship AVI (C-AVI, 0-100): 21.9
+- Dynasty AVI (D-AVI, 0-100): 59.0
 - Projected PPR points: 30.1
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Mike Washington Jr.
+- Player name: Mike Washington Jr.
+- Player ID: 13305
+- Current owner team: Ravens Regime 
+- Current owner roster ID: 3
+- Position: RB
+- Fantasy positions: ['RB']
+- NFL team: LV
+- Active: True
+- Status: Active
+- Age: 23.0
+- Championship AVI (C-AVI, 0-100): 18.4
+- Dynasty AVI (D-AVI, 0-100): 69.4
+- Projected PPR points: 97.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -212,6 +212,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
+### PLAYER: Carnell Tate
+- Player name: Carnell Tate
+- Player ID: 13279
+- Current owner team: Ravens Regime 
+- Current owner roster ID: 3
+- Position: WR
+- Fantasy positions: ['WR']
+- NFL team: TEN
+- Active: True
+- Status: Active
+- Age: 21.0
+- Championship AVI (C-AVI, 0-100): 67.8
+- Dynasty AVI (D-AVI, 0-100): 88.8
+- Projected PPR points: 177.3
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
 ### PLAYER: KC Concepcion Jr.
 - Player name: KC Concepcion Jr.
 - Player ID: 13298
@@ -226,23 +243,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 53.6
 - Dynasty AVI (D-AVI, 0-100): 82.9
 - Projected PPR points: 156.4
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Carnell Tate
-- Player name: Carnell Tate
-- Player ID: 13279
-- Current owner team: Ravens Regime 
-- Current owner roster ID: 3
-- Position: WR
-- Fantasy positions: ['WR']
-- NFL team: TEN
-- Active: True
-- Status: Active
-- Age: 21.0
-- Championship AVI (C-AVI, 0-100): 50.0
-- Dynasty AVI (D-AVI, 0-100): 85.9
-- Projected PPR points: 177.3
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 

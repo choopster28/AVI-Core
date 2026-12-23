@@ -3401,6 +3401,19 @@
     },
     {
       "average": 0,
+      "filename": "brittain-brown.php",
+      "games": 1,
+      "player_id": 24572,
+      "player_name": "Brittain Brown",
+      "points": 0,
+      "position_id": "RB",
+      "team_id": "CHI",
+      "weeks": {
+        "15": 0
+      }
+    },
+    {
+      "average": 0,
       "filename": "trey-benson.php",
       "games": 1,
       "player_id": 25388,

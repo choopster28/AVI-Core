@@ -8,7 +8,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner display name: AlexPete6800
 - Owner ID: 308805697879937024
 - Division: 2
-- Waiver position: 15
+- Waiver position: 14
 - Last updated from Sleeper exports: 2026-12-23
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
@@ -21,16 +21,16 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 570.6
-- championship_lineup_c_avi_avg: 71.33
-- offensive_roster_c_avi_sum: 719.2
-- offensive_roster_c_avi_avg: 44.95
-- offensive_roster_d_avi_sum: 1116.0
-- offensive_roster_d_avi_avg: 69.75
+- championship_lineup_c_avi_sum: 608.3
+- championship_lineup_c_avi_avg: 76.04
+- offensive_roster_c_avi_sum: 725.6
+- offensive_roster_c_avi_avg: 45.35
+- offensive_roster_d_avi_sum: 1117.1
+- offensive_roster_d_avi_avg: 69.82
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
-- QB: Spencer Rattler | C-AVI: 18.7 | D-AVI: 36.0
+- QB: Trevor Lawrence | C-AVI: 56.4 | D-AVI: 81.1
 - RB: Christian McCaffrey | C-AVI: 95.1 | D-AVI: 94.6
 - RB: James Cook III | C-AVI: 86.9 | D-AVI: 94.9
 - WR: CeeDee Lamb | C-AVI: 97.2 | D-AVI: 98.1
@@ -53,8 +53,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 27.0
-- Championship AVI (C-AVI, 0-100): 50.0
-- Dynasty AVI (D-AVI, 0-100): 80.0
+- Championship AVI (C-AVI, 0-100): 56.4
+- Dynasty AVI (D-AVI, 0-100): 81.1
 - Projected PPR points: 303.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -348,17 +348,17 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Trey Smack
-- Player name: Trey Smack
-- Player ID: 13545
+### PLAYER: Matt Gay
+- Player name: Matt Gay
+- Player ID: 6083
 - Current owner team: SmokyValleyWheatWarriors
 - Current owner roster ID: 10
 - Position: K
 - Fantasy positions: ['K']
-- NFL team: GB
+- NFL team: LV
 - Active: True
 - Status: Active
-- Age: 23.0
+- Age: 32.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None

@@ -8925,14 +8925,15 @@
     {
       "average": 0,
       "filename": "camron-silmon-craig.php",
-      "games": 1,
+      "games": 2,
       "player_id": 27681,
       "player_name": "Cam'Ron Silmon-Craig",
       "points": 0,
       "position_id": "S",
       "team_id": "JAC",
       "weeks": {
-        "13": 0
+        "13": 0,
+        "15": 0
       }
     },
     {
