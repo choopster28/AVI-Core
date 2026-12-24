@@ -9,35 +9,35 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 986498458162970624
 - Division: 3
 - Waiver position: 7
-- Last updated from Sleeper exports: 2026-12-23
+- Last updated from Sleeper exports: 2026-12-24
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
-- total_players: 20
-- offense: 16
+- total_players: 21
+- offense: 17
 - kickers: 1
 - idp: 3
 - other: 0
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 564.4
-- championship_lineup_c_avi_avg: 70.55
-- offensive_roster_c_avi_sum: 754.8
-- offensive_roster_c_avi_avg: 47.17
-- offensive_roster_d_avi_sum: 1166.8
-- offensive_roster_d_avi_avg: 72.92
+- championship_lineup_c_avi_sum: 537.4
+- championship_lineup_c_avi_avg: 67.17
+- offensive_roster_c_avi_sum: 713.8
+- offensive_roster_c_avi_avg: 41.99
+- offensive_roster_d_avi_sum: 1224.9
+- offensive_roster_d_avi_avg: 72.05
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Patrick Mahomes | C-AVI: 58.3 | D-AVI: 79.0
-- RB: Saquon Barkley | C-AVI: 55.0 | D-AVI: 83.1
 - RB: Cam Skattebo | C-AVI: 54.1 | D-AVI: 82.0
+- RB: Josh Jacobs | C-AVI: 53.8 | D-AVI: 78.2
 - WR: Jaxon Smith-Njigba | C-AVI: 99.2 | D-AVI: 99.8
 - WR: Malik Nabers | C-AVI: 80.0 | D-AVI: 94.7
 - TE: Trey McBride | C-AVI: 93.5 | D-AVI: 92.7
 - FLEX: DJ Moore | C-AVI: 70.5 | D-AVI: 83.1
-- FLEX: Josh Jacobs | C-AVI: 53.8 | D-AVI: 78.2
+- FLEX: Ollie Gordon II | C-AVI: 28.0 | D-AVI: 71.0
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -76,37 +76,20 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Carson Beck
-- Player name: Carson Beck
-- Player ID: 13272
+### PLAYER: Ty Simpson
+- Player name: Ty Simpson
+- Player ID: 13275
 - Current owner team: Corgi Loaf Baking Co. 
 - Current owner roster ID: 11
 - Position: QB
 - Fantasy positions: ['QB']
-- NFL team: ARI
+- NFL team: LAR
 - Active: True
 - Status: Active
 - Age: 24.0
-- Championship AVI (C-AVI, 0-100): 20.5
-- Dynasty AVI (D-AVI, 0-100): 51.4
-- Projected PPR points: 54.9
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Saquon Barkley
-- Player name: Saquon Barkley
-- Player ID: 4866
-- Current owner team: Corgi Loaf Baking Co. 
-- Current owner roster ID: 11
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: PHI
-- Active: True
-- Status: Active
-- Age: 29.0
-- Championship AVI (C-AVI, 0-100): 55.0
-- Dynasty AVI (D-AVI, 0-100): 83.1
-- Projected PPR points: 246.7
+- Championship AVI (C-AVI, 0-100): 19.0
+- Dynasty AVI (D-AVI, 0-100): 53.7
+- Projected PPR points: 13.6
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -158,6 +141,40 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 28.0
 - Dynasty AVI (D-AVI, 0-100): 71.0
 - Projected PPR points: 23.2
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Nicholas Singleton
+- Player name: Nicholas Singleton
+- Player ID: 13288
+- Current owner team: Corgi Loaf Baking Co. 
+- Current owner roster ID: 11
+- Position: RB
+- Fantasy positions: ['RB']
+- NFL team: TEN
+- Active: True
+- Status: Active
+- Age: 22.0
+- Championship AVI (C-AVI, 0-100): 17.0
+- Dynasty AVI (D-AVI, 0-100): 65.2
+- Projected PPR points: 63.7
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Saquon Barkley
+- Player name: Saquon Barkley
+- Player ID: 4866
+- Current owner team: Corgi Loaf Baking Co. 
+- Current owner roster ID: 11
+- Position: RB
+- Fantasy positions: ['RB']
+- NFL team: PHI
+- Active: True
+- Status: Inactive
+- Age: 29.0
+- Championship AVI (C-AVI, 0-100): 0.0
+- Dynasty AVI (D-AVI, 0-100): 74.0
+- Projected PPR points: 246.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -308,8 +325,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 25.0
-- Championship AVI (C-AVI, 0-100): 28.2
-- Dynasty AVI (D-AVI, 0-100): 64.2
+- Championship AVI (C-AVI, 0-100): 26.7
+- Dynasty AVI (D-AVI, 0-100): 63.9
 - Projected PPR points: 80.8
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

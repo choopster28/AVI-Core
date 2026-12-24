@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-23T18:59:45.368158+00:00",
+  "fetched_at_utc": "2026-12-24T02:45:50.508130+00:00",
   "players": {
     "10210": {
       "gms_active": 1.0,
@@ -71,6 +71,7 @@
     },
     "10217": {
       "gms_active": 1.0,
+      "gp": 1.0,
       "pos_rank_half_ppr": 999.0,
       "pos_rank_ppr": 999.0,
       "pos_rank_std": 999.0
@@ -1227,13 +1228,14 @@
       "gms_active": 1.0,
       "gp": 1.0,
       "gs": 1.0,
+      "idp_qb_hit": 1.0,
       "idp_tkl": 7.0,
       "idp_tkl_ast": 4.0,
       "idp_tkl_solo": 3.0,
       "pos_rank_half_ppr": 999.0,
       "pos_rank_ppr": 999.0,
       "pos_rank_std": 999.0,
-      "pts_idp": 10.0,
+      "pts_idp": 11.0,
       "st_snp": 10.0,
       "tm_def_snp": 71.0,
       "tm_off_snp": 61.0,
@@ -2640,11 +2642,16 @@
       "tm_st_snp": 21.0
     },
     "11281": {
+      "def_snp": 3.0,
       "gms_active": 1.0,
       "gp": 1.0,
       "pos_rank_half_ppr": 999.0,
       "pos_rank_ppr": 999.0,
-      "pos_rank_std": 999.0
+      "pos_rank_std": 999.0,
+      "st_snp": 18.0,
+      "tm_def_snp": 73.0,
+      "tm_off_snp": 41.0,
+      "tm_st_snp": 24.0
     },
     "11292": {
       "bonus_fd_qb": 13.0,
@@ -5909,12 +5916,12 @@
       "gp": 1.0,
       "gs": 1.0,
       "idp_tkl": 16.0,
-      "idp_tkl_ast": 5.0,
-      "idp_tkl_solo": 11.0,
+      "idp_tkl_ast": 6.0,
+      "idp_tkl_solo": 10.0,
       "pos_rank_half_ppr": 999.0,
       "pos_rank_ppr": 999.0,
       "pos_rank_std": 999.0,
-      "pts_idp": 27.0,
+      "pts_idp": 26.0,
       "st_snp": 5.0,
       "tm_def_snp": 60.0,
       "tm_off_snp": 62.0,
@@ -19412,15 +19419,15 @@
       "gp": 1.0,
       "gs": 1.0,
       "idp_pass_def": 1.0,
-      "idp_tkl": 2.0,
-      "idp_tkl_ast": 1.0,
+      "idp_tkl": 3.0,
+      "idp_tkl_ast": 2.0,
       "idp_tkl_solo": 1.0,
       "penalty": 1.0,
       "penalty_yd": 5.0,
       "pos_rank_half_ppr": 999.0,
       "pos_rank_ppr": 999.0,
       "pos_rank_std": 999.0,
-      "pts_idp": 6.0,
+      "pts_idp": 7.0,
       "tm_def_snp": 60.0,
       "tm_off_snp": 62.0,
       "tm_st_snp": 21.0
@@ -19493,6 +19500,7 @@
       "tm_st_snp": 27.0
     },
     "3576": {
+      "fum": 1.0,
       "gms_active": 1.0,
       "gp": 1.0,
       "pos_rank_half_ppr": 999.0,
@@ -31824,6 +31832,7 @@
     },
     "8423": {
       "gms_active": 1.0,
+      "gp": 1.0,
       "pos_rank_half_ppr": 999.0,
       "pos_rank_ppr": 999.0,
       "pos_rank_std": 999.0
@@ -34118,7 +34127,7 @@
       "pts_half_ppr": 4.0,
       "pts_ppr": 4.0,
       "pts_std": 4.0,
-      "qb_hit": 8.0,
+      "qb_hit": 9.0,
       "sack": 5.0,
       "sack_yd": 41.0,
       "td": 4.0,
@@ -35088,10 +35097,10 @@
       "sack": 2.0,
       "sack_yd": 17.0,
       "td": 2.0,
-      "tkl": 59.0,
-      "tkl_ast": 26.0,
+      "tkl": 60.0,
+      "tkl_ast": 28.0,
       "tkl_loss": 3.0,
-      "tkl_solo": 33.0,
+      "tkl_solo": 32.0,
       "tkl_solo_misc": 1.0,
       "yds_allow": 332.0,
       "yds_allow_300_349": 1.0
@@ -35523,6 +35532,7 @@
       "fgm": 2.0,
       "fgm_lng": 45.0,
       "fgm_yds": 82.0,
+      "fum": 1.0,
       "g2g_att": 1.0,
       "gp": 1.0,
       "kr": 3.0,
@@ -35564,7 +35574,7 @@
       "pts_ppr": 116.34,
       "pts_std": 99.34,
       "punts": 3.0,
-      "qb_hit": 8.0,
+      "qb_hit": 9.0,
       "rec": 17.0,
       "rec_air_yd": 152.0,
       "rec_drop": 2.0,
@@ -37406,7 +37416,7 @@
       "rz_pct": 33.33,
       "st_tkl_solo": 2.0,
       "td": 2.0,
-      "tkl": 59.0
+      "tkl": 60.0
     },
     "TEAM_PIT": {
       "cmp_pct": 60.47,
