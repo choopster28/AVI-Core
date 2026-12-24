@@ -3141,18 +3141,18 @@
       }
     },
     {
-      "average": 2.4,
+      "average": 2.5,
       "filename": "jonathan-jones.php",
       "games": 9,
       "player_id": 15692,
       "player_name": "Jonathan Jones",
-      "points": 21.75,
+      "points": 22.5,
       "position_id": "CB",
       "team_id": "PHI",
       "weeks": {
         "1": 0,
         "11": 9.8,
-        "15": 3.8,
+        "15": 4.5,
         "2": 0,
         "3": 0,
         "4": 5.3,

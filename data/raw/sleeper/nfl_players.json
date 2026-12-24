@@ -10212,16 +10212,15 @@
     "hashtag": "#gervondextersr-NFL-ATL-95",
     "height": "78",
     "high_school": "Lake Wales (FL)",
-    "injury_body_part": "Knee",
+    "injury_body_part": null,
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Questionable",
+    "injury_status": null,
     "kalshi_id": "351c65e3-32c3-43db-a179-f5bdc77e4e6e",
     "last_name": "Dexter Sr.",
     "metadata": {
       "channel_id": "1113708767372931072",
       "genius_id": "1398979",
-      "injury_return_date": "2026-12-27",
       "rookie_year": "2023"
     },
     "news_updated": 1797181801002,
@@ -10583,7 +10582,7 @@
       "injury_return_date": "2027-01-02",
       "rookie_year": "2023"
     },
-    "news_updated": 1798134031920,
+    "news_updated": 1798135529637,
     "number": 20,
     "oddsjam_id": "535FCA99130F",
     "opta_id": null,
@@ -62906,7 +62905,7 @@
       "injury_return_date": "2026-12-27",
       "rookie_year": "2024"
     },
-    "news_updated": 1798047360814,
+    "news_updated": 1798136730884,
     "number": 51,
     "oddsjam_id": "C4E4C899F2C4",
     "opta_id": null,
@@ -125599,7 +125598,7 @@
       "injury_return_date": "2027-01-03",
       "rookie_year": "2025"
     },
-    "news_updated": 1797924605051,
+    "news_updated": 1798135829546,
     "number": 27,
     "oddsjam_id": "18700AF0DAAE4949",
     "opta_id": null,
@@ -175083,7 +175082,7 @@
       "rookie_year": "2026",
       "source_id": "d4598ae0-90d3-11ec-b63f-99f2eea93b98"
     },
-    "news_updated": 1778796636676,
+    "news_updated": 1798136131049,
     "number": 28,
     "oddsjam_id": null,
     "opta_id": null,
@@ -342091,7 +342090,7 @@
       "injury_return_date": "2026-12-27",
       "rookie_year": "2016"
     },
-    "news_updated": 1798047360831,
+    "news_updated": 1798136131346,
     "number": 96,
     "oddsjam_id": "8E5B7158282F",
     "opta_id": null,
@@ -515805,16 +515804,15 @@
     "hashtag": "#chrislindstrom-NFL-ATL-63",
     "height": "76",
     "high_school": "Shepherd Hill (MA)",
-    "injury_body_part": "Knee",
+    "injury_body_part": null,
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Questionable",
+    "injury_status": null,
     "kalshi_id": "8938eb12-4fc6-4820-b1b7-4f98b26bab81",
     "last_name": "Lindstrom",
     "metadata": {
       "channel_id": "1113708864039055360",
       "genius_id": "1015552",
-      "injury_return_date": "2026-12-27",
       "rookie_year": "2019"
     },
     "news_updated": 1789922456027,
@@ -518461,7 +518459,7 @@
       "injury_return_date": "2027-01-02",
       "rookie_year": "2019"
     },
-    "news_updated": 1798134031935,
+    "news_updated": 1798134929623,
     "number": 90,
     "oddsjam_id": "06C2533FCD93",
     "opta_id": null,
@@ -531422,7 +531420,7 @@
       "genius_id": "1009909",
       "rookie_year": "2019"
     },
-    "news_updated": 1798133429385,
+    "news_updated": 1798134930491,
     "number": 94,
     "oddsjam_id": "35AD25E7B74C",
     "opta_id": null,
@@ -536779,7 +536777,7 @@
       "injury_return_date": "2026-12-27",
       "rookie_year": "2019"
     },
-    "news_updated": 1798047360799,
+    "news_updated": 1798136131061,
     "number": 5,
     "oddsjam_id": "B41FE675FC78",
     "opta_id": null,
@@ -540454,16 +540452,15 @@
     "hashtag": "#olamidezaccheaus-NFL-ATL-14",
     "height": "68",
     "high_school": "St. Joseph's Prep (PA)",
-    "injury_body_part": "Illness",
+    "injury_body_part": null,
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Questionable",
+    "injury_status": null,
     "kalshi_id": "0f87d08c-3010-4b95-a52e-5c5c523e4e37",
     "last_name": "Zaccheaus",
     "metadata": {
       "channel_id": "1113708700125655040",
       "genius_id": "1015933",
-      "injury_return_date": "2026-12-27",
       "rookie_year": "2019"
     },
     "news_updated": 1798059928417,
@@ -571757,7 +571754,7 @@
       "injury_return_date": "2026-12-26",
       "rookie_year": "2020"
     },
-    "news_updated": 1798071923243,
+    "news_updated": 1798135529467,
     "number": 9,
     "oddsjam_id": "26DF8843FD11",
     "opta_id": null,
@@ -573112,15 +573109,16 @@
     "hashtag": "#cjhenderson-NFL-ATL-26",
     "height": "73",
     "high_school": "Columbus (FL)",
-    "injury_body_part": null,
+    "injury_body_part": "Ankle",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "7f68285e-480d-4515-9a96-4c0dea4d7663",
     "last_name": "Henderson",
     "metadata": {
       "channel_id": "1113708787799191552",
       "genius_id": "1007459",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2020"
     },
     "news_updated": 1797634531177,
@@ -578573,7 +578571,7 @@
       "injury_return_date": "2026-12-31",
       "rookie_year": "2020"
     },
-    "news_updated": 1795664712881,
+    "news_updated": 1798136429809,
     "number": 29,
     "oddsjam_id": "756683D00B61",
     "opta_id": null,
@@ -623568,7 +623566,7 @@
       "injury_return_date": "2026-12-27",
       "rookie_year": "2021"
     },
-    "news_updated": 1798057526569,
+    "news_updated": 1798136730853,
     "number": 8,
     "oddsjam_id": "BD527CDCA6B3",
     "opta_id": null,
@@ -626459,7 +626457,7 @@
       "injury_return_date": "2026-12-27",
       "rookie_year": "2021"
     },
-    "news_updated": 1798132830623,
+    "news_updated": 1798135229470,
     "number": 88,
     "oddsjam_id": "81427E8B8D7A",
     "opta_id": null,
@@ -630904,7 +630902,7 @@
       "injury_return_date": "2026-12-27",
       "rookie_year": "2021"
     },
-    "news_updated": 1798047360845,
+    "news_updated": 1798136730893,
     "number": 7,
     "oddsjam_id": "AEB532B9AE50",
     "opta_id": null,
@@ -660568,7 +660566,7 @@
       "injury_return_date": "2026-12-27",
       "rookie_year": "2022"
     },
-    "news_updated": 1798134029471,
+    "news_updated": 1798136730863,
     "number": 5,
     "oddsjam_id": "F0721E946355",
     "opta_id": null,
@@ -662074,7 +662072,7 @@
       "injury_return_date": "2027-01-02",
       "rookie_year": "2022"
     },
-    "news_updated": 1798134329552,
+    "news_updated": 1798134930503,
     "number": 13,
     "oddsjam_id": "E920D2262CF9",
     "opta_id": null,
@@ -678710,15 +678708,16 @@
     "hashtag": "#cameronthomas-NFL-ATL-99",
     "height": "76",
     "high_school": "Carlsbad (CA)",
-    "injury_body_part": null,
+    "injury_body_part": "Groin",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "ee075b11-c6e7-4ce2-968a-e1f32685444f",
     "last_name": "Thomas",
     "metadata": {
       "channel_id": "1113708846091628544",
       "genius_id": "1075357",
+      "injury_return_date": "2026-12-27",
       "rookie_year": "2022"
     },
     "news_updated": 1794607818641,
@@ -721129,7 +721128,7 @@
       "injury_return_date": "2026-12-27",
       "rookie_year": "2023"
     },
-    "news_updated": 1798133129336,
+    "news_updated": 1798136730873,
     "number": 7,
     "oddsjam_id": "61B0E77E8EAA",
     "opta_id": null,
