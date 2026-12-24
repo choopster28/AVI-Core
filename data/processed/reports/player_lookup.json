@@ -87,6 +87,18 @@
     {
       "active": true,
       "availability": "available",
+      "avi_id": "AVI-00013272",
+      "c_avi": 20.5,
+      "d_avi": 51.4,
+      "nfl_team": "ARI",
+      "player_name": "Carson Beck",
+      "position": "QB",
+      "sleeper_id": "13272",
+      "status": "Active"
+    },
+    {
+      "active": true,
+      "availability": "available",
       "avi_id": "AVI-00005848",
       "c_avi": 20.2,
       "d_avi": 41.3,
@@ -130,18 +142,6 @@
       "player_name": "Jerry Jeudy",
       "position": "WR",
       "sleeper_id": "6783",
-      "status": "Active"
-    },
-    {
-      "active": true,
-      "availability": "available",
-      "avi_id": "AVI-00013275",
-      "c_avi": 19.0,
-      "d_avi": 53.7,
-      "nfl_team": "LAR",
-      "player_name": "Ty Simpson",
-      "position": "QB",
-      "sleeper_id": "13275",
       "status": "Active"
     },
     {
@@ -298,18 +298,6 @@
       "player_name": "Najee Harris",
       "position": "RB",
       "sleeper_id": "7528",
-      "status": "Active"
-    },
-    {
-      "active": true,
-      "availability": "available",
-      "avi_id": "AVI-00013288",
-      "c_avi": 17.0,
-      "d_avi": 65.2,
-      "nfl_team": "TEN",
-      "player_name": "Nicholas Singleton",
-      "position": "RB",
-      "sleeper_id": "13288",
       "status": "Active"
     },
     {
@@ -2050,7 +2038,7 @@
       "player_name": "Isaac Guerendo",
       "position": "RB",
       "sleeper_id": "11651",
-      "status": "Active"
+      "status": "Inactive"
     },
     {
       "active": true,
@@ -2254,7 +2242,7 @@
       "player_name": "Josh Oliver",
       "position": "TE",
       "sleeper_id": "5973",
-      "status": "Inactive"
+      "status": "Active"
     },
     {
       "active": true,
@@ -2726,8 +2714,8 @@
     }
   ],
   "counts": {
-    "available_players": 227,
-    "rostered_players": 251
+    "available_players": 226,
+    "rostered_players": 252
   },
   "rostered_players": [
     {
@@ -3289,22 +3277,6 @@
       "status": "Active",
       "team_file": "03_Ravens_Regime.md",
       "team_name": "Ravens Regime "
-    },
-    {
-      "active": true,
-      "availability": "rostered",
-      "avi_id": "AVI-00013272",
-      "c_avi": 20.5,
-      "d_avi": 51.4,
-      "nfl_team": "ARI",
-      "owner_id": "986498458162970624",
-      "player_name": "Carson Beck",
-      "position": "QB",
-      "roster_id": 11,
-      "sleeper_id": "13272",
-      "status": "Active",
-      "team_file": "11_Corgi_Loaf_Baking_Co.md",
-      "team_name": "Corgi Loaf Baking Co. "
     },
     {
       "active": true,
@@ -4422,7 +4394,7 @@
       "position": "TE",
       "roster_id": 15,
       "sleeper_id": "8110",
-      "status": "Active",
+      "status": "Inactive",
       "team_file": "15_Gringo_s_Goblins.md",
       "team_name": "Gringo’s Goblins "
     },
@@ -4726,7 +4698,7 @@
       "position": "QB",
       "roster_id": 9,
       "sleeper_id": "11557",
-      "status": "Active",
+      "status": "Inactive",
       "team_file": "09_Big_Balder_Brand.md",
       "team_name": "Big Balder Brand"
     },
@@ -5629,6 +5601,22 @@
     {
       "active": true,
       "availability": "rostered",
+      "avi_id": "AVI-00013288",
+      "c_avi": 17.0,
+      "d_avi": 65.2,
+      "nfl_team": "TEN",
+      "owner_id": "986498458162970624",
+      "player_name": "Nicholas Singleton",
+      "position": "RB",
+      "roster_id": 11,
+      "sleeper_id": "13288",
+      "status": "Active",
+      "team_file": "11_Corgi_Loaf_Baking_Co.md",
+      "team_name": "Corgi Loaf Baking Co. "
+    },
+    {
+      "active": true,
+      "availability": "rostered",
       "avi_id": "AVI-00007569",
       "c_avi": 81.4,
       "d_avi": 92.7,
@@ -6086,7 +6074,7 @@
       "position": "RB",
       "roster_id": 11,
       "sleeper_id": "4866",
-      "status": "Active",
+      "status": "Inactive",
       "team_file": "11_Corgi_Loaf_Baking_Co.md",
       "team_name": "Corgi Loaf Baking Co. "
     },
@@ -6505,6 +6493,22 @@
       "status": "Active",
       "team_file": "16_Crimson_Tide_Pods.md",
       "team_name": "Crimson Tide Pods"
+    },
+    {
+      "active": true,
+      "availability": "rostered",
+      "avi_id": "AVI-00013275",
+      "c_avi": 19.0,
+      "d_avi": 53.7,
+      "nfl_team": "LAR",
+      "owner_id": "986498458162970624",
+      "player_name": "Ty Simpson",
+      "position": "QB",
+      "roster_id": 11,
+      "sleeper_id": "13275",
+      "status": "Active",
+      "team_file": "11_Corgi_Loaf_Baking_Co.md",
+      "team_name": "Corgi Loaf Baking Co. "
     },
     {
       "active": true,
