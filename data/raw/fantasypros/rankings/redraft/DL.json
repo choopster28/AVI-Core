@@ -11231,7 +11231,7 @@
     },
     {
       "cbs_player_id": "2875744",
-      "player_bye_week": "11",
+      "player_bye_week": null,
       "player_ecr_delta": null,
       "player_eligibility": "DT",
       "player_filename": "jonathan-ford.php",
@@ -11244,7 +11244,7 @@
       "player_position_id": "DT",
       "player_positions": "DT",
       "player_short_name": "J. Ford",
-      "player_team_id": "GB",
+      "player_team_id": "FA",
       "player_yahoo_id": "34190",
       "player_yahoo_positions": "DL,DT",
       "pos_rank": "DT196",
