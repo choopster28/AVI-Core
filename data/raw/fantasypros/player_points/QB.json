@@ -308,12 +308,12 @@
       }
     },
     {
-      "average": 19.4,
+      "average": 19,
       "filename": "cj-stroud.php",
-      "games": 14,
+      "games": 15,
       "player_id": 23071,
       "player_name": "C.J. Stroud",
-      "points": 271.46,
+      "points": 285.52,
       "position_id": "QB",
       "team_id": "HOU",
       "weeks": {
@@ -324,6 +324,7 @@
         "13": 12.8,
         "14": 14.3,
         "15": 10.9,
+        "16": 14.1,
         "2": 17,
         "3": 11.7,
         "4": 23.1,
@@ -1271,17 +1272,18 @@
       }
     },
     {
-      "average": 7.2,
+      "average": 6.8,
       "filename": "tanner-mckee.php",
-      "games": 5,
+      "games": 6,
       "player_id": 24740,
       "player_name": "Tanner McKee",
-      "points": 35.760000000000005,
+      "points": 41.02,
       "position_id": "QB",
       "team_id": "PHI",
       "weeks": {
         "14": 1.9,
         "15": 1.8,
+        "16": 5.3,
         "6": 12.6,
         "7": 11.5,
         "8": 8

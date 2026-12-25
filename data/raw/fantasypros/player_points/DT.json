@@ -172,9 +172,9 @@
       }
     },
     {
-      "average": 3.9,
+      "average": 3.6,
       "filename": "christian-barmore.php",
-      "games": 12,
+      "games": 13,
       "player_id": 22691,
       "player_name": "Christian Barmore",
       "points": 47,
@@ -186,6 +186,7 @@
         "12": 1.5,
         "14": 0,
         "15": 0,
+        "16": 0,
         "2": 12,
         "3": 2.3,
         "5": 0,
@@ -1152,12 +1153,12 @@
       }
     },
     {
-      "average": 5.5,
+      "average": 5.8,
       "filename": "sheldon-rankins.php",
-      "games": 14,
+      "games": 15,
       "player_id": 15596,
       "player_name": "Sheldon Rankins",
-      "points": 77,
+      "points": 87.25,
       "position_id": "DT",
       "team_id": "HOU",
       "weeks": {
@@ -1168,6 +1169,7 @@
         "13": 5.5,
         "14": 0,
         "15": 3.8,
+        "16": 10.3,
         "2": 12.8,
         "3": 11,
         "4": 2.3,
@@ -1204,12 +1206,12 @@
       }
     },
     {
-      "average": 3.8,
+      "average": 3.6,
       "filename": "logan-hall.php",
-      "games": 13,
+      "games": 14,
       "player_id": 23716,
       "player_name": "Logan Hall",
-      "points": 49.5,
+      "points": 50.25,
       "position_id": "DT",
       "team_id": "HOU",
       "weeks": {
@@ -1219,6 +1221,7 @@
         "12": 2.3,
         "13": 0,
         "14": 0,
+        "16": 0.8,
         "2": 10.3,
         "3": 3,
         "4": 1.5,
@@ -2980,12 +2983,12 @@
       }
     },
     {
-      "average": 10.4,
+      "average": 10.1,
       "filename": "jalen-carter.php",
-      "games": 14,
+      "games": 15,
       "player_id": 24703,
       "player_name": "Jalen Carter",
-      "points": 145.25,
+      "points": 152,
       "position_id": "DT",
       "team_id": "PHI",
       "weeks": {
@@ -2995,6 +2998,7 @@
         "13": 21.8,
         "14": 21.5,
         "15": 3.8,
+        "16": 6.8,
         "2": 8,
         "3": 6.3,
         "4": 0.8,
@@ -3006,12 +3010,12 @@
       }
     },
     {
-      "average": 3.9,
+      "average": 3.8,
       "filename": "moro-ojomo.php",
-      "games": 14,
+      "games": 15,
       "player_id": 25434,
       "player_name": "Moro Ojomo",
-      "points": 54,
+      "points": 57,
       "position_id": "DT",
       "team_id": "PHI",
       "weeks": {
@@ -3021,6 +3025,7 @@
         "13": 0.8,
         "14": 3.8,
         "15": 10.3,
+        "16": 3,
         "2": 7,
         "3": 2.3,
         "4": 4.8,
@@ -3060,10 +3065,10 @@
     {
       "average": 1.4,
       "filename": "ty-robinson.php",
-      "games": 14,
+      "games": 15,
       "player_id": 27188,
       "player_name": "Ty Robinson",
-      "points": 19.5,
+      "points": 21,
       "position_id": "DT",
       "team_id": "PHI",
       "weeks": {
@@ -3073,6 +3078,7 @@
         "13": 2.3,
         "14": 0.8,
         "15": 0,
+        "16": 1.5,
         "2": 0,
         "3": 1.5,
         "4": 0,
@@ -4098,12 +4104,12 @@
       }
     },
     {
-      "average": 2.4,
+      "average": 2.8,
       "filename": "naquan-jones.php",
-      "games": 10,
+      "games": 11,
       "player_id": 22863,
       "player_name": "Naquan Jones",
-      "points": 24.25,
+      "points": 30.5,
       "position_id": "DT",
       "team_id": "HOU",
       "weeks": {
@@ -4113,6 +4119,7 @@
         "13": 2.3,
         "14": 8.8,
         "15": 4.8,
+        "16": 6.3,
         "3": 0.8,
         "4": 0.8,
         "5": 0,
@@ -4422,12 +4429,12 @@
       }
     },
     {
-      "average": 2.8,
+      "average": 2.9,
       "filename": "kayden-mcdonald.php",
-      "games": 10,
+      "games": 11,
       "player_id": 28057,
       "player_name": "Kayden McDonald",
-      "points": 27.75,
+      "points": 31.5,
       "position_id": "DT",
       "team_id": "HOU",
       "weeks": {
@@ -4437,6 +4444,7 @@
         "13": 2.3,
         "14": 3,
         "15": 6,
+        "16": 3.8,
         "5": 1.5,
         "6": 0.8,
         "7": 2.3,
@@ -4845,12 +4853,12 @@
       }
     },
     {
-      "average": 4.6,
+      "average": 4.7,
       "filename": "gabe-hall.php",
-      "games": 5,
+      "games": 6,
       "player_id": 26338,
       "player_name": "Gabe Hall",
-      "points": 22.75,
+      "points": 28.25,
       "position_id": "DT",
       "team_id": "PHI",
       "weeks": {
@@ -4858,7 +4866,8 @@
         "12": 0,
         "13": 0,
         "14": 6.8,
-        "15": 8
+        "15": 8,
+        "16": 5.5
       }
     },
     {

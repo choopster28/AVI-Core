@@ -1203,12 +1203,12 @@
       }
     },
     {
-      "average": 6.2,
+      "average": 6.1,
       "filename": "derek-stingley-jr.php",
-      "games": 14,
+      "games": 15,
       "player_id": 23498,
       "player_name": "Derek Stingley Jr.",
-      "points": 87,
+      "points": 91.5,
       "position_id": "CB",
       "team_id": "HOU",
       "weeks": {
@@ -1219,6 +1219,7 @@
         "13": 6,
         "14": 9.8,
         "15": 9,
+        "16": 4.5,
         "2": 5.3,
         "3": 1.5,
         "4": 3,
@@ -1229,12 +1230,12 @@
       }
     },
     {
-      "average": 10.9,
+      "average": 11.2,
       "filename": "kamari-lassiter.php",
-      "games": 14,
+      "games": 15,
       "player_id": 26118,
       "player_name": "Kamari Lassiter",
-      "points": 153.25,
+      "points": 167.75,
       "position_id": "CB",
       "team_id": "HOU",
       "weeks": {
@@ -1245,6 +1246,7 @@
         "13": 14.8,
         "14": 9.8,
         "15": 13.3,
+        "16": 14.5,
         "2": 9.3,
         "3": 13.8,
         "4": 14.3,
@@ -1257,7 +1259,7 @@
     {
       "average": 0.6,
       "filename": "tremon-smith.php",
-      "games": 14,
+      "games": 15,
       "player_id": 17573,
       "player_name": "Tremon Smith",
       "points": 9,
@@ -1271,6 +1273,7 @@
         "13": 0,
         "14": 0,
         "15": 0,
+        "16": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -1281,12 +1284,12 @@
       }
     },
     {
-      "average": 0.2,
+      "average": 0.6,
       "filename": "jaylin-smith.php",
-      "games": 9,
+      "games": 10,
       "player_id": 27221,
       "player_name": "Jaylin Smith",
-      "points": 1.5,
+      "points": 5.5,
       "position_id": "CB",
       "team_id": "HOU",
       "weeks": {
@@ -1296,6 +1299,7 @@
         "13": 0,
         "14": 0,
         "15": 0,
+        "16": 4,
         "2": 1.5,
         "3": 0,
         "4": 0
@@ -3018,12 +3022,12 @@
       }
     },
     {
-      "average": 9.4,
+      "average": 9.6,
       "filename": "cooper-dejean.php",
-      "games": 14,
+      "games": 15,
       "player_id": 26103,
       "player_name": "Cooper DeJean",
-      "points": 132.25,
+      "points": 144.25,
       "position_id": "CB",
       "team_id": "PHI",
       "weeks": {
@@ -3033,6 +3037,7 @@
         "13": 21.8,
         "14": 10.5,
         "15": 6.8,
+        "16": 12,
         "2": 5.3,
         "3": 8.3,
         "4": 14,
@@ -3044,12 +3049,12 @@
       }
     },
     {
-      "average": 8.2,
+      "average": 7.8,
       "filename": "quinyon-mitchell.php",
-      "games": 14,
+      "games": 15,
       "player_id": 26106,
       "player_name": "Quinyon Mitchell",
-      "points": 115.25,
+      "points": 117.5,
       "position_id": "CB",
       "team_id": "PHI",
       "weeks": {
@@ -3059,6 +3064,7 @@
         "13": 7.5,
         "14": 9.3,
         "15": 12.8,
+        "16": 2.3,
         "2": 8.3,
         "3": 17.8,
         "4": 6,
@@ -3096,7 +3102,7 @@
     {
       "average": 0,
       "filename": "kelee-ringo.php",
-      "games": 12,
+      "games": 13,
       "player_id": 24707,
       "player_name": "Kelee Ringo",
       "points": 0,
@@ -3107,6 +3113,7 @@
         "11": 0,
         "12": 0,
         "13": 0,
+        "16": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -3118,12 +3125,12 @@
       }
     },
     {
-      "average": 0.8,
+      "average": 1.3,
       "filename": "mac-mcwilliams.php",
-      "games": 11,
+      "games": 12,
       "player_id": 27480,
       "player_name": "Mac McWilliams",
-      "points": 8.25,
+      "points": 15,
       "position_id": "CB",
       "team_id": "PHI",
       "weeks": {
@@ -3132,6 +3139,7 @@
         "13": 0,
         "14": 6.8,
         "15": 0,
+        "16": 6.8,
         "2": 0,
         "4": 1.5,
         "5": 0,
@@ -4380,9 +4388,9 @@
       }
     },
     {
-      "average": 2.4,
+      "average": 2.2,
       "filename": "kenny-moore.php",
-      "games": 11,
+      "games": 12,
       "player_id": 16801,
       "player_name": "Kenny Moore II",
       "points": 26.25,
@@ -4394,6 +4402,7 @@
         "13": 0,
         "14": 0,
         "15": 0,
+        "16": 0,
         "4": 0,
         "5": 6.8,
         "6": 5.3,

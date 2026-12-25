@@ -793,12 +793,12 @@
       }
     },
     {
-      "average": 8.3,
+      "average": 8,
       "filename": "calen-bullock.php",
-      "games": 14,
+      "games": 15,
       "player_id": 26111,
       "player_name": "Calen Bullock",
-      "points": 116.75,
+      "points": 120.5,
       "position_id": "S",
       "team_id": "HOU",
       "weeks": {
@@ -809,6 +809,7 @@
         "13": 8.3,
         "14": 5.3,
         "15": 15.5,
+        "16": 3.8,
         "2": 0,
         "3": 11.5,
         "4": 9,
@@ -819,12 +820,12 @@
       }
     },
     {
-      "average": 8.8,
+      "average": 8.7,
       "filename": "jalen-pitre.php",
-      "games": 12,
+      "games": 13,
       "player_id": 23721,
       "player_name": "Jalen Pitre",
-      "points": 105.75,
+      "points": 112.75,
       "position_id": "S",
       "team_id": "HOU",
       "weeks": {
@@ -835,6 +836,7 @@
         "13": 11.8,
         "14": 8,
         "15": 7.5,
+        "16": 7,
         "2": 5.3,
         "3": 4.5,
         "4": 14.5,
@@ -845,10 +847,10 @@
     {
       "average": 9.2,
       "filename": "reed-blankenship.php",
-      "games": 12,
+      "games": 13,
       "player_id": 22754,
       "player_name": "Reed Blankenship",
-      "points": 110.25,
+      "points": 120,
       "position_id": "S",
       "team_id": "HOU",
       "weeks": {
@@ -859,6 +861,7 @@
         "13": 7.8,
         "14": 14.5,
         "15": 8.3,
+        "16": 9.8,
         "2": 6,
         "3": 18.5,
         "4": 11.3,
@@ -2166,12 +2169,12 @@
       }
     },
     {
-      "average": 5,
+      "average": 5.4,
       "filename": "marcus-epps.php",
-      "games": 11,
+      "games": 12,
       "player_id": 18575,
       "player_name": "Marcus Epps",
-      "points": 55.25,
+      "points": 64.5,
       "position_id": "S",
       "team_id": "PHI",
       "weeks": {
@@ -2180,6 +2183,7 @@
         "12": 4.5,
         "14": 9.3,
         "15": 0,
+        "16": 9.3,
         "2": 2.3,
         "3": 6.8,
         "6": 0,
@@ -2189,12 +2193,12 @@
       }
     },
     {
-      "average": 8.1,
+      "average": 8.4,
       "filename": "andrew-mukuba.php",
-      "games": 14,
+      "games": 15,
       "player_id": 27081,
       "player_name": "Andrew Mukuba",
-      "points": 114,
+      "points": 125.25,
       "position_id": "S",
       "team_id": "PHI",
       "weeks": {
@@ -2204,6 +2208,7 @@
         "13": 8.3,
         "14": 5.3,
         "15": 9.3,
+        "16": 11.3,
         "2": 6,
         "3": 9.8,
         "4": 10.3,
@@ -2215,9 +2220,9 @@
       }
     },
     {
-      "average": 1.9,
+      "average": 1.8,
       "filename": "michael-carter-s.php",
-      "games": 12,
+      "games": 13,
       "player_id": 23265,
       "player_name": "Michael Carter II",
       "points": 23.25,
@@ -2230,6 +2235,7 @@
         "13": 0,
         "14": 1.5,
         "15": 0,
+        "16": 0,
         "2": 0,
         "3": 5.3,
         "4": 6.8,
@@ -3487,9 +3493,9 @@
       }
     },
     {
-      "average": 2.1,
+      "average": 1.8,
       "filename": "cole-wisniewski.php",
-      "games": 6,
+      "games": 7,
       "player_id": 28244,
       "player_name": "Cole Wisniewski",
       "points": 12.75,
@@ -3500,6 +3506,7 @@
         "13": 9,
         "14": 0.8,
         "15": 0,
+        "16": 0,
         "6": 0,
         "9": 0
       }
