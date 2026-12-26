@@ -512,8 +512,8 @@
       "player_points": 90.5,
       "position_liquidity": 91.2,
       "projection": 99.24369747899159,
-      "public_market": 99.41346235463882,
-      "redraft_market": 99.46524064171123
+      "public_market": 99.41116231438812,
+      "redraft_market": 99.46236559139786
     },
     "d_avi": 89.7,
     "data_sources": {
@@ -820,8 +820,8 @@
       "player_points": 89.3,
       "position_liquidity": 91.2,
       "projection": 97.73109243697479,
-      "public_market": 97.81257957728548,
-      "redraft_market": 97.86096256684492
+      "public_market": 97.80337941628264,
+      "redraft_market": 97.84946236559139
     },
     "d_avi": 94.8,
     "data_sources": {
@@ -964,8 +964,8 @@
       "player_points": 94.4,
       "position_liquidity": 91.2,
       "projection": 90.60239690558222,
-      "public_market": 96.26007978949156,
-      "redraft_market": 95.72192513368984
+      "public_market": 96.24167946748592,
+      "redraft_market": 95.6989247311828
     },
     "d_avi": 96.0,
     "data_sources": {
@@ -1036,8 +1036,8 @@
       "player_points": 79.7,
       "position_liquidity": 91.2,
       "projection": 98.23529411764706,
-      "public_market": 97.92292674645617,
-      "redraft_market": 98.39572192513369
+      "public_market": 97.91602662570406,
+      "redraft_market": 98.38709677419355
     },
     "d_avi": 93.2,
     "data_sources": {
@@ -1108,8 +1108,8 @@
       "player_points": 77.7,
       "position_liquidity": 91.2,
       "projection": 95.42078707156597,
-      "public_market": 95.08700449876922,
-      "redraft_market": 94.6524064171123
+      "public_market": 95.06400409626217,
+      "redraft_market": 94.6236559139785
     },
     "d_avi": 93.3,
     "data_sources": {
@@ -1344,8 +1344,8 @@
       "player_points": 50.1,
       "position_liquidity": 91.2,
       "projection": 97.22689075630251,
-      "public_market": 96.3220439691028,
-      "redraft_market": 96.79144385026738
+      "public_market": 96.30824372759858,
+      "redraft_market": 96.7741935483871
     },
     "d_avi": 78.3,
     "data_sources": {
@@ -1560,8 +1560,8 @@
       "player_points": 94.1,
       "position_liquidity": 91.2,
       "projection": 98.73949579831933,
-      "public_market": 97.71581359816655,
-      "redraft_market": 98.93048128342247
+      "public_market": 97.71121351766513,
+      "redraft_market": 98.9247311827957
     },
     "d_avi": 93.1,
     "data_sources": {
@@ -2064,8 +2064,8 @@
       "player_points": 10.4,
       "position_liquidity": 91.2,
       "projection": 77.51954392968112,
-      "public_market": 93.48612172141584,
-      "redraft_market": 93.04812834224599
+      "public_market": 93.4562211981567,
+      "redraft_market": 93.01075268817205
     },
     "d_avi": 84.3,
     "data_sources": {
@@ -2136,8 +2136,8 @@
       "player_points": 34.1,
       "position_liquidity": 91.2,
       "projection": 89.70293830791391,
-      "public_market": 94.56243103301928,
-      "redraft_market": 95.18716577540107
+      "public_market": 94.54173067076293,
+      "redraft_market": 95.16129032258064
     },
     "d_avi": 84.8,
     "data_sources": {
@@ -2642,98 +2642,6 @@
   {
     "active": true,
     "aliases": [
-      "Carnell Tate"
-    ],
-    "avi_id": "AVI-00013279",
-    "c_avi": 50.0,
-    "c_avi_availability_adjustment": {
-      "adjusted_c_avi": 50.0,
-      "amount": -22.3,
-      "availability_ceiling": 50.0,
-      "base_c_avi": 72.3,
-      "championship_horizon_end_week": 17,
-      "current_week": 16,
-      "expected_missed_weeks": 1.0,
-      "missed_games_beyond_bye": 2,
-      "ongoing_injury_risk_points": 6.0,
-      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
-      "projection_aware": true,
-      "reason_code": "out",
-      "status": "out active",
-      "status_source": "sleeper"
-    },
-    "canonical_name": "Carnell Tate",
-    "components": {
-      "age_career_horizon": null,
-      "base_c_avi_before_availability_adjustment": 72.3,
-      "c_avi_availability_adjustment": -22.3,
-      "c_avi_availability_ceiling": 50.0,
-      "dynasty_market": 93.61702127659575,
-      "elite_upside": 73.0,
-      "health_outlook": null,
-      "injury_rebound_credit": 0.0,
-      "league_context": 100.0,
-      "long_term_ceiling": 79.8,
-      "long_term_security": null,
-      "observed_production_component": 70.0,
-      "ongoing_injury_risk_points": 6.0,
-      "player_points": 70.0,
-      "position_liquidity": 100.0,
-      "projection": 56.74285714285715,
-      "public_market": 89.96428016772792,
-      "redraft_market": 89.05109489051095
-    },
-    "d_avi": 86.3,
-    "data_sources": {
-      "dynasty_market": "fantasypros",
-      "injury": "sleeper",
-      "news": "fantasypros",
-      "production": "sleeper",
-      "projection": "sleeper",
-      "redraft_market": "fantasypros"
-    },
-    "in_season_player_points": {
-      "completed_through_week": 15,
-      "component_score": 70.0,
-      "games": 12,
-      "injury_rebound_credit": 0.0,
-      "observed_component_score": 70.0,
-      "ppr_points_per_game": 14.35,
-      "season_points": 172.2,
-      "source": "sleeper",
-      "weekly_ceiling_component": 73.0,
-      "weekly_ceiling_points": 30.7
-    },
-    "match": {
-      "confidence": "verified",
-      "method": "exact_name_position_unique"
-    },
-    "methodology_status": "active_2026_3_in_season",
-    "nfl_team": "TEN",
-    "normalized_name": "carnell tate",
-    "position": "WR",
-    "projection": {
-      "component_score": 56.74285714285715,
-      "percentile": 78.57142857142857,
-      "position_rank": 35,
-      "raw_points": 177.3,
-      "source": "sleeper"
-    },
-    "season_phase": "regular_season",
-    "source_ids": {
-      "espn_id": null,
-      "fantasy_data_id": 26752,
-      "fantasypros_id": "26009",
-      "nfl_id": null,
-      "rotowire_id": 19268,
-      "sleeper_id": "13279",
-      "sportradar_id": "a8693aee-cde4-464f-a0d8-355fb72c041d",
-      "sportsdata_player_id": "a8693aee-cde4-464f-a0d8-355fb72c041d"
-    }
-  },
-  {
-    "active": true,
-    "aliases": [
       "Matthew Golden"
     ],
     "avi_id": "AVI-00012501",
@@ -2801,6 +2709,98 @@
       "sleeper_id": "12501",
       "sportradar_id": "d1963360-c011-4764-9a36-9e627073f68f",
       "sportsdata_player_id": "d1963360-c011-4764-9a36-9e627073f68f"
+    }
+  },
+  {
+    "active": true,
+    "aliases": [
+      "Carnell Tate"
+    ],
+    "avi_id": "AVI-00013279",
+    "c_avi": 50.0,
+    "c_avi_availability_adjustment": {
+      "adjusted_c_avi": 50.0,
+      "amount": -22.3,
+      "availability_ceiling": 50.0,
+      "base_c_avi": 72.3,
+      "championship_horizon_end_week": 17,
+      "current_week": 16,
+      "expected_missed_weeks": 1.0,
+      "missed_games_beyond_bye": 2,
+      "ongoing_injury_risk_points": 6.0,
+      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
+      "projection_aware": true,
+      "reason_code": "out",
+      "status": "out active",
+      "status_source": "sleeper"
+    },
+    "canonical_name": "Carnell Tate",
+    "components": {
+      "age_career_horizon": null,
+      "base_c_avi_before_availability_adjustment": 72.3,
+      "c_avi_availability_adjustment": -22.3,
+      "c_avi_availability_ceiling": 50.0,
+      "dynasty_market": 93.61702127659575,
+      "elite_upside": 73.0,
+      "health_outlook": null,
+      "injury_rebound_credit": 0.0,
+      "league_context": 100.0,
+      "long_term_ceiling": 79.8,
+      "long_term_security": null,
+      "observed_production_component": 70.0,
+      "ongoing_injury_risk_points": 6.0,
+      "player_points": 70.0,
+      "position_liquidity": 100.0,
+      "projection": 56.74285714285715,
+      "public_market": 89.67230936480821,
+      "redraft_market": 88.68613138686132
+    },
+    "d_avi": 86.3,
+    "data_sources": {
+      "dynasty_market": "fantasypros",
+      "injury": "sleeper",
+      "news": "fantasypros",
+      "production": "sleeper",
+      "projection": "sleeper",
+      "redraft_market": "fantasypros"
+    },
+    "in_season_player_points": {
+      "completed_through_week": 15,
+      "component_score": 70.0,
+      "games": 12,
+      "injury_rebound_credit": 0.0,
+      "observed_component_score": 70.0,
+      "ppr_points_per_game": 14.35,
+      "season_points": 172.2,
+      "source": "sleeper",
+      "weekly_ceiling_component": 73.0,
+      "weekly_ceiling_points": 30.7
+    },
+    "match": {
+      "confidence": "verified",
+      "method": "exact_name_position_unique"
+    },
+    "methodology_status": "active_2026_3_in_season",
+    "nfl_team": "TEN",
+    "normalized_name": "carnell tate",
+    "position": "WR",
+    "projection": {
+      "component_score": 56.74285714285715,
+      "percentile": 78.57142857142857,
+      "position_rank": 35,
+      "raw_points": 177.3,
+      "source": "sleeper"
+    },
+    "season_phase": "regular_season",
+    "source_ids": {
+      "espn_id": null,
+      "fantasy_data_id": 26752,
+      "fantasypros_id": "26009",
+      "nfl_id": null,
+      "rotowire_id": 19268,
+      "sleeper_id": "13279",
+      "sportradar_id": "a8693aee-cde4-464f-a0d8-355fb72c041d",
+      "sportsdata_player_id": "a8693aee-cde4-464f-a0d8-355fb72c041d"
     }
   },
   {
@@ -3256,8 +3256,8 @@
       "player_points": 82.2,
       "position_liquidity": 91.2,
       "projection": 78.09561050435266,
-      "public_market": 91.94720312367372,
-      "redraft_market": 92.51336898395722
+      "public_market": 91.91500256016386,
+      "redraft_market": 92.47311827956989
     },
     "d_avi": 88.3,
     "data_sources": {
@@ -3328,8 +3328,8 @@
       "player_points": 70.9,
       "position_liquidity": 91.2,
       "projection": 59.686723413763644,
-      "public_market": 88.89058653764538,
-      "redraft_market": 87.70053475935829
+      "public_market": 88.83768561187917,
+      "redraft_market": 87.63440860215054
     },
     "d_avi": 88.4,
     "data_sources": {
@@ -3564,8 +3564,8 @@
       "player_points": 64.2,
       "position_liquidity": 91.2,
       "projection": 74.8936067420141,
-      "public_market": 91.36066547831254,
-      "redraft_market": 91.97860962566845
+      "public_market": 91.32616487455198,
+      "redraft_market": 91.93548387096774
     },
     "d_avi": 86.1,
     "data_sources": {
@@ -3656,8 +3656,8 @@
       "player_points": 58.1,
       "position_liquidity": 91.2,
       "projection": 96.64363769223104,
-      "public_market": 94.68635939224176,
-      "redraft_market": 97.32620320855615
+      "public_market": 94.67485919098823,
+      "redraft_market": 97.31182795698925
     },
     "d_avi": 82.9,
     "data_sources": {
@@ -3728,8 +3728,8 @@
       "player_points": 44.1,
       "position_liquidity": 91.2,
       "projection": 76.72788267301172,
-      "public_market": 92.48535777947542,
-      "redraft_market": 93.58288770053476
+      "public_market": 92.45775729646698,
+      "redraft_market": 93.54838709677419
     },
     "d_avi": 82.5,
     "data_sources": {
@@ -4324,8 +4324,8 @@
       "player_points": 80.5,
       "position_liquidity": 91.2,
       "projection": 74.8936067420141,
-      "public_market": 90.02886002886004,
-      "redraft_market": 90.9090909090909
+      "public_market": 89.98975934459806,
+      "redraft_market": 90.86021505376344
     },
     "d_avi": 85.8,
     "data_sources": {
@@ -4416,8 +4416,8 @@
       "player_points": 87.3,
       "position_liquidity": 91.2,
       "projection": 68.77992735002732,
-      "public_market": 89.75978270095916,
-      "redraft_market": 90.37433155080214
+      "public_market": 89.7183819764465,
+      "redraft_market": 90.3225806451613
     },
     "d_avi": 81.2,
     "data_sources": {
@@ -4672,8 +4672,8 @@
       "player_points": 44.6,
       "position_liquidity": 91.2,
       "projection": 92.07677465524478,
-      "public_market": 93.19582378405907,
-      "redraft_market": 96.2566844919786
+      "public_market": 93.17972350230416,
+      "redraft_market": 96.23655913978494
     },
     "d_avi": 69.5,
     "data_sources": {
@@ -4744,8 +4744,8 @@
       "player_points": 44.0,
       "position_liquidity": 91.2,
       "projection": 67.80860385835973,
-      "public_market": 88.1588999236058,
-      "redraft_market": 88.77005347593582
+      "public_market": 88.11059907834101,
+      "redraft_market": 88.70967741935483
     },
     "d_avi": 80.8,
     "data_sources": {
@@ -4816,8 +4816,8 @@
       "player_points": 98.1,
       "position_liquidity": 91.2,
       "projection": 43.466273322120806,
-      "public_market": 84.40539852304559,
-      "redraft_market": 82.88770053475936
+      "public_market": 84.33179723502305,
+      "redraft_market": 82.79569892473118
     },
     "d_avi": 88.8,
     "data_sources": {
@@ -5090,10 +5090,29 @@
       "Dalton Kincaid"
     ],
     "avi_id": "AVI-00010236",
-    "c_avi": 58.2,
+    "c_avi": 55.2,
+    "c_avi_availability_adjustment": {
+      "adjusted_c_avi": 55.2,
+      "amount": -3.0,
+      "availability_ceiling": 90.0,
+      "base_c_avi": 58.2,
+      "championship_horizon_end_week": 17,
+      "current_week": 16,
+      "expected_missed_weeks": 0.2,
+      "missed_games_beyond_bye": 1,
+      "ongoing_injury_risk_points": 3.0,
+      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
+      "projection_aware": true,
+      "reason_code": "questionable",
+      "status": "questionable active",
+      "status_source": "sleeper"
+    },
     "canonical_name": "Dalton Kincaid",
     "components": {
       "age_career_horizon": null,
+      "base_c_avi_before_availability_adjustment": 58.2,
+      "c_avi_availability_adjustment": -3.0,
+      "c_avi_availability_ceiling": 90.0,
       "dynasty_market": 91.2621359223301,
       "elite_upside": 34.8,
       "health_outlook": null,
@@ -5102,16 +5121,17 @@
       "long_term_ceiling": 82.5,
       "long_term_security": null,
       "observed_production_component": 55.3,
+      "ongoing_injury_risk_points": 3.0,
       "player_points": 55.3,
       "position_liquidity": 66.2,
       "projection": 67.99974968141271,
       "public_market": 93.70697263901147,
       "redraft_market": 94.31818181818181
     },
-    "d_avi": 80.8,
+    "d_avi": 80.3,
     "data_sources": {
       "dynasty_market": "fantasypros",
-      "injury": "fantasypros",
+      "injury": "sleeper",
       "news": "fantasypros",
       "production": "sleeper",
       "projection": "sleeper",
@@ -5254,10 +5274,29 @@
       "DJ Moore"
     ],
     "avi_id": "AVI-00004983",
-    "c_avi": 70.5,
+    "c_avi": 66.0,
+    "c_avi_availability_adjustment": {
+      "adjusted_c_avi": 66.0,
+      "amount": -4.5,
+      "availability_ceiling": 90.0,
+      "base_c_avi": 70.5,
+      "championship_horizon_end_week": 17,
+      "current_week": 16,
+      "expected_missed_weeks": 0.2,
+      "missed_games_beyond_bye": 2,
+      "ongoing_injury_risk_points": 4.5,
+      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
+      "projection_aware": true,
+      "reason_code": "questionable",
+      "status": "questionable active",
+      "status_source": "sleeper"
+    },
     "canonical_name": "DJ Moore",
     "components": {
       "age_career_horizon": null,
+      "base_c_avi_before_availability_adjustment": 70.5,
+      "c_avi_availability_adjustment": -4.5,
+      "c_avi_availability_ceiling": 90.0,
       "dynasty_market": 82.97872340425532,
       "elite_upside": 68.3,
       "health_outlook": null,
@@ -5266,16 +5305,17 @@
       "long_term_ceiling": 73.7,
       "long_term_security": null,
       "observed_production_component": 67.3,
+      "ongoing_injury_risk_points": 4.5,
       "player_points": 67.3,
       "position_liquidity": 100.0,
       "projection": 58.24375431331954,
       "public_market": 90.1723870166175,
       "redraft_market": 91.97080291970804
     },
-    "d_avi": 83.0,
+    "d_avi": 82.2,
     "data_sources": {
       "dynasty_market": "fantasypros",
-      "injury": "fantasypros",
+      "injury": "sleeper",
       "news": "fantasypros",
       "production": "sleeper",
       "projection": "sleeper",
@@ -5485,8 +5525,8 @@
       "player_points": 74.7,
       "position_liquidity": 91.2,
       "projection": 30.504201680672267,
-      "public_market": 79.00263135557253,
-      "redraft_market": 75.93582887700535
+      "public_market": 78.89912954429084,
+      "redraft_market": 75.80645161290323
     },
     "d_avi": 85.8,
     "data_sources": {
@@ -5557,8 +5597,8 @@
       "player_points": 41.4,
       "position_liquidity": 91.2,
       "projection": 70.68549446368557,
-      "public_market": 88.22086410321705,
-      "redraft_market": 89.83957219251337
+      "public_market": 88.17716333845367,
+      "redraft_market": 89.78494623655914
     },
     "d_avi": 78.4,
     "data_sources": {
@@ -5629,8 +5669,8 @@
       "player_points": 3.5,
       "position_liquidity": 100.0,
       "projection": 62.189095928226365,
-      "public_market": 87.1191178754465,
-      "redraft_market": 88.68613138686132
+      "public_market": 87.41108867836621,
+      "redraft_market": 89.05109489051095
     },
     "d_avi": 74.3,
     "data_sources": {
@@ -5813,8 +5853,8 @@
       "player_points": 56.4,
       "position_liquidity": 100.0,
       "projection": 47.248585231193935,
-      "public_market": 85.89920795154528,
-      "redraft_market": 86.4963503649635
+      "public_market": 85.60723714862557,
+      "redraft_market": 86.13138686131387
     },
     "d_avi": 71.2,
     "data_sources": {
@@ -6049,8 +6089,8 @@
       "player_points": 58.4,
       "position_liquidity": 91.2,
       "projection": 57.169157278434184,
-      "public_market": 85.97147950089126,
-      "redraft_market": 86.63101604278074
+      "public_market": 85.91397849462366,
+      "redraft_market": 86.55913978494624
     },
     "d_avi": 81.0,
     "data_sources": {
@@ -6121,8 +6161,8 @@
       "player_points": 4.3,
       "position_liquidity": 100.0,
       "projection": 35.21739130434783,
-      "public_market": 80.48532380804474,
-      "redraft_market": 79.1970802919708
+      "public_market": 80.19335300512503,
+      "redraft_market": 78.83211678832117
     },
     "d_avi": 75.8,
     "data_sources": {
@@ -6429,8 +6469,8 @@
       "player_points": 8.1,
       "position_liquidity": 66.2,
       "projection": 64.60643091206991,
-      "public_market": 90.20300088261254,
-      "redraft_market": 90.9090909090909
+      "public_market": 89.74845542806709,
+      "redraft_market": 90.3409090909091
     },
     "d_avi": 72.9,
     "data_sources": {
@@ -6501,8 +6541,8 @@
       "player_points": 68.4,
       "position_liquidity": 91.2,
       "projection": 92.65284122991633,
-      "public_market": 90.21475256769375,
-      "redraft_market": 94.11764705882354
+      "public_market": 90.18945212493601,
+      "redraft_market": 94.08602150537635
     },
     "d_avi": 78.3,
     "data_sources": {
@@ -6882,8 +6922,8 @@
       "player_points": 63.4,
       "position_liquidity": 91.2,
       "projection": 40.08403361344538,
-      "public_market": 82.43867243867244,
-      "redraft_market": 81.81818181818181
+      "public_market": 82.36047107014849,
+      "redraft_market": 81.72043010752688
     },
     "d_avi": 80.9,
     "data_sources": {
@@ -7190,8 +7230,8 @@
       "player_points": 35.8,
       "position_liquidity": 91.2,
       "projection": 74.02950688000676,
-      "public_market": 88.23444529326882,
-      "redraft_market": 91.44385026737967
+      "public_market": 88.19764464925754,
+      "redraft_market": 91.39784946236558
     },
     "d_avi": 73.1,
     "data_sources": {
@@ -7262,8 +7302,8 @@
       "player_points": 8.8,
       "position_liquidity": 100.0,
       "projection": 53.40262249827468,
-      "public_market": 84.33064140394472,
-      "redraft_market": 86.13138686131387
+      "public_market": 84.62261220686443,
+      "redraft_market": 86.4963503649635
     },
     "d_avi": 71.9,
     "data_sources": {
@@ -7590,8 +7630,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 57.817088747105025,
-      "public_market": 84.27383074441897,
-      "redraft_market": 86.09625668449198
+      "public_market": 84.21402969790066,
+      "redraft_market": 86.02150537634408
     },
     "d_avi": 65.9,
     "data_sources": {
@@ -7806,8 +7846,8 @@
       "player_points": 76.6,
       "position_liquidity": 91.2,
       "projection": 50.87524194011057,
-      "public_market": 84.00475341651813,
-      "redraft_market": 85.56149732620321
+      "public_market": 83.94265232974911,
+      "redraft_market": 85.48387096774194
     },
     "d_avi": 78.8,
     "data_sources": {
@@ -8062,8 +8102,8 @@
       "player_points": 45.3,
       "position_liquidity": 91.2,
       "projection": 32.52100840336134,
-      "public_market": 74.26194720312367,
-      "redraft_market": 72.19251336898395
+      "public_market": 74.14234511008705,
+      "redraft_market": 72.04301075268818
     },
     "d_avi": 75.4,
     "data_sources": {
@@ -8119,12 +8159,12 @@
       "Kyle Monangai"
     ],
     "avi_id": "AVI-00012534",
-    "c_avi": 45.8,
+    "c_avi": 45.9,
     "c_avi_availability_adjustment": {
-      "adjusted_c_avi": 45.8,
+      "adjusted_c_avi": 45.9,
       "amount": -9.0,
       "availability_ceiling": 50.0,
-      "base_c_avi": 54.8,
+      "base_c_avi": 54.9,
       "championship_horizon_end_week": 17,
       "current_week": 16,
       "expected_missed_weeks": 1.0,
@@ -8139,7 +8179,7 @@
     "canonical_name": "Kyle Monangai",
     "components": {
       "age_career_horizon": null,
-      "base_c_avi_before_availability_adjustment": 54.8,
+      "base_c_avi_before_availability_adjustment": 54.9,
       "c_avi_availability_adjustment": -9.0,
       "c_avi_availability_ceiling": 50.0,
       "dynasty_market": 78.57142857142857,
@@ -8154,8 +8194,8 @@
       "player_points": 48.8,
       "position_liquidity": 91.2,
       "projection": 47.8905539937858,
-      "public_market": 78.60198624904507,
-      "redraft_market": 78.6096256684492
+      "public_market": 78.94009216589862,
+      "redraft_market": 79.03225806451613
     },
     "d_avi": 74.3,
     "data_sources": {
@@ -8519,7 +8559,7 @@
       "Josh Jacobs"
     ],
     "avi_id": "AVI-00005850",
-    "c_avi": 61.3,
+    "c_avi": 61.2,
     "canonical_name": "Josh Jacobs",
     "components": {
       "age_career_horizon": null,
@@ -8534,8 +8574,8 @@
       "player_points": 65.1,
       "position_liquidity": 91.2,
       "projection": 41.09243697478992,
-      "public_market": 74.91044902809608,
-      "redraft_market": 73.79679144385027
+      "public_market": 74.79774705581158,
+      "redraft_market": 73.65591397849462
     },
     "d_avi": 77.1,
     "data_sources": {
@@ -8770,8 +8810,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 56.449360915764075,
-      "public_market": 85.35014005602241,
-      "redraft_market": 88.23529411764706
+      "public_market": 85.29953917050692,
+      "redraft_market": 88.17204301075269
     },
     "d_avi": 63.9,
     "data_sources": {
@@ -9064,7 +9104,7 @@
       "Emmett Johnson"
     ],
     "avi_id": "AVI-00013337",
-    "c_avi": 48.7,
+    "c_avi": 48.6,
     "canonical_name": "Emmett Johnson",
     "components": {
       "age_career_horizon": null,
@@ -9079,8 +9119,8 @@
       "player_points": 39.1,
       "position_liquidity": 91.2,
       "projection": 31.76470588235294,
-      "public_market": 72.93014175367118,
-      "redraft_market": 71.12299465240642
+      "public_market": 72.80593958013314,
+      "redraft_market": 70.96774193548387
     },
     "d_avi": 75.2,
     "data_sources": {
@@ -9643,8 +9683,8 @@
       "player_points": 65.9,
       "position_liquidity": 91.2,
       "projection": 55.5858347650954,
-      "public_market": 84.17706476530006,
-      "redraft_market": 87.16577540106952
+      "public_market": 84.12186379928315,
+      "redraft_market": 87.09677419354838
     },
     "d_avi": 74.3,
     "data_sources": {
@@ -10023,8 +10063,8 @@
       "player_points": 16.4,
       "position_liquidity": 91.2,
       "projection": 72.95038604734025,
-      "public_market": 84.93591375944318,
-      "redraft_market": 89.3048128342246
+      "public_market": 84.8899129544291,
+      "redraft_market": 89.24731182795699
     },
     "d_avi": 60.3,
     "data_sources": {
@@ -10167,8 +10207,8 @@
       "player_points": 53.0,
       "position_liquidity": 91.2,
       "projection": 41.596638655462186,
-      "public_market": 81.76895000424413,
-      "redraft_market": 83.9572192513369
+      "public_market": 81.699948796723,
+      "redraft_market": 83.87096774193549
     },
     "d_avi": 71.7,
     "data_sources": {
@@ -10691,8 +10731,8 @@
       "player_points": 42.6,
       "position_liquidity": 91.2,
       "projection": 23.949579831932773,
-      "public_market": 71.70868347338936,
-      "redraft_market": 70.58823529411765
+      "public_market": 71.58218125960062,
+      "redraft_market": 70.43010752688173
     },
     "d_avi": 71.9,
     "data_sources": {
@@ -10835,8 +10875,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 52.24296977145152,
-      "public_market": 81.6721840251252,
-      "redraft_market": 85.02673796791444
+      "public_market": 81.60778289810548,
+      "redraft_market": 84.94623655913979
     },
     "d_avi": 63.7,
     "data_sources": {
@@ -11051,8 +11091,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 37.05882352941176,
-      "public_market": 74.17876241405654,
-      "redraft_market": 74.8663101604278
+      "public_market": 73.6405529953917,
+      "redraft_market": 74.19354838709677
     },
     "d_avi": 64.8,
     "data_sources": {
@@ -11195,8 +11235,8 @@
       "player_points": 27.8,
       "position_liquidity": 91.2,
       "projection": 35.042016806722685,
-      "public_market": 76.15906968848145,
-      "redraft_market": 77.54010695187166
+      "public_market": 76.06246799795187,
+      "redraft_market": 77.41935483870968
     },
     "d_avi": 68.4,
     "data_sources": {
@@ -11339,8 +11379,8 @@
       "player_points": 35.5,
       "position_liquidity": 91.2,
       "projection": 38.57142857142858,
-      "public_market": 77.55283931754519,
-      "redraft_market": 79.67914438502673
+      "public_market": 77.46543778801843,
+      "redraft_market": 79.56989247311827
     },
     "d_avi": 67.0,
     "data_sources": {
@@ -12064,7 +12104,7 @@
       "Dalton Schultz"
     ],
     "avi_id": "AVI-00005001",
-    "c_avi": 37.2,
+    "c_avi": 37.3,
     "canonical_name": "Dalton Schultz",
     "components": {
       "age_career_horizon": null,
@@ -12079,8 +12119,8 @@
       "player_points": 16.7,
       "position_liquidity": 66.2,
       "projection": 53.5016156926998,
-      "public_market": 86.25330979699913,
-      "redraft_market": 90.3409090909091
+      "public_market": 86.70785525154457,
+      "redraft_market": 90.9090909090909
     },
     "d_avi": 63.3,
     "data_sources": {
@@ -12243,8 +12283,8 @@
       "player_points": 4.1,
       "position_liquidity": 91.2,
       "projection": 46.05570435144953,
-      "public_market": 79.59511077158136,
-      "redraft_market": 83.42245989304813
+      "public_market": 79.52380952380953,
+      "redraft_market": 83.33333333333333
     },
     "d_avi": 57.5,
     "data_sources": {
@@ -12551,8 +12591,8 @@
       "player_points": 11.9,
       "position_liquidity": 91.2,
       "projection": 36.05042016806723,
-      "public_market": 73.6541889483066,
-      "redraft_market": 75.40106951871658
+      "public_market": 73.5483870967742,
+      "redraft_market": 75.26881720430107
     },
     "d_avi": 63.0,
     "data_sources": {
@@ -12623,8 +12663,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 47.06296029011676,
-      "public_market": 77.29734317969613,
-      "redraft_market": 80.74866310160428
+      "public_market": 77.21454173067076,
+      "redraft_market": 80.64516129032258
     },
     "d_avi": 60.3,
     "data_sources": {
@@ -12680,29 +12720,29 @@
       "Pat Freiermuth"
     ],
     "avi_id": "AVI-00007600",
-    "c_avi": 55.3,
+    "c_avi": 50.0,
     "c_avi_availability_adjustment": {
-      "adjusted_c_avi": 55.3,
-      "amount": -1.5,
-      "availability_ceiling": 90.0,
+      "adjusted_c_avi": 50.0,
+      "amount": -6.8,
+      "availability_ceiling": 50.0,
       "base_c_avi": 56.8,
       "championship_horizon_end_week": 17,
       "current_week": 16,
-      "expected_missed_weeks": 0.2,
+      "expected_missed_weeks": 1.0,
       "missed_games_beyond_bye": 0,
-      "ongoing_injury_risk_points": 1.5,
+      "ongoing_injury_risk_points": 3.0,
       "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
       "projection_aware": true,
-      "reason_code": "questionable",
-      "status": "questionable active",
+      "reason_code": "out",
+      "status": "out active",
       "status_source": "sleeper"
     },
     "canonical_name": "Pat Freiermuth",
     "components": {
       "age_career_horizon": null,
       "base_c_avi_before_availability_adjustment": 56.8,
-      "c_avi_availability_adjustment": -1.5,
-      "c_avi_availability_ceiling": 90.0,
+      "c_avi_availability_adjustment": -6.8,
+      "c_avi_availability_ceiling": 50.0,
       "dynasty_market": 70.87378640776699,
       "elite_upside": 23.9,
       "health_outlook": null,
@@ -12711,14 +12751,14 @@
       "long_term_ceiling": 59.9,
       "long_term_security": null,
       "observed_production_component": 62.4,
-      "ongoing_injury_risk_points": 1.5,
+      "ongoing_injury_risk_points": 3.0,
       "player_points": 62.4,
       "position_liquidity": 66.2,
       "projection": 41.625,
       "public_market": 82.35657546337158,
       "redraft_market": 85.22727272727273
     },
-    "d_avi": 66.6,
+    "d_avi": 65.7,
     "data_sources": {
       "dynasty_market": "fantasypros",
       "injury": "sleeper",
@@ -12971,8 +13011,8 @@
       "player_points": 9.8,
       "position_liquidity": 91.2,
       "projection": 35.54621848739496,
-      "public_market": 75.47576606400136,
-      "redraft_market": 78.07486631016043
+      "public_market": 75.38146441372248,
+      "redraft_market": 77.95698924731182
     },
     "d_avi": 61.2,
     "data_sources": {
@@ -13115,8 +13155,8 @@
       "player_points": 44.7,
       "position_liquidity": 100.0,
       "projection": 37.08074534161491,
-      "public_market": 75.40611896257184,
-      "redraft_market": 78.83211678832117
+      "public_market": 75.69808976549155,
+      "redraft_market": 79.1970802919708
     },
     "d_avi": 65.6,
     "data_sources": {
@@ -13187,8 +13227,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 48.502553015456996,
-      "public_market": 79.81580510992276,
-      "redraft_market": 84.49197860962566
+      "public_market": 79.74910394265234,
+      "redraft_market": 84.40860215053763
     },
     "d_avi": 59.7,
     "data_sources": {
@@ -13259,8 +13299,8 @@
       "player_points": 1.8,
       "position_liquidity": 91.2,
       "projection": 34.53781512605042,
-      "public_market": 67.0783464901112,
-      "redraft_market": 67.37967914438502
+      "public_market": 67.36815156169995,
+      "redraft_market": 67.74193548387096
     },
     "d_avi": 61.3,
     "data_sources": {
@@ -13331,8 +13371,8 @@
       "player_points": 26.3,
       "position_liquidity": 91.2,
       "projection": 13.865546218487394,
-      "public_market": 62.31049995755878,
-      "redraft_market": 60.42780748663102
+      "public_market": 62.14029697900666,
+      "redraft_market": 60.215053763440864
     },
     "d_avi": 65.2,
     "data_sources": {
@@ -13403,8 +13443,8 @@
       "player_points": 43.5,
       "position_liquidity": 91.2,
       "projection": 40.588235294117645,
-      "public_market": 75.85519056107292,
-      "redraft_market": 79.14438502673796
+      "public_market": 75.33538146441373,
+      "redraft_market": 78.49462365591398
     },
     "d_avi": 64.0,
     "data_sources": {
@@ -13783,8 +13823,8 @@
       "player_points": 2.0,
       "position_liquidity": 91.2,
       "projection": 39.075630252100844,
-      "public_market": 76.55207537560479,
-      "redraft_market": 80.21390374331551
+      "public_market": 76.46697388632873,
+      "redraft_market": 80.10752688172043
     },
     "d_avi": 59.1,
     "data_sources": {
@@ -14143,8 +14183,8 @@
       "player_points": 0.7,
       "position_liquidity": 91.2,
       "projection": 51.41537606778249,
-      "public_market": 77.46965452847806,
-      "redraft_market": 82.3529411764706
+      "public_market": 77.39375320020483,
+      "redraft_market": 82.25806451612904
     },
     "d_avi": 57.1,
     "data_sources": {
@@ -14399,8 +14439,8 @@
       "player_points": 1.7,
       "position_liquidity": 91.2,
       "projection": 39.57983193277311,
-      "public_market": 73.66777013835838,
-      "redraft_market": 77.00534759358288
+      "public_market": 73.56886840757808,
+      "redraft_market": 76.88172043010752
     },
     "d_avi": 58.5,
     "data_sources": {
@@ -14649,14 +14689,14 @@
       "health_outlook": null,
       "injury_rebound_credit": 0.0,
       "league_context": 91.2,
-      "long_term_ceiling": 46.3,
+      "long_term_ceiling": 46.2,
       "long_term_security": null,
       "observed_production_component": 0.0,
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 16.638655462184875,
-      "public_market": 64.1711229946524,
-      "redraft_market": 64.1711229946524
+      "public_market": 63.97849462365591,
+      "redraft_market": 63.97849462365591
     },
     "d_avi": 52.7,
     "data_sources": {
@@ -14819,8 +14859,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 38.0672268907563,
-      "public_market": 72.92250233426705,
-      "redraft_market": 76.47058823529412
+      "public_market": 72.82130056323605,
+      "redraft_market": 76.34408602150538
     },
     "d_avi": 53.7,
     "data_sources": {
@@ -15179,8 +15219,8 @@
       "player_points": 6.4,
       "position_liquidity": 91.2,
       "projection": 34.03361344537815,
-      "public_market": 69.23096511331806,
-      "redraft_market": 71.65775401069519
+      "public_market": 69.10906298003073,
+      "redraft_market": 71.50537634408602
     },
     "d_avi": 58.4,
     "data_sources": {
@@ -15668,7 +15708,7 @@
       "Keaton Mitchell"
     ],
     "avi_id": "AVI-00009511",
-    "c_avi": 18.1,
+    "c_avi": 18.2,
     "canonical_name": "Keaton Mitchell",
     "components": {
       "age_career_horizon": null,
@@ -15683,8 +15723,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 36.554621848739494,
-      "public_market": 70.7350819115525,
-      "redraft_market": 74.33155080213903
+      "public_market": 71.05478750640042,
+      "redraft_market": 74.73118279569893
     },
     "d_avi": 55.2,
     "data_sources": {
@@ -15899,8 +15939,8 @@
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 32.981366459627324,
-      "public_market": 68.66128280788944,
-      "redraft_market": 72.26277372262774
+      "public_market": 68.36931200496973,
+      "redraft_market": 71.89781021897811
     },
     "d_avi": 55.6,
     "data_sources": {
@@ -15971,8 +16011,8 @@
       "player_points": 5.9,
       "position_liquidity": 100.0,
       "projection": 17.70186335403727,
-      "public_market": 64.33607703059482,
-      "redraft_market": 66.05839416058394
+      "public_market": 64.04410622767512,
+      "redraft_market": 65.69343065693431
     },
     "d_avi": 57.0,
     "data_sources": {
@@ -16043,8 +16083,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 37.56302521008403,
-      "public_market": 67.1538918597742,
-      "redraft_market": 70.05347593582887
+      "public_market": 67.02508960573476,
+      "redraft_market": 69.89247311827957
     },
     "d_avi": 54.9,
     "data_sources": {
@@ -16279,8 +16319,8 @@
       "player_points": 12.8,
       "position_liquidity": 100.0,
       "projection": 17.32919254658385,
-      "public_market": 63.8313402702283,
-      "redraft_market": 65.69343065693431
+      "public_market": 63.539369467308596,
+      "redraft_market": 65.32846715328468
     },
     "d_avi": 55.6,
     "data_sources": {
@@ -16587,8 +16627,8 @@
       "player_points": 3.4,
       "position_liquidity": 91.2,
       "projection": 29.495798319327733,
-      "public_market": 69.13419913419914,
-      "redraft_market": 72.72727272727273
+      "public_market": 69.0168970814132,
+      "redraft_market": 72.58064516129032
     },
     "d_avi": 54.6,
     "data_sources": {
@@ -16679,8 +16719,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 19.915966386554622,
-      "public_market": 61.90985485103133,
-      "redraft_market": 63.101604278074866
+      "public_market": 61.321044546851006,
+      "redraft_market": 62.365591397849464
     },
     "d_avi": 53.7,
     "data_sources": {
@@ -17203,8 +17243,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 31.76470588235294,
-      "public_market": 69.24454630336984,
-      "redraft_market": 73.2620320855615
+      "public_market": 69.12954429083462,
+      "redraft_market": 73.11827956989248
     },
     "d_avi": 53.1,
     "data_sources": {
@@ -17275,8 +17315,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 30.0,
-      "public_market": 64.2695866225278,
-      "redraft_market": 66.84491978609626
+      "public_market": 64.12698412698414,
+      "redraft_market": 66.66666666666667
     },
     "d_avi": 53.2,
     "data_sources": {
@@ -17563,8 +17603,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 44.36573191978911,
-      "public_market": 74.70927765045413,
-      "redraft_market": 81.28342245989305
+      "public_market": 74.62877624167947,
+      "redraft_market": 81.18279569892474
     },
     "d_avi": 50.7,
     "data_sources": {
@@ -18035,8 +18075,8 @@
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 30.74534161490683,
-      "public_market": 61.943624786457534,
-      "redraft_market": 65.32846715328468
+      "public_market": 61.65165398353781,
+      "redraft_market": 64.96350364963503
     },
     "d_avi": 51.3,
     "data_sources": {
@@ -18092,7 +18132,7 @@
       "Emanuel Wilson"
     ],
     "avi_id": "AVI-00011435",
-    "c_avi": 37.7,
+    "c_avi": 37.6,
     "canonical_name": "Emanuel Wilson",
     "components": {
       "age_career_horizon": null,
@@ -18107,8 +18147,8 @@
       "player_points": 27.7,
       "position_liquidity": 91.2,
       "projection": 26.974789915966383,
-      "public_market": 59.515321280027166,
-      "redraft_market": 61.49732620320856
+      "public_market": 59.349718381976444,
+      "redraft_market": 61.29032258064516
     },
     "d_avi": 55.1,
     "data_sources": {
@@ -18199,8 +18239,8 @@
       "player_points": 0.4,
       "position_liquidity": 91.2,
       "projection": 28.487394957983195,
-      "public_market": 65.34589593413122,
-      "redraft_market": 68.98395721925134
+      "public_market": 65.21249359959037,
+      "redraft_market": 68.81720430107526
     },
     "d_avi": 50.2,
     "data_sources": {
@@ -18271,8 +18311,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 21.428571428571427,
-      "public_market": 56.679399032340214,
-      "redraft_market": 57.75401069518717
+      "public_market": 56.49769585253456,
+      "redraft_market": 57.526881720430104
     },
     "d_avi": 51.7,
     "data_sources": {
@@ -18743,8 +18783,8 @@
       "player_points": 25.8,
       "position_liquidity": 91.2,
       "projection": 33.02521008403362,
-      "public_market": 62.46159069688482,
-      "redraft_market": 65.77540106951872
+      "public_market": 62.74449564772146,
+      "redraft_market": 66.12903225806451
     },
     "d_avi": 53.0,
     "data_sources": {
@@ -19088,7 +19128,7 @@
       "Drew Allar"
     ],
     "avi_id": "AVI-00013289",
-    "c_avi": 18.2,
+    "c_avi": 18.3,
     "canonical_name": "Drew Allar",
     "components": {
       "age_career_horizon": null,
@@ -19103,10 +19143,10 @@
       "player_points": 0.0,
       "position_liquidity": 60.0,
       "projection": 16.31578947368421,
-      "public_market": 54.02772840383932,
-      "redraft_market": 52.58620689655172
+      "public_market": 54.71738357625311,
+      "redraft_market": 53.44827586206897
     },
-    "d_avi": 51.5,
+    "d_avi": 51.6,
     "data_sources": {
       "dynasty_market": "fantasypros",
       "injury": "fantasypros",
@@ -19229,87 +19269,15 @@
   {
     "active": true,
     "aliases": [
-      "Samaje Perine"
-    ],
-    "avi_id": "AVI-00004147",
-    "c_avi": 18.7,
-    "canonical_name": "Samaje Perine",
-    "components": {
-      "age_career_horizon": null,
-      "dynasty_market": 46.82539682539682,
-      "elite_upside": 0.0,
-      "health_outlook": null,
-      "injury_rebound_credit": 0.0,
-      "league_context": 91.2,
-      "long_term_ceiling": 41.8,
-      "long_term_security": null,
-      "observed_production_component": 2.6,
-      "player_points": 2.6,
-      "position_liquidity": 91.2,
-      "projection": 33.529411764705884,
-      "public_market": 58.99074781427723,
-      "redraft_market": 62.032085561497325
-    },
-    "d_avi": 49.1,
-    "data_sources": {
-      "dynasty_market": "fantasypros",
-      "injury": "fantasypros",
-      "news": "fantasypros",
-      "production": "sleeper",
-      "projection": "sleeper",
-      "redraft_market": "fantasypros"
-    },
-    "in_season_player_points": {
-      "completed_through_week": 15,
-      "component_score": 2.6,
-      "games": 14,
-      "injury_rebound_credit": 0.0,
-      "observed_component_score": 2.6,
-      "ppr_points_per_game": 6.52,
-      "season_points": 91.3,
-      "source": "sleeper",
-      "weekly_ceiling_component": 0.0,
-      "weekly_ceiling_points": 15.8
-    },
-    "match": {
-      "confidence": "verified",
-      "method": "exact_name_position_unique"
-    },
-    "methodology_status": "active_2026_3_in_season",
-    "nfl_team": "CIN",
-    "normalized_name": "samaje perine",
-    "position": "RB",
-    "projection": {
-      "component_score": 33.529411764705884,
-      "percentile": 55.88235294117647,
-      "position_rank": 53,
-      "raw_points": 69.8,
-      "source": "sleeper"
-    },
-    "season_phase": "regular_season",
-    "source_ids": {
-      "espn_id": 3116389,
-      "fantasy_data_id": 18993,
-      "fantasypros_id": "16423",
-      "nfl_id": "2558138",
-      "rotowire_id": 11698,
-      "sleeper_id": "4147",
-      "sportradar_id": "e601812f-ce24-4e99-bee0-e33c1e9014e4",
-      "sportsdata_player_id": "e601812f-ce24-4e99-bee0-e33c1e9014e4"
-    }
-  },
-  {
-    "active": true,
-    "aliases": [
       "Xavier Legette"
     ],
     "avi_id": "AVI-00011626",
     "c_avi": 0.0,
     "c_avi_availability_adjustment": {
       "adjusted_c_avi": 0.0,
-      "amount": -19.0,
+      "amount": -19.1,
       "availability_ceiling": 0.0,
-      "base_c_avi": 19.0,
+      "base_c_avi": 19.1,
       "championship_horizon_end_week": 17,
       "current_week": 16,
       "expected_missed_weeks": 2.0,
@@ -19324,8 +19292,8 @@
     "canonical_name": "Xavier Legette",
     "components": {
       "age_career_horizon": null,
-      "base_c_avi_before_availability_adjustment": 19.0,
-      "c_avi_availability_adjustment": -19.0,
+      "base_c_avi_before_availability_adjustment": 19.1,
+      "c_avi_availability_adjustment": -19.1,
       "c_avi_availability_ceiling": 0.0,
       "dynasty_market": 46.276595744680854,
       "elite_upside": 0.0,
@@ -19339,8 +19307,8 @@
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 21.428571428571427,
-      "public_market": 61.2261220686442,
-      "redraft_market": 64.96350364963503
+      "public_market": 62.10203447740333,
+      "redraft_market": 66.05839416058394
     },
     "d_avi": 46.7,
     "data_sources": {
@@ -19388,6 +19356,78 @@
       "sleeper_id": "11626",
       "sportradar_id": "0bb0c37c-e76b-4529-92b0-b026be4f7d6c",
       "sportsdata_player_id": "0bb0c37c-e76b-4529-92b0-b026be4f7d6c"
+    }
+  },
+  {
+    "active": true,
+    "aliases": [
+      "Samaje Perine"
+    ],
+    "avi_id": "AVI-00004147",
+    "c_avi": 18.7,
+    "canonical_name": "Samaje Perine",
+    "components": {
+      "age_career_horizon": null,
+      "dynasty_market": 46.82539682539682,
+      "elite_upside": 0.0,
+      "health_outlook": null,
+      "injury_rebound_credit": 0.0,
+      "league_context": 91.2,
+      "long_term_ceiling": 41.8,
+      "long_term_security": null,
+      "observed_production_component": 2.6,
+      "player_points": 2.6,
+      "position_liquidity": 91.2,
+      "projection": 33.529411764705884,
+      "public_market": 58.82744495647722,
+      "redraft_market": 61.82795698924731
+    },
+    "d_avi": 49.1,
+    "data_sources": {
+      "dynasty_market": "fantasypros",
+      "injury": "fantasypros",
+      "news": "fantasypros",
+      "production": "sleeper",
+      "projection": "sleeper",
+      "redraft_market": "fantasypros"
+    },
+    "in_season_player_points": {
+      "completed_through_week": 15,
+      "component_score": 2.6,
+      "games": 14,
+      "injury_rebound_credit": 0.0,
+      "observed_component_score": 2.6,
+      "ppr_points_per_game": 6.52,
+      "season_points": 91.3,
+      "source": "sleeper",
+      "weekly_ceiling_component": 0.0,
+      "weekly_ceiling_points": 15.8
+    },
+    "match": {
+      "confidence": "verified",
+      "method": "exact_name_position_unique"
+    },
+    "methodology_status": "active_2026_3_in_season",
+    "nfl_team": "CIN",
+    "normalized_name": "samaje perine",
+    "position": "RB",
+    "projection": {
+      "component_score": 33.529411764705884,
+      "percentile": 55.88235294117647,
+      "position_rank": 53,
+      "raw_points": 69.8,
+      "source": "sleeper"
+    },
+    "season_phase": "regular_season",
+    "source_ids": {
+      "espn_id": 3116389,
+      "fantasy_data_id": 18993,
+      "fantasypros_id": "16423",
+      "nfl_id": "2558138",
+      "rotowire_id": 11698,
+      "sleeper_id": "4147",
+      "sportradar_id": "e601812f-ce24-4e99-bee0-e33c1e9014e4",
+      "sportsdata_player_id": "e601812f-ce24-4e99-bee0-e33c1e9014e4"
     }
   },
   {
@@ -19537,78 +19577,6 @@
   {
     "active": true,
     "aliases": [
-      "Cooper Kupp"
-    ],
-    "avi_id": "AVI-00004039",
-    "c_avi": 20.8,
-    "canonical_name": "Cooper Kupp",
-    "components": {
-      "age_career_horizon": null,
-      "dynasty_market": 43.61702127659574,
-      "elite_upside": 0.0,
-      "health_outlook": null,
-      "injury_rebound_credit": 0.0,
-      "league_context": 100.0,
-      "long_term_ceiling": 38.1,
-      "long_term_security": null,
-      "observed_production_component": 5.3,
-      "player_points": 5.3,
-      "position_liquidity": 100.0,
-      "projection": 28.88198757763975,
-      "public_market": 66.24165243050165,
-      "redraft_market": 71.89781021897811
-    },
-    "d_avi": 48.8,
-    "data_sources": {
-      "dynasty_market": "fantasypros",
-      "injury": "fantasypros",
-      "news": "fantasypros",
-      "production": "sleeper",
-      "projection": "sleeper",
-      "redraft_market": "fantasypros"
-    },
-    "in_season_player_points": {
-      "completed_through_week": 15,
-      "component_score": 5.3,
-      "games": 14,
-      "injury_rebound_credit": 0.0,
-      "observed_component_score": 5.3,
-      "ppr_points_per_game": 7.71,
-      "season_points": 108.0,
-      "source": "sleeper",
-      "weekly_ceiling_component": 0.0,
-      "weekly_ceiling_points": 16.6
-    },
-    "match": {
-      "confidence": "verified",
-      "method": "exact_name_position_unique"
-    },
-    "methodology_status": "active_2026_3_in_season",
-    "nfl_team": "SEA",
-    "normalized_name": "cooper kupp",
-    "position": "WR",
-    "projection": {
-      "component_score": 28.88198757763975,
-      "percentile": 48.13664596273292,
-      "position_rank": 84,
-      "raw_points": 86.4,
-      "source": "sleeper"
-    },
-    "season_phase": "regular_season",
-    "source_ids": {
-      "espn_id": 2977187,
-      "fantasy_data_id": 18882,
-      "fantasypros_id": "16433",
-      "nfl_id": "2557898",
-      "rotowire_id": 11863,
-      "sleeper_id": "4039",
-      "sportradar_id": "2806e915-c46f-492f-8a29-71d3a85e5620",
-      "sportsdata_player_id": "2806e915-c46f-492f-8a29-71d3a85e5620"
-    }
-  },
-  {
-    "active": true,
-    "aliases": [
       "Ray Davis"
     ],
     "avi_id": "AVI-00011575",
@@ -19627,8 +19595,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 31.008403361344538,
-      "public_market": 64.8213224683813,
-      "redraft_market": 69.5187165775401
+      "public_market": 64.69022017409115,
+      "redraft_market": 69.35483870967742
     },
     "d_avi": 48.3,
     "data_sources": {
@@ -19684,7 +19652,7 @@
       "Roman Wilson"
     ],
     "avi_id": "AVI-00011630",
-    "c_avi": 13.6,
+    "c_avi": 13.7,
     "canonical_name": "Roman Wilson",
     "components": {
       "age_career_horizon": null,
@@ -19699,10 +19667,10 @@
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 6.894409937888198,
-      "public_market": 52.12300046591086,
-      "redraft_market": 52.91970802919708
+      "public_market": 52.41497126883057,
+      "redraft_market": 53.284671532846716
     },
-    "d_avi": 50.2,
+    "d_avi": 50.3,
     "data_sources": {
       "dynasty_market": "fantasypros",
       "injury": "fantasypros",
@@ -19845,6 +19813,78 @@
   {
     "active": true,
     "aliases": [
+      "Cooper Kupp"
+    ],
+    "avi_id": "AVI-00004039",
+    "c_avi": 20.8,
+    "canonical_name": "Cooper Kupp",
+    "components": {
+      "age_career_horizon": null,
+      "dynasty_market": 43.61702127659574,
+      "elite_upside": 0.0,
+      "health_outlook": null,
+      "injury_rebound_credit": 0.0,
+      "league_context": 100.0,
+      "long_term_ceiling": 38.1,
+      "long_term_security": null,
+      "observed_production_component": 5.3,
+      "player_points": 5.3,
+      "position_liquidity": 100.0,
+      "projection": 28.88198757763975,
+      "public_market": 65.94968162758192,
+      "redraft_market": 71.53284671532846
+    },
+    "d_avi": 48.8,
+    "data_sources": {
+      "dynasty_market": "fantasypros",
+      "injury": "fantasypros",
+      "news": "fantasypros",
+      "production": "sleeper",
+      "projection": "sleeper",
+      "redraft_market": "fantasypros"
+    },
+    "in_season_player_points": {
+      "completed_through_week": 15,
+      "component_score": 5.3,
+      "games": 14,
+      "injury_rebound_credit": 0.0,
+      "observed_component_score": 5.3,
+      "ppr_points_per_game": 7.71,
+      "season_points": 108.0,
+      "source": "sleeper",
+      "weekly_ceiling_component": 0.0,
+      "weekly_ceiling_points": 16.6
+    },
+    "match": {
+      "confidence": "verified",
+      "method": "exact_name_position_unique"
+    },
+    "methodology_status": "active_2026_3_in_season",
+    "nfl_team": "SEA",
+    "normalized_name": "cooper kupp",
+    "position": "WR",
+    "projection": {
+      "component_score": 28.88198757763975,
+      "percentile": 48.13664596273292,
+      "position_rank": 84,
+      "raw_points": 86.4,
+      "source": "sleeper"
+    },
+    "season_phase": "regular_season",
+    "source_ids": {
+      "espn_id": 2977187,
+      "fantasy_data_id": 18882,
+      "fantasypros_id": "16433",
+      "nfl_id": "2557898",
+      "rotowire_id": 11863,
+      "sleeper_id": "4039",
+      "sportradar_id": "2806e915-c46f-492f-8a29-71d3a85e5620",
+      "sportsdata_player_id": "2806e915-c46f-492f-8a29-71d3a85e5620"
+    }
+  },
+  {
+    "active": true,
+    "aliases": [
       "Kaytron Allen"
     ],
     "avi_id": "AVI-00013405",
@@ -19863,8 +19903,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 22.941176470588236,
-      "public_market": 62.57193786605552,
-      "redraft_market": 66.31016042780749
+      "public_market": 61.99692780337942,
+      "redraft_market": 65.59139784946237
     },
     "d_avi": 48.8,
     "data_sources": {
@@ -20232,9 +20272,9 @@
     "c_avi": 0.0,
     "c_avi_availability_adjustment": {
       "adjusted_c_avi": 0.0,
-      "amount": -15.3,
+      "amount": -15.4,
       "availability_ceiling": 0.0,
-      "base_c_avi": 15.3,
+      "base_c_avi": 15.4,
       "championship_horizon_end_week": 17,
       "current_week": 16,
       "expected_missed_weeks": 2.0,
@@ -20249,8 +20289,8 @@
     "canonical_name": "Joe Milton",
     "components": {
       "age_career_horizon": null,
-      "base_c_avi_before_availability_adjustment": 15.3,
-      "c_avi_availability_adjustment": -15.3,
+      "base_c_avi_before_availability_adjustment": 15.4,
+      "c_avi_availability_adjustment": -15.4,
       "c_avi_availability_ceiling": 0.0,
       "dynasty_market": 58.76288659793814,
       "elite_upside": 47.8,
@@ -20264,8 +20304,8 @@
       "player_points": 0.0,
       "position_liquidity": 60.0,
       "projection": 4.7368421052631575,
-      "public_market": 56.580163526484185,
-      "redraft_market": 56.03448275862069
+      "public_market": 57.95947387131177,
+      "redraft_market": 57.758620689655174
     },
     "d_avi": 47.5,
     "data_sources": {
@@ -20390,6 +20430,78 @@
   {
     "active": true,
     "aliases": [
+      "Jahdae Walker"
+    ],
+    "avi_id": "AVI-00013079",
+    "c_avi": 13.3,
+    "canonical_name": "Jahdae Walker",
+    "components": {
+      "age_career_horizon": null,
+      "dynasty_market": null,
+      "elite_upside": 0.0,
+      "health_outlook": null,
+      "injury_rebound_credit": 0.0,
+      "league_context": 100.0,
+      "long_term_ceiling": 31.5,
+      "long_term_security": null,
+      "observed_production_component": 0.0,
+      "player_points": 0.0,
+      "position_liquidity": 100.0,
+      "projection": 6.149068322981366,
+      "public_market": 46.715328467153284,
+      "redraft_market": 46.715328467153284
+    },
+    "d_avi": 51.6,
+    "data_sources": {
+      "dynasty_market": "fantasypros",
+      "injury": "fantasypros",
+      "news": "fantasypros",
+      "production": "mixed_sleeper_fantasypros",
+      "projection": "sleeper",
+      "redraft_market": "fantasypros"
+    },
+    "in_season_player_points": {
+      "completed_through_week": 15,
+      "component_score": 0.0,
+      "games": 14,
+      "injury_rebound_credit": 0.0,
+      "observed_component_score": 0.0,
+      "ppr_points_per_game": 0.86,
+      "season_points": 12.0,
+      "source": "mixed_sleeper_fantasypros",
+      "weekly_ceiling_component": 0.0,
+      "weekly_ceiling_points": 7.1
+    },
+    "match": {
+      "confidence": "verified",
+      "method": "exact_name_position_unique"
+    },
+    "methodology_status": "active_2026_3_in_season",
+    "nfl_team": "CHI",
+    "normalized_name": "jahdae walker",
+    "position": "WR",
+    "projection": {
+      "component_score": 6.149068322981366,
+      "percentile": 10.248447204968944,
+      "position_rank": 145,
+      "raw_points": 25.9,
+      "source": "sleeper"
+    },
+    "season_phase": "regular_season",
+    "source_ids": {
+      "espn_id": null,
+      "fantasy_data_id": 26476,
+      "fantasypros_id": "27810",
+      "nfl_id": "2574021",
+      "rotowire_id": 18938,
+      "sleeper_id": "13079",
+      "sportradar_id": "46352a70-25f5-11f0-83f2-77ca9eeac893",
+      "sportsdata_player_id": "46352a70-25f5-11f0-83f2-77ca9eeac893"
+    }
+  },
+  {
+    "active": true,
+    "aliases": [
       "Raheim Sanders"
     ],
     "avi_id": "AVI-00012472",
@@ -20408,8 +20520,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 2.7731092436974785,
-      "public_market": 45.93582887700535,
-      "redraft_market": 44.919786096256686
+      "public_market": 44.83870967741935,
+      "redraft_market": 43.54838709677419
     },
     "d_avi": 49.5,
     "data_sources": {
@@ -20606,28 +20718,28 @@
   {
     "active": true,
     "aliases": [
-      "Jahdae Walker"
+      "Spencer Rattler"
     ],
-    "avi_id": "AVI-00013079",
-    "c_avi": 13.2,
-    "canonical_name": "Jahdae Walker",
+    "avi_id": "AVI-00011562",
+    "c_avi": 19.1,
+    "canonical_name": "Spencer Rattler",
     "components": {
       "age_career_horizon": null,
-      "dynasty_market": null,
-      "elite_upside": 0.0,
+      "dynasty_market": 56.70103092783505,
+      "elite_upside": 60.9,
       "health_outlook": null,
       "injury_rebound_credit": 0.0,
-      "league_context": 100.0,
-      "long_term_ceiling": 31.3,
+      "league_context": 60.0,
+      "long_term_ceiling": 38.4,
       "long_term_security": null,
-      "observed_production_component": 0.0,
-      "player_points": 0.0,
-      "position_liquidity": 100.0,
-      "projection": 6.149068322981366,
-      "public_market": 46.35036496350365,
-      "redraft_market": 46.35036496350365
+      "observed_production_component": 1.8,
+      "player_points": 1.8,
+      "position_liquidity": 60.0,
+      "projection": 7.894736842105262,
+      "public_market": 54.78848204763598,
+      "redraft_market": 54.310344827586206
     },
-    "d_avi": 51.5,
+    "d_avi": 49.5,
     "data_sources": {
       "dynasty_market": "fantasypros",
       "injury": "fantasypros",
@@ -20638,41 +20750,41 @@
     },
     "in_season_player_points": {
       "completed_through_week": 15,
-      "component_score": 0.0,
-      "games": 14,
+      "component_score": 1.8,
+      "games": 5,
       "injury_rebound_credit": 0.0,
-      "observed_component_score": 0.0,
-      "ppr_points_per_game": 0.86,
-      "season_points": 12.0,
+      "observed_component_score": 1.8,
+      "ppr_points_per_game": 12.36,
+      "season_points": 61.78,
       "source": "mixed_sleeper_fantasypros",
-      "weekly_ceiling_component": 0.0,
-      "weekly_ceiling_points": 7.1
+      "weekly_ceiling_component": 60.9,
+      "weekly_ceiling_points": 32.88
     },
     "match": {
       "confidence": "verified",
       "method": "exact_name_position_unique"
     },
     "methodology_status": "active_2026_3_in_season",
-    "nfl_team": "CHI",
-    "normalized_name": "jahdae walker",
-    "position": "WR",
+    "nfl_team": "NO",
+    "normalized_name": "spencer rattler",
+    "position": "QB",
     "projection": {
-      "component_score": 6.149068322981366,
-      "percentile": 10.248447204968944,
-      "position_rank": 145,
-      "raw_points": 25.9,
+      "component_score": 7.894736842105262,
+      "percentile": 13.157894736842104,
+      "position_rank": 50,
+      "raw_points": 12.68,
       "source": "sleeper"
     },
     "season_phase": "regular_season",
     "source_ids": {
       "espn_id": null,
-      "fantasy_data_id": 26476,
-      "fantasypros_id": "27810",
-      "nfl_id": "2574021",
-      "rotowire_id": 18938,
-      "sleeper_id": "13079",
-      "sportradar_id": "46352a70-25f5-11f0-83f2-77ca9eeac893",
-      "sportsdata_player_id": "46352a70-25f5-11f0-83f2-77ca9eeac893"
+      "fantasy_data_id": 23186,
+      "fantasypros_id": "23081",
+      "nfl_id": "2572327",
+      "rotowire_id": 17782,
+      "sleeper_id": "11562",
+      "sportradar_id": "e0eecf78-86b2-4ee8-8ac9-d7713a138765",
+      "sportsdata_player_id": "e0eecf78-86b2-4ee8-8ac9-d7713a138765"
     }
   },
   {
@@ -20696,8 +20808,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 22.43697478991597,
-      "public_market": 60.65359477124183,
-      "redraft_market": 64.70588235294117
+      "public_market": 60.50179211469535,
+      "redraft_market": 64.51612903225806
     },
     "d_avi": 46.7,
     "data_sources": {
@@ -20745,78 +20857,6 @@
       "sleeper_id": "11643",
       "sportradar_id": "ba9e1390-028b-47c9-8710-84cee3fa25de",
       "sportsdata_player_id": "ba9e1390-028b-47c9-8710-84cee3fa25de"
-    }
-  },
-  {
-    "active": true,
-    "aliases": [
-      "Spencer Rattler"
-    ],
-    "avi_id": "AVI-00011562",
-    "c_avi": 19.0,
-    "canonical_name": "Spencer Rattler",
-    "components": {
-      "age_career_horizon": null,
-      "dynasty_market": 56.70103092783505,
-      "elite_upside": 60.9,
-      "health_outlook": null,
-      "injury_rebound_credit": 0.0,
-      "league_context": 60.0,
-      "long_term_ceiling": 38.4,
-      "long_term_security": null,
-      "observed_production_component": 1.8,
-      "player_points": 1.8,
-      "position_liquidity": 60.0,
-      "projection": 7.894736842105262,
-      "public_market": 54.09882687522219,
-      "redraft_market": 53.44827586206897
-    },
-    "d_avi": 49.4,
-    "data_sources": {
-      "dynasty_market": "fantasypros",
-      "injury": "fantasypros",
-      "news": "fantasypros",
-      "production": "mixed_sleeper_fantasypros",
-      "projection": "sleeper",
-      "redraft_market": "fantasypros"
-    },
-    "in_season_player_points": {
-      "completed_through_week": 15,
-      "component_score": 1.8,
-      "games": 5,
-      "injury_rebound_credit": 0.0,
-      "observed_component_score": 1.8,
-      "ppr_points_per_game": 12.36,
-      "season_points": 61.78,
-      "source": "mixed_sleeper_fantasypros",
-      "weekly_ceiling_component": 60.9,
-      "weekly_ceiling_points": 32.88
-    },
-    "match": {
-      "confidence": "verified",
-      "method": "exact_name_position_unique"
-    },
-    "methodology_status": "active_2026_3_in_season",
-    "nfl_team": "NO",
-    "normalized_name": "spencer rattler",
-    "position": "QB",
-    "projection": {
-      "component_score": 7.894736842105262,
-      "percentile": 13.157894736842104,
-      "position_rank": 50,
-      "raw_points": 12.68,
-      "source": "sleeper"
-    },
-    "season_phase": "regular_season",
-    "source_ids": {
-      "espn_id": null,
-      "fantasy_data_id": 23186,
-      "fantasypros_id": "23081",
-      "nfl_id": "2572327",
-      "rotowire_id": 17782,
-      "sleeper_id": "11562",
-      "sportradar_id": "e0eecf78-86b2-4ee8-8ac9-d7713a138765",
-      "sportsdata_player_id": "e0eecf78-86b2-4ee8-8ac9-d7713a138765"
     }
   },
   {
@@ -20917,12 +20957,12 @@
       "Will Shipley"
     ],
     "avi_id": "AVI-00011577",
-    "c_avi": 5.8,
+    "c_avi": 5.7,
     "c_avi_availability_adjustment": {
-      "adjusted_c_avi": 5.8,
+      "adjusted_c_avi": 5.7,
       "amount": -9.0,
       "availability_ceiling": 50.0,
-      "base_c_avi": 14.8,
+      "base_c_avi": 14.7,
       "championship_horizon_end_week": 17,
       "current_week": 16,
       "expected_missed_weeks": 1.0,
@@ -20937,7 +20977,7 @@
     "canonical_name": "Will Shipley",
     "components": {
       "age_career_horizon": null,
-      "base_c_avi_before_availability_adjustment": 14.8,
+      "base_c_avi_before_availability_adjustment": 14.7,
       "c_avi_availability_adjustment": -9.0,
       "c_avi_availability_ceiling": 50.0,
       "dynasty_market": 45.23809523809524,
@@ -20952,8 +20992,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 20.42016806722689,
-      "public_market": 51.40056022408964,
-      "redraft_market": 52.94117647058823
+      "public_market": 51.19815668202766,
+      "redraft_market": 52.68817204301075
     },
     "d_avi": 45.5,
     "data_sources": {
@@ -21225,12 +21265,12 @@
       "Treylon Burks"
     ],
     "avi_id": "AVI-00008135",
-    "c_avi": 8.7,
+    "c_avi": 8.6,
     "c_avi_availability_adjustment": {
-      "adjusted_c_avi": 8.7,
+      "adjusted_c_avi": 8.6,
       "amount": -6.0,
       "availability_ceiling": 50.0,
-      "base_c_avi": 14.7,
+      "base_c_avi": 14.6,
       "championship_horizon_end_week": 17,
       "current_week": 16,
       "expected_missed_weeks": 1.0,
@@ -21245,7 +21285,7 @@
     "canonical_name": "Treylon Burks",
     "components": {
       "age_career_horizon": null,
-      "base_c_avi_before_availability_adjustment": 14.7,
+      "base_c_avi_before_availability_adjustment": 14.6,
       "c_avi_availability_adjustment": -6.0,
       "c_avi_availability_ceiling": 50.0,
       "dynasty_market": 43.08510638297872,
@@ -21260,8 +21300,8 @@
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 13.229813664596273,
-      "public_market": 53.58052492623079,
-      "redraft_market": 56.2043795620438
+      "public_market": 53.28855412331108,
+      "redraft_market": 55.839416058394164
     },
     "d_avi": 45.9,
     "data_sources": {
@@ -21481,7 +21521,7 @@
       "Mack Hollins"
     ],
     "avi_id": "AVI-00004177",
-    "c_avi": 28.7,
+    "c_avi": 28.8,
     "canonical_name": "Mack Hollins",
     "components": {
       "age_career_horizon": null,
@@ -21496,8 +21536,8 @@
       "player_points": 21.8,
       "position_liquidity": 100.0,
       "projection": 18.4472049689441,
-      "public_market": 57.640938033856195,
-      "redraft_market": 61.67883211678832
+      "public_market": 58.22487963969561,
+      "redraft_market": 62.40875912408759
     },
     "d_avi": 48.4,
     "data_sources": {
@@ -21568,8 +21608,8 @@
       "player_points": 0.0,
       "position_liquidity": 66.2,
       "projection": 23.625,
-      "public_market": 63.34510150044131,
-      "redraft_market": 67.04545454545455
+      "public_market": 62.890556045895856,
+      "redraft_market": 66.47727272727273
     },
     "d_avi": 44.8,
     "data_sources": {
@@ -21714,78 +21754,6 @@
   {
     "active": true,
     "aliases": [
-      "Konata Mumpfield"
-    ],
-    "avi_id": "AVI-00012718",
-    "c_avi": 15.6,
-    "canonical_name": "Konata Mumpfield",
-    "components": {
-      "age_career_horizon": null,
-      "dynasty_market": 40.42553191489362,
-      "elite_upside": 0.0,
-      "health_outlook": null,
-      "injury_rebound_credit": 0.0,
-      "league_context": 100.0,
-      "long_term_ceiling": 31.3,
-      "long_term_security": null,
-      "observed_production_component": 1.0,
-      "player_points": 1.0,
-      "position_liquidity": 100.0,
-      "projection": 16.211180124223603,
-      "public_market": 51.588756018015225,
-      "redraft_market": 54.37956204379562
-    },
-    "d_avi": 45.5,
-    "data_sources": {
-      "dynasty_market": "fantasypros",
-      "injury": "fantasypros",
-      "news": "fantasypros",
-      "production": "mixed_sleeper_fantasypros",
-      "projection": "sleeper",
-      "redraft_market": "fantasypros"
-    },
-    "in_season_player_points": {
-      "completed_through_week": 15,
-      "component_score": 1.0,
-      "games": 14,
-      "injury_rebound_credit": 0.0,
-      "observed_component_score": 1.0,
-      "ppr_points_per_game": 6.29,
-      "season_points": 88.1,
-      "source": "mixed_sleeper_fantasypros",
-      "weekly_ceiling_component": 0.0,
-      "weekly_ceiling_points": 19.3
-    },
-    "match": {
-      "confidence": "verified",
-      "method": "exact_name_position_unique"
-    },
-    "methodology_status": "active_2026_3_in_season",
-    "nfl_team": "LAR",
-    "normalized_name": "konata mumpfield",
-    "position": "WR",
-    "projection": {
-      "component_score": 16.211180124223603,
-      "percentile": 27.018633540372672,
-      "position_rank": 118,
-      "raw_points": 41.7,
-      "source": "sleeper"
-    },
-    "season_phase": "regular_season",
-    "source_ids": {
-      "espn_id": null,
-      "fantasy_data_id": 25001,
-      "fantasypros_id": "27449",
-      "nfl_id": "2574272",
-      "rotowire_id": 17081,
-      "sleeper_id": "12718",
-      "sportradar_id": "ccb6d700-ac74-4f6b-9f86-d1aa74d0c318",
-      "sportsdata_player_id": "ccb6d700-ac74-4f6b-9f86-d1aa74d0c318"
-    }
-  },
-  {
-    "active": true,
-    "aliases": [
       "Noah Gray"
     ],
     "avi_id": "AVI-00007828",
@@ -21853,6 +21821,78 @@
       "sleeper_id": "7828",
       "sportradar_id": "c97dfcb6-b999-476f-8487-f3848e92df17",
       "sportsdata_player_id": "c97dfcb6-b999-476f-8487-f3848e92df17"
+    }
+  },
+  {
+    "active": true,
+    "aliases": [
+      "Konata Mumpfield"
+    ],
+    "avi_id": "AVI-00012718",
+    "c_avi": 15.6,
+    "canonical_name": "Konata Mumpfield",
+    "components": {
+      "age_career_horizon": null,
+      "dynasty_market": 40.42553191489362,
+      "elite_upside": 0.0,
+      "health_outlook": null,
+      "injury_rebound_credit": 0.0,
+      "league_context": 100.0,
+      "long_term_ceiling": 31.3,
+      "long_term_security": null,
+      "observed_production_component": 1.0,
+      "player_points": 1.0,
+      "position_liquidity": 100.0,
+      "projection": 16.211180124223603,
+      "public_market": 51.29678521509551,
+      "redraft_market": 54.01459854014598
+    },
+    "d_avi": 45.5,
+    "data_sources": {
+      "dynasty_market": "fantasypros",
+      "injury": "fantasypros",
+      "news": "fantasypros",
+      "production": "mixed_sleeper_fantasypros",
+      "projection": "sleeper",
+      "redraft_market": "fantasypros"
+    },
+    "in_season_player_points": {
+      "completed_through_week": 15,
+      "component_score": 1.0,
+      "games": 14,
+      "injury_rebound_credit": 0.0,
+      "observed_component_score": 1.0,
+      "ppr_points_per_game": 6.29,
+      "season_points": 88.1,
+      "source": "mixed_sleeper_fantasypros",
+      "weekly_ceiling_component": 0.0,
+      "weekly_ceiling_points": 19.3
+    },
+    "match": {
+      "confidence": "verified",
+      "method": "exact_name_position_unique"
+    },
+    "methodology_status": "active_2026_3_in_season",
+    "nfl_team": "LAR",
+    "normalized_name": "konata mumpfield",
+    "position": "WR",
+    "projection": {
+      "component_score": 16.211180124223603,
+      "percentile": 27.018633540372672,
+      "position_rank": 118,
+      "raw_points": 41.7,
+      "source": "sleeper"
+    },
+    "season_phase": "regular_season",
+    "source_ids": {
+      "espn_id": null,
+      "fantasy_data_id": 25001,
+      "fantasypros_id": "27449",
+      "nfl_id": "2574272",
+      "rotowire_id": 17081,
+      "sleeper_id": "12718",
+      "sportradar_id": "ccb6d700-ac74-4f6b-9f86-d1aa74d0c318",
+      "sportsdata_player_id": "ccb6d700-ac74-4f6b-9f86-d1aa74d0c318"
     }
   },
   {
@@ -21968,8 +22008,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 25.462184873949578,
-      "public_market": 55.15406162464986,
-      "redraft_market": 58.8235294117647
+      "public_market": 54.97695852534562,
+      "redraft_market": 58.60215053763441
     },
     "d_avi": 44.3,
     "data_sources": {
@@ -22041,8 +22081,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 10.84033613445378,
-      "public_market": 45.94941006705713,
-      "redraft_market": 46.524064171122994
+      "public_market": 45.71940604198669,
+      "redraft_market": 46.236559139784944
     },
     "d_avi": 45.4,
     "data_sources": {
@@ -22239,78 +22279,6 @@
   {
     "active": true,
     "aliases": [
-      "Adam Randall"
-    ],
-    "avi_id": "AVI-00013302",
-    "c_avi": 21.3,
-    "canonical_name": "Adam Randall",
-    "components": {
-      "age_career_horizon": null,
-      "dynasty_market": 41.26984126984127,
-      "elite_upside": 0.0,
-      "health_outlook": null,
-      "injury_rebound_credit": 0.0,
-      "league_context": 91.2,
-      "long_term_ceiling": 32.5,
-      "long_term_security": null,
-      "observed_production_component": 0.0,
-      "player_points": 0.0,
-      "position_liquidity": 91.2,
-      "projection": 17.899159663865547,
-      "public_market": 51.462524403700876,
-      "redraft_market": 54.01069518716577
-    },
-    "d_avi": 45.5,
-    "data_sources": {
-      "dynasty_market": "fantasypros",
-      "injury": "fantasypros",
-      "news": "fantasypros",
-      "production": "unavailable",
-      "projection": "sleeper",
-      "redraft_market": "fantasypros"
-    },
-    "in_season_player_points": {
-      "completed_through_week": 15,
-      "component_score": 0.0,
-      "games": 0,
-      "injury_rebound_credit": 0.0,
-      "observed_component_score": 0.0,
-      "ppr_points_per_game": 0.0,
-      "season_points": 0.0,
-      "source": "unavailable",
-      "weekly_ceiling_component": 0.0,
-      "weekly_ceiling_points": 0.0
-    },
-    "match": {
-      "confidence": "verified",
-      "method": "exact_name_position_unique"
-    },
-    "methodology_status": "active_2026_3_in_season",
-    "nfl_team": "BAL",
-    "normalized_name": "adam randall",
-    "position": "RB",
-    "projection": {
-      "component_score": 17.899159663865547,
-      "percentile": 29.831932773109244,
-      "position_rank": 84,
-      "raw_points": 30.1,
-      "source": "sleeper"
-    },
-    "season_phase": "regular_season",
-    "source_ids": {
-      "espn_id": null,
-      "fantasy_data_id": 26737,
-      "fantasypros_id": "24367",
-      "nfl_id": null,
-      "rotowire_id": 19301,
-      "sleeper_id": "13302",
-      "sportradar_id": "4fa0fbdb-05a1-4ca0-89dd-f999978b5827",
-      "sportsdata_player_id": "4fa0fbdb-05a1-4ca0-89dd-f999978b5827"
-    }
-  },
-  {
-    "active": true,
-    "aliases": [
       "Isaiah Davis"
     ],
     "avi_id": "AVI-00011571",
@@ -22329,8 +22297,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 28.99159663865546,
-      "public_market": 55.264408793820564,
-      "redraft_market": 59.35828877005348
+      "public_market": 55.08960573476703,
+      "redraft_market": 59.13978494623656
     },
     "d_avi": 43.5,
     "data_sources": {
@@ -22378,6 +22346,78 @@
       "sleeper_id": "11571",
       "sportradar_id": "849789be-b8f0-4d97-a777-2fcf336efa6a",
       "sportsdata_player_id": "849789be-b8f0-4d97-a777-2fcf336efa6a"
+    }
+  },
+  {
+    "active": true,
+    "aliases": [
+      "Adam Randall"
+    ],
+    "avi_id": "AVI-00013302",
+    "c_avi": 21.3,
+    "canonical_name": "Adam Randall",
+    "components": {
+      "age_career_horizon": null,
+      "dynasty_market": 41.26984126984127,
+      "elite_upside": 0.0,
+      "health_outlook": null,
+      "injury_rebound_credit": 0.0,
+      "league_context": 91.2,
+      "long_term_ceiling": 32.5,
+      "long_term_security": null,
+      "observed_production_component": 0.0,
+      "player_points": 0.0,
+      "position_liquidity": 91.2,
+      "projection": 17.899159663865547,
+      "public_market": 51.2647209421403,
+      "redraft_market": 53.763440860215056
+    },
+    "d_avi": 45.5,
+    "data_sources": {
+      "dynasty_market": "fantasypros",
+      "injury": "fantasypros",
+      "news": "fantasypros",
+      "production": "unavailable",
+      "projection": "sleeper",
+      "redraft_market": "fantasypros"
+    },
+    "in_season_player_points": {
+      "completed_through_week": 15,
+      "component_score": 0.0,
+      "games": 0,
+      "injury_rebound_credit": 0.0,
+      "observed_component_score": 0.0,
+      "ppr_points_per_game": 0.0,
+      "season_points": 0.0,
+      "source": "unavailable",
+      "weekly_ceiling_component": 0.0,
+      "weekly_ceiling_points": 0.0
+    },
+    "match": {
+      "confidence": "verified",
+      "method": "exact_name_position_unique"
+    },
+    "methodology_status": "active_2026_3_in_season",
+    "nfl_team": "BAL",
+    "normalized_name": "adam randall",
+    "position": "RB",
+    "projection": {
+      "component_score": 17.899159663865547,
+      "percentile": 29.831932773109244,
+      "position_rank": 84,
+      "raw_points": 30.1,
+      "source": "sleeper"
+    },
+    "season_phase": "regular_season",
+    "source_ids": {
+      "espn_id": null,
+      "fantasy_data_id": 26737,
+      "fantasypros_id": "24367",
+      "nfl_id": null,
+      "rotowire_id": 19301,
+      "sleeper_id": "13302",
+      "sportradar_id": "4fa0fbdb-05a1-4ca0-89dd-f999978b5827",
+      "sportsdata_player_id": "4fa0fbdb-05a1-4ca0-89dd-f999978b5827"
     }
   },
   {
@@ -22458,7 +22498,7 @@
       "Kendre Miller"
     ],
     "avi_id": "AVI-00009757",
-    "c_avi": 12.5,
+    "c_avi": 12.4,
     "canonical_name": "Kendre Miller",
     "components": {
       "age_career_horizon": null,
@@ -22473,8 +22513,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 4.285714285714286,
-      "public_market": 53.91902215431627,
-      "redraft_market": 56.68449197860963
+      "public_market": 53.73271889400922,
+      "redraft_market": 56.45161290322581
     },
     "d_avi": 44.6,
     "data_sources": {
@@ -22637,8 +22677,8 @@
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 6.521739130434782,
-      "public_market": 43.5991613604597,
-      "redraft_market": 44.52554744525548
+      "public_market": 43.30719055753999,
+      "redraft_market": 44.160583941605836
     },
     "d_avi": 45.2,
     "data_sources": {
@@ -22709,8 +22749,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 7.310924369747898,
-      "public_market": 45.204142262965796,
-      "redraft_market": 45.98930481283423
+      "public_market": 44.971838197644644,
+      "redraft_market": 45.69892473118279
     },
     "d_avi": 44.2,
     "data_sources": {
@@ -22766,7 +22806,7 @@
       "Tay Martin"
     ],
     "avi_id": "AVI-00008250",
-    "c_avi": 12.6,
+    "c_avi": 12.7,
     "canonical_name": "Tay Martin",
     "components": {
       "age_career_horizon": null,
@@ -22775,16 +22815,16 @@
       "health_outlook": null,
       "injury_rebound_credit": 0.0,
       "league_context": 100.0,
-      "long_term_ceiling": 26.5,
+      "long_term_ceiling": 26.7,
       "long_term_security": null,
       "observed_production_component": 0.0,
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 4.285714285714286,
-      "public_market": 39.78102189781022,
-      "redraft_market": 39.78102189781022
+      "public_market": 40.14598540145985,
+      "redraft_market": 40.14598540145985
     },
-    "d_avi": 50.3,
+    "d_avi": 50.4,
     "data_sources": {
       "dynasty_market": "fantasypros",
       "injury": "fantasypros",
@@ -22873,8 +22913,8 @@
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 11.366459627329192,
-      "public_market": 48.137133095201115,
-      "redraft_market": 50.72992700729927
+      "public_market": 48.42910389812083,
+      "redraft_market": 51.09489051094891
     },
     "d_avi": 41.0,
     "data_sources": {
@@ -22945,8 +22985,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 24.45378151260504,
-      "public_market": 62.06094559035736,
-      "redraft_market": 68.44919786096257
+      "public_market": 61.9252432155658,
+      "redraft_market": 68.27956989247312
     },
     "d_avi": 42.2,
     "data_sources": {
@@ -23037,8 +23077,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 15.378151260504202,
-      "public_market": 59.81156098803157,
-      "redraft_market": 65.24064171122994
+      "public_market": 59.66205837173579,
+      "redraft_market": 65.05376344086021
     },
     "d_avi": 39.9,
     "data_sources": {
@@ -23253,8 +23293,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 11.84873949579832,
-      "public_market": 41.305491893727186,
-      "redraft_market": 41.711229946524064
+      "public_market": 41.05478750640041,
+      "redraft_market": 41.39784946236559
     },
     "d_avi": 42.9,
     "data_sources": {
@@ -23345,8 +23385,8 @@
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 2.422360248447205,
-      "public_market": 40.1747165708961,
-      "redraft_market": 40.51094890510949
+      "public_market": 40.466687373815816,
+      "redraft_market": 40.87591240875913
     },
     "d_avi": 42.7,
     "data_sources": {
@@ -23402,7 +23442,7 @@
       "Kevin Coleman Jr."
     ],
     "avi_id": "AVI-00013338",
-    "c_avi": 14.3,
+    "c_avi": 14.2,
     "canonical_name": "Kevin Coleman Jr.",
     "components": {
       "age_career_horizon": null,
@@ -23417,8 +23457,8 @@
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 11.739130434782608,
-      "public_market": 49.86177977946886,
-      "redraft_market": 53.284671532846716
+      "public_market": 49.569808976549155,
+      "redraft_market": 52.91970802919708
     },
     "d_avi": 42.4,
     "data_sources": {
@@ -23638,7 +23678,7 @@
       "Will Kacmarek"
     ],
     "avi_id": "AVI-00013434",
-    "c_avi": 13.7,
+    "c_avi": 13.8,
     "canonical_name": "Will Kacmarek",
     "components": {
       "age_career_horizon": null,
@@ -23653,8 +23693,8 @@
       "player_points": 0.0,
       "position_liquidity": 66.2,
       "projection": 28.125,
-      "public_market": 57.89496910856134,
-      "redraft_market": 61.93181818181818
+      "public_market": 58.349514563106794,
+      "redraft_market": 62.5
     },
     "d_avi": 40.7,
     "data_sources": {
@@ -23817,8 +23857,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 26.470588235294116,
-      "public_market": 55.75418046006281,
-      "redraft_market": 60.962566844919785
+      "public_market": 55.58627752176139,
+      "redraft_market": 60.75268817204301
     },
     "d_avi": 40.9,
     "data_sources": {
@@ -23961,8 +24001,8 @@
       "player_points": 6.7,
       "position_liquidity": 91.2,
       "projection": 13.361344537815125,
-      "public_market": 48.95764366352602,
-      "redraft_market": 51.8716577540107
+      "public_market": 48.75064004096262,
+      "redraft_market": 51.61290322580645
     },
     "d_avi": 42.6,
     "data_sources": {
@@ -24015,98 +24055,6 @@
   {
     "active": true,
     "aliases": [
-      "Gardner Minshew II"
-    ],
-    "avi_id": "AVI-00006011",
-    "c_avi": 0.0,
-    "c_avi_availability_adjustment": {
-      "adjusted_c_avi": 0.0,
-      "amount": -16.6,
-      "availability_ceiling": 0.0,
-      "base_c_avi": 16.6,
-      "championship_horizon_end_week": 17,
-      "current_week": 16,
-      "expected_missed_weeks": 2.0,
-      "missed_games_beyond_bye": 11,
-      "ongoing_injury_risk_points": 9.0,
-      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
-      "projection_aware": true,
-      "reason_code": "injured_reserve",
-      "status": "ir inactive",
-      "status_source": "sleeper"
-    },
-    "canonical_name": "Gardner Minshew II",
-    "components": {
-      "age_career_horizon": null,
-      "base_c_avi_before_availability_adjustment": 16.6,
-      "c_avi_availability_adjustment": -16.6,
-      "c_avi_availability_ceiling": 0.0,
-      "dynasty_market": 44.329896907216494,
-      "elite_upside": 0.0,
-      "health_outlook": null,
-      "injury_rebound_credit": 0.0,
-      "league_context": 60.0,
-      "long_term_ceiling": 35.0,
-      "long_term_security": null,
-      "observed_production_component": 0.0,
-      "ongoing_injury_risk_points": 9.0,
-      "player_points": 0.0,
-      "position_liquidity": 60.0,
-      "projection": 19.473684210526315,
-      "public_market": 55.07287593316744,
-      "redraft_market": 57.758620689655174
-    },
-    "d_avi": 38.8,
-    "data_sources": {
-      "dynasty_market": "fantasypros",
-      "injury": "sleeper",
-      "news": "fantasypros",
-      "production": "mixed_sleeper_fantasypros",
-      "projection": "sleeper",
-      "redraft_market": "fantasypros"
-    },
-    "in_season_player_points": {
-      "completed_through_week": 15,
-      "component_score": 0.0,
-      "games": 3,
-      "injury_rebound_credit": 0.0,
-      "observed_component_score": 0.0,
-      "ppr_points_per_game": 8.85,
-      "season_points": 26.56,
-      "source": "mixed_sleeper_fantasypros",
-      "weekly_ceiling_component": 0.0,
-      "weekly_ceiling_points": 19.52
-    },
-    "match": {
-      "confidence": "verified",
-      "method": "exact_name_position_unique"
-    },
-    "methodology_status": "active_2026_3_in_season",
-    "nfl_team": "ARI",
-    "normalized_name": "gardner minshew",
-    "position": "QB",
-    "projection": {
-      "component_score": 19.473684210526315,
-      "percentile": 32.45614035087719,
-      "position_rank": 39,
-      "raw_points": 27.96,
-      "source": "sleeper"
-    },
-    "season_phase": "regular_season",
-    "source_ids": {
-      "espn_id": 4038524,
-      "fantasy_data_id": 20880,
-      "fantasypros_id": "18562",
-      "nfl_id": "2562796",
-      "rotowire_id": 13741,
-      "sleeper_id": "6011",
-      "sportradar_id": "dabb52c0-455b-48fe-996b-abf758120623",
-      "sportsdata_player_id": "dabb52c0-455b-48fe-996b-abf758120623"
-    }
-  },
-  {
-    "active": true,
-    "aliases": [
       "Devin Singletary"
     ],
     "avi_id": "AVI-00006130",
@@ -24125,8 +24073,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 18.907563025210084,
-      "public_market": 51.2070282658518,
-      "redraft_market": 55.080213903743314
+      "public_market": 51.01382488479263,
+      "redraft_market": 54.83870967741935
     },
     "d_avi": 40.9,
     "data_sources": {
@@ -24179,6 +24127,98 @@
   {
     "active": true,
     "aliases": [
+      "Gardner Minshew II"
+    ],
+    "avi_id": "AVI-00006011",
+    "c_avi": 0.0,
+    "c_avi_availability_adjustment": {
+      "adjusted_c_avi": 0.0,
+      "amount": -16.5,
+      "availability_ceiling": 0.0,
+      "base_c_avi": 16.5,
+      "championship_horizon_end_week": 17,
+      "current_week": 16,
+      "expected_missed_weeks": 2.0,
+      "missed_games_beyond_bye": 11,
+      "ongoing_injury_risk_points": 9.0,
+      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
+      "projection_aware": true,
+      "reason_code": "injured_reserve",
+      "status": "ir inactive",
+      "status_source": "sleeper"
+    },
+    "canonical_name": "Gardner Minshew II",
+    "components": {
+      "age_career_horizon": null,
+      "base_c_avi_before_availability_adjustment": 16.5,
+      "c_avi_availability_adjustment": -16.5,
+      "c_avi_availability_ceiling": 0.0,
+      "dynasty_market": 44.329896907216494,
+      "elite_upside": 0.0,
+      "health_outlook": null,
+      "injury_rebound_credit": 0.0,
+      "league_context": 60.0,
+      "long_term_ceiling": 35.0,
+      "long_term_security": null,
+      "observed_production_component": 0.0,
+      "ongoing_injury_risk_points": 9.0,
+      "player_points": 0.0,
+      "position_liquidity": 60.0,
+      "projection": 19.473684210526315,
+      "public_market": 53.69356558833985,
+      "redraft_market": 56.03448275862069
+    },
+    "d_avi": 38.8,
+    "data_sources": {
+      "dynasty_market": "fantasypros",
+      "injury": "sleeper",
+      "news": "fantasypros",
+      "production": "mixed_sleeper_fantasypros",
+      "projection": "sleeper",
+      "redraft_market": "fantasypros"
+    },
+    "in_season_player_points": {
+      "completed_through_week": 15,
+      "component_score": 0.0,
+      "games": 3,
+      "injury_rebound_credit": 0.0,
+      "observed_component_score": 0.0,
+      "ppr_points_per_game": 8.85,
+      "season_points": 26.56,
+      "source": "mixed_sleeper_fantasypros",
+      "weekly_ceiling_component": 0.0,
+      "weekly_ceiling_points": 19.52
+    },
+    "match": {
+      "confidence": "verified",
+      "method": "exact_name_position_unique"
+    },
+    "methodology_status": "active_2026_3_in_season",
+    "nfl_team": "ARI",
+    "normalized_name": "gardner minshew",
+    "position": "QB",
+    "projection": {
+      "component_score": 19.473684210526315,
+      "percentile": 32.45614035087719,
+      "position_rank": 39,
+      "raw_points": 27.96,
+      "source": "sleeper"
+    },
+    "season_phase": "regular_season",
+    "source_ids": {
+      "espn_id": 4038524,
+      "fantasy_data_id": 20880,
+      "fantasypros_id": "18562",
+      "nfl_id": "2562796",
+      "rotowire_id": 13741,
+      "sleeper_id": "6011",
+      "sportradar_id": "dabb52c0-455b-48fe-996b-abf758120623",
+      "sportsdata_player_id": "dabb52c0-455b-48fe-996b-abf758120623"
+    }
+  },
+  {
+    "active": true,
+    "aliases": [
       "Isaiah Williams"
     ],
     "avi_id": "AVI-00011608",
@@ -24197,8 +24237,8 @@
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 10.993788819875775,
-      "public_market": 43.517626960708185,
-      "redraft_market": 45.62043795620438
+      "public_market": 43.8095977636279,
+      "redraft_market": 45.98540145985402
     },
     "d_avi": 41.6,
     "data_sources": {
@@ -24413,8 +24453,8 @@
       "player_points": 2.6,
       "position_liquidity": 100.0,
       "projection": 7.6397515527950315,
-      "public_market": 50.12657244913807,
-      "redraft_market": 54.01459854014598
+      "public_market": 49.83460164621836,
+      "redraft_market": 53.64963503649635
     },
     "d_avi": 41.7,
     "data_sources": {
@@ -24470,7 +24510,7 @@
       "Darius Slayton"
     ],
     "avi_id": "AVI-00006149",
-    "c_avi": 24.9,
+    "c_avi": 24.8,
     "canonical_name": "Darius Slayton",
     "components": {
       "age_career_horizon": null,
@@ -24485,8 +24525,8 @@
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 25.900621118012424,
-      "public_market": 55.990837086504115,
-      "redraft_market": 62.40875912408759
+      "public_market": 55.4068954806647,
+      "redraft_market": 61.67883211678832
     },
     "d_avi": 40.9,
     "data_sources": {
@@ -24542,7 +24582,7 @@
       "Dohnte Meyers"
     ],
     "avi_id": "AVI-00013264",
-    "c_avi": 14.1,
+    "c_avi": 14.2,
     "canonical_name": "Dohnte Meyers",
     "components": {
       "age_career_horizon": null,
@@ -24557,8 +24597,8 @@
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 13.975155279503106,
-      "public_market": 41.04829942537661,
-      "redraft_market": 43.065693430656935
+      "public_market": 41.632241031216026,
+      "redraft_market": 43.7956204379562
     },
     "d_avi": 40.4,
     "data_sources": {
@@ -24649,8 +24689,8 @@
       "player_points": 10.4,
       "position_liquidity": 91.2,
       "projection": 24.95798319327731,
-      "public_market": 57.258297258297254,
-      "redraft_market": 63.63636363636363
+      "public_market": 57.101894521249356,
+      "redraft_market": 63.44086021505376
     },
     "d_avi": 39.6,
     "data_sources": {
@@ -25050,8 +25090,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 12.352941176470589,
-      "public_market": 45.16934046345811,
-      "redraft_market": 48.1283422459893
+      "public_market": 44.94623655913979,
+      "redraft_market": 47.8494623655914
     },
     "d_avi": 36.8,
     "data_sources": {
@@ -25248,6 +25288,78 @@
   {
     "active": true,
     "aliases": [
+      "Max Bredeson"
+    ],
+    "avi_id": "AVI-00013516",
+    "c_avi": 11.1,
+    "canonical_name": "Max Bredeson",
+    "components": {
+      "age_career_horizon": null,
+      "dynasty_market": null,
+      "elite_upside": 0.0,
+      "health_outlook": null,
+      "injury_rebound_credit": 0.0,
+      "league_context": 91.2,
+      "long_term_ceiling": 22.7,
+      "long_term_security": null,
+      "observed_production_component": 0.0,
+      "player_points": 0.0,
+      "position_liquidity": 91.2,
+      "projection": 1.2605042016806722,
+      "public_market": 35.483870967741936,
+      "redraft_market": 35.483870967741936
+    },
+    "d_avi": 45.5,
+    "data_sources": {
+      "dynasty_market": "fantasypros",
+      "injury": "fantasypros",
+      "news": "fantasypros",
+      "production": "fantasypros",
+      "projection": "sleeper",
+      "redraft_market": "fantasypros"
+    },
+    "in_season_player_points": {
+      "completed_through_week": 15,
+      "component_score": 0.0,
+      "games": 14,
+      "injury_rebound_credit": 0.0,
+      "observed_component_score": 0.0,
+      "ppr_points_per_game": 0.0,
+      "season_points": 0.0,
+      "source": "fantasypros",
+      "weekly_ceiling_component": 0.0,
+      "weekly_ceiling_points": 0.0
+    },
+    "match": {
+      "confidence": "verified",
+      "method": "exact_name_position_unique"
+    },
+    "methodology_status": "active_2026_3_in_season",
+    "nfl_team": "MIN",
+    "normalized_name": "max bredeson",
+    "position": "RB",
+    "projection": {
+      "component_score": 1.2605042016806722,
+      "percentile": 2.100840336134454,
+      "position_rank": 117,
+      "raw_points": 3.8,
+      "source": "sleeper"
+    },
+    "season_phase": "regular_season",
+    "source_ids": {
+      "espn_id": null,
+      "fantasy_data_id": 28050,
+      "fantasypros_id": "28434",
+      "nfl_id": null,
+      "rotowire_id": 19430,
+      "sleeper_id": "13516",
+      "sportradar_id": "e26326b1-f202-4b73-bc4a-df78052b2c23",
+      "sportsdata_player_id": "e26326b1-f202-4b73-bc4a-df78052b2c23"
+    }
+  },
+  {
+    "active": true,
+    "aliases": [
       "Jalen Tolbert"
     ],
     "avi_id": "AVI-00008117",
@@ -25320,78 +25432,6 @@
   {
     "active": true,
     "aliases": [
-      "Max Bredeson"
-    ],
-    "avi_id": "AVI-00013516",
-    "c_avi": 11.1,
-    "canonical_name": "Max Bredeson",
-    "components": {
-      "age_career_horizon": null,
-      "dynasty_market": null,
-      "elite_upside": 0.0,
-      "health_outlook": null,
-      "injury_rebound_credit": 0.0,
-      "league_context": 91.2,
-      "long_term_ceiling": 22.5,
-      "long_term_security": null,
-      "observed_production_component": 0.0,
-      "player_points": 0.0,
-      "position_liquidity": 91.2,
-      "projection": 1.2605042016806722,
-      "public_market": 35.294117647058826,
-      "redraft_market": 35.294117647058826
-    },
-    "d_avi": 45.4,
-    "data_sources": {
-      "dynasty_market": "fantasypros",
-      "injury": "fantasypros",
-      "news": "fantasypros",
-      "production": "fantasypros",
-      "projection": "sleeper",
-      "redraft_market": "fantasypros"
-    },
-    "in_season_player_points": {
-      "completed_through_week": 15,
-      "component_score": 0.0,
-      "games": 14,
-      "injury_rebound_credit": 0.0,
-      "observed_component_score": 0.0,
-      "ppr_points_per_game": 0.0,
-      "season_points": 0.0,
-      "source": "fantasypros",
-      "weekly_ceiling_component": 0.0,
-      "weekly_ceiling_points": 0.0
-    },
-    "match": {
-      "confidence": "verified",
-      "method": "exact_name_position_unique"
-    },
-    "methodology_status": "active_2026_3_in_season",
-    "nfl_team": "MIN",
-    "normalized_name": "max bredeson",
-    "position": "RB",
-    "projection": {
-      "component_score": 1.2605042016806722,
-      "percentile": 2.100840336134454,
-      "position_rank": 117,
-      "raw_points": 3.8,
-      "source": "sleeper"
-    },
-    "season_phase": "regular_season",
-    "source_ids": {
-      "espn_id": null,
-      "fantasy_data_id": 28050,
-      "fantasypros_id": "28434",
-      "nfl_id": null,
-      "rotowire_id": 19430,
-      "sleeper_id": "13516",
-      "sportradar_id": "e26326b1-f202-4b73-bc4a-df78052b2c23",
-      "sportsdata_player_id": "e26326b1-f202-4b73-bc4a-df78052b2c23"
-    }
-  },
-  {
-    "active": true,
-    "aliases": [
       "DJ Giddens"
     ],
     "avi_id": "AVI-00012471",
@@ -25410,8 +25450,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 17.394957983193276,
-      "public_market": 50.682454800101866,
-      "redraft_market": 55.61497326203209
+      "public_market": 50.4915514592934,
+      "redraft_market": 55.376344086021504
     },
     "d_avi": 38.2,
     "data_sources": {
@@ -25459,6 +25499,98 @@
       "sleeper_id": "12471",
       "sportradar_id": "73ffa6e6-7fb3-4f34-a856-38bfd62cca15",
       "sportsdata_player_id": "73ffa6e6-7fb3-4f34-a856-38bfd62cca15"
+    }
+  },
+  {
+    "active": true,
+    "aliases": [
+      "Reggie Gilliam"
+    ],
+    "avi_id": "AVI-00007204",
+    "c_avi": 2.2,
+    "c_avi_availability_adjustment": {
+      "adjusted_c_avi": 2.2,
+      "amount": -9.0,
+      "availability_ceiling": 50.0,
+      "base_c_avi": 11.2,
+      "championship_horizon_end_week": 17,
+      "current_week": 16,
+      "expected_missed_weeks": 1.0,
+      "missed_games_beyond_bye": 5,
+      "ongoing_injury_risk_points": 9.0,
+      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
+      "projection_aware": true,
+      "reason_code": "out",
+      "status": "out active",
+      "status_source": "sleeper"
+    },
+    "canonical_name": "Reggie Gilliam",
+    "components": {
+      "age_career_horizon": null,
+      "base_c_avi_before_availability_adjustment": 11.2,
+      "c_avi_availability_adjustment": -9.0,
+      "c_avi_availability_ceiling": 50.0,
+      "dynasty_market": null,
+      "elite_upside": 0.0,
+      "health_outlook": null,
+      "injury_rebound_credit": 0.0,
+      "league_context": 91.2,
+      "long_term_ceiling": 22.7,
+      "long_term_security": null,
+      "observed_production_component": 0.0,
+      "ongoing_injury_risk_points": 9.0,
+      "player_points": 0.0,
+      "position_liquidity": 91.2,
+      "projection": 2.26890756302521,
+      "public_market": 34.946236559139784,
+      "redraft_market": 34.946236559139784
+    },
+    "d_avi": 41.9,
+    "data_sources": {
+      "dynasty_market": "fantasypros",
+      "injury": "sleeper",
+      "news": "fantasypros",
+      "production": "mixed_sleeper_fantasypros",
+      "projection": "sleeper",
+      "redraft_market": "fantasypros"
+    },
+    "in_season_player_points": {
+      "completed_through_week": 15,
+      "component_score": 0.0,
+      "games": 9,
+      "injury_rebound_credit": 0.0,
+      "observed_component_score": 0.0,
+      "ppr_points_per_game": 0.33,
+      "season_points": 3.0,
+      "source": "mixed_sleeper_fantasypros",
+      "weekly_ceiling_component": 0.0,
+      "weekly_ceiling_points": 1.6
+    },
+    "match": {
+      "confidence": "verified",
+      "method": "exact_name_position_unique"
+    },
+    "methodology_status": "active_2026_3_in_season",
+    "nfl_team": "NE",
+    "normalized_name": "reggie gilliam",
+    "position": "RB",
+    "projection": {
+      "component_score": 2.26890756302521,
+      "percentile": 3.7815126050420167,
+      "position_rank": 115,
+      "raw_points": 4.2,
+      "source": "sleeper"
+    },
+    "season_phase": "regular_season",
+    "source_ids": {
+      "espn_id": 4039505,
+      "fantasy_data_id": 22206,
+      "fantasypros_id": "19844",
+      "nfl_id": "2565378",
+      "rotowire_id": 14844,
+      "sleeper_id": "7204",
+      "sportradar_id": "4475bb8a-b5a6-4527-bfc7-8e7e03900984",
+      "sportsdata_player_id": "4475bb8a-b5a6-4527-bfc7-8e7e03900984"
     }
   },
   {
@@ -25626,8 +25758,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 1.7647058823529413,
-      "public_market": 41.90561072914015,
-      "redraft_market": 43.850267379679146
+      "public_market": 42.09421402969791,
+      "redraft_market": 44.086021505376344
     },
     "d_avi": 38.9,
     "data_sources": {
@@ -25718,8 +25850,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 14.873949579831933,
-      "public_market": 53.94618453441983,
-      "redraft_market": 59.893048128342244
+      "public_market": 53.77368151561701,
+      "redraft_market": 59.67741935483871
     },
     "d_avi": 34.8,
     "data_sources": {
@@ -26046,8 +26178,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 20.924369747899156,
-      "public_market": 46.942534589593414,
-      "redraft_market": 51.336898395721924
+      "public_market": 46.73323092677932,
+      "redraft_market": 51.075268817204304
     },
     "d_avi": 36.9,
     "data_sources": {
@@ -26100,93 +26232,73 @@
   {
     "active": true,
     "aliases": [
-      "Reggie Gilliam"
+      "Chris Blair"
     ],
-    "avi_id": "AVI-00007204",
-    "c_avi": 2.1,
-    "c_avi_availability_adjustment": {
-      "adjusted_c_avi": 2.1,
-      "amount": -9.0,
-      "availability_ceiling": 50.0,
-      "base_c_avi": 11.1,
-      "championship_horizon_end_week": 17,
-      "current_week": 16,
-      "expected_missed_weeks": 1.0,
-      "missed_games_beyond_bye": 5,
-      "ongoing_injury_risk_points": 9.0,
-      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
-      "projection_aware": true,
-      "reason_code": "out",
-      "status": "out active",
-      "status_source": "sleeper"
-    },
-    "canonical_name": "Reggie Gilliam",
+    "avi_id": "AVI-00007521",
+    "c_avi": 12.6,
+    "canonical_name": "Chris Blair",
     "components": {
       "age_career_horizon": null,
-      "base_c_avi_before_availability_adjustment": 11.1,
-      "c_avi_availability_adjustment": -9.0,
-      "c_avi_availability_ceiling": 50.0,
       "dynasty_market": null,
       "elite_upside": 0.0,
       "health_outlook": null,
       "injury_rebound_credit": 0.0,
-      "league_context": 91.2,
-      "long_term_ceiling": 21.9,
+      "league_context": 100.0,
+      "long_term_ceiling": 21.4,
       "long_term_security": null,
       "observed_production_component": 0.0,
-      "ongoing_injury_risk_points": 9.0,
       "player_points": 0.0,
-      "position_liquidity": 91.2,
-      "projection": 2.26890756302521,
-      "public_market": 33.68983957219251,
-      "redraft_market": 33.68983957219251
+      "position_liquidity": 100.0,
+      "projection": 7.267080745341614,
+      "public_market": 29.927007299270073,
+      "redraft_market": 29.927007299270073
     },
-    "d_avi": 41.7,
+    "d_avi": 49.3,
     "data_sources": {
       "dynasty_market": "fantasypros",
-      "injury": "sleeper",
+      "injury": "fantasypros",
       "news": "fantasypros",
       "production": "mixed_sleeper_fantasypros",
-      "projection": "sleeper",
+      "projection": "fantasypros",
       "redraft_market": "fantasypros"
     },
     "in_season_player_points": {
       "completed_through_week": 15,
       "component_score": 0.0,
-      "games": 9,
+      "games": 14,
       "injury_rebound_credit": 0.0,
       "observed_component_score": 0.0,
-      "ppr_points_per_game": 0.33,
-      "season_points": 3.0,
+      "ppr_points_per_game": 1.17,
+      "season_points": 16.4,
       "source": "mixed_sleeper_fantasypros",
       "weekly_ceiling_component": 0.0,
-      "weekly_ceiling_points": 1.6
+      "weekly_ceiling_points": 5.3
     },
     "match": {
       "confidence": "verified",
       "method": "exact_name_position_unique"
     },
     "methodology_status": "active_2026_3_in_season",
-    "nfl_team": "NE",
-    "normalized_name": "reggie gilliam",
-    "position": "RB",
+    "nfl_team": "ATL",
+    "normalized_name": "chris blair",
+    "position": "WR",
     "projection": {
-      "component_score": 2.26890756302521,
-      "percentile": 3.7815126050420167,
-      "position_rank": 115,
-      "raw_points": 4.2,
-      "source": "sleeper"
+      "component_score": 7.267080745341614,
+      "percentile": 12.111801242236025,
+      "position_rank": 142,
+      "raw_points": 26.87,
+      "source": "fantasypros"
     },
     "season_phase": "regular_season",
     "source_ids": {
-      "espn_id": 4039505,
-      "fantasy_data_id": 22206,
-      "fantasypros_id": "19844",
-      "nfl_id": "2565378",
-      "rotowire_id": 14844,
-      "sleeper_id": "7204",
-      "sportradar_id": "4475bb8a-b5a6-4527-bfc7-8e7e03900984",
-      "sportsdata_player_id": "4475bb8a-b5a6-4527-bfc7-8e7e03900984"
+      "espn_id": null,
+      "fantasy_data_id": 22488,
+      "fantasypros_id": "22684",
+      "nfl_id": "2565588",
+      "rotowire_id": 15376,
+      "sleeper_id": "7521",
+      "sportradar_id": "9281d541-8bcb-4785-a02e-76150910898e",
+      "sportsdata_player_id": "9281d541-8bcb-4785-a02e-76150910898e"
     }
   },
   {
@@ -26195,7 +26307,7 @@
       "Jordan James"
     ],
     "avi_id": "AVI-00012467",
-    "c_avi": 14.5,
+    "c_avi": 14.4,
     "canonical_name": "Jordan James",
     "components": {
       "age_career_horizon": null,
@@ -26210,10 +26322,10 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 18.403361344537814,
-      "public_market": 51.48968678380444,
-      "redraft_market": 57.219251336898395
+      "public_market": 51.30568356374808,
+      "redraft_market": 56.98924731182796
     },
-    "d_avi": 36.4,
+    "d_avi": 36.3,
     "data_sources": {
       "dynasty_market": "fantasypros",
       "injury": "fantasypros",
@@ -26408,78 +26520,6 @@
   {
     "active": true,
     "aliases": [
-      "Chris Blair"
-    ],
-    "avi_id": "AVI-00007521",
-    "c_avi": 12.6,
-    "canonical_name": "Chris Blair",
-    "components": {
-      "age_career_horizon": null,
-      "dynasty_market": null,
-      "elite_upside": 0.0,
-      "health_outlook": null,
-      "injury_rebound_credit": 0.0,
-      "league_context": 100.0,
-      "long_term_ceiling": 21.2,
-      "long_term_security": null,
-      "observed_production_component": 0.0,
-      "player_points": 0.0,
-      "position_liquidity": 100.0,
-      "projection": 7.267080745341614,
-      "public_market": 29.562043795620436,
-      "redraft_market": 29.562043795620436
-    },
-    "d_avi": 49.3,
-    "data_sources": {
-      "dynasty_market": "fantasypros",
-      "injury": "fantasypros",
-      "news": "fantasypros",
-      "production": "mixed_sleeper_fantasypros",
-      "projection": "fantasypros",
-      "redraft_market": "fantasypros"
-    },
-    "in_season_player_points": {
-      "completed_through_week": 15,
-      "component_score": 0.0,
-      "games": 14,
-      "injury_rebound_credit": 0.0,
-      "observed_component_score": 0.0,
-      "ppr_points_per_game": 1.17,
-      "season_points": 16.4,
-      "source": "mixed_sleeper_fantasypros",
-      "weekly_ceiling_component": 0.0,
-      "weekly_ceiling_points": 5.3
-    },
-    "match": {
-      "confidence": "verified",
-      "method": "exact_name_position_unique"
-    },
-    "methodology_status": "active_2026_3_in_season",
-    "nfl_team": "ATL",
-    "normalized_name": "chris blair",
-    "position": "WR",
-    "projection": {
-      "component_score": 7.267080745341614,
-      "percentile": 12.111801242236025,
-      "position_rank": 142,
-      "raw_points": 26.87,
-      "source": "fantasypros"
-    },
-    "season_phase": "regular_season",
-    "source_ids": {
-      "espn_id": null,
-      "fantasy_data_id": 22488,
-      "fantasypros_id": "22684",
-      "nfl_id": "2565588",
-      "rotowire_id": 15376,
-      "sleeper_id": "7521",
-      "sportradar_id": "9281d541-8bcb-4785-a02e-76150910898e",
-      "sportsdata_player_id": "9281d541-8bcb-4785-a02e-76150910898e"
-    }
-  },
-  {
-    "active": true,
-    "aliases": [
       "LeQuint Allen Jr."
     ],
     "avi_id": "AVI-00012544",
@@ -26518,8 +26558,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 25.96638655462185,
-      "public_market": 51.86911128087599,
-      "redraft_market": 58.288770053475936
+      "public_market": 51.68970814132105,
+      "redraft_market": 58.064516129032256
     },
     "d_avi": 34.8,
     "data_sources": {
@@ -26567,6 +26607,98 @@
       "sleeper_id": "12544",
       "sportradar_id": "14aedd06-41a6-41db-8c5e-05483f91570d",
       "sportsdata_player_id": "14aedd06-41a6-41db-8c5e-05483f91570d"
+    }
+  },
+  {
+    "active": true,
+    "aliases": [
+      "British Brooks"
+    ],
+    "avi_id": "AVI-00012171",
+    "c_avi": 0.0,
+    "c_avi_availability_adjustment": {
+      "adjusted_c_avi": 0.0,
+      "amount": -14.9,
+      "availability_ceiling": 0.0,
+      "base_c_avi": 14.9,
+      "championship_horizon_end_week": 17,
+      "current_week": 16,
+      "expected_missed_weeks": 2.0,
+      "missed_games_beyond_bye": 11,
+      "ongoing_injury_risk_points": 9.0,
+      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
+      "projection_aware": true,
+      "reason_code": "injured_reserve",
+      "status": "ir inactive",
+      "status_source": "sleeper"
+    },
+    "canonical_name": "British Brooks",
+    "components": {
+      "age_career_horizon": null,
+      "base_c_avi_before_availability_adjustment": 14.9,
+      "c_avi_availability_adjustment": -14.9,
+      "c_avi_availability_ceiling": 0.0,
+      "dynasty_market": null,
+      "elite_upside": 0.0,
+      "health_outlook": null,
+      "injury_rebound_credit": 0.0,
+      "league_context": 91.2,
+      "long_term_ceiling": 22.7,
+      "long_term_security": null,
+      "observed_production_component": 0.0,
+      "ongoing_injury_risk_points": 9.0,
+      "player_points": 0.0,
+      "position_liquidity": 91.2,
+      "projection": 10.336134453781511,
+      "public_market": 30.107526881720432,
+      "redraft_market": 30.107526881720432
+    },
+    "d_avi": 41.0,
+    "data_sources": {
+      "dynasty_market": "fantasypros",
+      "injury": "sleeper",
+      "news": "fantasypros",
+      "production": "fantasypros",
+      "projection": "sleeper",
+      "redraft_market": "fantasypros"
+    },
+    "in_season_player_points": {
+      "completed_through_week": 15,
+      "component_score": 0.0,
+      "games": 3,
+      "injury_rebound_credit": 0.0,
+      "observed_component_score": 0.0,
+      "ppr_points_per_game": 0.0,
+      "season_points": 0.0,
+      "source": "fantasypros",
+      "weekly_ceiling_component": 0.0,
+      "weekly_ceiling_points": 0.0
+    },
+    "match": {
+      "confidence": "verified",
+      "method": "exact_name_position_unique"
+    },
+    "methodology_status": "active_2026_3_in_season",
+    "nfl_team": "HOU",
+    "normalized_name": "british brooks",
+    "position": "RB",
+    "projection": {
+      "component_score": 10.336134453781511,
+      "percentile": 17.22689075630252,
+      "position_rank": 99,
+      "raw_points": 10.1,
+      "source": "sleeper"
+    },
+    "season_phase": "regular_season",
+    "source_ids": {
+      "espn_id": null,
+      "fantasy_data_id": 25452,
+      "fantasypros_id": "26748",
+      "nfl_id": "2573686",
+      "rotowire_id": 18300,
+      "sleeper_id": "12171",
+      "sportradar_id": "2ef88b80-07cf-11ef-96cf-876a6c13e638",
+      "sportsdata_player_id": "2ef88b80-07cf-11ef-96cf-876a6c13e638"
     }
   },
   {
@@ -26774,8 +26906,8 @@
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 20.683229813664596,
-      "public_market": 43.911321633794074,
-      "redraft_market": 48.90510948905109
+      "public_market": 43.61935083087437,
+      "redraft_market": 48.54014598540146
     },
     "d_avi": 33.8,
     "data_sources": {
@@ -26828,107 +26960,15 @@
   {
     "active": true,
     "aliases": [
-      "British Brooks"
-    ],
-    "avi_id": "AVI-00012171",
-    "c_avi": 0.0,
-    "c_avi_availability_adjustment": {
-      "adjusted_c_avi": 0.0,
-      "amount": -14.8,
-      "availability_ceiling": 0.0,
-      "base_c_avi": 14.8,
-      "championship_horizon_end_week": 17,
-      "current_week": 16,
-      "expected_missed_weeks": 2.0,
-      "missed_games_beyond_bye": 11,
-      "ongoing_injury_risk_points": 9.0,
-      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
-      "projection_aware": true,
-      "reason_code": "injured_reserve",
-      "status": "ir inactive",
-      "status_source": "sleeper"
-    },
-    "canonical_name": "British Brooks",
-    "components": {
-      "age_career_horizon": null,
-      "base_c_avi_before_availability_adjustment": 14.8,
-      "c_avi_availability_adjustment": -14.8,
-      "c_avi_availability_ceiling": 0.0,
-      "dynasty_market": null,
-      "elite_upside": 0.0,
-      "health_outlook": null,
-      "injury_rebound_credit": 0.0,
-      "league_context": 91.2,
-      "long_term_ceiling": 22.3,
-      "long_term_security": null,
-      "observed_production_component": 0.0,
-      "ongoing_injury_risk_points": 9.0,
-      "player_points": 0.0,
-      "position_liquidity": 91.2,
-      "projection": 10.336134453781511,
-      "public_market": 29.41176470588235,
-      "redraft_market": 29.41176470588235
-    },
-    "d_avi": 40.9,
-    "data_sources": {
-      "dynasty_market": "fantasypros",
-      "injury": "sleeper",
-      "news": "fantasypros",
-      "production": "fantasypros",
-      "projection": "sleeper",
-      "redraft_market": "fantasypros"
-    },
-    "in_season_player_points": {
-      "completed_through_week": 15,
-      "component_score": 0.0,
-      "games": 3,
-      "injury_rebound_credit": 0.0,
-      "observed_component_score": 0.0,
-      "ppr_points_per_game": 0.0,
-      "season_points": 0.0,
-      "source": "fantasypros",
-      "weekly_ceiling_component": 0.0,
-      "weekly_ceiling_points": 0.0
-    },
-    "match": {
-      "confidence": "verified",
-      "method": "exact_name_position_unique"
-    },
-    "methodology_status": "active_2026_3_in_season",
-    "nfl_team": "HOU",
-    "normalized_name": "british brooks",
-    "position": "RB",
-    "projection": {
-      "component_score": 10.336134453781511,
-      "percentile": 17.22689075630252,
-      "position_rank": 99,
-      "raw_points": 10.1,
-      "source": "sleeper"
-    },
-    "season_phase": "regular_season",
-    "source_ids": {
-      "espn_id": null,
-      "fantasy_data_id": 25452,
-      "fantasypros_id": "26748",
-      "nfl_id": "2573686",
-      "rotowire_id": 18300,
-      "sleeper_id": "12171",
-      "sportradar_id": "2ef88b80-07cf-11ef-96cf-876a6c13e638",
-      "sportsdata_player_id": "2ef88b80-07cf-11ef-96cf-876a6c13e638"
-    }
-  },
-  {
-    "active": true,
-    "aliases": [
       "James Conner"
     ],
     "avi_id": "AVI-00004137",
     "c_avi": 0.0,
     "c_avi_availability_adjustment": {
       "adjusted_c_avi": 0.0,
-      "amount": -24.2,
+      "amount": -24.3,
       "availability_ceiling": 0.0,
-      "base_c_avi": 24.2,
+      "base_c_avi": 24.3,
       "championship_horizon_end_week": 17,
       "current_week": 16,
       "expected_missed_weeks": 2.0,
@@ -26943,8 +26983,8 @@
     "canonical_name": "James Conner",
     "components": {
       "age_career_horizon": null,
-      "base_c_avi_before_availability_adjustment": 24.2,
-      "c_avi_availability_adjustment": -24.2,
+      "base_c_avi_before_availability_adjustment": 24.3,
+      "c_avi_availability_adjustment": -24.3,
       "c_avi_availability_ceiling": 0.0,
       "dynasty_market": 23.80952380952381,
       "elite_upside": 0.0,
@@ -26958,8 +26998,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 27.478991596638654,
-      "public_market": 54.815380697733644,
-      "redraft_market": 62.5668449197861
+      "public_market": 55.084485407066055,
+      "redraft_market": 62.903225806451616
     },
     "d_avi": 31.2,
     "data_sources": {
@@ -27030,8 +27070,8 @@
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 8.757763975155278,
-      "public_market": 42.478645752446035,
-      "redraft_market": 46.715328467153284
+      "public_market": 42.18667494952633,
+      "redraft_market": 46.35036496350365
     },
     "d_avi": 35.4,
     "data_sources": {
@@ -27320,78 +27360,6 @@
   {
     "active": true,
     "aliases": [
-      "Terrell Jennings"
-    ],
-    "avi_id": "AVI-00012412",
-    "c_avi": 15.4,
-    "canonical_name": "Terrell Jennings",
-    "components": {
-      "age_career_horizon": null,
-      "dynasty_market": null,
-      "elite_upside": 0.0,
-      "health_outlook": null,
-      "injury_rebound_credit": 0.0,
-      "league_context": 91.2,
-      "long_term_ceiling": 21.0,
-      "long_term_security": null,
-      "observed_production_component": 0.0,
-      "player_points": 0.0,
-      "position_liquidity": 91.2,
-      "projection": 7.815126050420168,
-      "public_market": 28.877005347593585,
-      "redraft_market": 28.877005347593585
-    },
-    "d_avi": 46.8,
-    "data_sources": {
-      "dynasty_market": "fantasypros",
-      "injury": "fantasypros",
-      "news": "fantasypros",
-      "production": "unavailable",
-      "projection": "fantasypros",
-      "redraft_market": "fantasypros"
-    },
-    "in_season_player_points": {
-      "completed_through_week": 15,
-      "component_score": 0.0,
-      "games": 0,
-      "injury_rebound_credit": 0.0,
-      "observed_component_score": 0.0,
-      "ppr_points_per_game": 0.0,
-      "season_points": 0.0,
-      "source": "unavailable",
-      "weekly_ceiling_component": 0.0,
-      "weekly_ceiling_points": 0.0
-    },
-    "match": {
-      "confidence": "review",
-      "method": "exact_name_position"
-    },
-    "methodology_status": "active_2026_3_in_season",
-    "nfl_team": "NE",
-    "normalized_name": "terrell jennings",
-    "position": "RB",
-    "projection": {
-      "component_score": 7.815126050420168,
-      "percentile": 13.025210084033613,
-      "position_rank": 104,
-      "raw_points": 7.73,
-      "source": "fantasypros"
-    },
-    "season_phase": "regular_season",
-    "source_ids": {
-      "espn_id": null,
-      "fantasy_data_id": 25090,
-      "fantasypros_id": "26964",
-      "nfl_id": "2573767",
-      "rotowire_id": 18368,
-      "sleeper_id": "12412",
-      "sportradar_id": "e6fc9a80-1168-11ef-8e6a-d7d3a1fb0861",
-      "sportsdata_player_id": "e6fc9a80-1168-11ef-8e6a-d7d3a1fb0861"
-    }
-  },
-  {
-    "active": true,
-    "aliases": [
       "Cade Stover"
     ],
     "avi_id": "AVI-00011599",
@@ -27482,8 +27450,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 3.277310924369748,
-      "public_market": 37.64111705288176,
-      "redraft_market": 40.106951871657756
+      "public_market": 36.95340501792115,
+      "redraft_market": 39.24731182795699
     },
     "d_avi": 34.9,
     "data_sources": {
@@ -27554,8 +27522,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 14.369747899159664,
-      "public_market": 47.70138358373653,
-      "redraft_market": 53.475935828877006
+      "public_market": 47.501280081925245,
+      "redraft_market": 53.225806451612904
     },
     "d_avi": 33.6,
     "data_sources": {
@@ -27608,6 +27576,78 @@
   {
     "active": true,
     "aliases": [
+      "Terrell Jennings"
+    ],
+    "avi_id": "AVI-00012412",
+    "c_avi": 15.2,
+    "canonical_name": "Terrell Jennings",
+    "components": {
+      "age_career_horizon": null,
+      "dynasty_market": null,
+      "elite_upside": 0.0,
+      "health_outlook": null,
+      "injury_rebound_credit": 0.0,
+      "league_context": 91.2,
+      "long_term_ceiling": 20.1,
+      "long_term_security": null,
+      "observed_production_component": 0.0,
+      "player_points": 0.0,
+      "position_liquidity": 91.2,
+      "projection": 7.815126050420168,
+      "public_market": 27.419354838709676,
+      "redraft_market": 27.419354838709676
+    },
+    "d_avi": 46.6,
+    "data_sources": {
+      "dynasty_market": "fantasypros",
+      "injury": "fantasypros",
+      "news": "fantasypros",
+      "production": "unavailable",
+      "projection": "fantasypros",
+      "redraft_market": "fantasypros"
+    },
+    "in_season_player_points": {
+      "completed_through_week": 15,
+      "component_score": 0.0,
+      "games": 0,
+      "injury_rebound_credit": 0.0,
+      "observed_component_score": 0.0,
+      "ppr_points_per_game": 0.0,
+      "season_points": 0.0,
+      "source": "unavailable",
+      "weekly_ceiling_component": 0.0,
+      "weekly_ceiling_points": 0.0
+    },
+    "match": {
+      "confidence": "review",
+      "method": "exact_name_position"
+    },
+    "methodology_status": "active_2026_3_in_season",
+    "nfl_team": "NE",
+    "normalized_name": "terrell jennings",
+    "position": "RB",
+    "projection": {
+      "component_score": 7.815126050420168,
+      "percentile": 13.025210084033613,
+      "position_rank": 104,
+      "raw_points": 7.73,
+      "source": "fantasypros"
+    },
+    "season_phase": "regular_season",
+    "source_ids": {
+      "espn_id": null,
+      "fantasy_data_id": 25090,
+      "fantasypros_id": "26964",
+      "nfl_id": "2573767",
+      "rotowire_id": 18368,
+      "sleeper_id": "12412",
+      "sportradar_id": "e6fc9a80-1168-11ef-8e6a-d7d3a1fb0861",
+      "sportsdata_player_id": "e6fc9a80-1168-11ef-8e6a-d7d3a1fb0861"
+    }
+  },
+  {
+    "active": true,
+    "aliases": [
       "KeAndre Lambert-Smith"
     ],
     "avi_id": "AVI-00012670",
@@ -27626,8 +27666,8 @@
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 13.602484472049689,
-      "public_market": 39.79655225966765,
-      "redraft_market": 44.160583941605836
+      "public_market": 40.08852306258736,
+      "redraft_market": 44.52554744525548
     },
     "d_avi": 33.6,
     "data_sources": {
@@ -27680,6 +27720,98 @@
   {
     "active": true,
     "aliases": [
+      "Zavier Scott"
+    ],
+    "avi_id": "AVI-00011299",
+    "c_avi": 0.0,
+    "c_avi_availability_adjustment": {
+      "adjusted_c_avi": 0.0,
+      "amount": -12.7,
+      "availability_ceiling": 0.0,
+      "base_c_avi": 12.7,
+      "championship_horizon_end_week": 17,
+      "current_week": 16,
+      "expected_missed_weeks": 2.0,
+      "missed_games_beyond_bye": 10,
+      "ongoing_injury_risk_points": 9.0,
+      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
+      "projection_aware": true,
+      "reason_code": "injured_reserve",
+      "status": "ir inactive",
+      "status_source": "sleeper"
+    },
+    "canonical_name": "Zavier Scott",
+    "components": {
+      "age_career_horizon": null,
+      "base_c_avi_before_availability_adjustment": 12.7,
+      "c_avi_availability_adjustment": -12.7,
+      "c_avi_availability_ceiling": 0.0,
+      "dynasty_market": null,
+      "elite_upside": 0.0,
+      "health_outlook": null,
+      "injury_rebound_credit": 0.0,
+      "league_context": 91.2,
+      "long_term_ceiling": 18.4,
+      "long_term_security": null,
+      "observed_production_component": 0.0,
+      "ongoing_injury_risk_points": 9.0,
+      "player_points": 0.0,
+      "position_liquidity": 91.2,
+      "projection": 4.285714285714286,
+      "public_market": 26.881720430107528,
+      "redraft_market": 26.881720430107528
+    },
+    "d_avi": 40.2,
+    "data_sources": {
+      "dynasty_market": "fantasypros",
+      "injury": "sleeper",
+      "news": "fantasypros",
+      "production": "mixed_sleeper_fantasypros",
+      "projection": "sleeper",
+      "redraft_market": "fantasypros"
+    },
+    "in_season_player_points": {
+      "completed_through_week": 15,
+      "component_score": 0.0,
+      "games": 4,
+      "injury_rebound_credit": 0.0,
+      "observed_component_score": 0.0,
+      "ppr_points_per_game": 0.25,
+      "season_points": 1.0,
+      "source": "mixed_sleeper_fantasypros",
+      "weekly_ceiling_component": 0.0,
+      "weekly_ceiling_points": 1.0
+    },
+    "match": {
+      "confidence": "verified",
+      "method": "exact_name_position_unique"
+    },
+    "methodology_status": "active_2026_3_in_season",
+    "nfl_team": "CHI",
+    "normalized_name": "zavier scott",
+    "position": "RB",
+    "projection": {
+      "component_score": 4.285714285714286,
+      "percentile": 7.142857142857143,
+      "position_rank": 112,
+      "raw_points": 5.6,
+      "source": "sleeper"
+    },
+    "season_phase": "regular_season",
+    "source_ids": {
+      "espn_id": null,
+      "fantasy_data_id": 24595,
+      "fantasypros_id": "25748",
+      "nfl_id": "2570563",
+      "rotowire_id": 17510,
+      "sleeper_id": "11299",
+      "sportradar_id": "3b133980-eb9a-11ed-8b52-a11a185238e2",
+      "sportsdata_player_id": "3b133980-eb9a-11ed-8b52-a11a185238e2"
+    }
+  },
+  {
+    "active": true,
+    "aliases": [
       "Emari Demercado"
     ],
     "avi_id": "AVI-00011199",
@@ -27698,8 +27830,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 27.98319327731092,
-      "public_market": 47.76334776334777,
-      "redraft_market": 54.54545454545455
+      "public_market": 47.567844342037894,
+      "redraft_market": 54.30107526881721
     },
     "d_avi": 31.8,
     "data_sources": {
@@ -27752,102 +27884,10 @@
   {
     "active": true,
     "aliases": [
-      "Zavier Scott"
-    ],
-    "avi_id": "AVI-00011299",
-    "c_avi": 0.0,
-    "c_avi_availability_adjustment": {
-      "adjusted_c_avi": 0.0,
-      "amount": -12.6,
-      "availability_ceiling": 0.0,
-      "base_c_avi": 12.6,
-      "championship_horizon_end_week": 17,
-      "current_week": 16,
-      "expected_missed_weeks": 2.0,
-      "missed_games_beyond_bye": 10,
-      "ongoing_injury_risk_points": 9.0,
-      "policy": "Current injury risk is bounded and evidence-based. A mild questionable/probable tag does not impose a hard ceiling without at least half an expected missed game. Out/IR/season-ending absences retain availability ceilings.",
-      "projection_aware": true,
-      "reason_code": "injured_reserve",
-      "status": "ir inactive",
-      "status_source": "sleeper"
-    },
-    "canonical_name": "Zavier Scott",
-    "components": {
-      "age_career_horizon": null,
-      "base_c_avi_before_availability_adjustment": 12.6,
-      "c_avi_availability_adjustment": -12.6,
-      "c_avi_availability_ceiling": 0.0,
-      "dynasty_market": null,
-      "elite_upside": 0.0,
-      "health_outlook": null,
-      "injury_rebound_credit": 0.0,
-      "league_context": 91.2,
-      "long_term_ceiling": 18.0,
-      "long_term_security": null,
-      "observed_production_component": 0.0,
-      "ongoing_injury_risk_points": 9.0,
-      "player_points": 0.0,
-      "position_liquidity": 91.2,
-      "projection": 4.285714285714286,
-      "public_market": 26.203208556149733,
-      "redraft_market": 26.203208556149733
-    },
-    "d_avi": 40.1,
-    "data_sources": {
-      "dynasty_market": "fantasypros",
-      "injury": "sleeper",
-      "news": "fantasypros",
-      "production": "mixed_sleeper_fantasypros",
-      "projection": "sleeper",
-      "redraft_market": "fantasypros"
-    },
-    "in_season_player_points": {
-      "completed_through_week": 15,
-      "component_score": 0.0,
-      "games": 4,
-      "injury_rebound_credit": 0.0,
-      "observed_component_score": 0.0,
-      "ppr_points_per_game": 0.25,
-      "season_points": 1.0,
-      "source": "mixed_sleeper_fantasypros",
-      "weekly_ceiling_component": 0.0,
-      "weekly_ceiling_points": 1.0
-    },
-    "match": {
-      "confidence": "verified",
-      "method": "exact_name_position_unique"
-    },
-    "methodology_status": "active_2026_3_in_season",
-    "nfl_team": "CHI",
-    "normalized_name": "zavier scott",
-    "position": "RB",
-    "projection": {
-      "component_score": 4.285714285714286,
-      "percentile": 7.142857142857143,
-      "position_rank": 112,
-      "raw_points": 5.6,
-      "source": "sleeper"
-    },
-    "season_phase": "regular_season",
-    "source_ids": {
-      "espn_id": null,
-      "fantasy_data_id": 24595,
-      "fantasypros_id": "25748",
-      "nfl_id": "2570563",
-      "rotowire_id": 17510,
-      "sleeper_id": "11299",
-      "sportradar_id": "3b133980-eb9a-11ed-8b52-a11a185238e2",
-      "sportsdata_player_id": "3b133980-eb9a-11ed-8b52-a11a185238e2"
-    }
-  },
-  {
-    "active": true,
-    "aliases": [
       "Sam Howell"
     ],
     "avi_id": "AVI-00008162",
-    "c_avi": 13.3,
+    "c_avi": 13.4,
     "canonical_name": "Sam Howell",
     "components": {
       "age_career_horizon": null,
@@ -27862,8 +27902,8 @@
       "player_points": 0.0,
       "position_liquidity": 60.0,
       "projection": 1.5789473684210527,
-      "public_market": 46.11446853892642,
-      "redraft_market": 49.13793103448276
+      "public_market": 46.80412371134021,
+      "redraft_market": 50.0
     },
     "d_avi": 33.9,
     "data_sources": {
@@ -27922,9 +27962,9 @@
     "c_avi": 0.0,
     "c_avi_availability_adjustment": {
       "adjusted_c_avi": 0.0,
-      "amount": -23.7,
+      "amount": -23.6,
       "availability_ceiling": 0.0,
-      "base_c_avi": 23.7,
+      "base_c_avi": 23.6,
       "championship_horizon_end_week": 17,
       "current_week": 16,
       "expected_missed_weeks": 2.0,
@@ -27939,8 +27979,8 @@
     "canonical_name": "Malik Davis",
     "components": {
       "age_career_horizon": null,
-      "base_c_avi_before_availability_adjustment": 23.7,
-      "c_avi_availability_adjustment": -23.7,
+      "base_c_avi_before_availability_adjustment": 23.6,
+      "c_avi_availability_adjustment": -23.6,
       "c_avi_availability_ceiling": 0.0,
       "dynasty_market": 19.841269841269842,
       "elite_upside": 0.0,
@@ -27954,8 +27994,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 23.445378151260506,
-      "public_market": 58.29980477039302,
-      "redraft_market": 67.9144385026738
+      "public_market": 57.731694828469024,
+      "redraft_market": 67.20430107526882
     },
     "d_avi": 28.5,
     "data_sources": {
@@ -28026,8 +28066,8 @@
       "player_points": 0.0,
       "position_liquidity": 66.2,
       "projection": 8.625,
-      "public_market": 55.8252427184466,
-      "redraft_market": 62.5
+      "public_market": 55.37069726390115,
+      "redraft_market": 61.93181818181818
     },
     "d_avi": 31.6,
     "data_sources": {
@@ -28118,8 +28158,8 @@
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 3.1677018633540373,
-      "public_market": 48.8204690169281,
-      "redraft_market": 55.839416058394164
+      "public_market": 49.11243981984781,
+      "redraft_market": 56.2043795620438
     },
     "d_avi": 30.0,
     "data_sources": {
@@ -28175,7 +28215,7 @@
       "Riley Leonard"
     ],
     "avi_id": "AVI-00012470",
-    "c_avi": 14.4,
+    "c_avi": 14.3,
     "canonical_name": "Riley Leonard",
     "components": {
       "age_career_horizon": null,
@@ -28190,8 +28230,8 @@
       "player_points": 0.0,
       "position_liquidity": 60.0,
       "projection": 5.7894736842105265,
-      "public_market": 46.391752577319586,
-      "redraft_market": 50.0
+      "public_market": 45.7020974049058,
+      "redraft_market": 49.13793103448276
     },
     "d_avi": 32.9,
     "data_sources": {
@@ -28334,8 +28374,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 12.857142857142856,
-      "public_market": 40.64935064935065,
-      "redraft_market": 45.45454545454545
+      "public_market": 40.414746543778804,
+      "redraft_market": 45.16129032258065
     },
     "d_avi": 32.0,
     "data_sources": {
@@ -28644,6 +28684,78 @@
   {
     "active": true,
     "aliases": [
+      "Austin Hooper"
+    ],
+    "avi_id": "AVI-00003202",
+    "c_avi": 12.1,
+    "canonical_name": "Austin Hooper",
+    "components": {
+      "age_career_horizon": null,
+      "dynasty_market": 24.271844660194176,
+      "elite_upside": 0.0,
+      "health_outlook": null,
+      "injury_rebound_credit": 0.0,
+      "league_context": 66.2,
+      "long_term_ceiling": 21.6,
+      "long_term_security": null,
+      "observed_production_component": 0.0,
+      "player_points": 0.0,
+      "position_liquidity": 66.2,
+      "projection": 17.25,
+      "public_market": 58.49073256840248,
+      "redraft_market": 67.04545454545455
+    },
+    "d_avi": 29.0,
+    "data_sources": {
+      "dynasty_market": "fantasypros",
+      "injury": "fantasypros",
+      "news": "fantasypros",
+      "production": "mixed_sleeper_fantasypros",
+      "projection": "sleeper",
+      "redraft_market": "fantasypros"
+    },
+    "in_season_player_points": {
+      "completed_through_week": 15,
+      "component_score": 0.0,
+      "games": 14,
+      "injury_rebound_credit": 0.0,
+      "observed_component_score": 0.0,
+      "ppr_points_per_game": 1.96,
+      "season_points": 27.4,
+      "source": "mixed_sleeper_fantasypros",
+      "weekly_ceiling_component": 0.0,
+      "weekly_ceiling_points": 9.1
+    },
+    "match": {
+      "confidence": "verified",
+      "method": "exact_name_position_unique"
+    },
+    "methodology_status": "active_2026_3_in_season",
+    "nfl_team": "ATL",
+    "normalized_name": "austin hooper",
+    "position": "TE",
+    "projection": {
+      "component_score": 17.25,
+      "percentile": 28.75,
+      "position_rank": 57,
+      "raw_points": 33.2,
+      "source": "sleeper"
+    },
+    "season_phase": "regular_season",
+    "source_ids": {
+      "espn_id": 3043275,
+      "fantasy_data_id": 17963,
+      "fantasypros_id": "15581",
+      "nfl_id": "2555415",
+      "rotowire_id": 10748,
+      "sleeper_id": "3202",
+      "sportradar_id": "90c2a93f-d837-4e1b-b57c-56648903a8db",
+      "sportsdata_player_id": "90c2a93f-d837-4e1b-b57c-56648903a8db"
+    }
+  },
+  {
+    "active": true,
+    "aliases": [
       "Dyami Brown"
     ],
     "avi_id": "AVI-00007587",
@@ -28736,150 +28848,6 @@
   {
     "active": true,
     "aliases": [
-      "Austin Hooper"
-    ],
-    "avi_id": "AVI-00003202",
-    "c_avi": 12.1,
-    "canonical_name": "Austin Hooper",
-    "components": {
-      "age_career_horizon": null,
-      "dynasty_market": 24.271844660194176,
-      "elite_upside": 0.0,
-      "health_outlook": null,
-      "injury_rebound_credit": 0.0,
-      "league_context": 66.2,
-      "long_term_ceiling": 21.6,
-      "long_term_security": null,
-      "observed_production_component": 0.0,
-      "player_points": 0.0,
-      "position_liquidity": 66.2,
-      "projection": 17.25,
-      "public_market": 58.036187113857025,
-      "redraft_market": 66.47727272727273
-    },
-    "d_avi": 29.0,
-    "data_sources": {
-      "dynasty_market": "fantasypros",
-      "injury": "fantasypros",
-      "news": "fantasypros",
-      "production": "mixed_sleeper_fantasypros",
-      "projection": "sleeper",
-      "redraft_market": "fantasypros"
-    },
-    "in_season_player_points": {
-      "completed_through_week": 15,
-      "component_score": 0.0,
-      "games": 14,
-      "injury_rebound_credit": 0.0,
-      "observed_component_score": 0.0,
-      "ppr_points_per_game": 1.96,
-      "season_points": 27.4,
-      "source": "mixed_sleeper_fantasypros",
-      "weekly_ceiling_component": 0.0,
-      "weekly_ceiling_points": 9.1
-    },
-    "match": {
-      "confidence": "verified",
-      "method": "exact_name_position_unique"
-    },
-    "methodology_status": "active_2026_3_in_season",
-    "nfl_team": "ATL",
-    "normalized_name": "austin hooper",
-    "position": "TE",
-    "projection": {
-      "component_score": 17.25,
-      "percentile": 28.75,
-      "position_rank": 57,
-      "raw_points": 33.2,
-      "source": "sleeper"
-    },
-    "season_phase": "regular_season",
-    "source_ids": {
-      "espn_id": 3043275,
-      "fantasy_data_id": 17963,
-      "fantasypros_id": "15581",
-      "nfl_id": "2555415",
-      "rotowire_id": 10748,
-      "sleeper_id": "3202",
-      "sportradar_id": "90c2a93f-d837-4e1b-b57c-56648903a8db",
-      "sportsdata_player_id": "90c2a93f-d837-4e1b-b57c-56648903a8db"
-    }
-  },
-  {
-    "active": true,
-    "aliases": [
-      "Jaleel McLaughlin"
-    ],
-    "avi_id": "AVI-00011439",
-    "c_avi": 12.3,
-    "canonical_name": "Jaleel McLaughlin",
-    "components": {
-      "age_career_horizon": null,
-      "dynasty_market": 19.047619047619047,
-      "elite_upside": 0.0,
-      "health_outlook": null,
-      "injury_rebound_credit": 0.0,
-      "league_context": 91.2,
-      "long_term_ceiling": 14.5,
-      "long_term_security": null,
-      "observed_production_component": 0.0,
-      "player_points": 0.0,
-      "position_liquidity": 91.2,
-      "projection": 6.80672268907563,
-      "public_market": 44.02342755283932,
-      "redraft_market": 50.26737967914438
-    },
-    "d_avi": 29.6,
-    "data_sources": {
-      "dynasty_market": "fantasypros",
-      "injury": "fantasypros",
-      "news": "fantasypros",
-      "production": "mixed_sleeper_fantasypros",
-      "projection": "sleeper",
-      "redraft_market": "fantasypros"
-    },
-    "in_season_player_points": {
-      "completed_through_week": 15,
-      "component_score": 0.0,
-      "games": 8,
-      "injury_rebound_credit": 0.0,
-      "observed_component_score": 0.0,
-      "ppr_points_per_game": 2.33,
-      "season_points": 18.6,
-      "source": "mixed_sleeper_fantasypros",
-      "weekly_ceiling_component": 0.0,
-      "weekly_ceiling_points": 9.5
-    },
-    "match": {
-      "confidence": "review",
-      "method": "exact_name_position"
-    },
-    "methodology_status": "active_2026_3_in_season",
-    "nfl_team": "LAC",
-    "normalized_name": "jaleel mclaughlin",
-    "position": "RB",
-    "projection": {
-      "component_score": 6.80672268907563,
-      "percentile": 11.344537815126051,
-      "position_rank": 106,
-      "raw_points": 7.5,
-      "source": "sleeper"
-    },
-    "season_phase": "regular_season",
-    "source_ids": {
-      "espn_id": null,
-      "fantasy_data_id": 24311,
-      "fantasypros_id": "25876",
-      "nfl_id": "2570942",
-      "rotowire_id": 17319,
-      "sleeper_id": "11439",
-      "sportradar_id": "60b4ded0-f321-11ed-ab27-e38fa04fd6c0",
-      "sportsdata_player_id": "60b4ded0-f321-11ed-ab27-e38fa04fd6c0"
-    }
-  },
-  {
-    "active": true,
-    "aliases": [
       "Jordan Whittington"
     ],
     "avi_id": "AVI-00011623",
@@ -28918,8 +28886,8 @@
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 5.0310559006211175,
-      "public_market": 42.23637210747011,
-      "redraft_market": 48.54014598540146
+      "public_market": 42.52834291038982,
+      "redraft_market": 48.90510948905109
     },
     "d_avi": 27.6,
     "data_sources": {
@@ -28972,6 +28940,78 @@
   {
     "active": true,
     "aliases": [
+      "Jaleel McLaughlin"
+    ],
+    "avi_id": "AVI-00011439",
+    "c_avi": 12.3,
+    "canonical_name": "Jaleel McLaughlin",
+    "components": {
+      "age_career_horizon": null,
+      "dynasty_market": 19.047619047619047,
+      "elite_upside": 0.0,
+      "health_outlook": null,
+      "injury_rebound_credit": 0.0,
+      "league_context": 91.2,
+      "long_term_ceiling": 14.5,
+      "long_term_security": null,
+      "observed_production_component": 0.0,
+      "player_points": 0.0,
+      "position_liquidity": 91.2,
+      "projection": 6.80672268907563,
+      "public_market": 43.80952380952381,
+      "redraft_market": 50.0
+    },
+    "d_avi": 29.6,
+    "data_sources": {
+      "dynasty_market": "fantasypros",
+      "injury": "fantasypros",
+      "news": "fantasypros",
+      "production": "mixed_sleeper_fantasypros",
+      "projection": "sleeper",
+      "redraft_market": "fantasypros"
+    },
+    "in_season_player_points": {
+      "completed_through_week": 15,
+      "component_score": 0.0,
+      "games": 8,
+      "injury_rebound_credit": 0.0,
+      "observed_component_score": 0.0,
+      "ppr_points_per_game": 2.33,
+      "season_points": 18.6,
+      "source": "mixed_sleeper_fantasypros",
+      "weekly_ceiling_component": 0.0,
+      "weekly_ceiling_points": 9.5
+    },
+    "match": {
+      "confidence": "review",
+      "method": "exact_name_position"
+    },
+    "methodology_status": "active_2026_3_in_season",
+    "nfl_team": "LAC",
+    "normalized_name": "jaleel mclaughlin",
+    "position": "RB",
+    "projection": {
+      "component_score": 6.80672268907563,
+      "percentile": 11.344537815126051,
+      "position_rank": 106,
+      "raw_points": 7.5,
+      "source": "sleeper"
+    },
+    "season_phase": "regular_season",
+    "source_ids": {
+      "espn_id": null,
+      "fantasy_data_id": 24311,
+      "fantasypros_id": "25876",
+      "nfl_id": "2570942",
+      "rotowire_id": 17319,
+      "sleeper_id": "11439",
+      "sportradar_id": "60b4ded0-f321-11ed-ab27-e38fa04fd6c0",
+      "sportsdata_player_id": "60b4ded0-f321-11ed-ab27-e38fa04fd6c0"
+    }
+  },
+  {
+    "active": true,
+    "aliases": [
       "Dylan Laube"
     ],
     "avi_id": "AVI-00011574",
@@ -28990,8 +29030,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 11.344537815126051,
-      "public_market": 37.44758509464392,
-      "redraft_market": 42.24598930481283
+      "public_market": 37.19918074756785,
+      "redraft_market": 41.935483870967744
     },
     "d_avi": 29.3,
     "data_sources": {
@@ -29358,9 +29398,9 @@
     "c_avi": 0.0,
     "c_avi_availability_adjustment": {
       "adjusted_c_avi": 0.0,
-      "amount": -16.2,
+      "amount": -16.1,
       "availability_ceiling": 0.0,
-      "base_c_avi": 16.2,
+      "base_c_avi": 16.1,
       "championship_horizon_end_week": 17,
       "current_week": 16,
       "expected_missed_weeks": 2.0,
@@ -29375,8 +29415,8 @@
     "canonical_name": "Brashard Smith",
     "components": {
       "age_career_horizon": null,
-      "base_c_avi_before_availability_adjustment": 16.2,
-      "c_avi_availability_adjustment": -16.2,
+      "base_c_avi_before_availability_adjustment": 16.1,
+      "c_avi_availability_adjustment": -16.1,
       "c_avi_availability_ceiling": 0.0,
       "dynasty_market": 15.079365079365079,
       "elite_upside": 0.0,
@@ -29390,8 +29430,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 16.638655462184875,
-      "public_market": 47.9356591121297,
-      "redraft_market": 56.149732620320854
+      "public_market": 47.74705581157194,
+      "redraft_market": 55.913978494623656
     },
     "d_avi": 25.3,
     "data_sources": {
@@ -29591,7 +29631,7 @@
       "Xavier Smith"
     ],
     "avi_id": "AVI-00011168",
-    "c_avi": 12.8,
+    "c_avi": 12.7,
     "canonical_name": "Xavier Smith",
     "components": {
       "age_career_horizon": null,
@@ -29606,8 +29646,8 @@
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 5.77639751552795,
-      "public_market": 37.80245379717348,
-      "redraft_market": 43.7956204379562
+      "public_market": 37.218512191334064,
+      "redraft_market": 43.065693430656935
     },
     "d_avi": 27.8,
     "data_sources": {
@@ -29678,8 +29718,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 8.319327731092438,
-      "public_market": 33.54893472540532,
-      "redraft_market": 37.967914438502675
+      "public_market": 33.28213005632361,
+      "redraft_market": 37.634408602150536
     },
     "d_avi": 27.5,
     "data_sources": {
@@ -29842,8 +29882,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 0.25210084033613445,
-      "public_market": 19.748747984042105,
-      "redraft_market": 20.32085561497326
+      "public_market": 19.83614951356887,
+      "redraft_market": 20.43010752688172
     },
     "d_avi": 28.0,
     "data_sources": {
@@ -29914,8 +29954,8 @@
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 24.596273291925463,
-      "public_market": 42.57804006833359,
-      "redraft_market": 51.09489051094891
+      "public_market": 42.28606926541388,
+      "redraft_market": 50.72992700729927
     },
     "d_avi": 25.5,
     "data_sources": {
@@ -30150,8 +30190,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 5.294117647058823,
-      "public_market": 43.340123928359226,
-      "redraft_market": 50.80213903743316
+      "public_market": 43.12852022529442,
+      "redraft_market": 50.53763440860215
     },
     "d_avi": 23.9,
     "data_sources": {
@@ -30524,14 +30564,14 @@
       "health_outlook": null,
       "injury_rebound_credit": 0.0,
       "league_context": 91.2,
-      "long_term_ceiling": 10.7,
+      "long_term_ceiling": 10.8,
       "long_term_security": null,
       "observed_production_component": 0.0,
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 6.302521008403361,
-      "public_market": 13.368983957219251,
-      "redraft_market": 13.368983957219251
+      "public_market": 13.440860215053764,
+      "redraft_market": 13.440860215053764
     },
     "d_avi": 43.7,
     "data_sources": {
@@ -30590,9 +30630,9 @@
     "c_avi": 0.0,
     "c_avi_availability_adjustment": {
       "adjusted_c_avi": 0.0,
-      "amount": -15.3,
+      "amount": -15.4,
       "availability_ceiling": 0.0,
-      "base_c_avi": 15.3,
+      "base_c_avi": 15.4,
       "championship_horizon_end_week": 17,
       "current_week": 16,
       "expected_missed_weeks": 2.0,
@@ -30607,8 +30647,8 @@
     "canonical_name": "Jeremy McNichols",
     "components": {
       "age_career_horizon": null,
-      "base_c_avi_before_availability_adjustment": 15.3,
-      "c_avi_availability_adjustment": -15.3,
+      "base_c_avi_before_availability_adjustment": 15.4,
+      "c_avi_availability_adjustment": -15.4,
       "c_avi_availability_ceiling": 0.0,
       "dynasty_market": 10.317460317460318,
       "elite_upside": 0.0,
@@ -30622,8 +30662,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 8.823529411764705,
-      "public_market": 30.72659366777014,
-      "redraft_market": 35.82887700534759
+      "public_market": 31.310803891449055,
+      "redraft_market": 36.55913978494624
     },
     "d_avi": 22.0,
     "data_sources": {
@@ -30694,8 +30734,8 @@
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 5.403726708074534,
-      "public_market": 33.712533002018944,
-      "redraft_market": 40.14598540145985
+      "public_market": 33.12859139617954,
+      "redraft_market": 39.416058394160586
     },
     "d_avi": 24.2,
     "data_sources": {
@@ -30843,7 +30883,7 @@
       "Rasheen Ali"
     ],
     "avi_id": "AVI-00011570",
-    "c_avi": 14.2,
+    "c_avi": 14.3,
     "canonical_name": "Rasheen Ali",
     "components": {
       "age_career_horizon": null,
@@ -30858,8 +30898,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 21.932773109243694,
-      "public_market": 36.777862660215604,
-      "redraft_market": 44.38502673796791
+      "public_market": 36.96876600102407,
+      "redraft_market": 44.623655913978496
     },
     "d_avi": 22.3,
     "data_sources": {
@@ -30915,7 +30955,7 @@
       "Ronnie Rivers"
     ],
     "avi_id": "AVI-00008195",
-    "c_avi": 11.6,
+    "c_avi": 11.5,
     "canonical_name": "Ronnie Rivers",
     "components": {
       "age_career_horizon": null,
@@ -30930,10 +30970,10 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 5.798319327731092,
-      "public_market": 31.423478482302013,
-      "redraft_market": 36.898395721925134
+      "public_market": 30.721966205837177,
+      "redraft_market": 36.02150537634409
     },
-    "d_avi": 23.4,
+    "d_avi": 23.3,
     "data_sources": {
       "dynasty_market": "fantasypros",
       "injury": "fantasypros",
@@ -31131,7 +31171,7 @@
       "Jarquez Hunter"
     ],
     "avi_id": "AVI-00011569",
-    "c_avi": 17.4,
+    "c_avi": 17.3,
     "canonical_name": "Jarquez Hunter",
     "components": {
       "age_career_horizon": null,
@@ -31146,8 +31186,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 9.327731092436974,
-      "public_market": 39.50343773873186,
-      "redraft_market": 47.593582887700535
+      "public_market": 39.27803379416283,
+      "redraft_market": 47.31182795698925
     },
     "d_avi": 22.9,
     "data_sources": {
@@ -31203,7 +31243,7 @@
       "Brandin Cooks"
     ],
     "avi_id": "AVI-00002197",
-    "c_avi": 13.6,
+    "c_avi": 13.5,
     "canonical_name": "Brandin Cooks",
     "components": {
       "age_career_horizon": null,
@@ -31218,8 +31258,8 @@
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 8.385093167701863,
-      "public_market": 24.235906196614383,
-      "redraft_market": 28.83211678832117
+      "public_market": 23.65196459077497,
+      "redraft_market": 28.1021897810219
     },
     "d_avi": 22.9,
     "data_sources": {
@@ -31290,8 +31330,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 4.285714285714286,
-      "public_market": 29.55351837704779,
-      "redraft_market": 34.75935828877005
+      "public_market": 29.272913466461855,
+      "redraft_market": 34.40860215053763
     },
     "d_avi": 22.8,
     "data_sources": {
@@ -31362,8 +31402,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 15.88235294117647,
-      "public_market": 39.72413207707326,
-      "redraft_market": 48.663101604278076
+      "public_market": 39.93343573988735,
+      "redraft_market": 48.924731182795696
     },
     "d_avi": 20.5,
     "data_sources": {
@@ -31434,8 +31474,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 9.831932773109243,
-      "public_market": 26.303369832781602,
-      "redraft_market": 32.0855614973262
+      "public_market": 25.581157194060424,
+      "redraft_market": 31.182795698924732
     },
     "d_avi": 19.5,
     "data_sources": {
@@ -31506,8 +31546,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 19.41176470588235,
-      "public_market": 39.786096256684495,
-      "redraft_market": 49.73262032085562
+      "public_market": 39.56989247311828,
+      "redraft_market": 49.46236559139785
     },
     "d_avi": 19.1,
     "data_sources": {
@@ -31578,8 +31618,8 @@
       "player_points": 0.0,
       "position_liquidity": 100.0,
       "projection": 2.7950310559006213,
-      "public_market": 21.049075943469482,
-      "redraft_market": 25.912408759124087
+      "public_market": 21.924988352228606,
+      "redraft_market": 27.00729927007299
     },
     "d_avi": 19.8,
     "data_sources": {
@@ -31782,9 +31822,9 @@
     "c_avi": 0.0,
     "c_avi_availability_adjustment": {
       "adjusted_c_avi": 0.0,
-      "amount": -15.0,
+      "amount": -14.9,
       "availability_ceiling": 0.0,
-      "base_c_avi": 15.0,
+      "base_c_avi": 14.9,
       "championship_horizon_end_week": 17,
       "current_week": 16,
       "expected_missed_weeks": 2.0,
@@ -31799,8 +31839,8 @@
     "canonical_name": "Jerome Ford",
     "components": {
       "age_career_horizon": null,
-      "base_c_avi_before_availability_adjustment": 15.0,
-      "c_avi_availability_adjustment": -15.0,
+      "base_c_avi_before_availability_adjustment": 14.9,
+      "c_avi_availability_adjustment": -14.9,
       "c_avi_availability_ceiling": 0.0,
       "dynasty_market": 0.7936507936507936,
       "elite_upside": 0.0,
@@ -31814,8 +31854,8 @@
       "player_points": 0.0,
       "position_liquidity": 91.2,
       "projection": 0.7563025210084033,
-      "public_market": 37.80578898225957,
-      "redraft_market": 47.05882352941177
+      "public_market": 37.57808499743984,
+      "redraft_market": 46.774193548387096
     },
     "d_avi": 15.7,
     "data_sources": {
@@ -32048,8 +32088,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 13.903743315508022,
-      "redraft_market": 13.903743315508022
+      "public_market": 13.978494623655914,
+      "redraft_market": 13.978494623655914
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -32097,8 +32137,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 28.342245989304814,
-      "redraft_market": 28.342245989304814
+      "public_market": 26.344086021505376,
+      "redraft_market": 26.344086021505376
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -32146,8 +32186,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 24.59893048128342,
-      "redraft_market": 24.59893048128342
+      "public_market": 25.806451612903224,
+      "redraft_market": 25.806451612903224
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -32195,8 +32235,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 34.48773448773449,
-      "redraft_market": 36.36363636363637
+      "public_market": 32.49359959037378,
+      "redraft_market": 33.87096774193548
     },
     "d_avi": 21.0,
     "data_sources": {
@@ -32374,8 +32414,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 14.636278753925813,
-      "redraft_market": 10.16042780748663
+      "public_market": 14.679979518689196,
+      "redraft_market": 10.21505376344086
     },
     "d_avi": 25.3,
     "data_sources": {
@@ -32472,8 +32512,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 18.181818181818183,
-      "redraft_market": 18.181818181818183
+      "public_market": 17.741935483870968,
+      "redraft_market": 17.741935483870968
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -32521,8 +32561,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 43.558005901537506,
-      "redraft_market": 53.64963503649635
+      "public_market": 44.141947507376926,
+      "redraft_market": 54.37956204379562
     },
     "d_avi": 2.5,
     "data_sources": {
@@ -32586,8 +32626,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 46.681938189159816,
-      "redraft_market": 45.98540145985402
+      "public_market": 46.3899673862401,
+      "redraft_market": 45.62043795620438
     },
     "d_avi": 38.5,
     "data_sources": {
@@ -32635,8 +32675,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 29.76063152533741,
-      "redraft_market": 34.224598930481285
+      "public_market": 28.617511520737327,
+      "redraft_market": 32.795698924731184
     },
     "d_avi": 9.3,
     "data_sources": {
@@ -32684,8 +32724,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 26.737967914438503,
-      "redraft_market": 26.737967914438503
+      "public_market": 24.731182795698924,
+      "redraft_market": 24.731182795698924
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -32733,8 +32773,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 33.941605839416056,
-      "redraft_market": 33.941605839416056
+      "public_market": 31.751824817518248,
+      "redraft_market": 31.751824817518248
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -32798,8 +32838,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 14.37314319667261,
-      "redraft_market": 16.577540106951872
+      "public_market": 14.014336917562725,
+      "redraft_market": 16.129032258064516
     },
     "d_avi": 4.3,
     "data_sources": {
@@ -32945,8 +32985,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 25.182481751824817,
-      "redraft_market": 25.182481751824817
+      "public_market": 25.547445255474454,
+      "redraft_market": 25.547445255474454
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -33043,8 +33083,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 17.112299465240643,
-      "redraft_market": 17.112299465240643
+      "public_market": 16.666666666666668,
+      "redraft_market": 16.666666666666668
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -33108,8 +33148,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 21.532846715328468,
-      "redraft_market": 21.532846715328468
+      "public_market": 22.26277372262774,
+      "redraft_market": 22.26277372262774
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -33157,8 +33197,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 33.23264482062432,
-      "redraft_market": 40.87591240875913
+      "public_market": 32.94067401770461,
+      "redraft_market": 40.51094890510949
     },
     "d_avi": 2.1,
     "data_sources": {
@@ -33206,8 +33246,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 12.29946524064171,
-      "redraft_market": 12.29946524064171
+      "public_market": 12.365591397849462,
+      "redraft_market": 12.365591397849462
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -33255,8 +33295,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 32.81905439033061,
-      "redraft_market": 37.93103448275862
+      "public_market": 33.50870956274441,
+      "redraft_market": 38.793103448275865
     },
     "d_avi": 9.6,
     "data_sources": {
@@ -33304,8 +33344,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 33.76962906374671,
-      "redraft_market": 39.037433155080215
+      "public_market": 33.07731694828469,
+      "redraft_market": 38.17204301075269
     },
     "d_avi": 9.9,
     "data_sources": {
@@ -33353,8 +33393,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 37.01386420191966,
-      "redraft_market": 38.793103448275865
+      "public_market": 36.324209029505866,
+      "redraft_market": 37.93103448275862
     },
     "d_avi": 23.3,
     "data_sources": {
@@ -33418,8 +33458,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 26.642335766423358,
-      "redraft_market": 26.642335766423358
+      "public_market": 25.912408759124087,
+      "redraft_market": 25.912408759124087
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -33467,8 +33507,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 29.946524064171122,
-      "redraft_market": 29.946524064171122
+      "public_market": 28.49462365591398,
+      "redraft_market": 28.49462365591398
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -33516,8 +33556,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 35.88150411679823,
-      "redraft_market": 38.50267379679144
+      "public_market": 36.04710701484895,
+      "redraft_market": 38.70967741935484
     },
     "d_avi": 19.8,
     "data_sources": {
@@ -33565,8 +33605,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 44.78227654698243,
-      "redraft_market": 52.406417112299465
+      "public_market": 44.57757296466974,
+      "redraft_market": 52.1505376344086
     },
     "d_avi": 11.1,
     "data_sources": {
@@ -33663,8 +33703,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 43.31550802139037,
-      "redraft_market": 43.31550802139037
+      "public_market": 42.473118279569896,
+      "redraft_market": 42.473118279569896
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -33761,8 +33801,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 27.807486631016044,
-      "redraft_market": 27.807486631016044
+      "public_market": 29.032258064516128,
+      "redraft_market": 29.032258064516128
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -33810,8 +33850,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 22.459893048128343,
-      "redraft_market": 22.459893048128343
+      "public_market": 18.817204301075268,
+      "redraft_market": 18.817204301075268
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -33859,8 +33899,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 49.19786096256684,
-      "redraft_market": 49.19786096256684
+      "public_market": 48.38709677419355,
+      "redraft_market": 48.38709677419355
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -33924,8 +33964,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 24.452554744525546,
-      "redraft_market": 24.452554744525546
+      "public_market": 18.978102189781023,
+      "redraft_market": 18.978102189781023
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -33973,8 +34013,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 25.668449197860962,
-      "redraft_market": 25.668449197860962
+      "public_market": 25.268817204301076,
+      "redraft_market": 25.268817204301076
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -34022,8 +34062,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 22.994652406417114,
-      "redraft_market": 22.994652406417114
+      "public_market": 24.193548387096776,
+      "redraft_market": 24.193548387096776
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -34072,8 +34112,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 18.271793565911214,
-      "redraft_market": 20.855614973262032
+      "public_market": 18.791602662570405,
+      "redraft_market": 21.50537634408602
     },
     "d_avi": 6.2,
     "data_sources": {
@@ -34121,8 +34161,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 30.656934306569344,
-      "redraft_market": 30.656934306569344
+      "public_market": 28.83211678832117,
+      "redraft_market": 28.83211678832117
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -34219,8 +34259,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 41.1764705882353,
-      "redraft_market": 41.1764705882353
+      "public_market": 40.86021505376344,
+      "redraft_market": 40.86021505376344
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -34334,8 +34374,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 30.481283422459892,
-      "redraft_market": 30.481283422459892
+      "public_market": 29.56989247311828,
+      "redraft_market": 29.56989247311828
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -34399,8 +34439,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 15.290722349545879,
-      "redraft_market": 18.71657754010695
+      "public_market": 14.941116231438814,
+      "redraft_market": 18.27956989247312
     },
     "d_avi": 1.2,
     "data_sources": {
@@ -34448,8 +34488,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 37.4331550802139,
-      "redraft_market": 37.4331550802139
+      "public_market": 37.096774193548384,
+      "redraft_market": 37.096774193548384
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -34498,8 +34538,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 29.68508615567439,
-      "redraft_market": 31.550802139037433
+      "public_market": 31.111111111111114,
+      "redraft_market": 33.333333333333336
     },
     "d_avi": 17.3,
     "data_sources": {
@@ -34547,8 +34587,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 21.925133689839573,
-      "redraft_market": 21.925133689839573
+      "public_market": 19.892473118279568,
+      "redraft_market": 19.892473118279568
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -34596,8 +34636,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 20.203717850776673,
-      "redraft_market": 24.06417112299465
+      "public_market": 19.016897081413212,
+      "redraft_market": 22.580645161290324
     },
     "d_avi": 3.7,
     "data_sources": {
@@ -34645,8 +34685,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 19.16221033868093,
-      "redraft_market": 19.78609625668449
+      "public_market": 17.096774193548388,
+      "redraft_market": 17.204301075268816
     },
     "d_avi": 13.0,
     "data_sources": {
@@ -34694,8 +34734,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 22.62773722627737,
-      "redraft_market": 22.62773722627737
+      "public_market": 23.357664233576642,
+      "redraft_market": 23.357664233576642
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -34743,8 +34783,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 19.25133689839572,
-      "redraft_market": 19.25133689839572
+      "public_market": 19.35483870967742,
+      "redraft_market": 19.35483870967742
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -34755,7 +34795,7 @@
       "method": "exact_name_position"
     },
     "methodology_status": "inactive_unranked",
-    "nfl_team": "SF",
+    "nfl_team": "SEA",
     "normalized_name": "sincere mccormick",
     "position": "RB",
     "projection": null,
@@ -34906,8 +34946,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 30.69943128766658,
-      "redraft_market": 32.62032085561497
+      "public_market": 29.97951868919611,
+      "redraft_market": 31.72043010752688
     },
     "d_avi": 17.9,
     "data_sources": {
@@ -34955,8 +34995,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 32.846715328467155,
-      "redraft_market": 32.846715328467155
+      "public_market": 30.656934306569344,
+      "redraft_market": 30.656934306569344
     },
     "d_avi": 0.0,
     "data_sources": {
@@ -35053,8 +35093,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 30.774965056685822,
-      "redraft_market": 31.021897810218977
+      "public_market": 30.191023450846405,
+      "redraft_market": 30.291970802919707
     },
     "d_avi": 23.2,
     "data_sources": {
@@ -35151,8 +35191,8 @@
       "player_points": 0.0,
       "position_liquidity": null,
       "projection": null,
-      "public_market": 25.13368983957219,
-      "redraft_market": 25.13368983957219
+      "public_market": 23.655913978494624,
+      "redraft_market": 23.655913978494624
     },
     "d_avi": 0.0,
     "data_sources": {

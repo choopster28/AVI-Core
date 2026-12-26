@@ -3,7 +3,7 @@
     {
       "average": 0.5,
       "filename": "brady-russell.php",
-      "games": 14,
+      "games": 15,
       "player_id": 25731,
       "player_name": "Brady Russell",
       "points": 7,
@@ -16,6 +16,7 @@
         "13": 0,
         "14": 0,
         "15": 0,
+        "16": 0,
         "2": 0,
         "3": 3,
         "4": 0,
@@ -27,12 +28,12 @@
       }
     },
     {
-      "average": 7.1,
+      "average": 7.3,
       "filename": "aj-barner.php",
-      "games": 14,
+      "games": 15,
       "player_id": 26335,
       "player_name": "AJ Barner",
-      "points": 99.9,
+      "points": 110.2,
       "position_id": "TE",
       "team_id": "SEA",
       "weeks": {
@@ -42,6 +43,7 @@
         "13": 16.6,
         "14": 2,
         "15": 8,
+        "16": 10.3,
         "2": 7.9,
         "3": 11.9,
         "4": 2.2,
@@ -214,12 +216,12 @@
       }
     },
     {
-      "average": 5.9,
+      "average": 6,
       "filename": "colby-parkinson.php",
-      "games": 12,
+      "games": 13,
       "player_id": 19372,
       "player_name": "Colby Parkinson",
-      "points": 70.89999999999999,
+      "points": 77.89999999999999,
       "position_id": "TE",
       "team_id": "LAR",
       "weeks": {
@@ -229,6 +231,7 @@
         "13": 6.9,
         "14": 8.3,
         "15": 15.1,
+        "16": 7,
         "2": 3.5,
         "3": 0,
         "5": 1.3,
@@ -238,12 +241,12 @@
       }
     },
     {
-      "average": 6.1,
+      "average": 6,
       "filename": "tyler-higbee.php",
-      "games": 14,
+      "games": 15,
       "player_id": 15623,
       "player_name": "Tyler Higbee",
-      "points": 85.2,
+      "points": 89.60000000000001,
       "position_id": "TE",
       "team_id": "LAR",
       "weeks": {
@@ -253,6 +256,7 @@
         "13": 5.3,
         "14": 6.7,
         "15": 1.4,
+        "16": 4.4,
         "2": 0,
         "3": 20.2,
         "4": 11.7,
@@ -464,12 +468,12 @@
       }
     },
     {
-      "average": 2.2,
+      "average": 2.3,
       "filename": "sam-roush.php",
-      "games": 14,
+      "games": 15,
       "player_id": 28161,
       "player_name": "Sam Roush",
-      "points": 30.6,
+      "points": 34.1,
       "position_id": "TE",
       "team_id": "CHI",
       "weeks": {
@@ -479,6 +483,7 @@
         "13": 0,
         "14": 3.8,
         "15": 5.2,
+        "16": 3.5,
         "2": 1.9,
         "3": 2.6,
         "4": 1.8,
@@ -490,18 +495,19 @@
       }
     },
     {
-      "average": 8.6,
+      "average": 8.3,
       "filename": "colston-loveland.php",
-      "games": 11,
+      "games": 12,
       "player_id": 26006,
       "player_name": "Colston Loveland",
-      "points": 94.70000000000002,
+      "points": 99.90000000000002,
       "position_id": "TE",
       "team_id": "CHI",
       "weeks": {
         "1": 0,
         "11": 11.9,
         "12": -0.5,
+        "16": 5.2,
         "2": 1.3,
         "3": 7.1,
         "4": 11.7,
@@ -991,12 +997,12 @@
       }
     },
     {
-      "average": 9.2,
+      "average": 9.8,
       "filename": "dalton-kincaid.php",
-      "games": 13,
+      "games": 14,
       "player_id": 25247,
       "player_name": "Dalton Kincaid",
-      "points": 119.49999999999997,
+      "points": 137.59999999999997,
       "position_id": "TE",
       "team_id": "BUF",
       "weeks": {
@@ -1006,6 +1012,7 @@
         "13": 14.1,
         "14": 7.8,
         "15": 1.6,
+        "16": 18.1,
         "2": 22.5,
         "3": 3.8,
         "4": 1.7,
@@ -2137,12 +2144,12 @@
       }
     },
     {
-      "average": 1.4,
+      "average": 1.9,
       "filename": "jonnu-smith.php",
-      "games": 13,
+      "games": 14,
       "player_id": 16460,
       "player_name": "Jonnu Smith",
-      "points": 18.7,
+      "points": 27.2,
       "position_id": "TE",
       "team_id": "GB",
       "weeks": {
@@ -2152,6 +2159,7 @@
         "13": 0,
         "14": 0,
         "15": 3.3,
+        "16": 8.5,
         "2": 0,
         "3": 3.6,
         "4": 2.9,
@@ -2162,9 +2170,9 @@
       }
     },
     {
-      "average": 0.5,
+      "average": 0.4,
       "filename": "mark-redman.php",
-      "games": 14,
+      "games": 15,
       "player_id": 23182,
       "player_name": "Mark Redman",
       "points": 6.6000000000000005,
@@ -2177,6 +2185,7 @@
         "13": 0,
         "14": 2.2,
         "15": 0,
+        "16": 0,
         "2": 0,
         "3": 0,
         "4": 4.9,
@@ -2623,9 +2632,9 @@
       }
     },
     {
-      "average": 4.9,
+      "average": 4.5,
       "filename": "evan-engram.php",
-      "games": 14,
+      "games": 15,
       "player_id": 16411,
       "player_name": "Evan Engram",
       "points": 68.1,
@@ -2638,6 +2647,7 @@
         "13": 6.1,
         "14": 3.7,
         "15": 5,
+        "16": 0,
         "2": 2.7,
         "3": 0,
         "4": 1.6,
@@ -2649,9 +2659,9 @@
       }
     },
     {
-      "average": 2.6,
+      "average": 2.4,
       "filename": "adam-trautman.php",
-      "games": 14,
+      "games": 15,
       "player_id": 19423,
       "player_name": "Adam Trautman",
       "points": 36.5,
@@ -2664,6 +2674,7 @@
         "13": 0,
         "14": 5.9,
         "15": 8.3,
+        "16": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -2873,9 +2884,9 @@
       }
     },
     {
-      "average": 1.4,
+      "average": 1.3,
       "filename": "max-klare.php",
-      "games": 11,
+      "games": 12,
       "player_id": 27993,
       "player_name": "Max Klare",
       "points": 15.2,
@@ -2887,6 +2898,7 @@
         "13": 8.6,
         "14": 2.1,
         "15": 4.5,
+        "16": 0,
         "2": 0,
         "3": 0,
         "4": 0,

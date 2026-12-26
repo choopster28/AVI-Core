@@ -21,23 +21,23 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 379.5
-- championship_lineup_c_avi_avg: 47.44
-- offensive_roster_c_avi_sum: 499.1
-- offensive_roster_c_avi_avg: 31.19
-- offensive_roster_d_avi_sum: 957.1
-- offensive_roster_d_avi_avg: 59.82
+- championship_lineup_c_avi_sum: 348.5
+- championship_lineup_c_avi_avg: 43.56
+- offensive_roster_c_avi_sum: 518.1
+- offensive_roster_c_avi_avg: 32.38
+- offensive_roster_d_avi_sum: 1018.1
+- offensive_roster_d_avi_avg: 63.63
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Malik Willis | C-AVI: 15.8 | D-AVI: 62.3
-- RB: Emanuel Wilson | C-AVI: 37.7 | D-AVI: 55.1
+- RB: Emanuel Wilson | C-AVI: 37.6 | D-AVI: 55.1
 - RB: Justice Hill | C-AVI: 33.3 | D-AVI: 53.0
 - WR: Tetairoa McMillan | C-AVI: 88.9 | D-AVI: 94.2
 - WR: Luther Burden III | C-AVI: 70.7 | D-AVI: 87.2
-- TE: Pat Freiermuth | C-AVI: 55.3 | D-AVI: 66.6
+- TE: Mason Taylor | C-AVI: 24.3 | D-AVI: 61.9
 - FLEX: DK Metcalf | C-AVI: 49.1 | D-AVI: 76.4
-- FLEX: Mack Hollins | C-AVI: 28.7 | D-AVI: 48.4
+- FLEX: Mack Hollins | C-AVI: 28.8 | D-AVI: 48.4
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -87,7 +87,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 27.0
-- Championship AVI (C-AVI, 0-100): 37.7
+- Championship AVI (C-AVI, 0-100): 37.6
 - Dynasty AVI (D-AVI, 0-100): 55.1
 - Projected PPR points: 56.5
 - Category: offense
@@ -143,23 +143,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Projected PPR points: 10.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Lan Larison
-- Player name: Lan Larison
-- Player ID: 12969
-- Current owner team: Southside Savages
-- Current owner roster ID: 13
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: NE
-- Active: True
-- Status: Active
-- Age: 25.0
-- Championship AVI (C-AVI, 0-100): 0.0
-- Dynasty AVI (D-AVI, 0-100): 0.0
-- Projected PPR points: None
-- Category: offense
-- Valuation status: INACTIVE_UNRANKED
 
 ### PLAYER: TreVeyon Henderson
 - Player name: TreVeyon Henderson
@@ -240,7 +223,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 33.0
-- Championship AVI (C-AVI, 0-100): 28.7
+- Championship AVI (C-AVI, 0-100): 28.8
 - Dynasty AVI (D-AVI, 0-100): 48.4
 - Projected PPR points: 57.6
 - Category: offense
@@ -291,9 +274,26 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 28.0
-- Championship AVI (C-AVI, 0-100): 55.3
-- Dynasty AVI (D-AVI, 0-100): 66.6
+- Championship AVI (C-AVI, 0-100): 50.0
+- Dynasty AVI (D-AVI, 0-100): 65.7
 - Projected PPR points: 128.4
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Mason Taylor
+- Player name: Mason Taylor
+- Player ID: 12498
+- Current owner team: Southside Savages
+- Current owner roster ID: 13
+- Position: TE
+- Fantasy positions: ['TE']
+- NFL team: NYJ
+- Active: True
+- Status: Active
+- Age: 22.0
+- Championship AVI (C-AVI, 0-100): 24.3
+- Dynasty AVI (D-AVI, 0-100): 61.9
+- Projected PPR points: 96.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 

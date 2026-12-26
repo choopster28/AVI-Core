@@ -21,10 +21,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 4
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 566.0
-- championship_lineup_c_avi_avg: 70.75
-- offensive_roster_c_avi_sum: 762.6
-- offensive_roster_c_avi_avg: 44.86
+- championship_lineup_c_avi_sum: 565.9
+- championship_lineup_c_avi_avg: 70.74
+- offensive_roster_c_avi_sum: 762.5
+- offensive_roster_c_avi_avg: 44.85
 - offensive_roster_d_avi_sum: 1159.0
 - offensive_roster_d_avi_avg: 68.18
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
@@ -32,7 +32,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Joe Burrow | C-AVI: 87.5 | D-AVI: 89.5
 - RB: Kenneth Walker III | C-AVI: 92.7 | D-AVI: 96.0
-- RB: Emmett Johnson | C-AVI: 48.7 | D-AVI: 75.2
+- RB: Emmett Johnson | C-AVI: 48.6 | D-AVI: 75.2
 - WR: Ja'Marr Chase | C-AVI: 95.9 | D-AVI: 99.0
 - WR: Stefon Diggs | C-AVI: 54.3 | D-AVI: 68.6
 - TE: Brock Bowers | C-AVI: 94.1 | D-AVI: 93.4
@@ -121,7 +121,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 23.0
-- Championship AVI (C-AVI, 0-100): 48.7
+- Championship AVI (C-AVI, 0-100): 48.6
 - Dynasty AVI (D-AVI, 0-100): 75.2
 - Projected PPR points: 65.2
 - Category: offense

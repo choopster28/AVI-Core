@@ -42,12 +42,12 @@
       }
     },
     {
-      "average": 9.5,
+      "average": 9.9,
       "filename": "emanuel-wilson.php",
-      "games": 11,
+      "games": 12,
       "player_id": 25885,
       "player_name": "Emanuel Wilson",
-      "points": 104.8,
+      "points": 118.7,
       "position_id": "RB",
       "team_id": "SEA",
       "weeks": {
@@ -55,6 +55,7 @@
         "13": 11.2,
         "14": 7.2,
         "15": 11.6,
+        "16": 13.9,
         "2": 9.2,
         "3": 1.4,
         "4": 27,
@@ -158,12 +159,12 @@
       }
     },
     {
-      "average": 14.3,
+      "average": 14.1,
       "filename": "kyren-williams.php",
-      "games": 14,
+      "games": 15,
       "player_id": 23059,
       "player_name": "Kyren Williams",
-      "points": 200.70000000000002,
+      "points": 211.3,
       "position_id": "RB",
       "team_id": "LAR",
       "weeks": {
@@ -173,6 +174,7 @@
         "13": 2.5,
         "14": 3.5,
         "15": 13.9,
+        "16": 10.6,
         "2": 15.7,
         "3": 21.8,
         "4": 36.7,
@@ -184,12 +186,12 @@
       }
     },
     {
-      "average": 13.8,
+      "average": 13.9,
       "filename": "blake-corum.php",
-      "games": 14,
+      "games": 15,
       "player_id": 23013,
       "player_name": "Blake Corum",
-      "points": 192.5,
+      "points": 208,
       "position_id": "RB",
       "team_id": "LAR",
       "weeks": {
@@ -199,6 +201,7 @@
         "13": 13,
         "14": 12.1,
         "15": 23.4,
+        "16": 15.5,
         "2": 10.2,
         "3": 3.5,
         "4": 3.1,
@@ -210,9 +213,9 @@
       }
     },
     {
-      "average": 1.4,
+      "average": 1.3,
       "filename": "ronnie-rivers.php",
-      "games": 8,
+      "games": 9,
       "player_id": 23986,
       "player_name": "Ronnie Rivers",
       "points": 11.5,
@@ -225,6 +228,7 @@
         "13": 0,
         "14": 0,
         "15": 0,
+        "16": 0,
         "2": 0,
         "9": 0
       }
@@ -368,12 +372,12 @@
       }
     },
     {
-      "average": 16.5,
+      "average": 16.9,
       "filename": "dandre-swift.php",
-      "games": 13,
+      "games": 14,
       "player_id": 19210,
       "player_name": "D'Andre Swift",
-      "points": 214.89999999999998,
+      "points": 236.89999999999998,
       "position_id": "RB",
       "team_id": "CHI",
       "weeks": {
@@ -382,6 +386,7 @@
         "12": 29.2,
         "13": 3.5,
         "15": 16.5,
+        "16": 22,
         "2": 12.9,
         "3": 10.8,
         "4": 7.4,
@@ -393,12 +398,12 @@
       }
     },
     {
-      "average": 12.7,
+      "average": 12.2,
       "filename": "kyle-monangai.php",
-      "games": 9,
+      "games": 10,
       "player_id": 27131,
       "player_name": "Kyle Monangai",
-      "points": 113.9,
+      "points": 122.2,
       "position_id": "RB",
       "team_id": "CHI",
       "weeks": {
@@ -408,15 +413,16 @@
         "13": 7.8,
         "14": 16.2,
         "15": 12.9,
+        "16": 8.3,
         "2": 7.8,
         "3": 3.1,
         "4": 28
       }
     },
     {
-      "average": 2.5,
+      "average": 2.3,
       "filename": "roschon-johnson.php",
-      "games": 13,
+      "games": 14,
       "player_id": 25322,
       "player_name": "Roschon Johnson",
       "points": 31.900000000000002,
@@ -428,6 +434,7 @@
         "13": 0,
         "14": 0,
         "15": 0,
+        "16": 0,
         "2": 0,
         "3": 0,
         "4": 3.3,
@@ -778,12 +785,12 @@
       }
     },
     {
-      "average": 18.5,
+      "average": 18.2,
       "filename": "james-cook.php",
-      "games": 14,
+      "games": 15,
       "player_id": 22958,
       "player_name": "James Cook III",
-      "points": 259.29999999999995,
+      "points": 272.9,
       "position_id": "RB",
       "team_id": "BUF",
       "weeks": {
@@ -794,6 +801,7 @@
         "13": 14.3,
         "14": 26.7,
         "15": 11.5,
+        "16": 13.6,
         "2": 20.9,
         "3": 19.4,
         "4": 16.3,
@@ -819,12 +827,12 @@
       }
     },
     {
-      "average": 1.1,
+      "average": 1,
       "filename": "ray-davis.php",
-      "games": 14,
+      "games": 15,
       "player_id": 26191,
       "player_name": "Ray Davis",
-      "points": 14.999999999999998,
+      "points": 15.299999999999999,
       "position_id": "RB",
       "team_id": "BUF",
       "weeks": {
@@ -835,6 +843,7 @@
         "13": 0,
         "14": 0.6,
         "15": -0.3,
+        "16": 0.3,
         "2": 0,
         "3": 0,
         "4": 1.7,
@@ -1819,9 +1828,9 @@
       }
     },
     {
-      "average": 4.9,
+      "average": 4.4,
       "filename": "christopher-brooks.php",
-      "games": 9,
+      "games": 10,
       "player_id": 25823,
       "player_name": "Chris Brooks",
       "points": 44.1,
@@ -1834,6 +1843,7 @@
         "13": 4.6,
         "14": 4.8,
         "15": 14.4,
+        "16": 0,
         "2": 3.6,
         "3": 1.4,
         "4": 4.5
@@ -2235,12 +2245,12 @@
       }
     },
     {
-      "average": 12.4,
+      "average": 12.5,
       "filename": "rj-harvey.php",
-      "games": 9,
+      "games": 10,
       "player_id": 27142,
       "player_name": "RJ Harvey",
-      "points": 111.8,
+      "points": 125,
       "position_id": "RB",
       "team_id": "DEN",
       "weeks": {
@@ -2248,6 +2258,7 @@
         "13": 17.6,
         "14": 15.1,
         "15": 11.7,
+        "16": 13.2,
         "3": 10.7,
         "4": 19.3,
         "5": 0.7,
@@ -2280,12 +2291,12 @@
       }
     },
     {
-      "average": 15.8,
+      "average": 15.1,
       "filename": "jonah-coleman.php",
-      "games": 10,
+      "games": 11,
       "player_id": 27320,
       "player_name": "Jonah Coleman",
-      "points": 158.4,
+      "points": 166.6,
       "position_id": "RB",
       "team_id": "DEN",
       "weeks": {
@@ -2295,6 +2306,7 @@
         "13": 16.3,
         "14": 10.9,
         "15": 18.2,
+        "16": 8.2,
         "2": 14.8,
         "7": 8.9,
         "8": 20.4,
@@ -2304,10 +2316,10 @@
     {
       "average": 0.4,
       "filename": "adam-prentice.php",
-      "games": 14,
+      "games": 15,
       "player_id": 23451,
       "player_name": "Adam Prentice",
-      "points": 5.1,
+      "points": 5.3999999999999995,
       "position_id": "RB",
       "team_id": "DEN",
       "weeks": {
@@ -2317,6 +2329,7 @@
         "13": 0.3,
         "14": 0,
         "15": 0.6,
+        "16": 0.3,
         "2": 1.2,
         "3": 0,
         "4": 0,
@@ -2477,9 +2490,9 @@
       }
     },
     {
-      "average": 2.3,
+      "average": 2,
       "filename": "tyler-badie.php",
-      "games": 9,
+      "games": 10,
       "player_id": 23812,
       "player_name": "Tyler Badie",
       "points": 20.400000000000002,
@@ -2490,6 +2503,7 @@
         "13": 2.4,
         "14": 0,
         "15": 0,
+        "16": 0,
         "2": 4.9,
         "3": 2.4,
         "4": 7.9,
@@ -2605,10 +2619,10 @@
     {
       "average": 5.4,
       "filename": "ty-johnson.php",
-      "games": 12,
+      "games": 13,
       "player_id": 18406,
       "player_name": "Ty Johnson",
-      "points": 64.60000000000001,
+      "points": 69.9,
       "position_id": "RB",
       "team_id": "BUF",
       "weeks": {
@@ -2618,6 +2632,7 @@
         "13": 2.7,
         "14": 1.1,
         "15": 4.4,
+        "16": 5.3,
         "3": 9,
         "4": 3.2,
         "5": 11.2,
@@ -3031,18 +3046,19 @@
       }
     },
     {
-      "average": 15,
+      "average": 13.7,
       "filename": "josh-jacobs.php",
-      "games": 6,
+      "games": 7,
       "player_id": 18269,
       "player_name": "Josh Jacobs",
-      "points": 90.1,
+      "points": 95.69999999999999,
       "position_id": "RB",
       "team_id": "GB",
       "weeks": {
         "13": 10.7,
         "14": 18.1,
         "15": 17.5,
+        "16": 5.6,
         "7": 20.1,
         "8": 23.2,
         "9": 0.5
@@ -3428,6 +3444,19 @@
       "team_id": "ARI",
       "weeks": {
         "15": 0
+      }
+    },
+    {
+      "average": 2.7,
+      "filename": "joe-mixon.php",
+      "games": 1,
+      "player_id": 16420,
+      "player_name": "Joe Mixon",
+      "points": 2.7,
+      "position_id": "RB",
+      "team_id": "SEA",
+      "weeks": {
+        "16": 2.7
       }
     }
   ],

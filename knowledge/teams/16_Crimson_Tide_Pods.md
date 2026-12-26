@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 223.6
-- championship_lineup_c_avi_avg: 27.95
-- offensive_roster_c_avi_sum: 293.9
-- offensive_roster_c_avi_avg: 20.99
-- offensive_roster_d_avi_sum: 888.2
-- offensive_roster_d_avi_avg: 63.44
+- championship_lineup_c_avi_sum: 220.6
+- championship_lineup_c_avi_avg: 27.57
+- offensive_roster_c_avi_sum: 290.9
+- offensive_roster_c_avi_avg: 20.78
+- offensive_roster_d_avi_sum: 887.7
+- offensive_roster_d_avi_avg: 63.41
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -35,7 +35,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Chris Rodriguez Jr. | C-AVI: 22.3 | D-AVI: 58.5
 - WR: Germie Bernard | C-AVI: 24.5 | D-AVI: 64.7
 - WR: Brian Thomas Jr. | C-AVI: 24.3 | D-AVI: 71.1
-- TE: Dalton Kincaid | C-AVI: 58.2 | D-AVI: 80.8
+- TE: Dalton Kincaid | C-AVI: 55.2 | D-AVI: 80.3
 - FLEX: Michael Pittman Jr. | C-AVI: 22.0 | D-AVI: 65.6
 - FLEX: Gunnar Helm | C-AVI: 18.0 | D-AVI: 64.7
 
@@ -257,8 +257,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 27.0
-- Championship AVI (C-AVI, 0-100): 58.2
-- Dynasty AVI (D-AVI, 0-100): 80.8
+- Championship AVI (C-AVI, 0-100): 55.2
+- Dynasty AVI (D-AVI, 0-100): 80.3
 - Projected PPR points: 163.6
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

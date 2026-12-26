@@ -1,12 +1,12 @@
 {
   "players": [
     {
-      "average": 8.7,
+      "average": 8.8,
       "filename": "jason-myers.php",
-      "games": 14,
+      "games": 15,
       "player_id": 14003,
       "player_name": "Jason Myers",
-      "points": 122,
+      "points": 132,
       "position_id": "K",
       "team_id": "SEA",
       "weeks": {
@@ -16,6 +16,7 @@
         "13": 13,
         "14": 8,
         "15": 15,
+        "16": 10,
         "2": 7,
         "3": 9,
         "4": 6,
@@ -122,12 +123,12 @@
       }
     },
     {
-      "average": 9.1,
+      "average": 8.7,
       "filename": "cairo-santos.php",
-      "games": 14,
+      "games": 15,
       "player_id": 13731,
       "player_name": "Cairo Santos",
-      "points": 127,
+      "points": 130,
       "position_id": "K",
       "team_id": "CHI",
       "weeks": {
@@ -137,6 +138,7 @@
         "13": 10,
         "14": 14,
         "15": 4,
+        "16": 3,
         "2": 5,
         "3": 10,
         "4": 11,
@@ -277,12 +279,12 @@
       }
     },
     {
-      "average": 10.5,
+      "average": 10.3,
       "filename": "tyler-bass.php",
-      "games": 14,
+      "games": 15,
       "player_id": 19760,
       "player_name": "Tyler Bass",
-      "points": 147,
+      "points": 154,
       "position_id": "K",
       "team_id": "BUF",
       "weeks": {
@@ -293,6 +295,7 @@
         "13": 7,
         "14": 4,
         "15": 9,
+        "16": 7,
         "2": 5,
         "3": 6,
         "4": 8,
@@ -606,10 +609,10 @@
     {
       "average": 8.3,
       "filename": "trey-smack.php",
-      "games": 14,
+      "games": 15,
       "player_id": 28507,
       "player_name": "Trey Smack",
-      "points": 116,
+      "points": 124,
       "position_id": "K",
       "team_id": "GB",
       "weeks": {
@@ -619,6 +622,7 @@
         "13": 18,
         "14": 7,
         "15": 4,
+        "16": 8,
         "2": 8,
         "3": 2,
         "4": 7,
@@ -757,12 +761,12 @@
       }
     },
     {
-      "average": 8.5,
+      "average": 8.8,
       "filename": "wil-lutz.php",
-      "games": 14,
+      "games": 15,
       "player_id": 16026,
       "player_name": "Wil Lutz",
-      "points": 119,
+      "points": 132,
       "position_id": "K",
       "team_id": "DEN",
       "weeks": {
@@ -772,6 +776,7 @@
         "13": 14,
         "14": 10,
         "15": 9,
+        "16": 13,
         "2": 9,
         "3": 2,
         "4": 9,
@@ -835,10 +840,10 @@
     {
       "average": 8.8,
       "filename": "brandon-mcmanus.php",
-      "games": 8,
+      "games": 9,
       "player_id": 13274,
       "player_name": "Brandon McManus",
-      "points": 70,
+      "points": 79,
       "position_id": "K",
       "team_id": "LAR",
       "weeks": {
@@ -847,6 +852,7 @@
         "13": 4,
         "14": 13,
         "15": 6,
+        "16": 9,
         "7": 5,
         "8": 6,
         "9": 8
@@ -855,7 +861,7 @@
     {
       "average": 0,
       "filename": "joshua-karty.php",
-      "games": 7,
+      "games": 8,
       "player_id": 26478,
       "player_name": "Joshua Karty",
       "points": 0,
@@ -867,6 +873,7 @@
         "13": 0,
         "14": 0,
         "15": 0,
+        "16": 0,
         "8": 0,
         "9": 0
       }
