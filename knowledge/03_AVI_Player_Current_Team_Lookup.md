@@ -876,6 +876,14 @@ Retrieval purpose: identify whether a player is rostered or available. For roste
 - Current owner roster ID: 4
 - Team file: 04_Mile_High_Royal_Lions.md
 
+## PLAYER LOOKUP: Jalen McMillan
+- Player name: Jalen McMillan
+- Player ID: 11618
+- Position: WR
+- Current owner team: Lightskin Legends ✊🏽
+- Current owner roster ID: 6
+- Team file: 06_Lightskin_Legends.md
+
 ## PLAYER LOOKUP: Jalen Nailor
 - Player name: Jalen Nailor
 - Player ID: 8180
@@ -1596,14 +1604,6 @@ Retrieval purpose: identify whether a player is rostered or available. For roste
 - Current owner roster ID: 5
 - Team file: 05_Northside_Kings.md
 
-## PLAYER LOOKUP: Rashod Bateman
-- Player name: Rashod Bateman
-- Player ID: 7571
-- Position: WR
-- Current owner team: Lightskin Legends ✊🏽
-- Current owner roster ID: 6
-- Team file: 06_Lightskin_Legends.md
-
 ## PLAYER LOOKUP: Reggie Virgil
 - Player name: Reggie Virgil
 - Player ID: 13297
@@ -2040,15 +2040,6 @@ Retrieval purpose: identify whether a player is rostered or available. For roste
 - Dynasty AVI (D-AVI, 0-100): 61.9
 - Availability: available
 
-## AVAILABLE PLAYER: Jalen McMillan
-- Player name: Jalen McMillan
-- Player ID: 11618
-- Position: WR
-- NFL team: TB
-- Championship AVI (C-AVI, 0-100): 23.2
-- Dynasty AVI (D-AVI, 0-100): 64.0
-- Availability: available
-
 ## AVAILABLE PLAYER: Tua Tagovailoa
 - Player name: Tua Tagovailoa
 - Player ID: 6768
@@ -2083,6 +2074,15 @@ Retrieval purpose: identify whether a player is rostered or available. For roste
 - NFL team: ARI
 - Championship AVI (C-AVI, 0-100): 20.6
 - Dynasty AVI (D-AVI, 0-100): 52.8
+- Availability: available
+
+## AVAILABLE PLAYER: Rashod Bateman
+- Player name: Rashod Bateman
+- Player ID: 7571
+- Position: WR
+- NFL team: BAL
+- Championship AVI (C-AVI, 0-100): 20.5
+- Dynasty AVI (D-AVI, 0-100): 55.6
 - Availability: available
 
 ## AVAILABLE PLAYER: Marquise Brown

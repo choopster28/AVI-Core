@@ -27,18 +27,6 @@
     {
       "active": true,
       "availability": "available",
-      "avi_id": "AVI-00011618",
-      "c_avi": 23.2,
-      "d_avi": 64.0,
-      "nfl_team": "TB",
-      "player_name": "Jalen McMillan",
-      "position": "WR",
-      "sleeper_id": "11618",
-      "status": "Active"
-    },
-    {
-      "active": true,
-      "availability": "available",
       "avi_id": "AVI-00006768",
       "c_avi": 23.0,
       "d_avi": 55.2,
@@ -82,6 +70,18 @@
       "player_name": "Carson Beck",
       "position": "QB",
       "sleeper_id": "13272",
+      "status": "Active"
+    },
+    {
+      "active": true,
+      "availability": "available",
+      "avi_id": "AVI-00007571",
+      "c_avi": 20.5,
+      "d_avi": 55.6,
+      "nfl_team": "BAL",
+      "player_name": "Rashod Bateman",
+      "position": "WR",
+      "sleeper_id": "7571",
       "status": "Active"
     },
     {
@@ -4465,6 +4465,22 @@
     {
       "active": true,
       "availability": "rostered",
+      "avi_id": "AVI-00011618",
+      "c_avi": 23.2,
+      "d_avi": 64.0,
+      "nfl_team": "TB",
+      "owner_id": "872509429436829696",
+      "player_name": "Jalen McMillan",
+      "position": "WR",
+      "roster_id": 6,
+      "sleeper_id": "11618",
+      "status": "Active",
+      "team_file": "06_Lightskin_Legends.md",
+      "team_name": "Lightskin Legends ✊🏽"
+    },
+    {
+      "active": true,
+      "availability": "rostered",
       "avi_id": "AVI-00008180",
       "c_avi": 19.3,
       "d_avi": 49.1,
@@ -5901,22 +5917,6 @@
       "status": "Active",
       "team_file": "05_Northside_Kings.md",
       "team_name": "Northside Kings "
-    },
-    {
-      "active": true,
-      "availability": "rostered",
-      "avi_id": "AVI-00007571",
-      "c_avi": 20.5,
-      "d_avi": 55.6,
-      "nfl_team": "BAL",
-      "owner_id": "872509429436829696",
-      "player_name": "Rashod Bateman",
-      "position": "WR",
-      "roster_id": 6,
-      "sleeper_id": "7571",
-      "status": "Active",
-      "team_file": "06_Lightskin_Legends.md",
-      "team_name": "Lightskin Legends ✊🏽"
     },
     {
       "active": true,
