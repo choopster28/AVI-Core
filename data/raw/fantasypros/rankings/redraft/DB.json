@@ -4897,7 +4897,7 @@
     },
     {
       "cbs_player_id": "2926535",
-      "player_bye_week": "6",
+      "player_bye_week": null,
       "player_ecr_delta": null,
       "player_eligibility": "CB",
       "player_filename": "jalen-davis.php",
@@ -4910,7 +4910,7 @@
       "player_position_id": "CB",
       "player_positions": "CB",
       "player_short_name": "J. Davis",
-      "player_team_id": "CIN",
+      "player_team_id": "FA",
       "player_yahoo_id": "31534",
       "player_yahoo_positions": "CB",
       "pos_rank": "CB91",

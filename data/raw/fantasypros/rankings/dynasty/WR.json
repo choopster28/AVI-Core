@@ -2,7 +2,7 @@
   "count": 189,
   "filters": "4317,7652,4164,5874",
   "last_updated": "12/25",
-  "last_updated_ts": 1798210148,
+  "last_updated_ts": 1798235454,
   "players": [
     {
       "cbs_player_id": "3162959",
@@ -612,11 +612,11 @@
       "player_yahoo_id": "41824",
       "player_yahoo_positions": "WR",
       "pos_rank": "WR22",
-      "rank_ave": "21.75",
+      "rank_ave": "22.25",
       "rank_ecr": 22,
       "rank_max": "25",
       "rank_min": "17",
-      "rank_std": "2.95",
+      "rank_std": "3.11",
       "sportsdata_id": "a4c21977-c9d1-40f8-abee-0862dfab9195",
       "tier": 4
     },
@@ -668,11 +668,11 @@
       "player_yahoo_id": "40901",
       "player_yahoo_positions": "WR",
       "pos_rank": "WR24",
-      "rank_ave": "23.75",
+      "rank_ave": "23.25",
       "rank_ecr": 24,
       "rank_max": "26",
       "rank_min": "22",
-      "rank_std": "1.48",
+      "rank_std": "1.64",
       "sportsdata_id": "f64694e0-0381-11ef-973d-5176a0ecbee4",
       "tier": 4
     },

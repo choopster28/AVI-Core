@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 990097041671892992
 - Division: 4
 - Waiver position: 9
-- Last updated from Sleeper exports: 2026-12-25
+- Last updated from Sleeper exports: 2026-12-26
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,23 +21,23 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 459.8
-- championship_lineup_c_avi_avg: 57.48
-- offensive_roster_c_avi_sum: 611.6
-- offensive_roster_c_avi_avg: 40.77
-- offensive_roster_d_avi_sum: 1077.0
-- offensive_roster_d_avi_avg: 71.80
+- championship_lineup_c_avi_sum: 459.7
+- championship_lineup_c_avi_avg: 57.46
+- offensive_roster_c_avi_sum: 611.0
+- offensive_roster_c_avi_avg: 40.73
+- offensive_roster_d_avi_sum: 1036.2
+- offensive_roster_d_avi_avg: 69.08
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Bo Nix | C-AVI: 31.4 | D-AVI: 70.3
-- RB: Kyren Williams | C-AVI: 72.4 | D-AVI: 87.9
-- RB: Aaron Jones Sr. | C-AVI: 46.5 | D-AVI: 71.4
+- RB: Kyren Williams | C-AVI: 72.4 | D-AVI: 86.1
+- RB: Aaron Jones Sr. | C-AVI: 46.4 | D-AVI: 64.0
 - WR: Christian Watson | C-AVI: 89.0 | D-AVI: 92.3
 - WR: Jameson Williams | C-AVI: 75.1 | D-AVI: 86.5
 - TE: Tommy Tremble | C-AVI: 47.6 | D-AVI: 61.9
 - FLEX: Emeka Egbuka | C-AVI: 52.3 | D-AVI: 84.8
-- FLEX: Braelon Allen | C-AVI: 45.5 | D-AVI: 76.6
+- FLEX: Braelon Allen | C-AVI: 45.5 | D-AVI: 71.9
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -88,7 +88,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 26.0
 - Championship AVI (C-AVI, 0-100): 72.4
-- Dynasty AVI (D-AVI, 0-100): 87.9
+- Dynasty AVI (D-AVI, 0-100): 86.1
 - Projected PPR points: 208.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -104,8 +104,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 32.0
-- Championship AVI (C-AVI, 0-100): 46.5
-- Dynasty AVI (D-AVI, 0-100): 71.4
+- Championship AVI (C-AVI, 0-100): 46.4
+- Dynasty AVI (D-AVI, 0-100): 64.0
 - Projected PPR points: 137.1
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -122,7 +122,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 22.0
 - Championship AVI (C-AVI, 0-100): 45.5
-- Dynasty AVI (D-AVI, 0-100): 76.6
+- Dynasty AVI (D-AVI, 0-100): 71.9
 - Projected PPR points: 52.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -138,8 +138,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 23.0
-- Championship AVI (C-AVI, 0-100): 24.9
-- Dynasty AVI (D-AVI, 0-100): 67.3
+- Championship AVI (C-AVI, 0-100): 24.7
+- Dynasty AVI (D-AVI, 0-100): 59.7
 - Projected PPR points: 154.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -155,8 +155,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 31.0
-- Championship AVI (C-AVI, 0-100): 22.4
-- Dynasty AVI (D-AVI, 0-100): 62.8
+- Championship AVI (C-AVI, 0-100): 22.2
+- Dynasty AVI (D-AVI, 0-100): 54.6
 - Projected PPR points: 63.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -172,8 +172,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 31.0
-- Championship AVI (C-AVI, 0-100): 18.8
-- Dynasty AVI (D-AVI, 0-100): 60.2
+- Championship AVI (C-AVI, 0-100): 18.7
+- Dynasty AVI (D-AVI, 0-100): 49.1
 - Projected PPR points: 69.8
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

@@ -7,6 +7,356 @@
       "categories": [
         "Commentary",
         "News",
+        "Results"
+      ],
+      "created": "2026-12-26 02:20:29",
+      "created_formated": "Sat, Dec 26th 2:20am UTC",
+      "desc": "Jonnu Smith caught five of his six targets for 35 yards in the Packers' 21-19 loss to the Bears in Week 16.",
+      "id": 629121,
+      "impact": "Smith made the most of increased targets in the Christmas Day contest, recording more than two receptions for the first time in 14 contests. The tight end remains in line for increased usage as the TE1 with Tucker Kraft out for the season, with a Week 17 contest against the Houston Texans up next.",
+      "link": "https://www.fantasypros.com/nfl/news/629121/jonnu-smith-catches-five-passes-week-16-loss.php",
+      "player_id": 16460,
+      "sport_id": "NFL",
+      "team_id": "GB",
+      "title": "Jonnu Smith catches five passes in Week 16 loss"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-26 02:17:13",
+      "created_formated": "Sat, Dec 26th 2:17am UTC",
+      "desc": "Mark Redman failed to catch either of his two targets in the Packers' 21-19 loss to the Bears in Week 16.",
+      "id": 629120,
+      "impact": "Redman has been a non-factor in the Green Bay offense to this point, finishing with less than 15 receiving yards in 14 of his 15 contests. The tight end can be left off rosters in all formats ahead of a Week 17 contest against the Houston Texans.",
+      "link": "https://www.fantasypros.com/nfl/news/629120/mark-redman-sees-two-targets-week-16.php",
+      "player_id": 23182,
+      "sport_id": "NFL",
+      "team_id": "GB",
+      "title": "Mark Redman sees two targets in Week 16"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-26 02:14:25",
+      "created_formated": "Sat, Dec 26th 2:14am UTC",
+      "desc": "Skyy Moore caught his only target for 10 yards in the Packers' 21-19 loss to the Bears in Week 16.",
+      "id": 629119,
+      "impact": "Moore has underwhelmed in the Green Bay passing attack, finishing with less than 20 receiving yards in nine of his 10 contests. The wideout can remain off rosters in all formats ahead of a Week 17 contest against the Houston Texans.",
+      "link": "https://www.fantasypros.com/nfl/news/629119/skyy-moore-catches-pass-week-16.php",
+      "player_id": 23905,
+      "sport_id": "NFL",
+      "team_id": "GB",
+      "title": "Skyy Moore catches pass in Week 16"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-26 01:42:14",
+      "created_formated": "Sat, Dec 26th 1:42am UTC",
+      "desc": "The Packers D/ST recorded three sacks while also forcing one turnover (one fumble recovery) in a 21-19 loss to the Bears in Week 16.",
+      "id": 629118,
+      "impact": "The defense mostly did its part in the Christmas day contest, allowing just 230 offensive yards in a losing effort. The unit will look to offer more impactful results in a favorable Week 17 contest against the Houston Texans.",
+      "link": "https://www.fantasypros.com/nfl/news/629118/packers-dst-picks-up-three-sacks-week-16.php",
+      "player_id": 8110,
+      "sport_id": "NFL",
+      "team_id": "GB",
+      "title": "Packers D/ST picks up three sacks in Week 16"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-26 01:38:49",
+      "created_formated": "Sat, Dec 26th 1:38am UTC",
+      "desc": "Trey Smack converted his only extra point attempt as well as both of his field goal attempts to finish with seven points in the Packers' 21-19 loss to the Bears in Week 16.",
+      "id": 629117,
+      "impact": "Smack continues a productive stretch of late, recording seven or more points in four of his last five contests. The kicker will look for another impactful performance in Week 17 against the Houston Texans.",
+      "link": "https://www.fantasypros.com/nfl/news/629117/trey-smack-racks-up-seven-points-week-16.php",
+      "player_id": 28507,
+      "sport_id": "NFL",
+      "team_id": "GB",
+      "title": "Trey Smack racks up seven points in Week 16"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-26 00:09:20",
+      "created_formated": "Sat, Dec 26th 12:09am UTC",
+      "desc": "Myles Garrett (knee) is active for Week 16 for the Los Angeles Rams against the Seattle Seahawks.",
+      "id": 629107,
+      "impact": "Garrett is good to go after passing through pregame tests on his knee, boosting the Los Angeles front seven for head coach Sean McVay against the Seahawks.",
+      "link": "https://www.fantasypros.com/nfl/news/629107/myles-garrett-knee-active-week-16.php",
+      "player_id": 16370,
+      "sport_id": "NFL",
+      "team_id": "LAR",
+      "title": "Myles Garrett (knee) active for Week 16"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Breaking"
+      ],
+      "created": "2026-12-25 23:58:09",
+      "created_formated": "Fri, Dec 25th 11:58pm UTC",
+      "desc": "Joe Mixon is active for Week 16 for the Seattle Seahawks against the Los Angeles Rams.",
+      "id": 629106,
+      "impact": "Mixon will make his team debut after being signed to the active roster, receiving the starting running back nod for head coach Mike Macdonald against the Rams Friday.",
+      "link": "https://www.fantasypros.com/nfl/news/629106/joe-mixon-active-week-16.php",
+      "player_id": 16420,
+      "sport_id": "NFL",
+      "team_id": "SEA",
+      "title": "Joe Mixon active for Week 16"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury",
+        "Breaking"
+      ],
+      "created": "2026-12-25 22:18:10",
+      "created_formated": "Fri, Dec 25th 10:18pm UTC",
+      "desc": "Mike Evans (Achilles) has been ruled out for Week 16 for the San Francisco 49ers against the Kansas City Chiefs according to Nick Wagoner.",
+      "id": 629105,
+      "impact": "Evans will sit out after not being able to progress throughout the week for head coach Kyle Shanahan, with Keenan Allen, Demarcus Robinson, and Jordan Watkins to lead the San Francisco wideout group against the Chiefs Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/629105/mike-evans-achilles-ruled-out-week-16.php",
+      "player_id": 12119,
+      "sport_id": "NFL",
+      "team_id": "SF",
+      "title": "Mike Evans (Achilles) ruled out for Week 16"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury",
+        "Breaking"
+      ],
+      "created": "2026-12-25 22:16:14",
+      "created_formated": "Fri, Dec 25th 10:16pm UTC",
+      "desc": "Deebo Samuel Sr. (shoulder) has been ruled out for Week 16 for the San Francisco 49ers against the Kansas City Chiefs according to Nick Wagoner.",
+      "id": 629104,
+      "impact": "Samuel Sr. will sit out after struggling to be cleared for Week 16, with Keenan Allen, Jordan Watkins, and Demarcus Robinson in line to lead the San Francisco wideout group for head coach Kyle Shanahan against the Chiefs Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/629104/deebo-samuel-sr-shoulder-ruled-out-week-16.php",
+      "player_id": 18244,
+      "sport_id": "NFL",
+      "team_id": "SF",
+      "title": "Deebo Samuel Sr. (shoulder) ruled out for Week 16"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury",
+        "Breaking"
+      ],
+      "created": "2026-12-25 21:22:39",
+      "created_formated": "Fri, Dec 25th 9:22pm UTC",
+      "desc": "Bucky Irving (ankle/personal) has been ruled out for Week 16 for the Tampa Bay Buccaneers against the Atlanta Falcons according to Rick Stroud.",
+      "id": 629101,
+      "impact": "Irving remains out while counting to work through multiple issues for head coach Todd Bowles, with Sean Tucker once again in line for RB1 duties against the Falcons.",
+      "link": "https://www.fantasypros.com/nfl/news/629101/bucky-irving-anklepersonal-ruled-out-week-16.php",
+      "player_id": 25981,
+      "sport_id": "NFL",
+      "team_id": "TB",
+      "title": "Bucky Irving (ankle/personal) ruled out for Week 16"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury",
+        "Breaking"
+      ],
+      "created": "2026-12-25 20:59:08",
+      "created_formated": "Fri, Dec 25th 8:59pm UTC",
+      "desc": "Kyle Monangai (knee) has been ruled out for the rest of Friday's contest between the Chicago Bears and Green Bay Packers according to Ari Meirov.",
+      "id": 629099,
+      "impact": "Monangai suffered the knee injury late in the fourth quarter, rushing 13 times for 54 yards while also catching both of his targets for nine yards prior to exiting. Roschon Johnson moves up to RB2 for the remainder of Friday's contest against the Packers.",
+      "link": "https://www.fantasypros.com/nfl/news/629099/kyle-monangai-knee-ruled-out-friday.php",
+      "player_id": 27131,
+      "sport_id": "NFL",
+      "team_id": "CHI",
+      "title": "Kyle Monangai (knee) ruled out Friday"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury",
+        "Breaking"
+      ],
+      "created": "2026-12-25 20:38:44",
+      "created_formated": "Fri, Dec 25th 8:38pm UTC",
+      "desc": "Drake London (concussion) has been ruled out for Week 16 for the Atlanta Falcons against the Tampa Bay Buccaneers according to Adam Schefter.",
+      "id": 629097,
+      "impact": "London was unable to progress enough to be able to suit up for head coach Kevin Stefanski, with Jahan Dotson, Chris Blair, and Zachariah Branch in line for increased snaps against the Buccaneers Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/629097/drake-london-concussion-ruled-out-week-16.php",
+      "player_id": 23163,
+      "sport_id": "NFL",
+      "team_id": "ATL",
+      "title": "Drake London (concussion) ruled out for Week 16"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury",
+        "Breaking"
+      ],
+      "created": "2026-12-25 20:36:17",
+      "created_formated": "Fri, Dec 25th 8:36pm UTC",
+      "desc": "Bijan Robinson has been ruled out for Week 16 for the Atlanta Falcons against the Tampa Bay Buccaneers according to Adam Schefter.",
+      "id": 629096,
+      "impact": "Robinson will be sidelined after being unable to practice throughout the shortened week, with Brian Robinson Jr. in line for an RB1 role against the Buccaneers.",
+      "link": "https://www.fantasypros.com/nfl/news/629096/bijan-robinson-knee-ruled-out-week-16.php",
+      "player_id": 23133,
+      "sport_id": "NFL",
+      "team_id": "ATL",
+      "title": "Bijan Robinson (knee) ruled out for Week 16"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-25 20:30:56",
+      "created_formated": "Fri, Dec 25th 8:30pm UTC",
+      "desc": "Mike McGlinchey (ankle) is active for Week 16 for the Denver Broncos against the Buffalo Bills according to Ian Rapoport.",
+      "id": 629095,
+      "impact": "McGlinchey is good to go after passing through pregame tests on the injured ankle without any issues, boosting a Denver offensive line against an aggressive Buffalo front seven Friday.",
+      "link": "https://www.fantasypros.com/nfl/news/629095/mike-mcglinchey-ankle-active-week-16.php",
+      "player_id": 17276,
+      "sport_id": "NFL",
+      "team_id": "DEN",
+      "title": "Mike McGlinchey (ankle) active for Week 16"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-25 20:24:42",
+      "created_formated": "Fri, Dec 25th 8:24pm UTC",
+      "desc": "Greg Rousseau (knee) is active for Week 16 for the Buffalo Bills against the Denver Broncos according to Ian Rapoport.",
+      "id": 629094,
+      "impact": "Rousseau is good to go after sitting out the last two games for head coach Joe Brady, boosting a Buffalo front seven against the Broncos Friday.",
+      "link": "https://www.fantasypros.com/nfl/news/629094/greg-rousseau-knee-active-week-16.php",
+      "player_id": 19787,
+      "sport_id": "NFL",
+      "team_id": "BUF",
+      "title": "Greg Rousseau (knee) active for Week 16"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-25 20:03:55",
+      "created_formated": "Fri, Dec 25th 8:03pm UTC",
+      "desc": "KC Concepcion Jr. (knee) is off of the injury report for Week 16 for the Cleveland Browns against the Baltimore Ravens according to Mary Kay Cabot.",
+      "id": 629093,
+      "impact": "Concepcion will suit up after being able to log a limited practice session to end the week, offering head coach Todd Monken another impactful pass-catching option against the Ravens Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/629093/kc-concepcion-jr-knee-off-injury-report-week-16.php",
+      "player_id": 27331,
+      "sport_id": "NFL",
+      "team_id": "CLE",
+      "title": "KC Concepcion Jr. (knee) off injury report for Week 16"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-25 20:01:28",
+      "created_formated": "Fri, Dec 25th 8:01pm UTC",
+      "desc": "Quinshon Judkins (concussion) is off of the injury report for Week 16 for the Cleveland Browns against the Baltimore Ravens according to Mary Kay Cabot.",
+      "id": 629092,
+      "impact": "Judkins is good to go after progressing enough to clear through the league's concussion protocols, offering head coach Todd Monken another option out the Cleveland backfield alongside Dylan Sampson and Raheim Sanders against the Ravens.",
+      "link": "https://www.fantasypros.com/nfl/news/629092/quinshon-judkins-concussion-off-injury-report-week-16.php",
+      "player_id": 25391,
+      "sport_id": "NFL",
+      "team_id": "CLE",
+      "title": "Quinshon Judkins (concussion) off injury report for Week 16"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury",
+        "Breaking"
+      ],
+      "created": "2026-12-25 19:56:07",
+      "created_formated": "Fri, Dec 25th 7:56pm UTC",
+      "desc": "Carnell Tate (ankle) has been ruled out for Week 16 for the Tennessee Titans against the Las Vegas Raiders according to Jim Wyatt.",
+      "id": 629091,
+      "impact": "Tate will not suit up after being unable to practice in a shortened week, with Elic Ayomanor, Xavier Restrepo, and Calvin Ridley to see increased snaps for head coach Robert Saleh against the Raiders Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/629091/carnell-tate-ankle-ruled-out-week-16.php",
+      "player_id": 26009,
+      "sport_id": "NFL",
+      "team_id": "TEN",
+      "title": "Carnell Tate (ankle) ruled out for Week 16"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury",
+        "Breaking"
+      ],
+      "created": "2026-12-25 19:25:07",
+      "created_formated": "Fri, Dec 25th 7:25pm UTC",
+      "desc": "Jeremiyah Love (ankle) will play Sunday for the Arizona Cardinals against the New Orleans Saints according to Ian Rapoport.",
+      "id": 629089,
+      "impact": "Love will be on a snap count in his first game action after missing the last six contests according to head coach Mike LaFleur, as the dynamic rookie looks to offer a spark to an Arizona backfield that will also mix in Tyler Allgeier and Bam Knight against the Saints Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/629089/jeremiyah-love-ankle-will-play-sunday.php",
+      "player_id": 25403,
+      "sport_id": "NFL",
+      "team_id": "ARI",
+      "title": "Jeremiyah Love (ankle) will play Sunday "
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
         "Injury"
       ],
       "created": "2026-12-25 17:42:51",
@@ -106,344 +456,6 @@
       "sport_id": "NFL",
       "team_id": "GB",
       "title": "Kaleb Johnson inactive for Week 16"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-25 07:43:28",
-      "created_formated": "Fri, Dec 25th 7:43am UTC",
-      "desc": "The Broncos elevated LB Johnny Walker Jr. for Friday's game against the Bills. ",
-      "id": 629080,
-      "impact": "Walker will add depth in the linebacker room for Denver. ",
-      "link": "https://www.fantasypros.com/nfl/news/629080/johnny-walker-jr-elevated-by-broncos-week-16.php",
-      "player_id": 27578,
-      "sport_id": "NFL",
-      "team_id": "DEN",
-      "title": "Johnny Walker Jr. elevated by Broncos for Week 16"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-25 07:42:46",
-      "created_formated": "Fri, Dec 25th 7:42am UTC",
-      "desc": "The Broncos elevated LB Red Murdock for Friday's game against the Bills. ",
-      "id": 629079,
-      "impact": "Murdock will add depth in the linebacker room for Denver. ",
-      "link": "https://www.fantasypros.com/nfl/news/629079/red-murdock-elevated-by-broncos-week-16.php",
-      "player_id": 28209,
-      "sport_id": "NFL",
-      "team_id": "DEN",
-      "title": "Red Murdock elevated by Broncos for Week 16"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-25 07:41:35",
-      "created_formated": "Fri, Dec 25th 7:41am UTC",
-      "desc": "The Giants re-signed S/ST Tavierre Thomas to the practice squad.",
-      "id": 629078,
-      "impact": "Thomas will return to a depth role for the Giants. ",
-      "link": "https://www.fantasypros.com/nfl/news/629078/tavierre-thomas-re-signs-with-giants.php",
-      "player_id": 17898,
-      "sport_id": "NFL",
-      "team_id": "NYG",
-      "title": "Tavierre Thomas re-signs with Giants "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-25 07:40:44",
-      "created_formated": "Fri, Dec 25th 7:40am UTC",
-      "desc": "The Lions released OL Mason Miller from the practice squad/injured with an Injury Settlement.",
-      "id": 629077,
-      "impact": "Miller will figure to seek another opportunity. ",
-      "link": "https://www.fantasypros.com/nfl/news/629077/mason-miller-released-by-lions.php",
-      "player_id": 27695,
-      "sport_id": "NFL",
-      "team_id": "FA",
-      "title": "Mason Miller released by Lions"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-25 07:39:08",
-      "created_formated": "Fri, Dec 25th 7:39am UTC",
-      "desc": "Jeremiyah Love was limited in practice on Thursday. ",
-      "id": 629076,
-      "impact": "Love is on track to have a chance to return in Week 16. ",
-      "link": "https://www.fantasypros.com/nfl/news/629076/jeremiyah-love-ankle-limited-practice-thursday.php",
-      "player_id": 25403,
-      "sport_id": "NFL",
-      "team_id": "ARI",
-      "title": "Jeremiyah Love (ankle) limited in practice Thursday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-25 07:38:08",
-      "created_formated": "Fri, Dec 25th 7:38am UTC",
-      "desc": "Amon-Ra St. Brown did not practice on Thursday. ",
-      "id": 629075,
-      "impact": "Brown remains up in the air heading into Monday's game against the Giants. ",
-      "link": "https://www.fantasypros.com/nfl/news/629075/amon-ra-st-brown-ribs-misses-practice-thursday.php",
-      "player_id": 19799,
-      "sport_id": "NFL",
-      "team_id": "DET",
-      "title": "Amon-Ra St. Brown (ribs) misses practice Thursday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-25 07:37:29",
-      "created_formated": "Fri, Dec 25th 7:37am UTC",
-      "desc": "Isiah Pacheco was limited in practice on Thursday. ",
-      "id": 629074,
-      "impact": "Pacheco remains up in the air heading into Monday's game against the Giants. ",
-      "link": "https://www.fantasypros.com/nfl/news/629074/isiah-pacheco-ankle-limited-practice-thursday.php",
-      "player_id": 24333,
-      "sport_id": "NFL",
-      "team_id": "DET",
-      "title": "Isiah Pacheco (ankle) limited in practice Thursday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-25 07:36:28",
-      "created_formated": "Fri, Dec 25th 7:36am UTC",
-      "desc": "Maxx Crosby did not practice on Thursday. ",
-      "id": 629073,
-      "impact": "Crosby has now missed back-to-back practices. He will need to be monitored on Friday. ",
-      "link": "https://www.fantasypros.com/nfl/news/629073/maxx-crosby-shoulder-misses-practice-thursday.php",
-      "player_id": 18702,
-      "sport_id": "NFL",
-      "team_id": "LV",
-      "title": "Maxx Crosby (shoulder) misses practice Thursday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-25 07:35:43",
-      "created_formated": "Fri, Dec 25th 7:35am UTC",
-      "desc": "Brock Bowers was a full participant in practice on Thursday. ",
-      "id": 629072,
-      "impact": "Bowers will remain a high-end TE1 heading into Sunday's game against the Titans. ",
-      "link": "https://www.fantasypros.com/nfl/news/629072/brock-bowers-ankle-logs-full-practice-thursday.php",
-      "player_id": 22955,
-      "sport_id": "NFL",
-      "team_id": "LV",
-      "title": "Brock Bowers (ankle) logs full practice Thursday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-25 07:34:45",
-      "created_formated": "Fri, Dec 25th 7:34am UTC",
-      "desc": "Michael Mayer did not practice on Thursday. ",
-      "id": 629071,
-      "impact": "Mayer remains off the fantasy radar when Brock Bowers is healthy. ",
-      "link": "https://www.fantasypros.com/nfl/news/629071/michael-mayer-knee-misses-practice-thursday.php",
-      "player_id": 23056,
-      "sport_id": "NFL",
-      "team_id": "LV",
-      "title": "Michael Mayer (knee) misses practice Thursday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-25 07:33:53",
-      "created_formated": "Fri, Dec 25th 7:33am UTC",
-      "desc": "Kimani Vidal was limited in practice on Thursday. ",
-      "id": 629070,
-      "impact": "Vidal is trending towards being good to go in Week 16. He remains off the fantasy radar. ",
-      "link": "https://www.fantasypros.com/nfl/news/629070/kimani-vidal-knee-limited-practice-thursday.php",
-      "player_id": 26355,
-      "sport_id": "NFL",
-      "team_id": "LAC",
-      "title": "Kimani Vidal (knee) limited in practice Thursday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-25 07:32:59",
-      "created_formated": "Fri, Dec 25th 7:32am UTC",
-      "desc": "Tre' Harris did not practice on Thursday. ",
-      "id": 629069,
-      "impact": "Harris is continuing to work his way back, but he was unable to practice on Thursday. ",
-      "link": "https://www.fantasypros.com/nfl/news/629069/tre-harris-back-misses-practice-thursday.php",
-      "player_id": 26215,
-      "sport_id": "NFL",
-      "team_id": "LAC",
-      "title": "Tre' Harris (back) misses practice Thursday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-25 07:31:59",
-      "created_formated": "Fri, Dec 25th 7:31am UTC",
-      "desc": "Anthony Gould is off the injury report for Saturday's game against the Bengals. ",
-      "id": 629068,
-      "impact": "Gould will remain in the WR4/WR5 range for fantasy managers. ",
-      "link": "https://www.fantasypros.com/nfl/news/629068/anthony-gould-knee-off-injury-report-week-16.php",
-      "player_id": 26404,
-      "sport_id": "NFL",
-      "team_id": "IND",
-      "title": "Anthony Gould (knee) off injury report for Week 16"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-25 07:30:38",
-      "created_formated": "Fri, Dec 25th 7:30am UTC",
-      "desc": "Dillon Thieneman has cleared the NFL's concussion protocol and will play in Week 16 against the Packers.",
-      "id": 629067,
-      "impact": "Thieneman will be a full-go on Friday. ",
-      "link": "https://www.fantasypros.com/nfl/news/629067/dillon-thieneman-clears-concussion-protocol.php",
-      "player_id": 27967,
-      "sport_id": "NFL",
-      "team_id": "CHI",
-      "title": "Dillon Thieneman clears concussion protocol "
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-24 23:55:35",
-      "created_formated": "Thu, Dec 24th 11:55pm UTC",
-      "desc": "Jonathan Jones (ankle) is inactive for the Eagles' Week 16 contest against the Texans on Christmas Eve.",
-      "id": 629056,
-      "impact": "Jones managed to get in a practice session on Wednesday, but was not deemed ready to go afterwards, being listed as questionable. He will now miss the contest, and the already struggling Eagles secondary will have to make do.",
-      "link": "https://www.fantasypros.com/nfl/news/629056/jonathan-jones-ankle-inactive-against-texans.php",
-      "player_id": 15692,
-      "sport_id": "NFL",
-      "team_id": "PHI",
-      "title": "Jonathan Jones (ankle) inactive against Texans"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-24 23:51:42",
-      "created_formated": "Thu, Dec 24th 11:51pm UTC",
-      "desc": "Tank Dell (abdomen) is inactive for the Texans' Thursday night contest against the Eagles.",
-      "id": 629055,
-      "impact": "Dell sustained an injury on Sunday that he couldn't shake in time. In his absence, Marvin Harrison Jr. and Xavier Hutchinson will likely take on the majority of his work. However, it's fair to wonder how valuable those additional opportunities will be given the bad weather expected for this game.",
-      "link": "https://www.fantasypros.com/nfl/news/629055/tank-dell-abdomen-inactive-against-eagles-on-thursday.php",
-      "player_id": 25361,
-      "sport_id": "NFL",
-      "team_id": "HOU",
-      "title": "Tank Dell (abdomen) inactive against Eagles on Thursday"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-24 22:36:08",
-      "created_formated": "Thu, Dec 24th 10:36pm UTC",
-      "desc": "Myles Garrett is listed as questionable for Friday's game against the Seahawks. ",
-      "id": 629048,
-      "impact": "Garrett returned to practice on Thursday. He should be on track to be good to go on Friday. ",
-      "link": "https://www.fantasypros.com/nfl/news/629048/myles-garrett-knee-listed-questionable-week-16.php",
-      "player_id": 16370,
-      "sport_id": "NFL",
-      "team_id": "LAR",
-      "title": "Myles Garrett (knee) listed questionable for Week 16"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-24 22:35:21",
-      "created_formated": "Thu, Dec 24th 10:35pm UTC",
-      "desc": "Aaron Jones Sr. is off the injury report for Saturday's game against the Commanders. ",
-      "id": 629047,
-      "impact": "Jones will be good to go in his usual committee role alongside Jordan Mason in the Vikings backfield. ",
-      "link": "https://www.fantasypros.com/nfl/news/629047/aaron-jones-sr-knee-off-injury-report-week-16.php",
-      "player_id": 16673,
-      "sport_id": "NFL",
-      "team_id": "MIN",
-      "title": "Aaron Jones Sr. (knee) off injury report for Week 16"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-24 22:34:37",
-      "created_formated": "Thu, Dec 24th 10:34pm UTC",
-      "desc": "T.J. Hockenson is off the injury report for Saturday's game against the Commanders. ",
-      "id": 629046,
-      "impact": "Hockenson remains a steady TE1 play for fantasy managers. ",
-      "link": "https://www.fantasypros.com/nfl/news/629046/tj-hockenson-chest-off-injury-report-week-16.php",
-      "player_id": 18290,
-      "sport_id": "NFL",
-      "team_id": "MIN",
-      "title": "T.J. Hockenson (chest) off injury report for Week 16"
     }
   ],
   "public_api": true,
