@@ -1,5 +1,5 @@
 {
-  "count": 25,
+  "count": 19,
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
     {
@@ -9,16 +9,16 @@
         "News",
         "Injury"
       ],
-      "created": "2026-12-26 17:35:55",
-      "created_formated": "Sat, Dec 26th 5:35pm UTC",
-      "desc": "Darnell Mooney returned to practice on Saturday. ",
-      "id": 629251,
-      "impact": "Mooney will have a chance to play on Monday against the Lions. He remains off the fantasy radar. ",
-      "link": "https://www.fantasypros.com/nfl/news/629251/darnell-mooney-knee-practices-saturday.php",
-      "player_id": 19810,
+      "created": "2026-12-26 22:10:36",
+      "created_formated": "Sat, Dec 26th 10:10pm UTC",
+      "desc": "Francis Mauigoa is off the injury report for Monday's game against the Lions. ",
+      "id": 629283,
+      "impact": "Mauigoa will be good to go for the Giants after being sidelined last week. ",
+      "link": "https://www.fantasypros.com/nfl/news/629283/francis-mauigoa-shoulder-off-injury-report-week-16.php",
+      "player_id": 27949,
       "sport_id": "NFL",
       "team_id": "NYG",
-      "title": "Darnell Mooney (knee) practices Saturday "
+      "title": "Francis Mauigoa (shoulder) off injury report for Week 16"
     },
     {
       "author": "Ari Koslow",
@@ -27,16 +27,16 @@
         "News",
         "Injury"
       ],
-      "created": "2026-12-26 17:35:03",
-      "created_formated": "Sat, Dec 26th 5:35pm UTC",
-      "desc": "Jon Runyan Jr. is not practicing on Saturday. ",
-      "id": 629250,
-      "impact": "Runyan will likely be ruled out for Monday's game against the Lions. ",
-      "link": "https://www.fantasypros.com/nfl/news/629250/jon-runyan-jr-knee-not-practicing-saturday.php",
+      "created": "2026-12-26 22:09:42",
+      "created_formated": "Sat, Dec 26th 10:09pm UTC",
+      "desc": "Jon Runyan Jr. has been ruled out for Monday's game against the Lions. ",
+      "id": 629282,
+      "impact": "Runyan will be sidelined as expected after not being able to practice. ",
+      "link": "https://www.fantasypros.com/nfl/news/629282/jon-runyan-jr-knee-ruled-out-week-16.php",
       "player_id": 19512,
       "sport_id": "NFL",
       "team_id": "NYG",
-      "title": "Jon Runyan Jr. (knee) not practicing Saturday "
+      "title": "Jon Runyan Jr. (knee) ruled out for Week 16"
     },
     {
       "author": "Ari Koslow",
@@ -45,16 +45,16 @@
         "News",
         "Injury"
       ],
-      "created": "2026-12-26 17:34:22",
-      "created_formated": "Sat, Dec 26th 5:34pm UTC",
-      "desc": "Paulson Adebo did not practice on Saturday. ",
-      "id": 629249,
-      "impact": "Adebo has been unable to practice all week. He will likely be ruled out for Monday's game against the Lions. ",
-      "link": "https://www.fantasypros.com/nfl/news/629249/paulson-adebo-shoulder-not-practicing-saturday.php",
-      "player_id": 19237,
+      "created": "2026-12-26 22:08:45",
+      "created_formated": "Sat, Dec 26th 10:08pm UTC",
+      "desc": "Darnell Mooney has been ruled out for Monday's game against the Lions. ",
+      "id": 629281,
+      "impact": "Mooney was able to return to practice on Saturday. It wasn't enough to clear him for Monday. ",
+      "link": "https://www.fantasypros.com/nfl/news/629281/darnell-mooney-knee-ruled-out-week-16.php",
+      "player_id": 19810,
       "sport_id": "NFL",
       "team_id": "NYG",
-      "title": "Paulson Adebo (shoulder) not practicing Saturday "
+      "title": "Darnell Mooney (knee) ruled out for Week 16"
     },
     {
       "author": "Ari Koslow",
@@ -63,16 +63,215 @@
         "News",
         "Injury"
       ],
-      "created": "2026-12-26 17:33:38",
-      "created_formated": "Sat, Dec 26th 5:33pm UTC",
-      "desc": "Deonte Banks did not practice on Saturday. ",
-      "id": 629248,
-      "impact": "Banks will likely be ruled out as he remains in concussion protocol. ",
-      "link": "https://www.fantasypros.com/nfl/news/629248/deonte-banks-concussion-not-practicing-saturday.php",
+      "created": "2026-12-26 22:07:51",
+      "created_formated": "Sat, Dec 26th 10:07pm UTC",
+      "desc": "Deonte Banks has been ruled out for Monday's game against the Lions. ",
+      "id": 629280,
+      "impact": "Banks will be sidelined as expected after missing practice all week. ",
+      "link": "https://www.fantasypros.com/nfl/news/629280/deonte-banks-concussion-ruled-out-week-16.php",
       "player_id": 25365,
       "sport_id": "NFL",
       "team_id": "NYG",
-      "title": "Deonte Banks (concussion) not practicing Saturday "
+      "title": "Deonte Banks (concussion) ruled out for Week 16"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-26 22:07:18",
+      "created_formated": "Sat, Dec 26th 10:07pm UTC",
+      "desc": "Paulson Adebo has been ruled out for Monday's game against the Lions. ",
+      "id": 629279,
+      "impact": "Adebo will be sidelined as expected after missing practice all week. ",
+      "link": "https://www.fantasypros.com/nfl/news/629279/paulson-adebo-shoulder-ruled-out-week-16.php",
+      "player_id": 19237,
+      "sport_id": "NFL",
+      "team_id": "NYG",
+      "title": "Paulson Adebo (shoulder) ruled out for Week 16"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-26 22:05:13",
+      "created_formated": "Sat, Dec 26th 10:05pm UTC",
+      "desc": "Blake Miller has been ruled out for Monday's game against the Giants. ",
+      "id": 629278,
+      "impact": "Miller remains week-to-week with a knee injury. ",
+      "link": "https://www.fantasypros.com/nfl/news/629278/blake-miller-knee-ruled-out-week-16.php",
+      "player_id": 27069,
+      "sport_id": "NFL",
+      "team_id": "DET",
+      "title": "Blake Miller (knee) ruled out for Week 16"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-26 22:04:24",
+      "created_formated": "Sat, Dec 26th 10:04pm UTC",
+      "desc": "Thomas Harper has been ruled out for Monday's game against the Giants. ",
+      "id": 629277,
+      "impact": "Harper was unable to get cleared due to an ankle injury. ",
+      "link": "https://www.fantasypros.com/nfl/news/629277/thomas-harper-ankle-ruled-out-week-16.php",
+      "player_id": 26519,
+      "sport_id": "NFL",
+      "team_id": "DET",
+      "title": "Thomas Harper (ankle) ruled out for Week 16"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-26 22:03:43",
+      "created_formated": "Sat, Dec 26th 10:03pm UTC",
+      "desc": "Giovanni Manu has been ruled out for Monday's game against the Giants. ",
+      "id": 629276,
+      "impact": "Manu was unable to get cleared due to an Achilles injury. ",
+      "link": "https://www.fantasypros.com/nfl/news/629276/giovanni-manu-achilles-ruled-out-week-16.php",
+      "player_id": 26460,
+      "sport_id": "NFL",
+      "team_id": "DET",
+      "title": "Giovanni Manu (Achilles) ruled out for Week 16"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-26 22:02:16",
+      "created_formated": "Sat, Dec 26th 10:02pm UTC",
+      "desc": "Devin Cochran is listed as questionable for Monday's game against the Giants.",
+      "id": 629275,
+      "impact": "Cochran will need to be monitored closer to kickoff. ",
+      "link": "https://www.fantasypros.com/nfl/news/629275/devin-cochran-knee-listed-questionable-week-16.php",
+      "player_id": 24246,
+      "sport_id": "NFL",
+      "team_id": "DET",
+      "title": "Devin Cochran (knee) listed questionable for Week 16"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-26 22:01:36",
+      "created_formated": "Sat, Dec 26th 10:01pm UTC",
+      "desc": "Tyler Lacy is listed as questionable for Monday's game against the Giants.",
+      "id": 629274,
+      "impact": "Lacy is battling a shoulder injury. He will need to be monitored closer to kickoff on Monday. ",
+      "link": "https://www.fantasypros.com/nfl/news/629274/tyler-lacy-shoulder-listed-questionable-week-16.php",
+      "player_id": 25507,
+      "sport_id": "NFL",
+      "team_id": "DET",
+      "title": "Tyler Lacy (shoulder) listed questionable for Week 16"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-26 22:00:21",
+      "created_formated": "Sat, Dec 26th 10:00pm UTC",
+      "desc": "Trevor Nowaske is listed as questionable for Monday's game against the Giants. ",
+      "id": 629273,
+      "impact": "Nowaske is dealing with an illness. He will need to be monitored closer to kickoff on Monday. ",
+      "link": "https://www.fantasypros.com/nfl/news/629273/trevor-nowaske-illness-listed-questionable-week-16.php",
+      "player_id": 25793,
+      "sport_id": "NFL",
+      "team_id": "DET",
+      "title": "Trevor Nowaske (illness) listed questionable for Week 16"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-26 21:59:20",
+      "created_formated": "Sat, Dec 26th 9:59pm UTC",
+      "desc": "Isiah Pacheco is listed as questionable for Monday's game against the Giants. ",
+      "id": 629272,
+      "impact": "Pacheco was limited in practice during the week. He will return to backup Jahmyr Gibbs if he is cleared. ",
+      "link": "https://www.fantasypros.com/nfl/news/629272/isiah-pacheco-ankle-listed-questionable-week-16.php",
+      "player_id": 24333,
+      "sport_id": "NFL",
+      "team_id": "DET",
+      "title": "Isiah Pacheco (ankle) listed questionable for Week 16"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-26 21:35:14",
+      "created_formated": "Sat, Dec 26th 9:35pm UTC",
+      "desc": "Amon-Ra St. Brown (ribs) is questionable for Week 16 for the Detroit Lions against the New York Giants according to Adam Schefter.",
+      "id": 629267,
+      "impact": "St. Brown struggled to practice any further than a limited basis on a shortened week for head coach Dan Campbell after suffering the injury in Week 15 against the Minnesota Vikings. If the pass-catcher is unable to suit up, Jameson Williams would slide into a WR1 role while Isaac TeSlaa and Tay Martin would see increased snaps against the Giants Monday night.",
+      "link": "https://www.fantasypros.com/nfl/news/629267/amon-ra-st-brown-ribs-questionable-week-16.php",
+      "player_id": 19799,
+      "sport_id": "NFL",
+      "team_id": "DET",
+      "title": "Amon-Ra St. Brown (ribs) questionable for Week 16"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury",
+        "Breaking"
+      ],
+      "created": "2026-12-26 20:06:13",
+      "created_formated": "Sat, Dec 26th 8:06pm UTC",
+      "desc": "Chase Brown (ankle) is officially inactive for Week 16 for the Cincinnati Bengals against the Indianapolis Colts according to Ian Rapoport.",
+      "id": 629262,
+      "impact": "Brown had originally been expected to suit up, but suffered an issue during pregame testing on his ankle. Samaje Perine will slide into an RB1 role against the Colts Saturday.",
+      "link": "https://www.fantasypros.com/nfl/news/629262/chase-brown-ankle-inactive-week-16.php",
+      "player_id": 25324,
+      "sport_id": "NFL",
+      "team_id": "CIN",
+      "title": "Chase Brown (ankle) inactive for Week 16"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-26 19:03:49",
+      "created_formated": "Sat, Dec 26th 7:03pm UTC",
+      "desc": "Christian Gonzalez is now questionable for Sunday's game against the Jets. ",
+      "id": 629259,
+      "impact": "Gonzalez is a late addition to the injury report due to an illness. If he is sidelined, it would be significant for fantasy managers with Garrett Wilson. ",
+      "link": "https://www.fantasypros.com/nfl/news/629259/christian-gonzalez-illness-now-questionable-week-16.php",
+      "player_id": 25238,
+      "sport_id": "NFL",
+      "team_id": "NE",
+      "title": "Christian Gonzalez (illness) now questionable for Week 16"
     },
     {
       "author": "Ari Koslow",
@@ -145,312 +344,6 @@
       "sport_id": "NFL",
       "team_id": "SEA",
       "title": "Sam Darnold efficient in Week 16 win over Rams"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-26 17:12:20",
-      "created_formated": "Sat, Dec 26th 5:12pm UTC",
-      "desc": "Jaxon Smith-Njigba hauled in nine of his team-leading 11 targets for 121 yards and one touchdown in the Seahawks' 20-13 Week 16 win over the Rams.",
-      "id": 629237,
-      "impact": "Smith-Njigba continues a dynamic stretch in the Seattle passing attack, recording over 60 receiving yards and at least one touchdown in seven of his last nine games. The wideout remains locked in as an explosive WR1 option in all formats heading into a juicy Week 17 matchup against the Carolina Panthers.",
-      "link": "https://www.fantasypros.com/nfl/news/629237/jaxon-smith-njigba-hauls-nine-passes-week-16-win-over-rams.php",
-      "player_id": 23070,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Jaxon Smith-Njigba hauls in nine passes in Week 16 win over Rams"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-26 17:09:03",
-      "created_formated": "Sat, Dec 26th 5:09pm UTC",
-      "desc": "Emanuel Wilson carried the ball 24 times for 113 yards while also hauling in both of his targets for six yards in the Seahawks' 20-13 Week 16 win over the Rams.",
-      "id": 629236,
-      "impact": "Wilson has made the most of increased snaps out of the backfield of late, recording over 70 offensive yards in five of his last six games. The running back remains one of the more stable options out a shorthanded Seattle backfield group for head coach Mike Macdonald, with a favorable Week 17 matchup against the Carolina Panthers up next.",
-      "link": "https://www.fantasypros.com/nfl/news/629236/emanuel-wilson-eclipses-100-rushing-yards-week-16-win-over-rams.php",
-      "player_id": 25885,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Emanuel Wilson eclipses 100 rushing yards in Week 16 win over Rams "
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-26 17:06:14",
-      "created_formated": "Sat, Dec 26th 5:06pm UTC",
-      "desc": "AJ Barner rushed once for one yard and one touchdown while also catching all three of his targets for 12 yards in the Seahawks' 20-13 Week 16 win over the Rams.",
-      "id": 629235,
-      "impact": "Barner has made the most of limited touches in the Seattle offense of late, rushing for one or more touchdowns in two of his last four contests. The tight end remains difficult to trust as little more than a touchdown-reliant short yardage option entering a Week 17 matchup against the Carolina Panthers.",
-      "link": "https://www.fantasypros.com/nfl/news/629235/aj-barner-reaches-end-zone-week-16-win-over-rams.php",
-      "player_id": 26335,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "AJ Barner reaches end zone in Week 16 win over Rams"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-26 17:03:43",
-      "created_formated": "Sat, Dec 26th 5:03pm UTC",
-      "desc": "Cooper Kupp hauled in one of his three targets for 12 yards in the Seahawks' 20-13 win over the Rams in Week 16.",
-      "id": 629234,
-      "impact": "Kupp was held in check Friday night, recording just one catch for the third time in his last four games. The veteran wideout remains a risky touchdown dependent pass-catching option entering a Week 17 matchup against the Carolina Panthers. ",
-      "link": "https://www.fantasypros.com/nfl/news/629234/cooper-kupp-quiet-week-16-win.php",
-      "player_id": 16433,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Cooper Kupp quiet in Week 16 win"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-26 17:00:58",
-      "created_formated": "Sat, Dec 26th 5:00pm UTC",
-      "desc": "Rashid Shaheed rushed twice for nine yards while also catching both of his targets for 11 yards in the Seahawks' 20-13 win over the Rams in Week 16.",
-      "id": 629233,
-      "impact": "Shaheed has underwhelmed of late, finishing with under 25 receiving yards in each of his last seven games. The wideout remains difficult to trust despite his explosive potential in the Seattle passing attack, with a Week 17 contest against the Carolina Panthers up next.",
-      "link": "https://www.fantasypros.com/nfl/news/629233/rashid-shaheed-records-four-touches-week-16-win.php",
-      "player_id": 24687,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Rashid Shaheed records four touches in Week 16 win"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-26 16:58:30",
-      "created_formated": "Sat, Dec 26th 4:58pm UTC",
-      "desc": "Joe Mixon rushed seven times for 13 yards while also catching his only target for four yards in the Seahawks' 20-13 win over the Rams in Week 16.",
-      "id": 629232,
-      "impact": "Mixon was dismal in limited action in his season debut, averaging just 1.9 yards per carry in the win. The veteran can remain off rosters in all formats operating behind RB1 Emanuel Wilson entering a Week 17 contest against the Carolina Panthers.",
-      "link": "https://www.fantasypros.com/nfl/news/629232/joe-mixon-underwhelms-debut-week-16.php",
-      "player_id": 16420,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Joe Mixon underwhelms in debut in Week 16"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-26 16:54:57",
-      "created_formated": "Sat, Dec 26th 4:54pm UTC",
-      "desc": "Velus Jones Jr. caught his only target for seven yards in the Seahawks' 20-13 win over the Rams in Week 16.",
-      "id": 629231,
-      "impact": "Jones Jr. has been a non-factor on offense of late, recording two touches or less in each of his last five contests. The running back can remain off rosters in all formats ahead of a Week 17 contest against the Carolina Panthers.",
-      "link": "https://www.fantasypros.com/nfl/news/629231/velus-jones-jr-catches-pass-week-16.php",
-      "player_id": 24214,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Velus Jones Jr. catches pass in Week 16"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-26 16:52:02",
-      "created_formated": "Sat, Dec 26th 4:52pm UTC",
-      "desc": "The Seahawks D/ST forced two turnovers (two interceptions) while failing to register a sack in a 20-13 win over the Rams in Week 16.",
-      "id": 629230,
-      "impact": "The defense made up for lack of explosive plays Friday, allowing just 261 offensive yards in the Christmas win. The unit will look to reward fantasy managers with more impactful results against the Carolina Panthers in Week 17.",
-      "link": "https://www.fantasypros.com/nfl/news/629230/seahawks-dst-forces-two-turnovers-week-16.php",
-      "player_id": 8260,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Seahawks D/ST forces two turnovers in Week 16"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-26 16:49:08",
-      "created_formated": "Sat, Dec 26th 4:49pm UTC",
-      "desc": "Jason Myers converted both of his extra point attempts while also making each of his field goal attempts to finish with eight points in the Seahawks' 20-13 win over the Rams in Week 16.",
-      "id": 629229,
-      "impact": "Myers continues a productive stretch of late, recording eight or more points in each of his last four contests. The kicker will look to take advantage of another favorable matchup in Week 17 against the Carolina Panthers.",
-      "link": "https://www.fantasypros.com/nfl/news/629229/jason-myers-perfect-week-16.php",
-      "player_id": 14003,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Jason Myers perfect in Week 16"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-26 16:43:42",
-      "created_formated": "Sat, Dec 26th 4:43pm UTC",
-      "desc": "Blake Corum carried the ball 13 times for 56 yards and one touchdown while also hauling in three of his four targets for nine yards in the Rams' 20-13 Week 16 loss to the Seahawks.",
-      "id": 629228,
-      "impact": "Corum has been impactful out of the backfield of late, rushing for one touchdown or over 70 yards in each of his last nine games. The running back remains one of the few explosive offensive options as part of an injury-riddled group of Rams skill players, with a Week 17 matchup against the Tampa Bay Buccaneers up next.",
-      "link": "https://www.fantasypros.com/nfl/news/629228/blake-corum-reaches-end-zone-week-16-loss-to-seahawks.php",
-      "player_id": 23013,
-      "sport_id": "NFL",
-      "team_id": "LAR",
-      "title": "Blake Corum reaches end zone in Week 16 loss to Seahawks"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-26 16:40:00",
-      "created_formated": "Sat, Dec 26th 4:40pm UTC",
-      "desc": "Matthew Stafford completed 24-of-41 pass attempts for 191 yards and two interceptions while also rushing once for no gain in the Rams' 20-13 Week 16 loss to the Seahawks.",
-      "id": 629227,
-      "impact": "Stafford has struggled behind center of late, failing to throw for a touchdown while also recording one or more interceptions in three of his last five contests. The veteran signal-caller has fallen victim to a lack of healthy explosive pass-catchers for much of the season, with a Week 17 matchup against the Tampa Bay Buccaneers up next.",
-      "link": "https://www.fantasypros.com/nfl/news/629227/matthew-stafford-tosses-two-interceptions-week-16-loss-to-seahawks.php",
-      "player_id": 9451,
-      "sport_id": "NFL",
-      "team_id": "LAR",
-      "title": "Matthew Stafford tosses two interceptions in Week 16 loss to Seahawks"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-26 16:37:00",
-      "created_formated": "Sat, Dec 26th 4:37pm UTC",
-      "desc": "Kyren Williams rushed four times for 14 yards while also hauling in six of his nine targets for 32 yards in the Rams' 20-13 Week 16 loss to the Seahawks.",
-      "id": 629226,
-      "impact": "Williams has underwhelmed out of the backfield of late, registering less than 50 offensive yards in five of his last six games. The running back remains more of a complementary option behind recently appointed RB1 Blake Corum for head coach Sean McVay entering a favorable Week 17 matchup against the Tampa Bay Buccaneers.",
-      "link": "https://www.fantasypros.com/nfl/news/629226/kyren-williams-sees-10-touches-week-16-loss.php",
-      "player_id": 23059,
-      "sport_id": "NFL",
-      "team_id": "LAR",
-      "title": "Kyren Williams sees 10 touches in Week 16 loss "
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-26 16:33:09",
-      "created_formated": "Sat, Dec 26th 4:33pm UTC",
-      "desc": "Konata Mumpfield hauled in six of his team-leading 12 targets for 73 yards in the Rams' 20-13 Week 16 loss to the Seahawks.",
-      "id": 629225,
-      "impact": "Mumpfield has provided mixed results in the Los Angeles passing attack of late, recording less than 50 receiving yards in three of his last six contests. The wideout has provided quarterback with one of the few impactful options as part of an injury-ravaged pass-catching group to this point, with a Week 17 matchup against the Tampa Bay Buccaneers up next.",
-      "link": "https://www.fantasypros.com/nfl/news/629225/konata-mumpfield-leads-pass-catchers-week-16-loss-to-seahawks.php",
-      "player_id": 27449,
-      "sport_id": "NFL",
-      "team_id": "LAR",
-      "title": "Konata Mumpfield leads pass-catchers in Week 16 loss to Seahawks"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-26 16:29:50",
-      "created_formated": "Sat, Dec 26th 4:29pm UTC",
-      "desc": "Colby Parkinson hauled in four of his five targets for 30 yards in the Rams' 20-13 Week 16 loss to the Seahawks.",
-      "id": 629224,
-      "impact": "Parkinson has underwhelmed in the Los Angeles passing attack of late, finishing with less than 45 receiving yards in six of his last seven games. The tight end remains one of many inconsistent pass-catching options entering a Week 17 matchup against the Tampa Bay Buccaneers.",
-      "link": "https://www.fantasypros.com/nfl/news/629224/colby-parkinson-hauls-four-passes-week-16-loss.php",
-      "player_id": 19372,
-      "sport_id": "NFL",
-      "team_id": "LAR",
-      "title": "Colby Parkinson hauls in four passes in Week 16 loss"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-26 16:26:35",
-      "created_formated": "Sat, Dec 26th 4:26pm UTC",
-      "desc": "Tyler Higbee caught two of his four targets for 24 yards in the Rams' 20-13 loss to the Seahawks in Week 16.",
-      "id": 629223,
-      "impact": "Higbee has underwhelmed in the Los Angeles offense of late, finishing with less than 40 receiving yards in each of his last 10 games. The tight end remains difficult to trust in all formats entering a Week 17 contest against the Tampa Bay Buccaneers.",
-      "link": "https://www.fantasypros.com/nfl/news/629223/tyler-higbee-quiet-week-16.php",
-      "player_id": 15623,
-      "sport_id": "NFL",
-      "team_id": "LAR",
-      "title": "Tyler Higbee quiet in Week 16"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-26 15:48:48",
-      "created_formated": "Sat, Dec 26th 3:48pm UTC",
-      "desc": "Tutu Atwell caught his only target for 15 yards in the Rams' 20-13 loss to the Seahawks in Week 16.",
-      "id": 629222,
-      "impact": "Atwell has underwhelmed in the Los Angeles offense of late, finishing with under 50 receiving yards in each of his last seven contests. The wideout can be left off rosters in all formats as another disappointing pass-catching option ahead of a Week 17 contest against the Tampa Bay Buccaneers.",
-      "link": "https://www.fantasypros.com/nfl/news/629222/tutu-atwell-catches-pass-week-16.php",
-      "player_id": 20126,
-      "sport_id": "NFL",
-      "team_id": "LAR",
-      "title": "Tutu Atwell catches pass in Week 16"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-26 15:43:26",
-      "created_formated": "Sat, Dec 26th 3:43pm UTC",
-      "desc": "CJ Daniels caught his only target for three yards in the Rams' 20-13 loss to the Seahawks in Week 16.",
-      "id": 629221,
-      "impact": "Daniels has made minimal impact on offense to this point, recording one reception or less in each of his nine contests. The wideout can remain off rosters in all formats entering a Week 17 contest against the Tampa Bay Buccaneers.",
-      "link": "https://www.fantasypros.com/nfl/news/629221/cj-daniels-catches-pass-week-16.php",
-      "player_id": 28125,
-      "sport_id": "NFL",
-      "team_id": "LAR",
-      "title": "CJ Daniels catches pass in Week 16"
     }
   ],
   "public_api": true,

@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 1132141719354535936
 - Division: 3
 - Waiver position: 1
-- Last updated from Sleeper exports: 2026-12-26
+- Last updated from Sleeper exports: 2026-12-27
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -25,15 +25,15 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - championship_lineup_c_avi_avg: 53.34
 - offensive_roster_c_avi_sum: 514.2
 - offensive_roster_c_avi_avg: 36.73
-- offensive_roster_d_avi_sum: 932.3
-- offensive_roster_d_avi_avg: 66.59
+- offensive_roster_d_avi_sum: 932.7
+- offensive_roster_d_avi_avg: 66.62
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Kirk Cousins | C-AVI: 44.4 | D-AVI: 62.0
 - RB: Ashton Jeanty | C-AVI: 81.6 | D-AVI: 93.3
 - RB: Jaylen Warren | C-AVI: 66.2 | D-AVI: 81.0
-- WR: Rome Odunze | C-AVI: 68.3 | D-AVI: 86.1
+- WR: Rome Odunze | C-AVI: 68.3 | D-AVI: 86.5
 - WR: Makai Lemon | C-AVI: 27.7 | D-AVI: 76.9
 - TE: Sam LaPorta | C-AVI: 66.3 | D-AVI: 84.9
 - FLEX: Hunter Henry | C-AVI: 51.4 | D-AVI: 69.5
@@ -156,7 +156,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 24.0
 - Championship AVI (C-AVI, 0-100): 68.3
-- Dynasty AVI (D-AVI, 0-100): 86.1
+- Dynasty AVI (D-AVI, 0-100): 86.5
 - Projected PPR points: 207.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

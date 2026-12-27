@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 998253660243054592
 - Division: 2
 - Waiver position: 16
-- Last updated from Sleeper exports: 2026-12-26
+- Last updated from Sleeper exports: 2026-12-27
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -31,13 +31,13 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Malik Willis | C-AVI: 15.8 | D-AVI: 62.3
-- RB: Emanuel Wilson | C-AVI: 37.6 | D-AVI: 55.1
+- RB: Emanuel Wilson | C-AVI: 37.7 | D-AVI: 55.1
 - RB: Justice Hill | C-AVI: 33.3 | D-AVI: 53.0
 - WR: Tetairoa McMillan | C-AVI: 88.9 | D-AVI: 94.2
 - WR: Luther Burden III | C-AVI: 70.7 | D-AVI: 87.2
 - TE: Mason Taylor | C-AVI: 24.3 | D-AVI: 61.9
 - FLEX: DK Metcalf | C-AVI: 49.1 | D-AVI: 76.4
-- FLEX: Mack Hollins | C-AVI: 28.8 | D-AVI: 48.4
+- FLEX: Mack Hollins | C-AVI: 28.7 | D-AVI: 48.4
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -87,7 +87,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 27.0
-- Championship AVI (C-AVI, 0-100): 37.6
+- Championship AVI (C-AVI, 0-100): 37.7
 - Dynasty AVI (D-AVI, 0-100): 55.1
 - Projected PPR points: 56.5
 - Category: offense
@@ -223,7 +223,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 33.0
-- Championship AVI (C-AVI, 0-100): 28.8
+- Championship AVI (C-AVI, 0-100): 28.7
 - Dynasty AVI (D-AVI, 0-100): 48.4
 - Projected PPR points: 57.6
 - Category: offense

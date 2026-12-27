@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 992908759074680832
 - Division: 3
 - Waiver position: 10
-- Last updated from Sleeper exports: 2026-12-26
+- Last updated from Sleeper exports: 2026-12-27
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -23,10 +23,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Raw Team Score Inputs, Not Static Rankings
 - championship_lineup_c_avi_sum: 462.2
 - championship_lineup_c_avi_avg: 57.77
-- offensive_roster_c_avi_sum: 669.1
-- offensive_roster_c_avi_avg: 39.36
-- offensive_roster_d_avi_sum: 1216.3
-- offensive_roster_d_avi_avg: 71.55
+- offensive_roster_c_avi_sum: 669.0
+- offensive_roster_c_avi_avg: 39.35
+- offensive_roster_d_avi_sum: 1215.9
+- offensive_roster_d_avi_avg: 71.52
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -34,7 +34,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Derrick Henry | C-AVI: 76.5 | D-AVI: 78.3
 - RB: Blake Corum | C-AVI: 63.0 | D-AVI: 80.9
 - WR: Zay Flowers | C-AVI: 81.0 | D-AVI: 91.7
-- WR: KC Concepcion Jr. | C-AVI: 53.6 | D-AVI: 83.0
+- WR: KC Concepcion Jr. | C-AVI: 53.6 | D-AVI: 82.6
 - TE: Travis Kelce | C-AVI: 79.3 | D-AVI: 79.0
 - FLEX: Jordyn Tyson | C-AVI: 21.9 | D-AVI: 75.8
 - FLEX: Adam Randall | C-AVI: 21.3 | D-AVI: 45.5
@@ -138,7 +138,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 24.0
-- Championship AVI (C-AVI, 0-100): 45.9
+- Championship AVI (C-AVI, 0-100): 45.8
 - Dynasty AVI (D-AVI, 0-100): 74.3
 - Projected PPR points: 154.6
 - Category: offense
@@ -224,7 +224,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 22.0
 - Championship AVI (C-AVI, 0-100): 53.6
-- Dynasty AVI (D-AVI, 0-100): 83.0
+- Dynasty AVI (D-AVI, 0-100): 82.6
 - Projected PPR points: 156.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

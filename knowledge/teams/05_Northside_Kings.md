@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 872351659366539264
 - Division: 1
 - Waiver position: 6
-- Last updated from Sleeper exports: 2026-12-26
+- Last updated from Sleeper exports: 2026-12-27
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -25,15 +25,15 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - championship_lineup_c_avi_avg: 45.14
 - offensive_roster_c_avi_sum: 460.3
 - offensive_roster_c_avi_avg: 30.69
-- offensive_roster_d_avi_sum: 962.2
-- offensive_roster_d_avi_avg: 64.15
+- offensive_roster_d_avi_sum: 963.5
+- offensive_roster_d_avi_avg: 64.23
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Jordan Love | C-AVI: 74.5 | D-AVI: 81.4
 - RB: RJ Harvey | C-AVI: 52.7 | D-AVI: 71.7
 - RB: MarShawn Lloyd | C-AVI: 19.9 | D-AVI: 50.7
-- WR: Khalil Shakir | C-AVI: 58.9 | D-AVI: 74.1
+- WR: Khalil Shakir | C-AVI: 58.9 | D-AVI: 75.4
 - WR: Jordan Addison | C-AVI: 41.7 | D-AVI: 77.7
 - TE: T.J. Hockenson | C-AVI: 71.0 | D-AVI: 80.8
 - FLEX: Kenyon Sadiq | C-AVI: 21.8 | D-AVI: 75.1
@@ -190,7 +190,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 26.0
 - Championship AVI (C-AVI, 0-100): 58.9
-- Dynasty AVI (D-AVI, 0-100): 74.1
+- Dynasty AVI (D-AVI, 0-100): 75.4
 - Projected PPR points: 170.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
