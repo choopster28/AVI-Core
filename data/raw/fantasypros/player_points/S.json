@@ -470,12 +470,12 @@
       }
     },
     {
-      "average": 9.1,
+      "average": 10.2,
       "filename": "bryan-cook.php",
-      "games": 13,
+      "games": 14,
       "player_id": 23854,
       "player_name": "Bryan Cook",
-      "points": 118.25,
+      "points": 143,
       "position_id": "S",
       "team_id": "CIN",
       "weeks": {
@@ -486,6 +486,7 @@
         "13": 10.5,
         "14": 12.5,
         "15": 9.8,
+        "16": 24.8,
         "2": 5.3,
         "3": 3,
         "5": 6,
@@ -495,12 +496,12 @@
       }
     },
     {
-      "average": 7.4,
+      "average": 7.5,
       "filename": "daxton-hill.php",
-      "games": 14,
+      "games": 15,
       "player_id": 24197,
       "player_name": "Dax Hill",
-      "points": 103.25,
+      "points": 111.75,
       "position_id": "S",
       "team_id": "CIN",
       "weeks": {
@@ -511,6 +512,7 @@
         "13": 3.8,
         "14": 5.3,
         "15": 6,
+        "16": 8.5,
         "2": 16.5,
         "3": 6,
         "4": 7,
@@ -521,12 +523,12 @@
       }
     },
     {
-      "average": 10.9,
+      "average": 11.5,
       "filename": "jordan-battle.php",
-      "games": 14,
+      "games": 15,
       "player_id": 23471,
       "player_name": "Jordan Battle",
-      "points": 152.75,
+      "points": 171.75,
       "position_id": "S",
       "team_id": "CIN",
       "weeks": {
@@ -537,6 +539,7 @@
         "13": 12.5,
         "14": 11.8,
         "15": 9.8,
+        "16": 19,
         "2": 10.5,
         "3": 11.8,
         "4": 5.3,
@@ -567,12 +570,12 @@
       }
     },
     {
-      "average": 0.4,
+      "average": 0.6,
       "filename": "pj-jules.php",
-      "games": 14,
+      "games": 15,
       "player_id": 26664,
       "player_name": "PJ Jules",
-      "points": 6,
+      "points": 8.25,
       "position_id": "S",
       "team_id": "CIN",
       "weeks": {
@@ -583,6 +586,7 @@
         "13": 0,
         "14": 0,
         "15": 0.8,
+        "16": 2.3,
         "2": 0,
         "3": 0,
         "4": 5.3,
@@ -1016,12 +1020,12 @@
       }
     },
     {
-      "average": 5.2,
+      "average": 5,
       "filename": "camryn-bynum.php",
-      "games": 14,
+      "games": 15,
       "player_id": 22757,
       "player_name": "Cam Bynum",
-      "points": 72.5,
+      "points": 75.5,
       "position_id": "S",
       "team_id": "IND",
       "weeks": {
@@ -1031,6 +1035,7 @@
         "12": 1.5,
         "14": 2.3,
         "15": 7.5,
+        "16": 3,
         "2": 10.5,
         "3": 2.3,
         "4": 3,
@@ -1042,12 +1047,12 @@
       }
     },
     {
-      "average": 8.1,
+      "average": 8.3,
       "filename": "aj-haulcy.php",
-      "games": 13,
+      "games": 14,
       "player_id": 28069,
       "player_name": "A.J. Haulcy",
-      "points": 105,
+      "points": 115.5,
       "position_id": "S",
       "team_id": "IND",
       "weeks": {
@@ -1057,6 +1062,7 @@
         "12": 11.8,
         "14": 10.3,
         "15": 11.3,
+        "16": 10.5,
         "2": 2.3,
         "3": 3,
         "4": 5.3,
@@ -1069,10 +1075,10 @@
     {
       "average": 2.8,
       "filename": "hunter-wohler.php",
-      "games": 14,
+      "games": 15,
       "player_id": 27240,
       "player_name": "Hunter Wohler",
-      "points": 39,
+      "points": 42,
       "position_id": "S",
       "team_id": "IND",
       "weeks": {
@@ -1082,6 +1088,7 @@
         "12": 3,
         "14": 1.5,
         "15": 0,
+        "16": 3,
         "2": 7.5,
         "3": 1.5,
         "4": 0,
@@ -1118,12 +1125,12 @@
       }
     },
     {
-      "average": 0,
+      "average": 0.3,
       "filename": "jonathan-owens.php",
-      "games": 14,
+      "games": 15,
       "player_id": 17903,
       "player_name": "Jonathan Owens",
-      "points": 0,
+      "points": 3.75,
       "position_id": "S",
       "team_id": "IND",
       "weeks": {
@@ -1133,6 +1140,7 @@
         "12": 0,
         "14": 0,
         "15": 0,
+        "16": 3.8,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -1997,12 +2005,12 @@
       }
     },
     {
-      "average": 7.8,
+      "average": 7.9,
       "filename": "josh-metellus.php",
-      "games": 14,
+      "games": 15,
       "player_id": 19580,
       "player_name": "Joshua Metellus",
-      "points": 109.25,
+      "points": 117.75,
       "position_id": "S",
       "team_id": "MIN",
       "weeks": {
@@ -2013,6 +2021,7 @@
         "13": 3,
         "14": 2.3,
         "15": 8.3,
+        "16": 8.5,
         "2": 9.8,
         "3": 13.3,
         "4": 7.5,
@@ -2023,12 +2032,12 @@
       }
     },
     {
-      "average": 4,
+      "average": 4.2,
       "filename": "harrison-smith.php",
-      "games": 14,
+      "games": 15,
       "player_id": 11260,
       "player_name": "Harrison Smith",
-      "points": 55.5,
+      "points": 62.25,
       "position_id": "S",
       "team_id": "MIN",
       "weeks": {
@@ -2039,6 +2048,7 @@
         "13": 1.5,
         "14": 4.5,
         "15": 4.5,
+        "16": 6.8,
         "2": 4.5,
         "3": 1.5,
         "4": 3,
@@ -2258,12 +2268,12 @@
       }
     },
     {
-      "average": 10.3,
+      "average": 10.6,
       "filename": "nick-cross.php",
-      "games": 12,
+      "games": 13,
       "player_id": 24198,
       "player_name": "Nick Cross",
-      "points": 123.25,
+      "points": 138.25,
       "position_id": "S",
       "team_id": "WAS",
       "weeks": {
@@ -2274,6 +2284,7 @@
         "13": 9,
         "14": 12.5,
         "15": 14,
+        "16": 15,
         "2": 7,
         "5": 0,
         "6": 3,
@@ -2308,12 +2319,12 @@
       }
     },
     {
-      "average": 10.2,
+      "average": 10.3,
       "filename": "jeremy-reaves.php",
-      "games": 14,
+      "games": 15,
       "player_id": 17766,
       "player_name": "Jeremy Reaves",
-      "points": 143.25,
+      "points": 153.75,
       "position_id": "S",
       "team_id": "WAS",
       "weeks": {
@@ -2324,6 +2335,7 @@
         "13": 16.5,
         "14": 12.8,
         "15": 9.8,
+        "16": 10.5,
         "2": 6,
         "3": 9,
         "4": 8.3,
@@ -3214,17 +3226,18 @@
       }
     },
     {
-      "average": 0.6,
+      "average": 1,
       "filename": "russ-yeast.php",
-      "games": 6,
+      "games": 7,
       "player_id": 23974,
       "player_name": "Russ Yeast",
-      "points": 3.75,
+      "points": 6.75,
       "position_id": "S",
       "team_id": "CIN",
       "weeks": {
         "10": 0,
         "11": 0,
+        "16": 3,
         "4": 3.8,
         "5": 0,
         "8": 0,

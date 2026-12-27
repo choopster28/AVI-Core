@@ -521,10 +521,10 @@
     {
       "average": 7.5,
       "filename": "mike-gesicki.php",
-      "games": 14,
+      "games": 15,
       "player_id": 17272,
       "player_name": "Mike Gesicki",
-      "points": 105,
+      "points": 113.1,
       "position_id": "TE",
       "team_id": "CIN",
       "weeks": {
@@ -535,6 +535,7 @@
         "13": 2.2,
         "14": 5.9,
         "15": 0,
+        "16": 8.1,
         "2": 0,
         "3": 12.7,
         "4": 13,
@@ -545,12 +546,12 @@
       }
     },
     {
-      "average": 2.6,
+      "average": 2.7,
       "filename": "drew-sample.php",
-      "games": 14,
+      "games": 15,
       "player_id": 18561,
       "player_name": "Drew Sample",
-      "points": 37,
+      "points": 41,
       "position_id": "TE",
       "team_id": "CIN",
       "weeks": {
@@ -561,6 +562,7 @@
         "13": 4.2,
         "14": 0,
         "15": 1.4,
+        "16": 4,
         "2": 0,
         "3": 1,
         "4": 0,
@@ -1100,12 +1102,12 @@
       }
     },
     {
-      "average": 10.1,
+      "average": 10.9,
       "filename": "tyler-warren.php",
-      "games": 12,
+      "games": 13,
       "player_id": 26434,
       "player_name": "Tyler Warren",
-      "points": 120.90000000000002,
+      "points": 142.20000000000002,
       "position_id": "TE",
       "team_id": "IND",
       "weeks": {
@@ -1115,6 +1117,7 @@
         "12": 12.3,
         "14": 6.4,
         "15": 12.5,
+        "16": 21.3,
         "2": 14.4,
         "3": 14.7,
         "4": 9.1,
@@ -1145,9 +1148,9 @@
       }
     },
     {
-      "average": 0.5,
+      "average": 0.4,
       "filename": "andrew-ogletree.php",
-      "games": 13,
+      "games": 14,
       "player_id": 24561,
       "player_name": "Drew Ogletree",
       "points": 6.1,
@@ -1159,6 +1162,7 @@
         "11": 0,
         "12": 0,
         "14": 0,
+        "16": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -2054,12 +2058,12 @@
       }
     },
     {
-      "average": 11.6,
+      "average": 11.5,
       "filename": "tj-hockenson.php",
-      "games": 13,
+      "games": 14,
       "player_id": 18290,
       "player_name": "T.J. Hockenson",
-      "points": 151.39999999999998,
+      "points": 160.79999999999998,
       "position_id": "TE",
       "team_id": "MIN",
       "weeks": {
@@ -2069,6 +2073,7 @@
         "13": 10.8,
         "14": 9.8,
         "15": 15.2,
+        "16": 9.4,
         "2": 5.9,
         "3": 3.1,
         "4": 24.9,
@@ -2283,12 +2288,12 @@
       }
     },
     {
-      "average": 6.5,
+      "average": 6.4,
       "filename": "chigoziem-okonkwo.php",
-      "games": 12,
+      "games": 13,
       "player_id": 23982,
       "player_name": "Chig Okonkwo",
-      "points": 78.00000000000001,
+      "points": 82.60000000000001,
       "position_id": "TE",
       "team_id": "WAS",
       "weeks": {
@@ -2299,6 +2304,7 @@
         "13": 3.2,
         "14": 4.2,
         "15": 1.9,
+        "16": 4.6,
         "4": 2.5,
         "5": 10,
         "6": 13.9,
@@ -2335,7 +2341,7 @@
     {
       "average": 0.4,
       "filename": "colson-yankoff.php",
-      "games": 13,
+      "games": 14,
       "player_id": 26576,
       "player_name": "Colson Yankoff",
       "points": 5.199999999999999,
@@ -2348,6 +2354,7 @@
         "13": 0,
         "14": 0,
         "15": 0,
+        "16": 0,
         "2": 2.4,
         "3": 1.2,
         "4": 0,
@@ -2358,12 +2365,12 @@
       }
     },
     {
-      "average": 1.5,
+      "average": 1.7,
       "filename": "ben-sinnott.php",
-      "games": 14,
+      "games": 15,
       "player_id": 26310,
       "player_name": "Ben Sinnott",
-      "points": 20.7,
+      "points": 25.7,
       "position_id": "TE",
       "team_id": "WAS",
       "weeks": {
@@ -2374,6 +2381,7 @@
         "13": 4.9,
         "14": 0,
         "15": 0,
+        "16": 5,
         "2": 1.6,
         "3": 0,
         "4": 0,
@@ -2739,10 +2747,10 @@
     {
       "average": 2.7,
       "filename": "jack-endries.php",
-      "games": 11,
+      "games": 12,
       "player_id": 27501,
       "player_name": "Jack Endries",
-      "points": 29.499999999999996,
+      "points": 32.699999999999996,
       "position_id": "TE",
       "team_id": "CIN",
       "weeks": {
@@ -2752,6 +2760,7 @@
         "13": 1.4,
         "14": 3.4,
         "15": 0,
+        "16": 3.2,
         "2": 0,
         "4": 0,
         "7": 0,
@@ -3034,9 +3043,9 @@
       }
     },
     {
-      "average": 1.8,
+      "average": 1.6,
       "filename": "ben-yurosek.php",
-      "games": 10,
+      "games": 11,
       "player_id": 27843,
       "player_name": "Ben Yurosek",
       "points": 18.1,
@@ -3049,6 +3058,7 @@
         "13": 0,
         "14": 5.8,
         "15": 3,
+        "16": 0,
         "5": 2,
         "7": 0,
         "8": 3.4,
@@ -3281,10 +3291,10 @@
     {
       "average": 0,
       "filename": "cam-grandy.php",
-      "games": 7,
+      "games": 8,
       "player_id": 26429,
       "player_name": "Cam Grandy",
-      "points": 0,
+      "points": 0.1,
       "position_id": "TE",
       "team_id": "CIN",
       "weeks": {
@@ -3293,6 +3303,7 @@
         "13": 0,
         "14": 0,
         "15": 0,
+        "16": 0.1,
         "8": 0,
         "9": 0
       }
@@ -3398,7 +3409,7 @@
     {
       "average": 0,
       "filename": "devin-culp.php",
-      "games": 2,
+      "games": 3,
       "player_id": 26440,
       "player_name": "Devin Culp",
       "points": 0,
@@ -3406,7 +3417,8 @@
       "team_id": "MIN",
       "weeks": {
         "10": 0,
-        "15": 0
+        "15": 0,
+        "16": 0
       }
     },
     {

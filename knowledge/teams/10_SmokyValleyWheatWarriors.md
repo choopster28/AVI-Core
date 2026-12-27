@@ -21,22 +21,22 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 604.8
-- championship_lineup_c_avi_avg: 75.60
-- offensive_roster_c_avi_sum: 719.1
-- offensive_roster_c_avi_avg: 44.94
-- offensive_roster_d_avi_sum: 1093.1
-- offensive_roster_d_avi_avg: 68.32
+- championship_lineup_c_avi_sum: 606.3
+- championship_lineup_c_avi_avg: 75.79
+- offensive_roster_c_avi_sum: 720.8
+- offensive_roster_c_avi_avg: 45.05
+- offensive_roster_d_avi_sum: 1098.0
+- offensive_roster_d_avi_avg: 68.62
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Trevor Lawrence | C-AVI: 54.5 | D-AVI: 81.8
-- RB: Christian McCaffrey | C-AVI: 95.1 | D-AVI: 93.1
+- RB: Christian McCaffrey | C-AVI: 95.1 | D-AVI: 93.7
 - RB: James Cook III | C-AVI: 86.9 | D-AVI: 94.8
 - WR: CeeDee Lamb | C-AVI: 97.2 | D-AVI: 98.1
 - WR: Chris Olave | C-AVI: 85.3 | D-AVI: 93.6
 - TE: George Kittle | C-AVI: 84.3 | D-AVI: 84.7
-- FLEX: Rhamondre Stevenson | C-AVI: 69.1 | D-AVI: 74.3
+- FLEX: Rhamondre Stevenson | C-AVI: 70.6 | D-AVI: 75.9
 - FLEX: DeMario Douglas | C-AVI: 32.4 | D-AVI: 56.7
 
 ## Current Roster — All Player Cards
@@ -70,8 +70,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 26.0
-- Championship AVI (C-AVI, 0-100): 19.0
-- Dynasty AVI (D-AVI, 0-100): 49.4
+- Championship AVI (C-AVI, 0-100): 19.1
+- Dynasty AVI (D-AVI, 0-100): 49.5
 - Projected PPR points: 12.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -105,7 +105,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 30.0
 - Championship AVI (C-AVI, 0-100): 95.1
-- Dynasty AVI (D-AVI, 0-100): 93.1
+- Dynasty AVI (D-AVI, 0-100): 93.7
 - Projected PPR points: 291.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -138,9 +138,26 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 28.0
-- Championship AVI (C-AVI, 0-100): 69.1
-- Dynasty AVI (D-AVI, 0-100): 74.3
+- Championship AVI (C-AVI, 0-100): 70.6
+- Dynasty AVI (D-AVI, 0-100): 75.9
 - Projected PPR points: 169.0
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Rico Dowdle
+- Player name: Rico Dowdle
+- Player ID: 7021
+- Current owner team: SmokyValleyWheatWarriors
+- Current owner roster ID: 10
+- Position: RB
+- Fantasy positions: ['RB']
+- NFL team: PIT
+- Active: True
+- Status: Active
+- Age: 28.0
+- Championship AVI (C-AVI, 0-100): 21.1
+- Dynasty AVI (D-AVI, 0-100): 65.0
+- Projected PPR points: 161.1
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -156,25 +173,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 25.0
 - Championship AVI (C-AVI, 0-100): 21.1
-- Dynasty AVI (D-AVI, 0-100): 61.2
+- Dynasty AVI (D-AVI, 0-100): 62.5
 - Projected PPR points: 83.8
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Rico Dowdle
-- Player name: Rico Dowdle
-- Player ID: 7021
-- Current owner team: SmokyValleyWheatWarriors
-- Current owner roster ID: 10
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: PIT
-- Active: True
-- Status: Active
-- Age: 28.0
-- Championship AVI (C-AVI, 0-100): 21.0
-- Dynasty AVI (D-AVI, 0-100): 63.7
-- Projected PPR points: 161.1
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 

@@ -25,14 +25,14 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - championship_lineup_c_avi_avg: 53.34
 - offensive_roster_c_avi_sum: 514.2
 - offensive_roster_c_avi_avg: 36.73
-- offensive_roster_d_avi_sum: 932.7
-- offensive_roster_d_avi_avg: 66.62
+- offensive_roster_d_avi_sum: 932.9
+- offensive_roster_d_avi_avg: 66.64
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Kirk Cousins | C-AVI: 44.4 | D-AVI: 62.0
 - RB: Ashton Jeanty | C-AVI: 81.6 | D-AVI: 93.3
-- RB: Jaylen Warren | C-AVI: 66.2 | D-AVI: 81.0
+- RB: Jaylen Warren | C-AVI: 66.2 | D-AVI: 81.1
 - WR: Rome Odunze | C-AVI: 68.3 | D-AVI: 86.5
 - WR: Makai Lemon | C-AVI: 27.7 | D-AVI: 76.9
 - TE: Sam LaPorta | C-AVI: 66.3 | D-AVI: 84.9
@@ -71,7 +71,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 23.0
 - Championship AVI (C-AVI, 0-100): 21.0
-- Dynasty AVI (D-AVI, 0-100): 64.9
+- Dynasty AVI (D-AVI, 0-100): 65.6
 - Projected PPR points: 212.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -122,7 +122,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 28.0
 - Championship AVI (C-AVI, 0-100): 66.2
-- Dynasty AVI (D-AVI, 0-100): 81.0
+- Dynasty AVI (D-AVI, 0-100): 81.1
 - Projected PPR points: 170.6
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -139,7 +139,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 27.0
 - Championship AVI (C-AVI, 0-100): 20.0
-- Dynasty AVI (D-AVI, 0-100): 60.3
+- Dynasty AVI (D-AVI, 0-100): 59.7
 - Projected PPR points: 153.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

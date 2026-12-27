@@ -196,12 +196,12 @@
       }
     },
     {
-      "average": 22.9,
+      "average": 22.8,
       "filename": "joe-burrow.php",
-      "games": 14,
+      "games": 15,
       "player_id": 19196,
       "player_name": "Joe Burrow",
-      "points": 320.44,
+      "points": 341.92,
       "position_id": "QB",
       "team_id": "CIN",
       "weeks": {
@@ -212,6 +212,7 @@
         "13": 11.2,
         "14": 14.7,
         "15": 17.2,
+        "16": 21.5,
         "2": 16.2,
         "3": 22.6,
         "4": 25.7,
@@ -224,10 +225,10 @@
     {
       "average": 0.3,
       "filename": "joe-flacco.php",
-      "games": 5,
+      "games": 6,
       "player_id": 9300,
       "player_name": "Joe Flacco",
-      "points": 1.4,
+      "points": 2.08,
       "position_id": "QB",
       "team_id": "CIN",
       "weeks": {
@@ -235,6 +236,7 @@
         "10": 0,
         "13": 0.9,
         "15": 0.5,
+        "16": 0.7,
         "7": 0
       }
     },
@@ -603,12 +605,12 @@
       }
     },
     {
-      "average": 17.7,
+      "average": 17.5,
       "filename": "kirk-cousins.php",
-      "games": 15,
+      "games": 16,
       "player_id": 11177,
       "player_name": "Kirk Cousins",
-      "points": 265.32000000000005,
+      "points": 279.66,
       "position_id": "QB",
       "team_id": "MIN",
       "weeks": {
@@ -619,6 +621,7 @@
         "13": 22.7,
         "14": 6.5,
         "15": 20.8,
+        "16": 14.3,
         "2": 21.2,
         "3": 22.2,
         "4": 23.6,
@@ -708,12 +711,12 @@
       }
     },
     {
-      "average": 16.2,
+      "average": 16,
       "filename": "jayden-daniels.php",
-      "games": 12,
+      "games": 13,
       "player_id": 22902,
       "player_name": "Jayden Daniels",
-      "points": 193.96,
+      "points": 207.38,
       "position_id": "QB",
       "team_id": "WAS",
       "weeks": {
@@ -724,6 +727,7 @@
         "13": 0.4,
         "14": 14.7,
         "15": 15.8,
+        "16": 13.4,
         "2": 14.7,
         "5": 32.3,
         "6": 21,
@@ -1354,12 +1358,12 @@
       }
     },
     {
-      "average": 12.4,
+      "average": 13.8,
       "filename": "anthony-richardson.php",
-      "games": 5,
+      "games": 6,
       "player_id": 24347,
       "player_name": "Anthony Richardson Sr.",
-      "points": 62.24,
+      "points": 82.66,
       "position_id": "QB",
       "team_id": "IND",
       "weeks": {
@@ -1367,6 +1371,7 @@
         "12": 18.4,
         "14": 26.5,
         "15": 16.4,
+        "16": 20.4,
         "8": 0.7
       }
     },
@@ -1632,6 +1637,19 @@
       "team_id": "BUF",
       "weeks": {
         "15": 0
+      }
+    },
+    {
+      "average": 0.5,
+      "filename": "riley-leonard.php",
+      "games": 1,
+      "player_id": 25373,
+      "player_name": "Riley Leonard",
+      "points": 0.48,
+      "position_id": "QB",
+      "team_id": "IND",
+      "weeks": {
+        "16": 0.5
       }
     }
   ],

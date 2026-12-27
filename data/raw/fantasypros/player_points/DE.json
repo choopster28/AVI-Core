@@ -489,12 +489,12 @@
       }
     },
     {
-      "average": 11.9,
+      "average": 11.4,
       "filename": "boye-mafe.php",
-      "games": 14,
+      "games": 15,
       "player_id": 23736,
       "player_name": "Boye Mafe",
-      "points": 167.25,
+      "points": 171,
       "position_id": "DE",
       "team_id": "CIN",
       "weeks": {
@@ -505,6 +505,7 @@
         "13": 11.8,
         "14": 20.8,
         "15": 2.3,
+        "16": 3.8,
         "2": 2.3,
         "3": 0.8,
         "4": 17.5,
@@ -517,10 +518,10 @@
     {
       "average": 4.9,
       "filename": "myles-murphy.php",
-      "games": 14,
+      "games": 15,
       "player_id": 24709,
       "player_name": "Myles Murphy",
-      "points": 68.5,
+      "points": 73,
       "position_id": "DE",
       "team_id": "CIN",
       "weeks": {
@@ -531,6 +532,7 @@
         "13": 11,
         "14": 1.5,
         "15": 4.8,
+        "16": 4.5,
         "2": 1.5,
         "3": 0,
         "4": 8.8,
@@ -1126,12 +1128,12 @@
       }
     },
     {
-      "average": 6.4,
+      "average": 6.1,
       "filename": "laiatu-latu.php",
-      "games": 14,
+      "games": 15,
       "player_id": 26096,
       "player_name": "Laiatu Latu",
-      "points": 90.25,
+      "points": 91.75,
       "position_id": "DE",
       "team_id": "IND",
       "weeks": {
@@ -1141,6 +1143,7 @@
         "12": 11,
         "14": 13.5,
         "15": 18,
+        "16": 1.5,
         "2": 4.5,
         "3": 1.5,
         "4": 5,
@@ -1947,12 +1950,12 @@
       }
     },
     {
-      "average": 8.4,
+      "average": 8.5,
       "filename": "dallas-turner.php",
-      "games": 14,
+      "games": 15,
       "player_id": 26097,
       "player_name": "Dallas Turner",
-      "points": 118.25,
+      "points": 127,
       "position_id": "DE",
       "team_id": "MIN",
       "weeks": {
@@ -1963,6 +1966,7 @@
         "13": 1.5,
         "14": 4.3,
         "15": 6.8,
+        "16": 8.8,
         "2": 19,
         "3": 5.8,
         "4": 19,
@@ -1975,10 +1979,10 @@
     {
       "average": 8.8,
       "filename": "jalen-redmond.php",
-      "games": 14,
+      "games": 15,
       "player_id": 25777,
       "player_name": "Jalen Redmond",
-      "points": 122.75,
+      "points": 132.25,
       "position_id": "DE",
       "team_id": "MIN",
       "weeks": {
@@ -1989,6 +1993,7 @@
         "13": 13.5,
         "14": 18.5,
         "15": 4.5,
+        "16": 9.5,
         "2": 10,
         "3": 3,
         "4": 3.8,
@@ -2001,7 +2006,7 @@
     {
       "average": 0.1,
       "filename": "chaz-chambliss.php",
-      "games": 14,
+      "games": 15,
       "player_id": 27656,
       "player_name": "Chaz Chambliss",
       "points": 0.75,
@@ -2015,6 +2020,7 @@
         "13": 0,
         "14": 0,
         "15": 0.8,
+        "16": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -2175,12 +2181,12 @@
       }
     },
     {
-      "average": 6.6,
+      "average": 6.8,
       "filename": "odafe-oweh.php",
-      "games": 14,
+      "games": 15,
       "player_id": 22714,
       "player_name": "Odafe Oweh",
-      "points": 91.75,
+      "points": 102,
       "position_id": "DE",
       "team_id": "WAS",
       "weeks": {
@@ -2191,6 +2197,7 @@
         "13": 2.3,
         "14": 8.3,
         "15": 4,
+        "16": 10.3,
         "2": 3,
         "3": 3.8,
         "4": 16,
@@ -2223,12 +2230,12 @@
       }
     },
     {
-      "average": 5.8,
+      "average": 6,
       "filename": "klavon-chaisson.php",
-      "games": 14,
+      "games": 15,
       "player_id": 19228,
       "player_name": "K'Lavon Chaisson",
-      "points": 81.75,
+      "points": 90.5,
       "position_id": "DE",
       "team_id": "WAS",
       "weeks": {
@@ -2239,6 +2246,7 @@
         "13": 0,
         "14": 3.8,
         "15": 3,
+        "16": 8.8,
         "2": 10.3,
         "3": 7,
         "4": 5,
@@ -2668,12 +2676,12 @@
       }
     },
     {
-      "average": 3.5,
+      "average": 3.4,
       "filename": "dorance-armstrong-jr.php",
-      "games": 13,
+      "games": 14,
       "player_id": 17315,
       "player_name": "Dorance Armstrong Jr.",
-      "points": 46,
+      "points": 47.5,
       "position_id": "DE",
       "team_id": "WAS",
       "weeks": {
@@ -2683,6 +2691,7 @@
         "13": 2.8,
         "14": 0.8,
         "15": 8,
+        "16": 1.5,
         "2": 6,
         "3": 1.5,
         "4": 0,
@@ -2983,12 +2992,12 @@
       }
     },
     {
-      "average": 2.6,
+      "average": 2.5,
       "filename": "deatrich-wise.php",
-      "games": 10,
+      "games": 11,
       "player_id": 16532,
       "player_name": "Deatrich Wise Jr.",
-      "points": 25.5,
+      "points": 27,
       "position_id": "DE",
       "team_id": "WAS",
       "weeks": {
@@ -2998,6 +3007,7 @@
         "13": 5.3,
         "14": 3,
         "15": 6,
+        "16": 1.5,
         "5": 4.5,
         "6": 1.5,
         "8": 0,
@@ -3320,6 +3330,19 @@
       "team_id": "IND",
       "weeks": {
         "15": 2.3
+      }
+    },
+    {
+      "average": 9.5,
+      "filename": "isaiah-foskey.php",
+      "games": 1,
+      "player_id": 24702,
+      "player_name": "Isaiah Foskey",
+      "points": 9.5,
+      "position_id": "DE",
+      "team_id": "CIN",
+      "weeks": {
+        "16": 9.5
       }
     }
   ],

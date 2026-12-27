@@ -21,18 +21,18 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 361.1
-- championship_lineup_c_avi_avg: 45.14
-- offensive_roster_c_avi_sum: 460.3
+- championship_lineup_c_avi_sum: 361.2
+- championship_lineup_c_avi_avg: 45.15
+- offensive_roster_c_avi_sum: 460.4
 - offensive_roster_c_avi_avg: 30.69
-- offensive_roster_d_avi_sum: 963.5
-- offensive_roster_d_avi_avg: 64.23
+- offensive_roster_d_avi_sum: 969.7
+- offensive_roster_d_avi_avg: 64.65
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Jordan Love | C-AVI: 74.5 | D-AVI: 81.4
-- RB: RJ Harvey | C-AVI: 52.7 | D-AVI: 71.7
-- RB: MarShawn Lloyd | C-AVI: 19.9 | D-AVI: 50.7
+- RB: RJ Harvey | C-AVI: 52.7 | D-AVI: 71.4
+- RB: MarShawn Lloyd | C-AVI: 20.0 | D-AVI: 52.2
 - WR: Khalil Shakir | C-AVI: 58.9 | D-AVI: 75.4
 - WR: Jordan Addison | C-AVI: 41.7 | D-AVI: 77.7
 - TE: T.J. Hockenson | C-AVI: 71.0 | D-AVI: 80.8
@@ -105,7 +105,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 25.0
 - Championship AVI (C-AVI, 0-100): 52.7
-- Dynasty AVI (D-AVI, 0-100): 71.7
+- Dynasty AVI (D-AVI, 0-100): 71.4
 - Projected PPR points: 144.1
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -121,8 +121,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 25.0
-- Championship AVI (C-AVI, 0-100): 19.9
-- Dynasty AVI (D-AVI, 0-100): 50.7
+- Championship AVI (C-AVI, 0-100): 20.0
+- Dynasty AVI (D-AVI, 0-100): 52.2
 - Projected PPR points: 149.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -139,7 +139,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 27.0
 - Championship AVI (C-AVI, 0-100): 19.2
-- Dynasty AVI (D-AVI, 0-100): 54.9
+- Dynasty AVI (D-AVI, 0-100): 56.3
 - Projected PPR points: 111.3
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -156,7 +156,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 27.0
 - Championship AVI (C-AVI, 0-100): 15.7
-- Dynasty AVI (D-AVI, 0-100): 31.8
+- Dynasty AVI (D-AVI, 0-100): 33.1
 - Projected PPR points: 58.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -173,7 +173,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Inactive
 - Age: 27.0
 - Championship AVI (C-AVI, 0-100): 0.0
-- Dynasty AVI (D-AVI, 0-100): 57.5
+- Dynasty AVI (D-AVI, 0-100): 59.8
 - Projected PPR points: 152.3
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
