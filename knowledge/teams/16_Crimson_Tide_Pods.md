@@ -9,30 +9,30 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 471824466389757952
 - Division: 1
 - Waiver position: 8
-- Last updated from Sleeper exports: 2026-12-27
+- Last updated from Sleeper exports: 2026-12-28
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
 - total_players: 22
-- offense: 15
+- offense: 14
 - kickers: 1
-- idp: 6
+- idp: 7
 - other: 0
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 220.5
-- championship_lineup_c_avi_avg: 27.56
-- offensive_roster_c_avi_sum: 283.3
-- offensive_roster_c_avi_avg: 20.24
-- offensive_roster_d_avi_sum: 890.3
-- offensive_roster_d_avi_avg: 63.59
+- championship_lineup_c_avi_sum: 213.9
+- championship_lineup_c_avi_avg: 26.74
+- offensive_roster_c_avi_sum: 261.0
+- offensive_roster_c_avi_avg: 20.08
+- offensive_roster_d_avi_sum: 831.4
+- offensive_roster_d_avi_avg: 63.95
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Justin Herbert | C-AVI: 28.7 | D-AVI: 68.5
 - RB: Dylan Sampson | C-AVI: 25.5 | D-AVI: 61.8
-- RB: Chris Rodriguez Jr. | C-AVI: 22.3 | D-AVI: 58.9
+- RB: Ty Johnson | C-AVI: 15.7 | D-AVI: 46.9
 - WR: Germie Bernard | C-AVI: 24.5 | D-AVI: 64.7
 - WR: Brian Thomas Jr. | C-AVI: 24.3 | D-AVI: 71.1
 - TE: Dalton Kincaid | C-AVI: 55.2 | D-AVI: 80.3
@@ -90,23 +90,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 25.5
 - Dynasty AVI (D-AVI, 0-100): 61.8
 - Projected PPR points: 88.7
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Chris Rodriguez Jr.
-- Player name: Chris Rodriguez Jr.
-- Player ID: 10219
-- Current owner team: Crimson Tide Pods
-- Current owner roster ID: 16
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: JAX
-- Active: True
-- Status: Active
-- Age: 27.0
-- Championship AVI (C-AVI, 0-100): 22.3
-- Dynasty AVI (D-AVI, 0-100): 58.9
-- Projected PPR points: 132.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -376,6 +359,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Inactive
 - Age: 23.0
+- Championship AVI (C-AVI, 0-100): None
+- Dynasty AVI (D-AVI, 0-100): None
+- Projected PPR points: None
+- Category: idp
+- Valuation status: EXCLUDED_FROM_AVI
+
+### PLAYER: D.J. Reed
+- Player name: D.J. Reed
+- Player ID: 5372
+- Current owner team: Crimson Tide Pods
+- Current owner roster ID: 16
+- Position: DB
+- Fantasy positions: ['DB']
+- NFL team: DET
+- Active: True
+- Status: Active
+- Age: 30.0
 - Championship AVI (C-AVI, 0-100): None
 - Dynasty AVI (D-AVI, 0-100): None
 - Projected PPR points: None

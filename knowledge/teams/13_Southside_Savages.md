@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 998253660243054592
 - Division: 2
 - Waiver position: 16
-- Last updated from Sleeper exports: 2026-12-27
+- Last updated from Sleeper exports: 2026-12-28
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,9 +21,9 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 348.6
-- championship_lineup_c_avi_avg: 43.58
-- offensive_roster_c_avi_sum: 518.1
+- championship_lineup_c_avi_sum: 348.5
+- championship_lineup_c_avi_avg: 43.56
+- offensive_roster_c_avi_sum: 518.0
 - offensive_roster_c_avi_avg: 32.38
 - offensive_roster_d_avi_sum: 1011.8
 - offensive_roster_d_avi_avg: 63.24
@@ -37,7 +37,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: Luther Burden III | C-AVI: 70.7 | D-AVI: 87.2
 - TE: Mason Taylor | C-AVI: 24.3 | D-AVI: 61.9
 - FLEX: DK Metcalf | C-AVI: 49.1 | D-AVI: 76.4
-- FLEX: Mack Hollins | C-AVI: 28.8 | D-AVI: 48.4
+- FLEX: Mack Hollins | C-AVI: 28.7 | D-AVI: 48.4
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -223,7 +223,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 33.0
-- Championship AVI (C-AVI, 0-100): 28.8
+- Championship AVI (C-AVI, 0-100): 28.7
 - Dynasty AVI (D-AVI, 0-100): 48.4
 - Projected PPR points: 57.6
 - Category: offense

@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 1178861684281753600
 - Division: 2
 - Waiver position: 3
-- Last updated from Sleeper exports: 2026-12-27
+- Last updated from Sleeper exports: 2026-12-28
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 314.9
-- championship_lineup_c_avi_avg: 39.36
-- offensive_roster_c_avi_sum: 447.2
-- offensive_roster_c_avi_avg: 27.95
-- offensive_roster_d_avi_sum: 1051.1
-- offensive_roster_d_avi_avg: 65.69
+- championship_lineup_c_avi_sum: 311.9
+- championship_lineup_c_avi_avg: 38.99
+- offensive_roster_c_avi_sum: 444.2
+- offensive_roster_c_avi_avg: 27.76
+- offensive_roster_d_avi_sum: 1050.5
+- offensive_roster_d_avi_avg: 65.66
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -34,10 +34,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Quinshon Judkins | C-AVI: 53.9 | D-AVI: 81.9
 - RB: J.K. Dobbins | C-AVI: 21.1 | D-AVI: 57.6
 - WR: Adonai Mitchell | C-AVI: 36.6 | D-AVI: 68.4
-- WR: Denzel Boston | C-AVI: 28.1 | D-AVI: 76.0
+- WR: Omar Cooper Jr. | C-AVI: 26.2 | D-AVI: 72.6
 - TE: Colston Loveland | C-AVI: 49.8 | D-AVI: 84.7
-- FLEX: Omar Cooper Jr. | C-AVI: 26.2 | D-AVI: 72.6
 - FLEX: Quentin Johnston | C-AVI: 25.7 | D-AVI: 67.7
+- FLEX: Denzel Boston | C-AVI: 25.1 | D-AVI: 75.5
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -104,7 +104,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 23.0
-- Championship AVI (C-AVI, 0-100): 15.5
+- Championship AVI (C-AVI, 0-100): 15.6
 - Dynasty AVI (D-AVI, 0-100): 48.8
 - Projected PPR points: 44.1
 - Category: offense
@@ -124,23 +124,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 36.6
 - Dynasty AVI (D-AVI, 0-100): 68.4
 - Projected PPR points: 98.3
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Denzel Boston
-- Player name: Denzel Boston
-- Player ID: 13346
-- Current owner team: Rapid Valley Annihilation
-- Current owner roster ID: 2
-- Position: WR
-- Fantasy positions: ['WR']
-- NFL team: CLE
-- Active: True
-- Status: Active
-- Age: 23.0
-- Championship AVI (C-AVI, 0-100): 28.1
-- Dynasty AVI (D-AVI, 0-100): 76.0
-- Projected PPR points: 134.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -175,6 +158,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 25.7
 - Dynasty AVI (D-AVI, 0-100): 67.7
 - Projected PPR points: 163.9
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Denzel Boston
+- Player name: Denzel Boston
+- Player ID: 13346
+- Current owner team: Rapid Valley Annihilation
+- Current owner roster ID: 2
+- Position: WR
+- Fantasy positions: ['WR']
+- NFL team: CLE
+- Active: True
+- Status: Active
+- Age: 23.0
+- Championship AVI (C-AVI, 0-100): 25.1
+- Dynasty AVI (D-AVI, 0-100): 75.5
+- Projected PPR points: 134.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -240,8 +240,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 25.0
-- Championship AVI (C-AVI, 0-100): 13.7
-- Dynasty AVI (D-AVI, 0-100): 50.3
+- Championship AVI (C-AVI, 0-100): 13.6
+- Dynasty AVI (D-AVI, 0-100): 50.2
 - Projected PPR points: 26.8
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

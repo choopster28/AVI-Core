@@ -1,5 +1,5 @@
 {
-  "count": 24,
+  "count": 25,
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
     {
@@ -10,410 +10,232 @@
         "Injury",
         "Breaking"
       ],
-      "created": "2026-12-27 16:41:54",
-      "created_formated": "Sun, Dec 27th 4:41pm UTC",
-      "desc": "Tommy DeVito (chest) is officially active for Week 16 for the New England Patriots against the New York Jets according to Evan Lazar.",
-      "id": 629438,
+      "created": "2026-12-27 23:57:33",
+      "created_formated": "Sun, Dec 27th 11:57pm UTC",
+      "desc": "Travis Hunter (thumb) is inactive for Week 16 for the Jacksonville Jaguars against the Dallas Cowboys according to Adam Schefter.",
+      "id": 629516,
       "impact": "",
-      "link": "https://www.fantasypros.com/nfl/news/629438/tommy-devito-chest-active-week-16.php",
-      "player_id": 25746,
+      "link": "https://www.fantasypros.com/nfl/news/629516/travis-hunter-thumb-inactive-week-16.php",
+      "player_id": 26034,
       "sport_id": "NFL",
-      "team_id": "NE",
-      "title": "Tommy DeVito (chest) active for Week 16"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury",
-        "Breaking"
-      ],
-      "created": "2026-12-27 16:39:45",
-      "created_formated": "Sun, Dec 27th 4:39pm UTC",
-      "desc": "Rhamondre Stevenson (knee) is officially active for Week 16 for the New England Patriots against the New York Jets according to Evan Lazar.",
-      "id": 629437,
-      "impact": "",
-      "link": "https://www.fantasypros.com/nfl/news/629437/rhamondre-stevenson-knee-active-week-16.php",
-      "player_id": 22726,
-      "sport_id": "NFL",
-      "team_id": "NE",
-      "title": "Rhamondre Stevenson (knee) active for Week 16"
+      "team_id": "JAC",
+      "title": "Travis Hunter (thumb) inactive for Week 16"
     },
     {
       "author": "Nate Miller",
       "categories": [
         "Commentary",
         "News",
-        "Injury",
-        "Breaking"
+        "Results"
       ],
-      "created": "2026-12-27 15:31:24",
-      "created_formated": "Sun, Dec 27th 3:31pm UTC",
-      "desc": "Kyle Monangai is dealing with an MCL sprain and may be able to return for the playoffs. ",
-      "id": 629435,
-      "impact": "Monagai sustained what was feared to be a major injury in Friday's win over the Packers. Further testing revealed no ligament tears for the second-year RB, which is great news for Monangai and the Bears. The team is cautiously optimistic about his chances to return for the playoffs. ",
-      "link": "https://www.fantasypros.com/nfl/news/629435/kyle-monangai-knee-may-return-from-playoffs.php",
-      "player_id": 27131,
+      "created": "2026-12-27 23:29:35",
+      "created_formated": "Sun, Dec 27th 11:29pm UTC",
+      "desc": "Baker Mayfield completed 23-of-30 passes for 212 yards with one touchdown and no interceptions, adding 16 yards on three carries in Sunday's 26-9 win over the Falcons. ",
+      "id": 629515,
+      "impact": "Mayfield had arguably his worst game of the season in Week 15. He bounced back with a nice performance in Atlanta on Sunday afternoon. The veteran QB was particularly impressive during the game's opening drive, connecting on all eight of his throws, including his 12th TD pass of the season. It's been a bit of a frustrating season for Mayfield, particularly from a health standpoint, but he's looking for a solid finish. ",
+      "link": "https://www.fantasypros.com/nfl/news/629515/baker-mayfield-efficiently-leads-buccaneers-to-week-16-win.php",
+      "player_id": 17237,
       "sport_id": "NFL",
-      "team_id": "CHI",
-      "title": "Kyle Monangai (knee) may return for playoffs"
+      "team_id": "TB",
+      "title": "Baker Mayfield efficiently leads Buccaneers to Week 16 win"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Nate Miller",
       "categories": [
         "Commentary",
         "News",
         "Results"
       ],
-      "created": "2026-12-27 07:33:45",
-      "created_formated": "Sun, Dec 27th 7:33am UTC",
-      "desc": "The Vikings D/ST allowed 17 points on 336 total yards with four sacks in Week 16. ",
-      "id": 629411,
-      "impact": "It was a rough night defensively for Minnesota against Jacory Croskey-Merritt and the run game. They still did enough to win the game, but the offense could only score 10 points. ",
-      "link": "https://www.fantasypros.com/nfl/news/629411/vikings-dst-struggles-against-run-week-16.php",
-      "player_id": 8170,
+      "created": "2026-12-27 23:20:53",
+      "created_formated": "Sun, Dec 27th 11:20pm UTC",
+      "desc": "Josh Williams picked up only five yards on four carries in Sunday's 26-9 win over the Falcons. ",
+      "id": 629513,
+      "impact": "Williams did not do much with his limited carries on Sunday, as he played far behind lead back Sean Tucker and his career-high 30 carries. Williams also went without a single look in the passing game after coming up with 7-of-8 targets over the previous two weeks. ",
+      "link": "https://www.fantasypros.com/nfl/news/629513/josh-williams-does-little-week-16-win.php",
+      "player_id": 27444,
       "sport_id": "NFL",
-      "team_id": "MIN",
-      "title": "Vikings D/ST struggles against run in Week 16"
+      "team_id": "TB",
+      "title": "Josh Williams does little in Week 16 win"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Nate Miller",
       "categories": [
         "Commentary",
         "News",
         "Results"
       ],
-      "created": "2026-12-27 07:32:23",
-      "created_formated": "Sun, Dec 27th 7:32am UTC",
-      "desc": "Will Reichard made his lone field goal and extra point in Week 16. ",
-      "id": 629410,
-      "impact": "Reichard made a 55-yard field goal near the middle of the second quarter. He did not see another opportunity the rest of the night. ",
-      "link": "https://www.fantasypros.com/nfl/news/629410/will-reichard-makes-both-kicks-week-16.php",
-      "player_id": 26341,
+      "created": "2026-12-27 22:49:37",
+      "created_formated": "Sun, Dec 27th 10:49pm UTC",
+      "desc": "Chris Godwin Jr. caught 3-of-5 targets for 46 yards and picked up 12 yards on one carry in Sunday's 26-9 win over the Falcons. ",
+      "id": 629501,
+      "impact": "Godwin put up a goose while seeing just one target in Week 15. The veteran rebounded a bit in Week 16, coming up with at least three grabs for the fourth time in his last five games. Godwin's best fantasy days are likely far behind him, but he still plays an important role as a sure-handed, short-yardage option for QB Baker Mayfield. ",
+      "link": "https://www.fantasypros.com/nfl/news/629501/chris-godwin-jr-hauls-three-passes-sunday.php",
+      "player_id": 16406,
       "sport_id": "NFL",
-      "team_id": "MIN",
-      "title": "Will Reichard makes both kicks in Week 16"
+      "team_id": "TB",
+      "title": "Chris Godwin Jr. hauls in three passes Sunday "
     },
     {
-      "author": "Ari Koslow",
+      "author": "Nate Miller",
       "categories": [
         "Commentary",
         "News",
         "Results"
       ],
-      "created": "2026-12-27 07:31:13",
-      "created_formated": "Sun, Dec 27th 7:31am UTC",
-      "desc": "T.J. Hockenson caught 6-of-9 targets for 54 yards in the Vikings 17-10 loss against the Commanders. ",
-      "id": 629409,
-      "impact": "Hockenson lost a crucial fumble in the red zone as he turned towards the end zone. He was also wide open in the end zone on the interception thrown by Kirk Cousins in the final minute. Hockenson remains a steady TE1 for fantasy managers. ",
-      "link": "https://www.fantasypros.com/nfl/news/629409/tj-hockenson-loses-fumble-week-16.php",
-      "player_id": 18290,
+      "created": "2026-12-27 23:15:48",
+      "created_formated": "Sun, Dec 27th 11:15pm UTC",
+      "desc": "Sean Tucker rushed for 125 yards and one touchdown on 30 carries in Sunday's 26-9 win against the Falcons. ",
+      "id": 629512,
+      "impact": "Tucker's previous career high in carries lasted one week, as the fourth-year back set a new one with a second straight workhorse effort for the Buccaneers. With lead RB Bucky Irving (ankle) sidelined, Tucker has now churned out 218 yards and three scores on 51 carries over the last two games. Tucker should continue to shoulder the load out of the backfield in Week 17. ",
+      "link": "https://www.fantasypros.com/nfl/news/629512/sean-tucker-runs-all-over-falcons-sundays-win.php",
+      "player_id": 23679,
       "sport_id": "NFL",
-      "team_id": "MIN",
-      "title": "T.J. Hockenson loses fumble in Week 16"
+      "team_id": "TB",
+      "title": "Sean Tucker runs all over the Falcons in Sunday's win"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
         "Results"
       ],
-      "created": "2026-12-27 07:29:55",
-      "created_formated": "Sun, Dec 27th 7:29am UTC",
-      "desc": "Jordan Addison caught 5-of-7 targets for 24 yards in the Vikings 17-10 loss against the Commanders. ",
-      "id": 629408,
-      "impact": "One of the lone deep targets Addison received came with three Washington defensive backs in the area. He was otherwise targeted often in the short passing game. He remains in the upside WR4 range for fantasy managers. ",
-      "link": "https://www.fantasypros.com/nfl/news/629408/jordan-addison-catches-five-passes-week-12.php",
-      "player_id": 23107,
+      "created": "2026-12-27 23:14:49",
+      "created_formated": "Sun, Dec 27th 11:14pm UTC",
+      "desc": "Braelon Allen carried the ball 20 times for a team-leading 105 yards and one touchdown while also hauling in his lone target for 25 yards in the Jets' 34-0 Week 16 win over the Patriots.",
+      "id": 629511,
+      "impact": "Allen continues a steady stretch out of the backfield, rushing for over 60 yards in four of his last five games. The running back continues to maximize increased touches as part of a two-headed backfield attack with Breece Hall for head coach Aaron Glenn ahead of a Week 17 matchup against the Minnesota Vikings.",
+      "link": "https://www.fantasypros.com/nfl/news/629511/braelon-allen-leads-backfield-attack-week-16-win-over-patriots.php",
+      "player_id": 24346,
       "sport_id": "NFL",
-      "team_id": "MIN",
-      "title": "Jordan Addison catches five passes in Week 12"
+      "team_id": "NYJ",
+      "title": "Braelon Allen leads backfield attack in Week 16 win over Patriots"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
         "Results"
       ],
-      "created": "2026-12-27 07:28:21",
-      "created_formated": "Sun, Dec 27th 7:28am UTC",
-      "desc": "Justin Jefferson caught 6-of-10 targets for 59 yards in the Vikings 17-10 loss against the Commanders. ",
-      "id": 629407,
-      "impact": "It was a quiet night for Jefferson compared to expectations. He will look to get back on track next week against the Jets. ",
-      "link": "https://www.fantasypros.com/nfl/news/629407/justin-jefferson-totals-59-yards-week-16.php",
-      "player_id": 19236,
+      "created": "2026-12-27 23:11:32",
+      "created_formated": "Sun, Dec 27th 11:11pm UTC",
+      "desc": "Breece Hall rushed 21 times for 65 yards while also hauling in two of his three targets for 15 yards in the Jets' 34-0 Week 16 win over the Patriots.",
+      "id": 629510,
+      "impact": "Hall enjoyed more impactful results out of the backfield Sunday, rushing for over 60 yards for the second time in his last five games. The running back remains difficult to trust in all formats entering a Week 17 matchup against a tough Minnesota Vikings defense.",
+      "link": "https://www.fantasypros.com/nfl/news/629510/breece-hall-records-80-offensive-yards-week-16-win-over-patriots.php",
+      "player_id": 22982,
       "sport_id": "NFL",
-      "team_id": "MIN",
-      "title": "Justin Jefferson totals 59 yards in Week 16"
+      "team_id": "NYJ",
+      "title": "Breece Hall records 80 offensive yards in Week 16 win over Patriots"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
         "Results"
       ],
-      "created": "2026-12-27 07:27:03",
-      "created_formated": "Sun, Dec 27th 7:27am UTC",
-      "desc": "Jordan Mason ran for 52 yards on 10 carries in the Vikings 17-10 loss against the Commanders. He also caught 2-of-2 targets for 13 yards receiving. ",
-      "id": 629406,
-      "impact": "It was Aaron Jones Sr. who led the Vikings backfield in carries and yards. Mason remains a touchdown dependent RB2/flex play for fantasy managers. ",
-      "link": "https://www.fantasypros.com/nfl/news/629406/jordan-mason-runs-52-yards-week-16.php",
-      "player_id": 22969,
+      "created": "2026-12-27 23:08:54",
+      "created_formated": "Sun, Dec 27th 11:08pm UTC",
+      "desc": "Garrett Wilson hauled in seven of his eight targets for 126 yards and one touchdown in the Jets' 34-0 Week 16 win over the Patriots.",
+      "id": 629509,
+      "impact": "Wilson has been productive in the passing game of late, recording over 75 receiving yards in five of his last seven games. The wideout remains one of the more stable pass-catching options in the New York offense ahead of a Week 17 matchup against the Minnesota Vikings.",
+      "link": "https://www.fantasypros.com/nfl/news/629509/garrett-wilson-surpasses-100-receiving-yards-week-16-win-over-patriots.php",
+      "player_id": 23072,
       "sport_id": "NFL",
-      "team_id": "MIN",
-      "title": "Jordan Mason runs for 52 yards in Week 16"
+      "team_id": "NYJ",
+      "title": "Garrett Wilson surpasses 100 receiving yards in Week 16 win over Patriots"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Nate Miller",
       "categories": [
         "Commentary",
         "News",
         "Results"
       ],
-      "created": "2026-12-27 07:25:37",
-      "created_formated": "Sun, Dec 27th 7:25am UTC",
-      "desc": "Aaron Jones Sr. ran for 71 yards on 13 carries in the Vikings 17-10 loss against the Commanders. He also caught 3-of-3 targets for 24 yards receiving. ",
-      "id": 629405,
-      "impact": "Jones led Minnesota in rushing on the night. He'll remain a touchdown dependent RB2/flex play next week against the Jets. ",
-      "link": "https://www.fantasypros.com/nfl/news/629405/aaron-jones-sr-runs-71-yards-week-16.php",
-      "player_id": 16673,
+      "created": "2026-12-27 23:08:28",
+      "created_formated": "Sun, Dec 27th 11:08pm UTC",
+      "desc": "Emeka Egbuka brought in 8-of-9 targets for 89 yards and a touchdown in Sunday's 26-9 win over the Falcons. ",
+      "id": 629508,
+      "impact": "Egbuka has had a fairly frustrating season overall for fantasy managers. The second-year receiver has missed a couple of games and been nagged by injuries in several others. However, he looked every bit the part of a solid WR1 on Sunday, setting new season highs in receptions and yards. Egbuka also found the end zone for the fourth time on the campaign. ",
+      "link": "https://www.fantasypros.com/nfl/news/629508/emeka-egbuka-delivers-best-effort-season-week-16-win.php",
+      "player_id": 23062,
       "sport_id": "NFL",
-      "team_id": "MIN",
-      "title": "Aaron Jones Sr. runs for 71 yards in Week 16"
+      "team_id": "TB",
+      "title": "Emeka Egbuka delivers best effort of the season in Week 16 win"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
         "Results"
       ],
-      "created": "2026-12-27 07:24:08",
-      "created_formated": "Sun, Dec 27th 7:24am UTC",
-      "desc": "Kirk Cousins completed 27-of-36 passes for 231 yards with one interception in the Vikings 17-10 loss against the Commanders. ",
-      "id": 629404,
-      "impact": "Cousins had a rushing score at the goal line that somewhat salvaged his night for fantasy managers. He had TJ Hockenson wide open in the back of the end zone to tie the game, but a tipped pass led to an interception. He will be a QB2 play next week against the Jets. ",
-      "link": "https://www.fantasypros.com/nfl/news/629404/kirk-cousins-throws-late-interception-week-16.php",
-      "player_id": 11177,
+      "created": "2026-12-27 23:05:59",
+      "created_formated": "Sun, Dec 27th 11:05pm UTC",
+      "desc": "Omar Cooper Jr. hauled in all four of his targets for 62 yards and one touchdown in the Jets' 34-0 Week 16 win over the Patriots.",
+      "id": 629507,
+      "impact": "Cooper Jr. enjoyed an impactful performance Sunday, finishing with over 60 receiving yards and one touchdown for the first time in his last six contests. The wideout remains difficult to trust in all formats entering a Week 17 matchup against the Minnesota Vikings.",
+      "link": "https://www.fantasypros.com/nfl/news/629507/omar-cooper-jr-reaches-end-zone-week-16-win-over-patriots.php",
+      "player_id": 28127,
       "sport_id": "NFL",
-      "team_id": "MIN",
-      "title": "Kirk Cousins throws late interception in Week 16"
+      "team_id": "NYJ",
+      "title": "Omar Cooper Jr. reaches end zone in Week 16 win over Patriots"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
         "Results"
       ],
-      "created": "2026-12-27 07:21:44",
-      "created_formated": "Sun, Dec 27th 7:21am UTC",
-      "desc": "The Commanders D/ST allowed 10 points on 335 total yards with one interception, one fumble recovery and two sacks in Week 16 against the Vikings. ",
-      "id": 629403,
-      "impact": "It was an interception of Kirk Cousins in the final minute that won the game for the Commanders. They will take on Trevor Lawrence and the Jaguars next week. ",
-      "link": "https://www.fantasypros.com/nfl/news/629403/commanders-dst-allows-just-10-points-week-16.php",
-      "player_id": 8310,
+      "created": "2026-12-27 23:02:51",
+      "created_formated": "Sun, Dec 27th 11:02pm UTC",
+      "desc": "Kenyon Sadiq caught in four of his five targets for 30 yards in the Jets' 34-0 win over the Patriots in Week 16.",
+      "id": 629506,
+      "impact": "Sadiq has struggled to make an impact on offense of late, recording under 50 receiving yards in each of his last 12 contests. The tight end remains another pass-catcher difficult to trust in all formats ahead of a Week 17 contest against the Minnesota Vikings.",
+      "link": "https://www.fantasypros.com/nfl/news/629506/kenyon-sadiq-hauls-four-passes-week-16-win.php",
+      "player_id": 26055,
       "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Commanders D/ST allows just 10 points in Week 16"
+      "team_id": "NYJ",
+      "title": "Kenyon Sadiq hauls in four passes in Week 16 win"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
         "Results"
       ],
-      "created": "2026-12-27 07:20:17",
-      "created_formated": "Sun, Dec 27th 7:20am UTC",
-      "desc": "Riley Patterson went 1-for-2 on field goal attempts in Week 16. ",
-      "id": 629402,
-      "impact": "Patterson is starting for the injured Drew Stevens. His lone miss was blocked. ",
-      "link": "https://www.fantasypros.com/nfl/news/629402/riley-patterson-makes-1-of-2-field-goals-week-16.php",
-      "player_id": 23370,
+      "created": "2026-12-27 22:58:57",
+      "created_formated": "Sun, Dec 27th 10:58pm UTC",
+      "desc": "Cade Klubnik completed 18-of-27 pass attempts for 260 yards and two touchdowns while also rushing once for seven yards in the Jets' 34-0 Week 16 win over the Patriots.",
+      "id": 629505,
+      "impact": "Klubnik was impactful once again in relief of QB1 Geno Smith, recording one or more touchdowns in each of the last two games. The rookie signal-caller has flashed difference-making ability behind center and could be in line to start if Smith (knee) remains sidelined for a Week 17 contest against the Minnesota Vikings.",
+      "link": "https://www.fantasypros.com/nfl/news/629505/cade-klubnik-tosses-two-touchdowns-week-16-win-over-patriots.php",
+      "player_id": 24361,
       "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Riley Patterson makes 1-of-2 field goals in Week 16"
+      "team_id": "NYJ",
+      "title": "Cade Klubnik tosses two touchdowns in Week 16 win over Patriots"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Nate Miller",
       "categories": [
         "Commentary",
         "News",
         "Results"
       ],
-      "created": "2026-12-27 07:19:19",
-      "created_formated": "Sun, Dec 27th 7:19am UTC",
-      "desc": "Chig Okonkwo caught 2-of-2 targets for 26 yards in the Commanders 17-10 win over the Vikings. ",
-      "id": 629401,
-      "impact": "Okonkwo remains a touchdown dependent TE2 for fantasy managers. ",
-      "link": "https://www.fantasypros.com/nfl/news/629401/chig-okonkwo-catches-two-passes-week-16.php",
-      "player_id": 23982,
+      "created": "2026-12-27 22:58:24",
+      "created_formated": "Sun, Dec 27th 10:58pm UTC",
+      "desc": "Ted Hurst III caught 5-of-8 targets for 51 yards in Sunday's 26-9 win over the Falcons. ",
+      "id": 629504,
+      "impact": "Hurst has continued to be a big part of the Buccaneers' passing attack in recent weeks. The rookie receiver has caught at least five passes three times in his last six games, averaging 4.0 receptions and 49 receiving yards with two touchdowns during that span. ",
+      "link": "https://www.fantasypros.com/nfl/news/629504/ted-hurst-iii-finishes-with-five-grabs-sundays-win.php",
+      "player_id": 28130,
       "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Chig Okonkwo catches two passes in Week 16"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-27 07:18:02",
-      "created_formated": "Sun, Dec 27th 7:18am UTC",
-      "desc": "Stefon Diggs caught his lone target for seven yards in the Commanders 17-10 win over the Vikings. ",
-      "id": 629400,
-      "impact": "Diggs saw just one target. He is on the WR4 radar in his current role. ",
-      "link": "https://www.fantasypros.com/nfl/news/629400/stefon-diggs-quiet-week-16.php",
-      "player_id": 13981,
-      "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Stefon Diggs quiet in Week 16"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-27 07:17:06",
-      "created_formated": "Sun, Dec 27th 7:17am UTC",
-      "desc": "Antonio Williams caught 5-of-6 targets for 103 yards and a touchdown in the Commanders 17-10 win over the Vikings. ",
-      "id": 629399,
-      "impact": "Williams put Washington ahead, turning a screen yard pass into a 22-yard score down the sideline. He will be on the WR2/WR3 radar next week against the Jaguars. ",
-      "link": "https://www.fantasypros.com/nfl/news/629399/antonio-williams-totals-103-yards-touchdown-week-16.php",
-      "player_id": 25418,
-      "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Antonio Williams totals 103 yards, touchdown in Week 16"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-27 07:15:09",
-      "created_formated": "Sun, Dec 27th 7:15am UTC",
-      "desc": "Austin Ekeler ran for nine yards on six carries in the Commanders 17-10 win over the Vikings. He also caught 1-of-3 targets for 16 yards receiving. ",
-      "id": 629398,
-      "impact": "Ekeler remains off the fantasy radar in his current role. ",
-      "link": "https://www.fantasypros.com/nfl/news/629398/austin-ekeler-sees-seven-touches-week-16.php",
-      "player_id": 16483,
-      "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Austin Ekeler sees seven touches in Week 16"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-27 07:13:56",
-      "created_formated": "Sun, Dec 27th 7:13am UTC",
-      "desc": "Jacory Croskey-Merritt ran for 128 yards and a touchdown on 23 carries in the Commanders 17-10 win over the Vikings. He also caught his lone target for 14 yards receiving. ",
-      "id": 629397,
-      "impact": "Croskey-Merritt excelled in a workhorse role. He had a long run of 23 yards out and was consistently gaining positive yards on each carry. He'll be on the RB2 radar next week against the Jaguars. ",
-      "link": "https://www.fantasypros.com/nfl/news/629397/jacory-croskey-merritt-runs-128-yards-week-16.php",
-      "player_id": 27316,
-      "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Jacory Croskey-Merritt runs for 128 yards in Week 16"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Results"
-      ],
-      "created": "2026-12-27 07:11:58",
-      "created_formated": "Sun, Dec 27th 7:11am UTC",
-      "desc": "Jayden Daniels completed 13-of-19 passes for 218 yards and one touchdown in the Commanders 17-10 win over the Vikings. ",
-      "id": 629396,
-      "impact": "Daniels didn't have a huge game, but he did enough to help Washington get the win. His touchdown pass to Antonio Williams came on a screen pass. He'll take on the Jaguars next week. ",
-      "link": "https://www.fantasypros.com/nfl/news/629396/jayden-daniels-tosses-touchdown-week-16.php",
-      "player_id": 22902,
-      "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Jayden Daniels tosses touchdown in Week 16"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-27 06:07:25",
-      "created_formated": "Sun, Dec 27th 6:07am UTC",
-      "desc": "The Raiders elevated DT Brandon Cleveland for Sunday's game against the Titans. ",
-      "id": 629395,
-      "impact": "Cleveland will add depth on the defensive line for Las Vegas. ",
-      "link": "https://www.fantasypros.com/nfl/news/629395/brandon-cleveland-elevated-by-raiders-week-16.php",
-      "player_id": 28487,
-      "sport_id": "NFL",
-      "team_id": "LV",
-      "title": "Brandon Cleveland elevated by Raiders for Week 16"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-27 06:06:45",
-      "created_formated": "Sun, Dec 27th 6:06am UTC",
-      "desc": "The Raiders elevated DE Azeez Ojulari for Sunday's game against the Titans. ",
-      "id": 629394,
-      "impact": "Ojulari will add depth on the defensive line for Las Vegas. ",
-      "link": "https://www.fantasypros.com/nfl/news/629394/azeez-ojulari-elevated-by-raiders-week-16.php",
-      "player_id": 22730,
-      "sport_id": "NFL",
-      "team_id": "LV",
-      "title": "Azeez Ojulari elevated by Raiders for Week 16"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-27 06:05:48",
-      "created_formated": "Sun, Dec 27th 6:05am UTC",
-      "desc": "The Chiefs elevated CB D'Arco Perkins-McAllister for Sunday's game against the 49ers. ",
-      "id": 629393,
-      "impact": "Perkins-McAllister will add depth in the secondary for Kansas City. ",
-      "link": "https://www.fantasypros.com/nfl/news/629393/darco-perkins-mcallister-elevated-by-chiefs-week-16.php",
-      "player_id": 28761,
-      "sport_id": "NFL",
-      "team_id": "KC",
-      "title": "D'Arco Perkins-McAllister elevated by Chiefs for Week 16"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-27 06:05:01",
-      "created_formated": "Sun, Dec 27th 6:05am UTC",
-      "desc": "The Chiefs elevated DE Emmanuel Ogbah for Sunday's game against the 49ers. ",
-      "id": 629392,
-      "impact": "Ogbah will add depth on the defensive line for Kansas City. ",
-      "link": "https://www.fantasypros.com/nfl/news/629392/emmanuel-ogbah-elevated-by-chiefs-week-16.php",
-      "player_id": 15492,
-      "sport_id": "NFL",
-      "team_id": "KC",
-      "title": "Emmanuel Ogbah elevated by Chiefs for Week 16"
+      "team_id": "TB",
+      "title": "Ted Hurst III finishes with five grabs in Sunday's win"
     },
     {
       "author": "Ari Koslow",
@@ -422,16 +244,214 @@
         "News",
         "Injury"
       ],
-      "created": "2026-12-27 06:03:53",
-      "created_formated": "Sun, Dec 27th 6:03am UTC",
-      "desc": "The Cardinals activated Andrew Wingard from injured reserve. ",
-      "id": 629391,
-      "impact": "Wingard will return for Sunday's game against the Saints. ",
-      "link": "https://www.fantasypros.com/nfl/news/629391/andrew-wingard-handwrist-activated-from-ir.php",
-      "player_id": 28042,
+      "created": "2026-12-27 22:56:20",
+      "created_formated": "Sun, Dec 27th 10:56pm UTC",
+      "desc": "Jets coach Aaron Glenn said Geno Smith has an MCL injury and will undergo imaging on Monday. ",
+      "id": 629503,
+      "impact": "There should be an update on Smith on Monday. If he can't go, Cade Klubnik would get the start next week against the Vikings. ",
+      "link": "https://www.fantasypros.com/nfl/news/629503/geno-smith-has-mcl-injury-to-undergo-imaging-monday.php",
+      "player_id": 11687,
       "sport_id": "NFL",
-      "team_id": "MIN",
-      "title": "Andrew Wingard (hand/wrist) activated from IR"
+      "team_id": "NYJ",
+      "title": "Geno Smith has MCL injury, to undergo imaging Monday"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-27 22:55:31",
+      "created_formated": "Sun, Dec 27th 10:55pm UTC",
+      "desc": "Mason Taylor caught two of his three targets for 15 yards in the Jets' 34-0 win over the Patriots in Week 16.",
+      "id": 629502,
+      "impact": "Taylor has offered modest results on offense of late, finishing with under 60 receiving yards in each of his last eight contests. The tight end remains another risky pass-catching option for head coach Aaron Glenn entering a Week 17 contest against the Minnesota Vikings.",
+      "link": "https://www.fantasypros.com/nfl/news/629502/mason-taylor-catches-two-passes-week-16.php",
+      "player_id": 26005,
+      "sport_id": "NFL",
+      "team_id": "NYJ",
+      "title": "Mason Taylor catches two passes in Week 16"
+    },
+    {
+      "author": "Nate Miller",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-27 22:46:02",
+      "created_formated": "Sun, Dec 27th 10:46pm UTC",
+      "desc": "Jalen McMillan was not targeted in Sunday's 26-9 win over the Falcons. ",
+      "id": 629500,
+      "impact": "McMillan caught 5-of-11 targets, including his only TD pass of the season over the past two weeks. However, he was completely blanked in the passing game during Sunday's win. It's largely been another injury-plagued season to forget for the third-year pro. ",
+      "link": "https://www.fantasypros.com/nfl/news/629500/jalen-mcmillan-not-targeted-week-16.php",
+      "player_id": 23179,
+      "sport_id": "NFL",
+      "team_id": "TB",
+      "title": "Jalen McMillan not targeted in Week 16"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-27 22:42:29",
+      "created_formated": "Sun, Dec 27th 10:42pm UTC",
+      "desc": "Isaiah Williams caught his only target for 22 yards and one touchdown in the Jets' 34-0 win over the Patriots in Week 16.",
+      "id": 629499,
+      "impact": "Williams has underwhelmed in the New York offense of late, finishing with less than 25 receiving yards in each of his last 10 games. The wideout remains difficult to trust in all formats ahead of a Week 17 contest against the Minnesota Vikings.",
+      "link": "https://www.fantasypros.com/nfl/news/629499/isaiah-williams-finds-end-zone-week-16.php",
+      "player_id": 26379,
+      "sport_id": "NFL",
+      "team_id": "NYJ",
+      "title": "Isaiah Williams finds end zone in Week 16"
+    },
+    {
+      "author": "Nate Miller",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-27 22:39:39",
+      "created_formated": "Sun, Dec 27th 10:39pm UTC",
+      "desc": "Cade Otton came up with both of his targets for 26 yards in Sunday's 26-9 win over the Falcons. ",
+      "id": 629498,
+      "impact": "Since a big nine-catch performance that included his only TD of the season in Week 14, Otton has now finished with just two receptions in back-to-back games. The fifth-year TE has had a decent season, averaging 10.0 yards on his 46 grabs through 15 games. ",
+      "link": "https://www.fantasypros.com/nfl/news/629498/cade-otton-catches-just-two-passes-week-16-win.php",
+      "player_id": 23181,
+      "sport_id": "NFL",
+      "team_id": "TB",
+      "title": "Cade Otton catches just two passes in Week 16 win"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-27 22:34:17",
+      "created_formated": "Sun, Dec 27th 10:34pm UTC",
+      "desc": "Andrew Beck rushed once for two yards in the Jets' 34-0 win over the Patriots in Week 16.",
+      "id": 629497,
+      "impact": "Beck has been a non-factor out of the backfield to this point, rushing for less than five yards in each of his 14 contests. The running back can remain off rosters in all formats ahead of a Week 17 contest against the Minnesota Vikings.",
+      "link": "https://www.fantasypros.com/nfl/news/629497/andrew-beck-logs-one-touch-week-16.php",
+      "player_id": 18748,
+      "sport_id": "NFL",
+      "team_id": "NYJ",
+      "title": "Andrew Beck logs one touch in Week 16"
+    },
+    {
+      "author": "Nate Miller",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-27 22:33:50",
+      "created_formated": "Sun, Dec 27th 10:33pm UTC",
+      "desc": "Chase McLaughlin made all four of his field-goal attempts and both PATs in Sunday's 26-9 win over the Falcons. ",
+      "id": 629496,
+      "impact": "McLaughlin has had a great season for the Buccaneers, as he's now made an even 30 field goals through 15 games. The veteran kicker has missed just two FG attempts this season and is 32-for-33 on PATs. ",
+      "link": "https://www.fantasypros.com/nfl/news/629496/chase-mclaughlin-puts-14-points-on-board-week-16-win.php",
+      "player_id": 19058,
+      "sport_id": "NFL",
+      "team_id": "TB",
+      "title": "Chase McLaughlin puts 14 points on the board in Week 16 win"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-27 22:31:34",
+      "created_formated": "Sun, Dec 27th 10:31pm UTC",
+      "desc": "The Jets D/ST registered three sacks while also forcing one turnover (one fumble recovery) in a 34-0 win over the Patriots in Week 16.",
+      "id": 629495,
+      "impact": "The defense was dynamic all over the field, allowing just 97 offensive yards in a winning effort. The unit will look to provide another impactful performance in Week 17 against a reeling Minnesota Vikings offense.",
+      "link": "https://www.fantasypros.com/nfl/news/629495/jets-dst-registers-three-sacks-week-16-shutout.php",
+      "player_id": 8210,
+      "sport_id": "NFL",
+      "team_id": "NYJ",
+      "title": "Jets D/ST registers three sacks in Week 16 shutout"
+    },
+    {
+      "author": "Nate Miller",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-27 22:29:22",
+      "created_formated": "Sun, Dec 27th 10:29pm UTC",
+      "desc": "The Buccaneers D/ST gave up only nine points while limiting the Falcons to 199 yards of total offense in Sunday's 26-9 win. ",
+      "id": 629494,
+      "impact": "After giving up 32 points in each of the previous two weeks, the Buccaneers rebounded to shut down the Daniel Jones-led Falcons offense on Sunday. The Tampa Bay unit kept the Falcons out of the end zone throughout the game, coming up with four sacks and an interception in the process. The Buccs will have a much more difficult matchup in Week 17 against the Rams. ",
+      "link": "https://www.fantasypros.com/nfl/news/629494/buccaneers-defense-bounces-back-week-16-win.php",
+      "player_id": 8290,
+      "sport_id": "NFL",
+      "team_id": "TB",
+      "title": "Buccaneers defense bounces back in Week 16 win"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-27 22:28:57",
+      "created_formated": "Sun, Dec 27th 10:28pm UTC",
+      "desc": "Jason Sanders converted both of his field goal attempts as well as all four of his extra point attempts to finish with 10 points in the Jets' 34-0 win over the Patriots in Week 16.",
+      "id": 629493,
+      "impact": "Sanders continues an impactful stretch of late, recording nine or more points in nine of his last 10 contests. The kicker will look for another impactful performance in a Week 17 contest against the Minnesota Vikings.",
+      "link": "https://www.fantasypros.com/nfl/news/629493/jason-sanders-racks-up-10-points-week-16.php",
+      "player_id": 17533,
+      "sport_id": "NFL",
+      "team_id": "NYJ",
+      "title": "Jason Sanders racks up 10 points in Week 16"
+    },
+    {
+      "author": "Nate Miller",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-27 22:24:32",
+      "created_formated": "Sun, Dec 27th 10:24pm UTC",
+      "desc": "The Falcons' defense gave up 26 points on 360 yards of total offense, recording one sack and no takeaways in Sunday's 26-9 loss to the Buccaneers. ",
+      "id": 629492,
+      "impact": "The Falcons put up a pretty uninspired effort on the defensive side Sunday afternoon. The Buccaneers dominated time of possession, converted 10-of-17 third downs, and QB Baker Mayfield enjoyed a clean pocket most of the time. Atlanta surrendered more than 200 yards through the air and nearly 160 yards on the ground, with a TD of both varieties. ",
+      "link": "https://www.fantasypros.com/nfl/news/629492/falcons-dst-turns-mediocre-effort-against-buccaneers.php",
+      "player_id": 8010,
+      "sport_id": "NFL",
+      "team_id": "ATL",
+      "title": "Falcons D/ST turns in mediocre effort against the Buccaneers"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-27 22:23:21",
+      "created_formated": "Sun, Dec 27th 10:23pm UTC",
+      "desc": "Tommy DeVito completed 9-of-13 pass attempts for 49 yards in the Patriots' 34-0 Week 16 loss to the Jets.",
+      "id": 629491,
+      "impact": "DeVito ended the game on the bench in place of Behren Morton, averaging just 5.4 yards per completion in the blowout loss. The quarterback will need to offer more impactful results if remaining the starter behind center for head coach Mike Vrabel entering a Week 17 matchup against the Denver Broncos.",
+      "link": "https://www.fantasypros.com/nfl/news/629491/tommy-devito-dismal-week-16-loss-to-jets.php",
+      "player_id": 25746,
+      "sport_id": "NFL",
+      "team_id": "NE",
+      "title": "Tommy DeVito dismal in Week 16 loss to Jets"
     }
   ],
   "public_api": true,
