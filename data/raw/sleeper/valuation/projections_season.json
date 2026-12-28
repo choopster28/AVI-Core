@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-28T02:15:16.999101+00:00",
+  "fetched_at_utc": "2026-12-28T22:22:03.939190+00:00",
   "players": {
     "1000": {
       "adp_2qb": 999.0,
@@ -51753,7 +51753,10 @@
       "adp_ppr": 999.0,
       "adp_rookie": 999.0,
       "adp_std": 999.0,
-      "gp": 18.0
+      "gp": 18.0,
+      "idp_tkl": 32.0,
+      "idp_tkl_ast": 13.0,
+      "idp_tkl_solo": 19.0
     },
     "13608": {
       "adp_2qb": 999.0,
@@ -52525,7 +52528,10 @@
       "adp_ppr": 999.0,
       "adp_rookie": 999.0,
       "adp_std": 999.0,
-      "gp": 18.0
+      "gp": 18.0,
+      "idp_tkl": 10.0,
+      "idp_tkl_ast": 5.0,
+      "idp_tkl_solo": 5.0
     },
     "13656": {
       "adp_2qb": 999.0,
@@ -54103,7 +54109,14 @@
       "adp_ppr": 999.0,
       "adp_rookie": 999.0,
       "adp_std": 999.0,
-      "gp": 18.0
+      "gp": 18.0,
+      "idp_sack": 1.0,
+      "idp_tkl": 3.0,
+      "idp_tkl_ast": 2.0,
+      "idp_tkl_solo": 1.0,
+      "pts_half_ppr": 1.0,
+      "pts_ppr": 1.0,
+      "pts_std": 1.0
     },
     "13748": {
       "adp_2qb": 999.0,
@@ -54244,7 +54257,14 @@
       "adp_ppr": 999.0,
       "adp_rookie": 999.0,
       "adp_std": 999.0,
-      "gp": 18.0
+      "gp": 18.0,
+      "idp_sack": 1.0,
+      "idp_tkl": 8.0,
+      "idp_tkl_ast": 4.0,
+      "idp_tkl_solo": 4.0,
+      "pts_half_ppr": 1.0,
+      "pts_ppr": 1.0,
+      "pts_std": 1.0
     },
     "13757": {
       "adp_2qb": 999.0,
@@ -56726,7 +56746,10 @@
       "adp_ppr": 999.0,
       "adp_rookie": 999.0,
       "adp_std": 999.0,
-      "gp": 18.0
+      "gp": 18.0,
+      "idp_tkl": 15.0,
+      "idp_tkl_ast": 8.0,
+      "idp_tkl_solo": 7.0
     },
     "13904": {
       "adp_2qb": 568.0,

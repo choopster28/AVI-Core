@@ -2,7 +2,7 @@
   "feeds": {
     "projections_season": {
       "status": "sleeper",
-      "valid_players": 1499
+      "valid_players": 1501
     },
     "stats_week_1": {
       "status": "sleeper",
@@ -34,7 +34,7 @@
     },
     "stats_week_16": {
       "status": "sleeper",
-      "valid_players": 356
+      "valid_players": 363
     },
     "stats_week_2": {
       "status": "sleeper",
