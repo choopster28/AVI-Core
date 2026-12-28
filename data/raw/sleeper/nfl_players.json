@@ -2130,7 +2130,7 @@
       "genius_id": "1077995",
       "rookie_year": "2023"
     },
-    "news_updated": 1798435208078,
+    "news_updated": 1798471246455,
     "number": 24,
     "oddsjam_id": "BB9F549BE535",
     "opta_id": null,
@@ -2555,7 +2555,7 @@
       "genius_id": "1398969",
       "rookie_year": "2023"
     },
-    "news_updated": 1797644432244,
+    "news_updated": 1798476946634,
     "number": 18,
     "oddsjam_id": "AE5398B86CF3",
     "opta_id": null,
@@ -2800,7 +2800,7 @@
       "genius_id": "1398981",
       "rookie_year": "2023"
     },
-    "news_updated": 1798428906572,
+    "news_updated": 1798468546078,
     "number": 4,
     "oddsjam_id": "D5BE2AF21C8F",
     "opta_id": null,
@@ -3287,7 +3287,7 @@
       "injury_return_date": "2027-01-03",
       "rookie_year": "2023"
     },
-    "news_updated": 1798294846381,
+    "news_updated": 1798485329615,
     "number": 86,
     "oddsjam_id": "6209487DAAAC",
     "opta_id": null,
@@ -8001,7 +8001,7 @@
     "birth_state": null,
     "college": "Purdue",
     "competitions": [],
-    "depth_chart_order": 3,
+    "depth_chart_order": 2,
     "depth_chart_position": "QB",
     "espn_id": null,
     "fantasy_data_id": 24350,
@@ -8385,7 +8385,7 @@
       "injury_return_date": "2027-01-03",
       "rookie_year": "2023"
     },
-    "news_updated": 1798428307716,
+    "news_updated": 1798477246786,
     "number": 86,
     "oddsjam_id": "0D2CF8E63F73",
     "opta_id": null,
@@ -9126,7 +9126,7 @@
       "injury_return_date": "2027-01-03",
       "rookie_year": "2023"
     },
-    "news_updated": 1798250740623,
+    "news_updated": 1798482030965,
     "number": 1,
     "oddsjam_id": "8174293BE80B",
     "opta_id": null,
@@ -10435,8 +10435,8 @@
     "birth_state": null,
     "college": "Wisconsin",
     "competitions": [],
-    "depth_chart_order": 1,
-    "depth_chart_position": "NT",
+    "depth_chart_order": null,
+    "depth_chart_position": "DL",
     "espn_id": null,
     "fantasy_data_id": 24283,
     "fantasy_positions": [
@@ -10926,8 +10926,8 @@
     "birth_state": null,
     "college": "Notre Dame",
     "competitions": [],
-    "depth_chart_order": 3,
-    "depth_chart_position": "LDE",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 24236,
     "fantasy_positions": [
@@ -11859,7 +11859,6 @@
     "metadata": {
       "channel_id": "1113708751673651200",
       "genius_id": "1399022",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2023"
     },
     "news_updated": 1788129659096,
@@ -11982,7 +11981,6 @@
     "metadata": {
       "channel_id": "1113708764147511296",
       "genius_id": "1398997",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2023"
     },
     "news_updated": 1797142857973,
@@ -13934,7 +13932,6 @@
     "metadata": {
       "channel_id": "1113708884754722816",
       "genius_id": "1399071",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2023"
     },
     "news_updated": 1797788747555,
@@ -14913,7 +14910,6 @@
     "metadata": {
       "channel_id": "1113708857315586048",
       "genius_id": "1399233",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2023"
     },
     "news_updated": 1796436912946,
@@ -15459,7 +15455,6 @@
     "metadata": {
       "channel_id": "1113708699026747393",
       "genius_id": "1399227",
-      "injury_return_date": "2027-01-02",
       "rookie_year": "2023"
     },
     "news_updated": 1797146458504,
@@ -15582,7 +15577,6 @@
     "metadata": {
       "channel_id": "1113708877490188289",
       "genius_id": "1399226",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2023"
     },
     "news_updated": 1798075824180,
@@ -16473,8 +16467,8 @@
     "birth_state": null,
     "college": "Clemson",
     "competitions": [],
-    "depth_chart_order": 3,
-    "depth_chart_position": "ROLB",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 24251,
     "fantasy_positions": [
@@ -16656,7 +16650,7 @@
     "birth_state": null,
     "college": "Boise State",
     "competitions": [],
-    "depth_chart_order": 5,
+    "depth_chart_order": 4,
     "depth_chart_position": "RB",
     "espn_id": null,
     "fantasy_data_id": 24457,
@@ -18613,7 +18607,6 @@
     "metadata": {
       "channel_id": "1113708704689057792",
       "genius_id": "1082844",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2023"
     },
     "news_updated": 1768775727997,
@@ -29253,7 +29246,7 @@
     "birth_state": null,
     "college": "Southeastern Louisiana",
     "competitions": [],
-    "depth_chart_order": 5,
+    "depth_chart_order": 6,
     "depth_chart_position": "RB",
     "espn_id": null,
     "fantasy_data_id": 24304,
@@ -29275,7 +29268,6 @@
     "metadata": {
       "channel_id": "1113708859161079808",
       "genius_id": "1092981",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2023"
     },
     "news_updated": 1798392303376,
@@ -45360,7 +45352,6 @@
     "metadata": {
       "channel_id": "1113708733080301568",
       "genius_id": "1078459",
-      "injury_return_date": "2027-01-02",
       "rookie_year": "2023"
     },
     "news_updated": 1798076724129,
@@ -50471,7 +50462,7 @@
     "birth_state": null,
     "college": "Fresno State",
     "competitions": [],
-    "depth_chart_order": 6,
+    "depth_chart_order": 5,
     "depth_chart_position": "SWR",
     "espn_id": null,
     "fantasy_data_id": 23467,
@@ -50795,7 +50786,7 @@
       "genius_id": "1399794",
       "rookie_year": "2023"
     },
-    "news_updated": 1796784938506,
+    "news_updated": 1798477246774,
     "number": 30,
     "oddsjam_id": "F8CCEC7300BB",
     "opta_id": null,
@@ -52283,7 +52274,7 @@
       "genius_id": "1412504",
       "rookie_year": "2023"
     },
-    "news_updated": 1798436408166,
+    "news_updated": 1798478747185,
     "number": 17,
     "oddsjam_id": "872D94B3727D",
     "opta_id": null,
@@ -54318,7 +54309,7 @@
       "injury_return_date": "2027-01-10",
       "rookie_year": "2024"
     },
-    "news_updated": 1798379101720,
+    "news_updated": 1798481147294,
     "number": 10,
     "oddsjam_id": "6D0BFFA64D78",
     "opta_id": null,
@@ -55144,7 +55135,7 @@
     "birth_state": null,
     "college": "Clemson",
     "competitions": [],
-    "depth_chart_order": 5,
+    "depth_chart_order": 4,
     "depth_chart_position": "RB",
     "espn_id": null,
     "fantasy_data_id": 25102,
@@ -55287,7 +55278,7 @@
       "genius_id": "1463996",
       "rookie_year": "2024"
     },
-    "news_updated": 1798439108869,
+    "news_updated": 1798469144667,
     "number": 30,
     "oddsjam_id": "5CBD62D4D958",
     "opta_id": null,
@@ -55652,7 +55643,7 @@
       "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
-    "news_updated": 1798384802155,
+    "news_updated": 1798478145349,
     "number": 7,
     "oddsjam_id": "A45A1C03F17B",
     "opta_id": null,
@@ -56253,7 +56244,7 @@
       "genius_id": "1073972",
       "rookie_year": "2024"
     },
-    "news_updated": 1798438808455,
+    "news_updated": 1798473346494,
     "number": 89,
     "oddsjam_id": "E71188D1B3FC",
     "opta_id": null,
@@ -56770,7 +56761,7 @@
     "birth_state": null,
     "college": "Texas",
     "competitions": [],
-    "depth_chart_order": 4,
+    "depth_chart_order": 3,
     "depth_chart_position": "TE",
     "espn_id": null,
     "fantasy_data_id": 24947,
@@ -57428,7 +57419,7 @@
     "birth_state": null,
     "college": "Virginia",
     "competitions": [],
-    "depth_chart_order": 6,
+    "depth_chart_order": 7,
     "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 25103,
@@ -57803,7 +57794,7 @@
       "genius_id": "1463984",
       "rookie_year": "2024"
     },
-    "news_updated": 1797554123896,
+    "news_updated": 1798464645379,
     "number": 4,
     "oddsjam_id": "D501FE0B726A",
     "opta_id": null,
@@ -57840,7 +57831,7 @@
     "birth_state": null,
     "college": "Western Kentucky",
     "competitions": [],
-    "depth_chart_order": 6,
+    "depth_chart_order": 5,
     "depth_chart_position": "SWR",
     "espn_id": null,
     "fantasy_data_id": 24979,
@@ -57926,7 +57917,7 @@
       "injury_override_regular_2025_1": "IR",
       "rookie_year": "2024"
     },
-    "news_updated": 1798411806395,
+    "news_updated": 1798478145687,
     "number": 11,
     "oddsjam_id": "E4EB05AD5052",
     "opta_id": null,
@@ -58347,7 +58338,7 @@
       "genius_id": "1463654",
       "rookie_year": "2024"
     },
-    "news_updated": 1798422306889,
+    "news_updated": 1798467646192,
     "number": 1,
     "oddsjam_id": "BE9B03378DEB",
     "opta_id": null,
@@ -58408,7 +58399,7 @@
       "genius_id": "1463649",
       "rookie_year": "2024"
     },
-    "news_updated": 1798302945217,
+    "news_updated": 1798481145807,
     "number": 15,
     "oddsjam_id": "ABDFEE4C1B2F",
     "opta_id": null,
@@ -58592,7 +58583,7 @@
       "genius_id": "1463674",
       "rookie_year": "2024"
     },
-    "news_updated": 1798254341874,
+    "news_updated": 1798469444736,
     "number": 18,
     "oddsjam_id": "5144824EE2E1",
     "opta_id": null,
@@ -58629,7 +58620,7 @@
     "birth_state": null,
     "college": "North Carolina",
     "competitions": [],
-    "depth_chart_order": 7,
+    "depth_chart_order": 8,
     "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 24978,
@@ -58834,7 +58825,7 @@
       "injury_return_date": "2027-01-02",
       "rookie_year": "2024"
     },
-    "news_updated": 1798434907180,
+    "news_updated": 1798471246472,
     "number": 7,
     "oddsjam_id": "8542FBE776C7",
     "opta_id": null,
@@ -59111,7 +59102,7 @@
     "birth_state": null,
     "college": "Florida State",
     "competitions": [],
-    "depth_chart_order": 7,
+    "depth_chart_order": 6,
     "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 24325,
@@ -59618,7 +59609,7 @@
       "genius_id": "1463971",
       "rookie_year": "2024"
     },
-    "news_updated": 1798440908954,
+    "news_updated": 1798478745711,
     "number": 5,
     "oddsjam_id": "89E40730C55A",
     "opta_id": null,
@@ -59961,8 +59952,8 @@
     "birth_state": null,
     "college": "Georgia",
     "competitions": [],
-    "depth_chart_order": 3,
-    "depth_chart_position": "RB",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 23213,
     "fantasy_positions": [
@@ -62910,7 +62901,7 @@
       "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
-    "news_updated": 1798228238472,
+    "news_updated": 1798486830022,
     "number": 51,
     "oddsjam_id": "C4E4C899F2C4",
     "opta_id": null,
@@ -64526,7 +64517,7 @@
     "birth_state": null,
     "college": "Illinois",
     "competitions": [],
-    "depth_chart_order": 6,
+    "depth_chart_order": 5,
     "depth_chart_position": "TE",
     "espn_id": null,
     "fantasy_data_id": 25141,
@@ -65095,7 +65086,6 @@
     "metadata": {
       "channel_id": "1113708883127332864",
       "genius_id": "1463892",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
     "news_updated": 1795655111742,
@@ -66961,8 +66951,8 @@
     "birth_state": null,
     "college": "Clemson",
     "competitions": [],
-    "depth_chart_order": 2,
-    "depth_chart_position": "LILB",
+    "depth_chart_order": null,
+    "depth_chart_position": "LB",
     "espn_id": null,
     "fantasy_data_id": 24932,
     "fantasy_positions": [
@@ -66986,7 +66976,7 @@
       "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
-    "news_updated": 1798164632690,
+    "news_updated": 1798485329991,
     "number": 54,
     "oddsjam_id": "E9312E7C7BB7",
     "opta_id": null,
@@ -68442,7 +68432,6 @@
     "metadata": {
       "channel_id": "1113708715371950080",
       "genius_id": "1464095",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
     "news_updated": 1785988243738,
@@ -68869,7 +68858,6 @@
     "metadata": {
       "channel_id": "1113708728823083008",
       "genius_id": "1083786",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
     "news_updated": 1784218860256,
@@ -69056,7 +69044,7 @@
       "genius_id": "1464147",
       "rookie_year": "2024"
     },
-    "news_updated": 1798435808726,
+    "news_updated": 1798474546448,
     "number": 19,
     "oddsjam_id": "4FCB3E29DC30",
     "opta_id": null,
@@ -69180,7 +69168,7 @@
       "injury_return_date": "2026-12-31",
       "rookie_year": "2024"
     },
-    "news_updated": 1797989449545,
+    "news_updated": 1798483231097,
     "number": 52,
     "oddsjam_id": "84AD0706BA6E",
     "opta_id": null,
@@ -69241,7 +69229,7 @@
       "genius_id": "1464142",
       "rookie_year": "2024"
     },
-    "news_updated": 1798436107770,
+    "news_updated": 1798470346436,
     "number": 39,
     "oddsjam_id": "2E10774CEDB0",
     "opta_id": null,
@@ -69725,7 +69713,6 @@
     "metadata": {
       "channel_id": "1113708802261151744",
       "genius_id": "1081001",
-      "injury_return_date": "2027-01-04",
       "rookie_year": "2024"
     },
     "news_updated": 1795653011658,
@@ -69847,7 +69834,6 @@
     "metadata": {
       "channel_id": "1113708885283205120",
       "genius_id": "1079539",
-      "injury_return_date": "2027-01-04",
       "rookie_year": "2024"
     },
     "news_updated": 1793856042116,
@@ -70009,8 +69995,8 @@
     "birth_state": null,
     "college": "Georgia",
     "competitions": [],
-    "depth_chart_order": 3,
-    "depth_chart_position": "RDT",
+    "depth_chart_order": 2,
+    "depth_chart_position": "LDT",
     "espn_id": null,
     "fantasy_data_id": 25200,
     "fantasy_positions": [
@@ -72096,7 +72082,6 @@
     "metadata": {
       "channel_id": "1113708784649269248",
       "genius_id": "1464213",
-      "injury_return_date": "2027-01-02",
       "rookie_year": "2024"
     },
     "news_updated": 1794115516575,
@@ -76528,7 +76513,7 @@
     "birth_state": null,
     "college": "Yale",
     "competitions": [],
-    "depth_chart_order": 8,
+    "depth_chart_order": 7,
     "depth_chart_position": "LWR",
     "espn_id": null,
     "fantasy_data_id": 25409,
@@ -77688,7 +77673,6 @@
     "metadata": {
       "channel_id": "1113708711634825216",
       "genius_id": "1483699",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
     "news_updated": 1795334703813,
@@ -93869,7 +93853,6 @@
     "metadata": {
       "channel_id": "1113708800163999744",
       "genius_id": "1080950",
-      "injury_return_date": "2027-01-04",
       "rookie_year": "2024"
     },
     "news_updated": 1790216733060,
@@ -97696,7 +97679,7 @@
     "birth_state": null,
     "college": "SUNY-Cortland",
     "competitions": [],
-    "depth_chart_order": 11,
+    "depth_chart_order": 7,
     "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 25504,
@@ -102465,7 +102448,6 @@
     "metadata": {
       "channel_id": "1113708868241747969",
       "genius_id": "1465491",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
     "news_updated": 1798043160229,
@@ -109703,8 +109685,8 @@
     "birth_state": null,
     "college": "Bryant",
     "competitions": [],
-    "depth_chart_order": 2,
-    "depth_chart_position": "LOLB",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 25611,
     "fantasy_positions": [
@@ -109725,7 +109707,6 @@
     "metadata": {
       "channel_id": "1113708887283888128",
       "genius_id": "1482875",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2024"
     },
     "news_updated": 1790718007064,
@@ -112225,7 +112206,7 @@
     "college": "Hawai'i",
     "competitions": [],
     "depth_chart_order": null,
-    "depth_chart_position": "OL",
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 25847,
     "fantasy_positions": [
@@ -114320,8 +114301,8 @@
     "birth_state": null,
     "college": "Ole Miss",
     "competitions": [],
-    "depth_chart_order": 7,
-    "depth_chart_position": "LWR",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 26081,
     "fantasy_positions": [
@@ -115117,7 +115098,7 @@
       "rookie_year": "2025",
       "source_id": "a67caa52-9473-4373-873a-7ac326a7be2f"
     },
-    "news_updated": 1798230638663,
+    "news_updated": 1798483829801,
     "number": 23,
     "oddsjam_id": "A69B77EC9DC9C5E3",
     "opta_id": null,
@@ -115154,7 +115135,7 @@
     "birth_state": null,
     "college": "Notre Dame",
     "competitions": [],
-    "depth_chart_order": 3,
+    "depth_chart_order": 2,
     "depth_chart_position": "TE",
     "espn_id": null,
     "fantasy_data_id": 25875,
@@ -115424,7 +115405,6 @@
     "metadata": {
       "channel_id": "1222002213782552577",
       "genius_id": "1492775",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2025",
       "source_id": "8a66d9de-b918-4413-82fe-94f9fd4a186c"
     },
@@ -115858,7 +115838,7 @@
       "rookie_year": "2025",
       "source_id": "3e3ccfa6-6ba3-46dc-9037-4f4a5e57a653"
     },
-    "news_updated": 1798069525563,
+    "news_updated": 1798484730066,
     "number": 18,
     "oddsjam_id": "28E51B711FEA06A0",
     "opta_id": null,
@@ -116352,7 +116332,7 @@
       "rookie_year": "2025",
       "source_id": "614b6215-3c79-48d9-ab8b-35a944703edc"
     },
-    "news_updated": 1798435808725,
+    "news_updated": 1798472146321,
     "number": 33,
     "oddsjam_id": "D1ABD80E70F6AD0E",
     "opta_id": null,
@@ -117252,7 +117232,7 @@
     "birth_state": null,
     "college": "Texas",
     "competitions": [],
-    "depth_chart_order": 4,
+    "depth_chart_order": 8,
     "depth_chart_position": "SWR",
     "espn_id": null,
     "fantasy_data_id": 26034,
@@ -117274,7 +117254,6 @@
     "metadata": {
       "channel_id": "1261849886106583040",
       "genius_id": "1484914",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2025",
       "source_id": "4fe0a210-8e8c-11ec-8d02-85ead82574a9"
     },
@@ -117337,7 +117316,6 @@
     "metadata": {
       "channel_id": "1221700204709814273",
       "genius_id": "1516534",
-      "injury_return_date": "2027-01-04",
       "rookie_year": "2025",
       "source_id": "3992e590-8f40-11ec-9f33-1965c9c46e44"
     },
@@ -117632,7 +117610,7 @@
     "birth_state": null,
     "college": "Ole Miss",
     "competitions": [],
-    "depth_chart_order": 7,
+    "depth_chart_order": 8,
     "depth_chart_position": "RWR",
     "espn_id": null,
     "fantasy_data_id": 25925,
@@ -118120,8 +118098,8 @@
     "birth_state": null,
     "college": "Michigan",
     "competitions": [],
-    "depth_chart_order": 6,
-    "depth_chart_position": "RB",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 25904,
     "fantasy_positions": [
@@ -118450,7 +118428,7 @@
       "rookie_year": "2025",
       "source_id": "1e5af5f6-e423-4787-9981-06fef3d6ad8c"
     },
-    "news_updated": 1798434008779,
+    "news_updated": 1798484429770,
     "number": 87,
     "oddsjam_id": "740AA7B465D446F4",
     "opta_id": null,
@@ -118699,7 +118677,7 @@
       "rookie_year": "2025",
       "source_id": "fb6e8603-08da-40e5-9757-c0343e44f2cd"
     },
-    "news_updated": 1798434608886,
+    "news_updated": 1798488029975,
     "number": 2,
     "oddsjam_id": "267CBB90CAC44C1E",
     "opta_id": null,
@@ -119003,7 +118981,7 @@
       "rookie_year": "2025",
       "source_id": "2fcac8b2-522e-4da1-8f8a-e2d14333f7ab"
     },
-    "news_updated": 1798238739235,
+    "news_updated": 1798481147277,
     "number": 32,
     "oddsjam_id": "E55F1CC467FCBE9A",
     "opta_id": null,
@@ -119126,7 +119104,7 @@
       "rookie_year": "2025",
       "source_id": "51976030-ad40-11ec-85f7-a1aefd14d6ea"
     },
-    "news_updated": 1798416605276,
+    "news_updated": 1798478745439,
     "number": 12,
     "oddsjam_id": "B43C4682D696347F",
     "opta_id": null,
@@ -119620,7 +119598,6 @@
     "metadata": {
       "channel_id": "1222953497922641920",
       "genius_id": "1516674",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2025",
       "source_id": "06150a7a-3af6-408f-a8ee-7bf3650565ed"
     },
@@ -119783,7 +119760,7 @@
     "birth_state": null,
     "college": "Florida",
     "competitions": [],
-    "depth_chart_order": 8,
+    "depth_chart_order": 9,
     "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 25987,
@@ -119846,7 +119823,7 @@
     "birth_state": null,
     "college": "Tennessee",
     "competitions": [],
-    "depth_chart_order": 5,
+    "depth_chart_order": 6,
     "depth_chart_position": "SWR",
     "espn_id": null,
     "fantasy_data_id": 26102,
@@ -119868,7 +119845,6 @@
     "metadata": {
       "channel_id": "1221926690649812992",
       "genius_id": "1503806",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2025",
       "source_id": "291adf3c-dded-4cf7-9663-a9874bc7ad6e"
     },
@@ -120118,11 +120094,11 @@
     "metadata": {
       "channel_id": "1221669996707467264",
       "genius_id": "1495495",
-      "injury_return_date": "2027-01-03",
+      "injury_return_date": "2027-01-10",
       "rookie_year": "2025",
       "source_id": "955838b0-0ec5-46ce-a31a-d532fabd6264"
     },
-    "news_updated": 1798408504574,
+    "news_updated": 1798489231388,
     "number": 6,
     "oddsjam_id": "4CC1B9D98EF44941",
     "opta_id": null,
@@ -121022,8 +120998,8 @@
     "birth_state": null,
     "college": "East Carolina",
     "competitions": [],
-    "depth_chart_order": 2,
-    "depth_chart_position": "RCB",
+    "depth_chart_order": null,
+    "depth_chart_position": "DB",
     "espn_id": null,
     "fantasy_data_id": 26023,
     "fantasy_positions": [
@@ -121044,11 +121020,11 @@
     "metadata": {
       "channel_id": "1221700208514048002",
       "genius_id": "1490465",
-      "injury_return_date": "2027-01-03",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025",
       "source_id": "4a042440-9033-11ec-8556-6fa97bcffaf0"
     },
-    "news_updated": 1798425307078,
+    "news_updated": 1798482031033,
     "number": 28,
     "oddsjam_id": "16EF73C7A46E1643",
     "opta_id": null,
@@ -121168,7 +121144,7 @@
       "rookie_year": "2025",
       "source_id": "2d719740-8511-11ec-9a71-73254de4b571"
     },
-    "news_updated": 1798396205612,
+    "news_updated": 1798483230807,
     "number": 94,
     "oddsjam_id": "E71C5B142F58A3DC",
     "opta_id": null,
@@ -122903,7 +122879,6 @@
     "metadata": {
       "channel_id": "1221987078728855552",
       "genius_id": "1516399",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2025",
       "source_id": "cfa4c670-8f54-11ec-9f33-1965c9c46e44"
     },
@@ -125857,7 +125832,6 @@
     "metadata": {
       "channel_id": "1221700221860323328",
       "genius_id": "1495089",
-      "injury_return_date": "2026-12-31",
       "rookie_year": "2025"
     },
     "news_updated": 1781619623691,
@@ -126224,7 +126198,7 @@
       "genius_id": "1502519",
       "rookie_year": "2025"
     },
-    "news_updated": 1798237839326,
+    "news_updated": 1798465245565,
     "number": 17,
     "oddsjam_id": "460464F1FCF39C07",
     "opta_id": null,
@@ -126592,7 +126566,7 @@
       "genius_id": "719237",
       "rookie_year": "2012"
     },
-    "news_updated": 1798430107511,
+    "news_updated": 1798467045714,
     "number": 25,
     "oddsjam_id": "37DEAB30F68A",
     "opta_id": null,
@@ -128404,7 +128378,7 @@
     "college": "Georgia",
     "competitions": [],
     "depth_chart_order": 2,
-    "depth_chart_position": "RILB",
+    "depth_chart_position": "LILB",
     "espn_id": null,
     "fantasy_data_id": 26163,
     "fantasy_positions": [
@@ -129705,7 +129679,6 @@
     "metadata": {
       "channel_id": "1221972009026596864",
       "genius_id": "1519276",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2025"
     },
     "news_updated": 1786758053377,
@@ -129890,7 +129863,6 @@
     "metadata": {
       "channel_id": "1221972011773865984",
       "genius_id": "1595880",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2025"
     },
     "news_updated": 1798074924101,
@@ -130377,7 +130349,6 @@
     "metadata": {
       "channel_id": "1221987114518851584",
       "genius_id": "1515328",
-      "injury_return_date": "2026-12-31",
       "rookie_year": "2025"
     },
     "news_updated": 1789000847908,
@@ -130500,7 +130471,6 @@
     "metadata": {
       "channel_id": "1221987111083716608",
       "genius_id": "1500330",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2025"
     },
     "news_updated": 1786928718522,
@@ -133890,8 +133860,8 @@
     "birth_state": null,
     "college": "LSU",
     "competitions": [],
-    "depth_chart_order": 3,
-    "depth_chart_position": "FS",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 26341,
     "fantasy_positions": [
@@ -134213,7 +134183,6 @@
     "metadata": {
       "channel_id": "1222017321350995968",
       "genius_id": "1485745",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2025"
     },
     "news_updated": 1797284451506,
@@ -135725,7 +135694,6 @@
     "metadata": {
       "channel_id": "1222062616856236032",
       "genius_id": "1496324",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2025"
     },
     "news_updated": 1797811850517,
@@ -137534,7 +137502,6 @@
     "metadata": {
       "channel_id": "1222258925387128832",
       "genius_id": "1492191",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2025"
     },
     "news_updated": 1788135659706,
@@ -137635,8 +137602,8 @@
     "birth_state": null,
     "college": "Kansas",
     "competitions": [],
-    "depth_chart_order": 8,
-    "depth_chart_position": "RWR",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 26354,
     "fantasy_positions": [
@@ -138197,7 +138164,6 @@
     "metadata": {
       "channel_id": "1222319316146339840",
       "genius_id": "1507193",
-      "injury_return_date": "2027-01-02",
       "rookie_year": "2025"
     },
     "news_updated": 1757553653335,
@@ -140974,7 +140940,6 @@
     "metadata": {
       "channel_id": "1222591144693608448",
       "genius_id": "1502603",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2025"
     },
     "news_updated": 1790447428778,
@@ -141739,8 +141704,8 @@
     "birth_state": null,
     "college": "Northwestern",
     "competitions": [],
-    "depth_chart_order": 8,
-    "depth_chart_position": "RWR",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 26538,
     "fantasy_positions": [
@@ -147933,7 +147898,6 @@
     "metadata": {
       "channel_id": "1222983687461679104",
       "genius_id": "1495506",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2025"
     },
     "news_updated": 1795572905665,
@@ -148874,7 +148838,7 @@
     "birth_state": null,
     "college": "Indiana",
     "competitions": [],
-    "depth_chart_order": 4,
+    "depth_chart_order": 5,
     "depth_chart_position": "LWR",
     "espn_id": null,
     "fantasy_data_id": 26394,
@@ -151667,7 +151631,6 @@
     "metadata": {
       "channel_id": "1223089400716460033",
       "genius_id": "1520708",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2025"
     },
     "news_updated": 1795943439609,
@@ -154366,7 +154329,7 @@
     "college": "Kentucky",
     "competitions": [],
     "depth_chart_order": null,
-    "depth_chart_position": "OL",
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 26227,
     "fantasy_positions": [
@@ -157681,8 +157644,8 @@
     "birth_state": null,
     "college": "South Carolina",
     "competitions": [],
-    "depth_chart_order": 8,
-    "depth_chart_position": "LWR",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 26422,
     "fantasy_positions": [
@@ -157862,7 +157825,7 @@
     "birth_state": null,
     "college": "Tulane",
     "competitions": [],
-    "depth_chart_order": 3,
+    "depth_chart_order": 2,
     "depth_chart_position": "LDT",
     "espn_id": null,
     "fantasy_data_id": 26421,
@@ -158643,8 +158606,8 @@
     "birth_state": null,
     "college": "Texas A&M",
     "competitions": [],
-    "depth_chart_order": null,
-    "depth_chart_position": null,
+    "depth_chart_order": 4,
+    "depth_chart_position": "TE",
     "espn_id": null,
     "fantasy_data_id": 26484,
     "fantasy_positions": [
@@ -160934,7 +160897,7 @@
     "birth_state": null,
     "college": "Tarleton State",
     "competitions": [],
-    "depth_chart_order": 8,
+    "depth_chart_order": 7,
     "depth_chart_position": "RWR",
     "espn_id": null,
     "fantasy_data_id": 25307,
@@ -169268,7 +169231,6 @@
     "metadata": {
       "channel_id": "1353246897791328256",
       "genius_id": "1485023",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026",
       "source_id": "e2e03f10-8e8e-11ec-8d02-85ead82574a9"
     },
@@ -169496,7 +169458,7 @@
     "birth_state": null,
     "college": "Ohio State",
     "competitions": [],
-    "depth_chart_order": 9,
+    "depth_chart_order": 10,
     "depth_chart_position": "RWR",
     "espn_id": null,
     "fantasy_data_id": 26752,
@@ -170414,7 +170376,7 @@
     "birth_state": null,
     "college": "USC",
     "competitions": [],
-    "depth_chart_order": 4,
+    "depth_chart_order": 7,
     "depth_chart_position": "TE",
     "espn_id": null,
     "fantasy_data_id": 26954,
@@ -170436,7 +170398,6 @@
     "metadata": {
       "channel_id": "1354590859353399296",
       "genius_id": "1503051",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026",
       "source_id": "4e16599b-2429-49bd-b1ba-0569ce3b79a4"
     },
@@ -170750,7 +170711,7 @@
       "rookie_year": "2026",
       "source_id": "74c91f90-91ec-11ec-9587-0f8fa2cff168"
     },
-    "news_updated": 1798438209319,
+    "news_updated": 1798479646283,
     "number": 82,
     "oddsjam_id": null,
     "opta_id": null,
@@ -170874,7 +170835,7 @@
       "rookie_year": "2026",
       "source_id": "241e19ea-3867-48c6-90eb-de96acea7e9c"
     },
-    "news_updated": 1797383105517,
+    "news_updated": 1798471246485,
     "number": 87,
     "oddsjam_id": null,
     "opta_id": null,
@@ -171112,7 +171073,7 @@
       "rookie_year": "2026",
       "source_id": "ee065540-8b5b-11ec-be36-0b578f8db3ee"
     },
-    "news_updated": 1798356051458,
+    "news_updated": 1798482029211,
     "number": 14,
     "oddsjam_id": "C43EF6E60F9586B5",
     "opta_id": null,
@@ -171149,7 +171110,7 @@
     "birth_state": null,
     "college": "Clemson",
     "competitions": [],
-    "depth_chart_order": 4,
+    "depth_chart_order": 5,
     "depth_chart_position": "RB",
     "espn_id": null,
     "fantasy_data_id": 26737,
@@ -171171,7 +171132,6 @@
     "metadata": {
       "channel_id": "1353866098973372416",
       "genius_id": "1488779",
-      "injury_return_date": "2026-12-31",
       "rookie_year": "2026",
       "source_id": "59dfdcc0-8b5f-11ec-84cd-2d772b2010bf"
     },
@@ -171359,7 +171319,7 @@
       "rookie_year": "2026",
       "source_id": "6a695fd0-4b04-4185-8bb8-06d4f54a5739"
     },
-    "news_updated": 1798412105080,
+    "news_updated": 1798490730226,
     "number": 4,
     "oddsjam_id": null,
     "opta_id": null,
@@ -171418,7 +171378,6 @@
     "metadata": {
       "channel_id": "1353881195301072896",
       "genius_id": "1485826",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026",
       "source_id": "004702a3-0c48-4f30-8afb-0cdfec20d5d6"
     },
@@ -172406,7 +172365,7 @@
       "rookie_year": "2026",
       "source_id": "b046fff0-f4e3-11ed-a667-83ab30160903"
     },
-    "news_updated": 1798409406035,
+    "news_updated": 1798475445366,
     "number": 17,
     "oddsjam_id": null,
     "opta_id": null,
@@ -172939,7 +172898,7 @@
     "birth_state": null,
     "college": "Oregon",
     "competitions": [],
-    "depth_chart_order": 6,
+    "depth_chart_order": 5,
     "depth_chart_position": "RWR",
     "espn_id": null,
     "fantasy_data_id": 26952,
@@ -173386,7 +173345,7 @@
       "rookie_year": "2026",
       "source_id": "9f49b4d7-c0ad-412b-9741-ee5e90ea8af8"
     },
-    "news_updated": 1798039258624,
+    "news_updated": 1798489530194,
     "number": 18,
     "oddsjam_id": null,
     "opta_id": null,
@@ -173510,7 +173469,7 @@
       "rookie_year": "2026",
       "source_id": "e092f2e0-8ebe-11ec-8d02-85ead82574a9"
     },
-    "news_updated": 1798423506886,
+    "news_updated": 1798468246000,
     "number": 10,
     "oddsjam_id": null,
     "opta_id": null,
@@ -176349,7 +176308,7 @@
       "rookie_year": "2026",
       "source_id": "00553d90-9d0f-11ed-9d0e-2bcd65e8a918"
     },
-    "news_updated": 1798401605382,
+    "news_updated": 1798475145203,
     "number": 45,
     "oddsjam_id": null,
     "opta_id": null,
@@ -176901,7 +176860,7 @@
     "metadata": {
       "channel_id": "1353579157707055104",
       "genius_id": "1491490",
-      "injury_return_date": "2027-01-03",
+      "injury_return_date": "2027-01-10",
       "rookie_year": "2026",
       "source_id": "03560ef0-84a3-11ec-a2e6-affc80bcd2fc"
     },
@@ -177871,8 +177830,8 @@
     "birth_state": null,
     "college": "NC State",
     "competitions": [],
-    "depth_chart_order": 3,
-    "depth_chart_position": "TE",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 26842,
     "fantasy_positions": [
@@ -177896,7 +177855,7 @@
       "rookie_year": "2026",
       "source_id": "eb131280-91d5-11ec-9587-0f8fa2cff168"
     },
-    "news_updated": 1797990949899,
+    "news_updated": 1798481445939,
     "number": 80,
     "oddsjam_id": null,
     "opta_id": null,
@@ -178017,7 +177976,6 @@
     "metadata": {
       "channel_id": "1353835863502524416",
       "genius_id": "1507897",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026",
       "source_id": "d5984808-5f08-4032-ba0c-80b8eadf0d24"
     },
@@ -178142,7 +178100,6 @@
     "metadata": {
       "channel_id": "1353911390007472128",
       "genius_id": "1494927",
-      "injury_return_date": "2027-01-02",
       "rookie_year": "2026",
       "source_id": "59341ace-8d59-4b2d-938b-5c36352b9c1d"
     },
@@ -178763,7 +178720,7 @@
       "rookie_year": "2026",
       "source_id": "5b175e40-9516-11ec-a8cc-21afd89fadd3"
     },
-    "news_updated": 1797986149094,
+    "news_updated": 1798467646210,
     "number": 13,
     "oddsjam_id": null,
     "opta_id": null,
@@ -178825,7 +178782,7 @@
       "rookie_year": "2026",
       "source_id": "5006311b-02c5-4c70-8126-fe099ed5d977"
     },
-    "news_updated": 1798297544599,
+    "news_updated": 1798465245553,
     "number": 26,
     "oddsjam_id": null,
     "opta_id": null,
@@ -178884,7 +178841,6 @@
     "metadata": {
       "channel_id": "1354198323409469440",
       "genius_id": "1491642",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026",
       "source_id": "7cec9418-8be1-43c4-8722-1286dd3cebdd"
     },
@@ -179072,7 +179028,6 @@
     "metadata": {
       "channel_id": "1354560645231575040",
       "genius_id": "1648302",
-      "injury_return_date": "2027-01-02",
       "rookie_year": "2026",
       "source_id": "2bbead60-a285-11ed-84bc-c57b3519e176"
     },
@@ -179232,7 +179187,7 @@
     "birth_state": null,
     "college": "North Dakota State",
     "competitions": [],
-    "depth_chart_order": 5,
+    "depth_chart_order": 10,
     "depth_chart_position": "RWR",
     "espn_id": null,
     "fantasy_data_id": 26852,
@@ -179254,7 +179209,6 @@
     "metadata": {
       "channel_id": "1353835838651273216",
       "genius_id": "1498864",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026",
       "source_id": "ded5e953-5970-4559-a549-407e5dcf835e"
     },
@@ -179320,7 +179274,7 @@
       "rookie_year": "2026",
       "source_id": "7895bca0-8954-11ec-a69b-29b9a26b6a2e"
     },
-    "news_updated": 1798302645139,
+    "news_updated": 1798480245755,
     "number": 82,
     "oddsjam_id": null,
     "opta_id": null,
@@ -179420,7 +179374,7 @@
     "birth_state": null,
     "college": "Navy",
     "competitions": [],
-    "depth_chart_order": 5,
+    "depth_chart_order": 6,
     "depth_chart_position": "RB",
     "espn_id": null,
     "fantasy_data_id": 26961,
@@ -179442,7 +179396,6 @@
     "metadata": {
       "channel_id": "1353911394835116032",
       "genius_id": "1491764",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026",
       "source_id": "7d8d1ab0-17f1-11ed-a8b5-2d2cdab47cf6"
     },
@@ -179752,7 +179705,6 @@
     "metadata": {
       "channel_id": "1354198323413663744",
       "genius_id": "1485530",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026",
       "source_id": "3886fc40-a731-11ed-84d6-8f1f5656879e"
     },
@@ -179793,7 +179745,7 @@
     "birth_state": null,
     "college": "Mississippi State",
     "competitions": [],
-    "depth_chart_order": 6,
+    "depth_chart_order": 5,
     "depth_chart_position": "TE",
     "espn_id": null,
     "fantasy_data_id": 26956,
@@ -182753,7 +182705,6 @@
     "metadata": {
       "channel_id": "1353609401562329088",
       "genius_id": "1493630",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1782486036749,
@@ -182876,7 +182827,6 @@
     "metadata": {
       "channel_id": "1353609404229906432",
       "genius_id": "1487214",
-      "injury_return_date": "2027-01-02",
       "rookie_year": "2026"
     },
     "news_updated": 1777088416074,
@@ -182999,7 +182949,6 @@
     "metadata": {
       "channel_id": "1353609406868123648",
       "genius_id": "1504829",
-      "injury_return_date": "2027-01-02",
       "rookie_year": "2026"
     },
     "news_updated": 1791132345819,
@@ -183283,7 +183232,7 @@
     "birth_state": null,
     "college": "Alabama",
     "competitions": [],
-    "depth_chart_order": 3,
+    "depth_chart_order": 2,
     "depth_chart_position": "RDE",
     "espn_id": null,
     "fantasy_data_id": 26790,
@@ -184008,7 +183957,7 @@
     "birth_state": null,
     "college": "Iowa",
     "competitions": [],
-    "depth_chart_order": 6,
+    "depth_chart_order": 8,
     "depth_chart_position": "SWR",
     "espn_id": null,
     "fantasy_data_id": 26962,
@@ -184030,7 +183979,6 @@
     "metadata": {
       "channel_id": "1353835890710974464",
       "genius_id": "1493005",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1797786047266,
@@ -184518,7 +184466,6 @@
     "metadata": {
       "channel_id": "1353835894372601856",
       "genius_id": "1487344",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1781619623955,
@@ -185002,7 +184949,6 @@
     "metadata": {
       "channel_id": "1353835866669223936",
       "genius_id": "1486416",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1789088430553,
@@ -185366,7 +185312,6 @@
     "metadata": {
       "channel_id": "1353866071588761600",
       "genius_id": "1498508",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1793238025440,
@@ -185428,7 +185373,6 @@
     "metadata": {
       "channel_id": "1353866057978245120",
       "genius_id": "1502432",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1777148122993,
@@ -185915,7 +185859,6 @@
     "metadata": {
       "channel_id": "1353866045319835648",
       "genius_id": "1488486",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1797385505773,
@@ -186099,7 +186042,6 @@
     "metadata": {
       "channel_id": "1353866073698496512",
       "genius_id": "1494563",
-      "injury_return_date": "2027-01-04",
       "rookie_year": "2026"
     },
     "news_updated": 1791735616582,
@@ -186283,7 +186225,6 @@
     "metadata": {
       "channel_id": "1353866091583008768",
       "genius_id": "1485101",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1792633853390,
@@ -186402,7 +186343,6 @@
     "metadata": {
       "channel_id": "1353866091452985344",
       "genius_id": "1507127",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1789781150751,
@@ -186523,7 +186463,6 @@
     "metadata": {
       "channel_id": "1353866109165531136",
       "genius_id": "1494129",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1777148122932,
@@ -186862,7 +186801,7 @@
     "birth_state": null,
     "college": "LSU",
     "competitions": [],
-    "depth_chart_order": 9,
+    "depth_chart_order": 8,
     "depth_chart_position": "SWR",
     "espn_id": null,
     "fantasy_data_id": 25890,
@@ -186946,7 +186885,6 @@
     "metadata": {
       "channel_id": "1353881202603356161",
       "genius_id": "1502848",
-      "injury_return_date": "2027-01-02",
       "rookie_year": "2026"
     },
     "news_updated": 1777153225269,
@@ -187363,7 +187301,6 @@
     "metadata": {
       "channel_id": "1353881209909833728",
       "genius_id": "1500776",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1777153225336,
@@ -187547,7 +187484,6 @@
     "metadata": {
       "channel_id": "1353881213386911744",
       "genius_id": "1504861",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1790306138393,
@@ -187833,7 +187769,7 @@
     "college": "Notre Dame",
     "competitions": [],
     "depth_chart_order": 2,
-    "depth_chart_position": "RDE",
+    "depth_chart_position": "NT",
     "espn_id": null,
     "fantasy_data_id": 28228,
     "fantasy_positions": [
@@ -188460,7 +188396,6 @@
     "metadata": {
       "channel_id": "1353911399205580800",
       "genius_id": "1520821",
-      "injury_return_date": "2027-01-02",
       "rookie_year": "2026"
     },
     "news_updated": 1798329947986,
@@ -188887,7 +188822,6 @@
     "metadata": {
       "channel_id": "1353911406436560896",
       "genius_id": "1496442",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1794894342716,
@@ -189409,8 +189343,8 @@
     "birth_state": null,
     "college": "NC State",
     "competitions": [],
-    "depth_chart_order": 5,
-    "depth_chart_position": "RDT",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 28063,
     "fantasy_positions": [
@@ -189615,7 +189549,6 @@
     "metadata": {
       "channel_id": "1353911419363405824",
       "genius_id": "1491891",
-      "injury_return_date": "2026-12-31",
       "rookie_year": "2026"
     },
     "news_updated": 1777160424109,
@@ -189799,7 +189732,6 @@
     "metadata": {
       "channel_id": "1353911422760792064",
       "genius_id": "1506024",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1791141912429,
@@ -191415,8 +191347,8 @@
     "birth_state": null,
     "college": "John Carroll",
     "competitions": [],
-    "depth_chart_order": 10,
-    "depth_chart_position": "RWR",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 26980,
     "fantasy_positions": [
@@ -191559,7 +191491,6 @@
     "metadata": {
       "channel_id": "1354198330732724224",
       "genius_id": "1746654",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1798392303377,
@@ -191599,7 +191530,7 @@
     "birth_state": null,
     "college": "Memphis",
     "competitions": [],
-    "depth_chart_order": 4,
+    "depth_chart_order": 9,
     "depth_chart_position": "RB",
     "espn_id": null,
     "fantasy_data_id": 28248,
@@ -191621,7 +191552,6 @@
     "metadata": {
       "channel_id": "1354213423411400704",
       "genius_id": "1674079",
-      "injury_return_date": "2027-01-02",
       "rookie_year": "2026"
     },
     "news_updated": 1798390804172,
@@ -191843,8 +191773,8 @@
     "birth_state": null,
     "college": "Utah",
     "competitions": [],
-    "depth_chart_order": 3,
-    "depth_chart_position": "RILB",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 26070,
     "fantasy_positions": [
@@ -192808,7 +192738,7 @@
     "birth_state": null,
     "college": "Georgia",
     "competitions": [],
-    "depth_chart_order": 7,
+    "depth_chart_order": 6,
     "depth_chart_position": "LWR",
     "espn_id": null,
     "fantasy_data_id": 26960,
@@ -194762,7 +194692,6 @@
     "metadata": {
       "channel_id": "1354258730358697984",
       "genius_id": "1502383",
-      "injury_return_date": "2027-01-02",
       "rookie_year": "2026"
     },
     "news_updated": 1791726314903,
@@ -196098,7 +196027,7 @@
       "genius_id": "1500802",
       "rookie_year": "2026"
     },
-    "news_updated": 1798438209332,
+    "news_updated": 1798472144864,
     "number": 83,
     "oddsjam_id": null,
     "opta_id": null,
@@ -196582,7 +196511,6 @@
     "metadata": {
       "channel_id": "1354560664835751936",
       "genius_id": "1491004",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1798041660794,
@@ -199812,7 +199740,7 @@
     "college": "Georgia Southern",
     "competitions": [],
     "depth_chart_order": 6,
-    "depth_chart_position": "RWR",
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 26800,
     "fantasy_positions": [
@@ -200078,7 +200006,7 @@
       "injury_return_date": "2027-01-03",
       "rookie_year": "2013"
     },
-    "news_updated": 1798412406621,
+    "news_updated": 1798476646816,
     "number": 7,
     "oddsjam_id": "083339653919",
     "opta_id": null,
@@ -200137,7 +200065,6 @@
     "metadata": {
       "channel_id": "1354590888017272832",
       "genius_id": "1651612",
-      "injury_return_date": "2027-01-02",
       "rookie_year": "2026"
     },
     "news_updated": 1788064253159,
@@ -201206,8 +201133,8 @@
     "birth_state": null,
     "college": "Vanderbilt",
     "competitions": [],
-    "depth_chart_order": 3,
-    "depth_chart_position": "LDE",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 28184,
     "fantasy_positions": [
@@ -201811,8 +201738,8 @@
     "birth_state": null,
     "college": "Kansas",
     "competitions": [],
-    "depth_chart_order": 2,
-    "depth_chart_position": "RDE",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 28335,
     "fantasy_positions": [
@@ -204063,7 +203990,7 @@
       "genius_id": "756631",
       "rookie_year": "2013"
     },
-    "news_updated": 1797645632223,
+    "news_updated": 1798464645404,
     "number": 44,
     "oddsjam_id": "D90F5836E97E",
     "opta_id": null,
@@ -206041,7 +205968,7 @@
     "college": "Syracuse",
     "competitions": [],
     "depth_chart_order": 3,
-    "depth_chart_position": "NT",
+    "depth_chart_position": "RDE",
     "espn_id": null,
     "fantasy_data_id": 28394,
     "fantasy_positions": [
@@ -206670,7 +206597,6 @@
     "metadata": {
       "channel_id": "1354711671607685120",
       "genius_id": "1504980",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1796947220681,
@@ -209935,7 +209861,6 @@
     "metadata": {
       "channel_id": "1354938176082280448",
       "genius_id": "1507895",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1790197518479,
@@ -211722,8 +211647,8 @@
     "birth_state": null,
     "college": "Louisiana-Monroe",
     "competitions": [],
-    "depth_chart_order": 3,
-    "depth_chart_position": "RCB",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 28512,
     "fantasy_positions": [
@@ -211807,7 +211732,7 @@
       "genius_id": "1498058",
       "rookie_year": "2026"
     },
-    "news_updated": 1795481420411,
+    "news_updated": 1798485930048,
     "number": 30,
     "oddsjam_id": null,
     "opta_id": null,
@@ -215707,8 +215632,8 @@
     "birth_state": null,
     "college": "James Madison",
     "competitions": [],
-    "depth_chart_order": 12,
-    "depth_chart_position": "RWR",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 28460,
     "fantasy_positions": [
@@ -219780,7 +219705,6 @@
     "metadata": {
       "channel_id": "1359588759514906624",
       "genius_id": "1506587",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2026"
     },
     "news_updated": 1789570861547,
@@ -227829,7 +227753,7 @@
       "genius_id": "758163",
       "rookie_year": "2013"
     },
-    "news_updated": 1798426206279,
+    "news_updated": 1798468546065,
     "number": 87,
     "oddsjam_id": "A7EC5CA607D1",
     "opta_id": null,
@@ -228645,7 +228569,7 @@
       "genius_id": "757965",
       "rookie_year": "2013"
     },
-    "news_updated": 1798426206280,
+    "news_updated": 1798470344548,
     "number": 3,
     "oddsjam_id": "513D9C7D0AE0",
     "opta_id": null,
@@ -233473,7 +233397,6 @@
     "metadata": {
       "channel_id": "1113708769864347648",
       "genius_id": "757911",
-      "injury_return_date": "2026-12-31",
       "rookie_year": "2013"
     },
     "news_updated": 1785828615613,
@@ -245286,7 +245209,6 @@
     "metadata": {
       "channel_id": "1113708783206428672",
       "genius_id": "757948",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2012"
     },
     "news_updated": 1798217137367,
@@ -270894,7 +270816,7 @@
       "injury_return_date": "2027-01-03",
       "rookie_year": "2014"
     },
-    "news_updated": 1798294544353,
+    "news_updated": 1798480545584,
     "number": 17,
     "oddsjam_id": "616DA87E3731",
     "opta_id": null,
@@ -283371,7 +283293,7 @@
     "first_name": "Bud",
     "full_name": "Bud Dupree",
     "gsis_id": "00-0032146",
-    "hashtag": "#buddupree-NFL-FA-48",
+    "hashtag": "#buddupree-NFL-CIN-48",
     "height": "76",
     "high_school": "Wilkinson County (GA)",
     "injury_body_part": null,
@@ -283385,7 +283307,7 @@
       "genius_id": "835753",
       "rookie_year": "2015"
     },
-    "news_updated": 1798397704999,
+    "news_updated": 1798483830963,
     "number": 48,
     "oddsjam_id": "B2BA1010FD09",
     "opta_id": null,
@@ -283406,7 +283328,7 @@
     "stats_id": null,
     "status": "Active",
     "swish_id": 607147,
-    "team": null,
+    "team": "CIN",
     "team_abbr": null,
     "team_changed_at": null,
     "weight": "269",
@@ -283844,8 +283766,8 @@
     "birth_state": null,
     "college": "Miami (FL)",
     "competitions": [],
-    "depth_chart_order": 5,
-    "depth_chart_position": "RWR",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": 2579604,
     "fantasy_data_id": 16790,
     "fantasy_positions": [
@@ -285474,7 +285396,7 @@
       "genius_id": "835658",
       "rookie_year": "2015"
     },
-    "news_updated": 1797991249595,
+    "news_updated": 1798471246497,
     "number": 20,
     "oddsjam_id": "B964FDE5FB53",
     "opta_id": null,
@@ -294994,7 +294916,7 @@
     "birth_state": null,
     "college": "Georgia Tech",
     "competitions": [],
-    "depth_chart_order": 2,
+    "depth_chart_order": 4,
     "depth_chart_position": "TE",
     "espn_id": 2576925,
     "fantasy_data_id": 16964,
@@ -296297,7 +296219,6 @@
     "metadata": {
       "channel_id": "1116852812441976832",
       "genius_id": "835832",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2015"
     },
     "news_updated": 1764221721859,
@@ -337212,7 +337133,6 @@
     "metadata": {
       "channel_id": "1113708752961302528",
       "genius_id": "941605",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2016"
     },
     "news_updated": 1798329647816,
@@ -339512,8 +339432,8 @@
     "birth_state": null,
     "college": "Oklahoma State",
     "competitions": [],
-    "depth_chart_order": 3,
-    "depth_chart_position": "RDE",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": 2977740,
     "fantasy_data_id": 17958,
     "fantasy_positions": [
@@ -339927,7 +339847,7 @@
     "birth_state": null,
     "college": "Stanford",
     "competitions": [],
-    "depth_chart_order": 2,
+    "depth_chart_order": 4,
     "depth_chart_position": "TE",
     "espn_id": 3043275,
     "fantasy_data_id": 17963,
@@ -339949,7 +339869,6 @@
     "metadata": {
       "channel_id": "1113708793352450048",
       "genius_id": "940741",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2016"
     },
     "news_updated": 1798392003705,
@@ -340870,8 +340789,8 @@
     "birth_state": null,
     "college": "Illinois",
     "competitions": [],
-    "depth_chart_order": 4,
-    "depth_chart_position": "ROLB",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": 3115914,
     "fantasy_data_id": 17978,
     "fantasy_positions": [
@@ -342124,8 +342043,8 @@
     "birth_state": null,
     "college": "Nebraska",
     "competitions": [],
-    "depth_chart_order": 1,
-    "depth_chart_position": "LDT",
+    "depth_chart_order": null,
+    "depth_chart_position": "DL",
     "espn_id": 3040471,
     "fantasy_data_id": 17997,
     "fantasy_positions": [
@@ -342137,19 +342056,19 @@
     "hashtag": "#maliekcollins-NFL-CLE-96",
     "height": "74",
     "high_school": "Center (MO)",
-    "injury_body_part": "Ankle",
+    "injury_body_part": "Achilles",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "kalshi_id": "6ff83c79-7cbb-4ec7-8a93-be7077889608",
     "last_name": "Collins",
     "metadata": {
       "channel_id": "1113708875732774912",
       "genius_id": "941045",
-      "injury_return_date": "2027-01-03",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2016"
     },
-    "news_updated": 1798409705472,
+    "news_updated": 1798476646827,
     "number": 96,
     "oddsjam_id": "8E5B7158282F",
     "opta_id": null,
@@ -345423,7 +345342,7 @@
       "injury_override_regular_2026_3": "IR",
       "rookie_year": "2016"
     },
-    "news_updated": 1798428006431,
+    "news_updated": 1798464645392,
     "number": 11,
     "oddsjam_id": "4EF590933FAA",
     "opta_id": null,
@@ -345951,7 +345870,7 @@
       "genius_id": "941060",
       "rookie_year": "2016"
     },
-    "news_updated": 1798438208331,
+    "news_updated": 1798473946524,
     "number": 4,
     "oddsjam_id": "4E18B0FEC4C5",
     "opta_id": null,
@@ -345988,7 +345907,7 @@
     "birth_state": null,
     "college": "Northwestern",
     "competitions": [],
-    "depth_chart_order": 3,
+    "depth_chart_order": 2,
     "depth_chart_position": "RDE",
     "espn_id": 2974348,
     "fantasy_data_id": 18056,
@@ -346010,7 +345929,6 @@
     "metadata": {
       "channel_id": "1113708816291098624",
       "genius_id": "941213",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2016"
     },
     "news_updated": 1798099827395,
@@ -393823,7 +393741,7 @@
       "injury_override_regular_2024_14": "IR",
       "rookie_year": "2017"
     },
-    "news_updated": 1798421105839,
+    "news_updated": 1798465845537,
     "number": 23,
     "oddsjam_id": "431D7E287938",
     "opta_id": null,
@@ -394589,7 +394507,7 @@
       "genius_id": "998871",
       "rookie_year": "2017"
     },
-    "news_updated": 1798422006772,
+    "news_updated": 1798469146673,
     "number": 15,
     "oddsjam_id": "B671C99CB711",
     "opta_id": null,
@@ -395837,7 +395755,6 @@
     "metadata": {
       "channel_id": "1113708783932043264",
       "genius_id": "999667",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2017"
     },
     "news_updated": 1797039047533,
@@ -400628,7 +400545,7 @@
     "birth_state": null,
     "college": "Pittsburgh",
     "competitions": [],
-    "depth_chart_order": 5,
+    "depth_chart_order": 4,
     "depth_chart_position": "RB",
     "espn_id": 3045147,
     "fantasy_data_id": 18983,
@@ -401304,7 +401221,7 @@
       "genius_id": "999821",
       "rookie_year": "2017"
     },
-    "news_updated": 1798353950272,
+    "news_updated": 1798467944558,
     "number": 34,
     "oddsjam_id": "192F6515EE16",
     "opta_id": null,
@@ -402646,8 +402563,8 @@
     "birth_state": null,
     "college": "Albany State",
     "competitions": [],
-    "depth_chart_order": 1,
-    "depth_chart_position": "LDT",
+    "depth_chart_order": null,
+    "depth_chart_position": "DL",
     "espn_id": 4058825,
     "fantasy_data_id": 19014,
     "fantasy_positions": [
@@ -405948,7 +405865,7 @@
       "genius_id": "999472",
       "rookie_year": "2017"
     },
-    "news_updated": 1798421106667,
+    "news_updated": 1798465845547,
     "number": 85,
     "oddsjam_id": "42D0413964E3",
     "opta_id": null,
@@ -406604,7 +406521,6 @@
       "channel_id": "1113708748775387136",
       "genius_id": "998755",
       "injury_override_regular_2024_11": "IR",
-      "injury_return_date": "2027-01-02",
       "rookie_year": "2017"
     },
     "news_updated": 1798402805541,
@@ -409634,8 +409550,8 @@
     "birth_state": null,
     "college": "East Central",
     "competitions": [],
-    "depth_chart_order": 5,
-    "depth_chart_position": "SWR",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": 4212909,
     "fantasy_data_id": 19120,
     "fantasy_positions": [
@@ -414692,7 +414608,7 @@
     "birth_state": null,
     "college": "Utah",
     "competitions": [],
-    "depth_chart_order": 5,
+    "depth_chart_order": 6,
     "depth_chart_position": "LWR",
     "espn_id": 3134353,
     "fantasy_data_id": 19207,
@@ -414714,7 +414630,6 @@
     "metadata": {
       "channel_id": "1113708823673073664",
       "genius_id": "999483",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2017"
     },
     "news_updated": 1797798048857,
@@ -422073,7 +421988,6 @@
     "metadata": {
       "channel_id": "1113708710011629568",
       "genius_id": "999480",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2017"
     },
     "news_updated": 1798243239926,
@@ -429236,7 +429150,6 @@
     "metadata": {
       "channel_id": "1113708852295004160",
       "genius_id": "999716",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2017"
     },
     "news_updated": 1798392003692,
@@ -455825,7 +455738,7 @@
       "injury_return_date": "2027-01-03",
       "rookie_year": "2018"
     },
-    "news_updated": 1798295145488,
+    "news_updated": 1798485029819,
     "number": 2,
     "oddsjam_id": "9D6ED1CC6CA2",
     "opta_id": null,
@@ -459922,7 +459835,6 @@
     "metadata": {
       "channel_id": "1113708683423936512",
       "genius_id": "1068296",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2018"
     },
     "news_updated": 1798392303355,
@@ -461892,7 +461804,7 @@
     "birth_state": null,
     "college": "Rutgers",
     "competitions": [],
-    "depth_chart_order": 2,
+    "depth_chart_order": 1,
     "depth_chart_position": "NT",
     "espn_id": 3047495,
     "fantasy_data_id": 19985,
@@ -463474,7 +463386,6 @@
     "metadata": {
       "channel_id": "1113708838206337024",
       "genius_id": "1014763",
-      "injury_return_date": "2027-01-04",
       "rookie_year": "2018"
     },
     "news_updated": 1795833629090,
@@ -469510,7 +469421,7 @@
       "genius_id": "1007473",
       "rookie_year": "2018"
     },
-    "news_updated": 1798427707487,
+    "news_updated": 1798464045521,
     "number": 18,
     "oddsjam_id": "565DCFEF7659",
     "opta_id": null,
@@ -492095,8 +492006,8 @@
     "birth_state": null,
     "college": "Washington State",
     "competitions": [],
-    "depth_chart_order": 3,
-    "depth_chart_position": "LDE",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": 3052059,
     "fantasy_data_id": 20269,
     "fantasy_positions": [
@@ -499951,15 +499862,14 @@
     "hashtag": "#ianpark-NFL-FA-66",
     "height": "76",
     "high_school": "Upper St. Clair",
-    "injury_body_part": "Coach's Decision",
+    "injury_body_part": null,
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": null,
     "kalshi_id": null,
     "last_name": "Park",
     "metadata": {
-      "channel_id": "1116853138565890048",
-      "injury_return_date": "2026-12-31"
+      "channel_id": "1116853138565890048"
     },
     "news_updated": 1795479619894,
     "number": 66,
@@ -514211,8 +514121,8 @@
     "birth_state": null,
     "college": "Duke",
     "competitions": [],
-    "depth_chart_order": 1,
-    "depth_chart_position": "QB",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": 3917792,
     "fantasy_data_id": 20841,
     "fantasy_positions": [
@@ -515022,7 +514932,6 @@
     "metadata": {
       "channel_id": "1113708754752270336",
       "genius_id": "1005719",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2019"
     },
     "news_updated": 1797648332724,
@@ -515364,8 +515273,8 @@
     "birth_state": null,
     "college": "Penn State",
     "competitions": [],
-    "depth_chart_order": 3,
-    "depth_chart_position": "LCB",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": 3116175,
     "fantasy_data_id": 20903,
     "fantasy_positions": [
@@ -519360,7 +519269,7 @@
       "injury_override_regular_2025_7": "Out",
       "rookie_year": "2019"
     },
-    "news_updated": 1798438508399,
+    "news_updated": 1798472146345,
     "number": 3,
     "oddsjam_id": "67FF12F3845C",
     "opta_id": null,
@@ -522536,7 +522445,7 @@
       "genius_id": "1013642",
       "rookie_year": "2019"
     },
-    "news_updated": 1798435808392,
+    "news_updated": 1798489530059,
     "number": 43,
     "oddsjam_id": "EFEA19FE377C",
     "opta_id": null,
@@ -523290,7 +523199,7 @@
     "birth_state": null,
     "college": "Penn State",
     "competitions": [],
-    "depth_chart_order": 2,
+    "depth_chart_order": 1,
     "depth_chart_position": "LDT",
     "espn_id": 3929641,
     "fantasy_data_id": 20773,
@@ -523771,7 +523680,7 @@
     "birth_state": null,
     "college": "Miami (FL)",
     "competitions": [],
-    "depth_chart_order": 6,
+    "depth_chart_order": 5,
     "depth_chart_position": "RB",
     "espn_id": 4037457,
     "fantasy_data_id": 20810,
@@ -524564,7 +524473,6 @@
     "metadata": {
       "channel_id": "1113708717339078656",
       "genius_id": "1007544",
-      "injury_return_date": "2027-01-02",
       "rookie_year": "2019"
     },
     "news_updated": 1791599759024,
@@ -530133,7 +530041,7 @@
     "birth_state": null,
     "college": "Wisconsin",
     "competitions": [],
-    "depth_chart_order": 6,
+    "depth_chart_order": 5,
     "depth_chart_position": "RB",
     "espn_id": 3917668,
     "fantasy_data_id": 20819,
@@ -530335,7 +530243,6 @@
     "metadata": {
       "channel_id": "1113708808972038144",
       "genius_id": "1005690",
-      "injury_return_date": "2027-01-02",
       "rookie_year": "2019"
     },
     "news_updated": 1798390503040,
@@ -535177,7 +535084,6 @@
     "metadata": {
       "channel_id": "1113708693209247744",
       "genius_id": "1005538",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2019"
     },
     "news_updated": 1798390804190,
@@ -558905,7 +558811,7 @@
       "channel_id": "1116853272582291456",
       "genius_id": "1007865"
     },
-    "news_updated": 1788320425864,
+    "news_updated": 1798481729571,
     "number": 44,
     "oddsjam_id": null,
     "opta_id": null,
@@ -572818,7 +572724,7 @@
       "injury_return_date": "2027-01-03",
       "rookie_year": "2020"
     },
-    "news_updated": 1798437608732,
+    "news_updated": 1798473346509,
     "number": 88,
     "oddsjam_id": "85450367222D",
     "opta_id": null,
@@ -573587,7 +573493,7 @@
     "birth_state": null,
     "college": "TCU",
     "competitions": [],
-    "depth_chart_order": 5,
+    "depth_chart_order": 6,
     "depth_chart_position": "RWR",
     "espn_id": 4241802,
     "fantasy_data_id": 21686,
@@ -574218,7 +574124,7 @@
       "injury_override_regular_2024_13": "IR",
       "rookie_year": "2020"
     },
-    "news_updated": 1798438808453,
+    "news_updated": 1798472146357,
     "number": 17,
     "oddsjam_id": "7DF78280F623",
     "opta_id": null,
@@ -578084,7 +577990,6 @@
     "metadata": {
       "channel_id": "1113708761911947264",
       "genius_id": "1009873",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2020"
     },
     "news_updated": 1795393210843,
@@ -579593,7 +579498,6 @@
     "metadata": {
       "channel_id": "1113708706945593344",
       "genius_id": "1021181",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2020"
     },
     "news_updated": 1788110757564,
@@ -581693,7 +581597,6 @@
     "metadata": {
       "channel_id": "1113708735169064960",
       "genius_id": "1005727",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2020"
     },
     "news_updated": 1798217438599,
@@ -583551,7 +583454,7 @@
     "first_name": "Myles",
     "full_name": "Myles Bryant",
     "gsis_id": null,
-    "hashtag": "#mylesbryant-NFL-FA-27",
+    "hashtag": "#mylesbryant-NFL-SEA-27",
     "height": "69",
     "high_school": "Loyola (CA)",
     "injury_body_part": null,
@@ -583586,7 +583489,7 @@
     "stats_id": null,
     "status": "Active",
     "swish_id": 924122,
-    "team": null,
+    "team": "SEA",
     "team_abbr": null,
     "team_changed_at": null,
     "weight": "185",
@@ -584346,7 +584249,6 @@
     "metadata": {
       "channel_id": "1113708750683795456",
       "genius_id": "1009647",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2020"
     },
     "news_updated": 1792041912972,
@@ -587455,7 +587357,7 @@
       "injury_return_date": "2027-01-03",
       "rookie_year": "2020"
     },
-    "news_updated": 1798409705497,
+    "news_updated": 1798488629986,
     "number": 68,
     "oddsjam_id": "7A479F22F7B8",
     "opta_id": null,
@@ -590430,7 +590332,7 @@
     "first_name": "Jauan",
     "full_name": "Jauan Jennings",
     "gsis_id": null,
-    "hashtag": "#jauanjennings-NFL-FA-14",
+    "hashtag": "#jauanjennings-NFL-WAS-14",
     "height": "75",
     "high_school": "Blackman (TN)",
     "injury_body_part": null,
@@ -590445,7 +590347,7 @@
       "injury_override_regular_2025_3": "Out",
       "rookie_year": "2020"
     },
-    "news_updated": 1796162153156,
+    "news_updated": 1798482029444,
     "number": 14,
     "oddsjam_id": "64B0A9A1BFDC",
     "opta_id": null,
@@ -590466,7 +590368,7 @@
     "stats_id": null,
     "status": "Active",
     "swish_id": 867009,
-    "team": null,
+    "team": "WAS",
     "team_abbr": null,
     "team_changed_at": null,
     "weight": "212",
@@ -592149,7 +592051,7 @@
     "birth_state": null,
     "college": "Georgia",
     "competitions": [],
-    "depth_chart_order": 3,
+    "depth_chart_order": 2,
     "depth_chart_position": "TE",
     "espn_id": 4035020,
     "fantasy_data_id": 22119,
@@ -604863,8 +604765,8 @@
     "birth_state": null,
     "college": "UCLA",
     "competitions": [],
-    "depth_chart_order": 2,
-    "depth_chart_position": "MLB",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": 4035817,
     "fantasy_data_id": 22266,
     "fantasy_positions": [
@@ -621698,7 +621600,7 @@
       "genius_id": "1072633",
       "rookie_year": "2021"
     },
-    "news_updated": 1798437008975,
+    "news_updated": 1798472746522,
     "number": 16,
     "oddsjam_id": "29F2D38EB99F",
     "opta_id": null,
@@ -623206,7 +623108,7 @@
       "injury_return_date": "2026-12-28",
       "rookie_year": "2021"
     },
-    "news_updated": 1798389304993,
+    "news_updated": 1798484729620,
     "number": 14,
     "oddsjam_id": "D8CD5325EF95",
     "opta_id": null,
@@ -624524,10 +624426,10 @@
     "metadata": {
       "channel_id": "1113708718920331264",
       "genius_id": "1085741",
-      "injury_return_date": "2027-01-03",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2021"
     },
-    "news_updated": 1797970546705,
+    "news_updated": 1798476646806,
     "number": 1,
     "oddsjam_id": "CB96A0691E08",
     "opta_id": null,
@@ -624803,7 +624705,7 @@
     "birth_state": null,
     "college": "Minnesota",
     "competitions": [],
-    "depth_chart_order": 6,
+    "depth_chart_order": 7,
     "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 22623,
@@ -625485,7 +625387,6 @@
     "metadata": {
       "channel_id": "1113708777254711296",
       "genius_id": "1007146",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2021"
     },
     "news_updated": 1798230038776,
@@ -625792,7 +625693,7 @@
       "genius_id": "1073610",
       "rookie_year": "2021"
     },
-    "news_updated": 1798435507985,
+    "news_updated": 1798473946538,
     "number": 33,
     "oddsjam_id": "98ABA7982917",
     "opta_id": null,
@@ -626133,7 +626034,7 @@
     "birth_state": null,
     "college": "Oklahoma State",
     "competitions": [],
-    "depth_chart_order": 5,
+    "depth_chart_order": 4,
     "depth_chart_position": "RWR",
     "espn_id": null,
     "fantasy_data_id": 22604,
@@ -626517,7 +626418,7 @@
       "injury_return_date": "2027-01-03",
       "rookie_year": "2021"
     },
-    "news_updated": 1798306545415,
+    "news_updated": 1798482031019,
     "number": 88,
     "oddsjam_id": "81427E8B8D7A",
     "opta_id": null,
@@ -630019,8 +629920,8 @@
     "birth_state": null,
     "college": "Georgia",
     "competitions": [],
-    "depth_chart_order": 3,
-    "depth_chart_position": "RDE",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 22870,
     "fantasy_positions": [
@@ -632785,7 +632686,7 @@
       "genius_id": "1079181",
       "rookie_year": "2021"
     },
-    "news_updated": 1798428308621,
+    "news_updated": 1798483529870,
     "number": 82,
     "oddsjam_id": "C2C604CCB3D4",
     "opta_id": null,
@@ -636982,7 +636883,7 @@
     "birth_state": null,
     "college": "Notre Dame",
     "competitions": [],
-    "depth_chart_order": 8,
+    "depth_chart_order": 6,
     "depth_chart_position": "RWR",
     "espn_id": null,
     "fantasy_data_id": 22590,
@@ -641501,8 +641402,8 @@
     "birth_state": null,
     "college": "Washington",
     "competitions": [],
-    "depth_chart_order": 2,
-    "depth_chart_position": "RCB",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 22783,
     "fantasy_positions": [
@@ -641766,7 +641667,7 @@
       "genius_id": "1014058",
       "rookie_year": "2021"
     },
-    "news_updated": 1797985848836,
+    "news_updated": 1798467045697,
     "number": 83,
     "oddsjam_id": "DE86A90D0B9A",
     "opta_id": null,
@@ -644753,15 +644654,16 @@
     "hashtag": "#jordanmeredith-NFL-NYJ-67",
     "height": "74",
     "high_school": "Bowling Green (KY)",
-    "injury_body_part": "Knee",
+    "injury_body_part": "Undisclosed",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Questionable",
+    "injury_status": "IR",
     "kalshi_id": "eedc2aa7-61d9-49ad-bd42-3bdbca93df8a",
     "last_name": "Meredith",
     "metadata": {
       "channel_id": "1113708768140488705",
       "genius_id": "1021366",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2021"
     },
     "news_updated": 1798403406584,
@@ -645242,7 +645144,6 @@
     "metadata": {
       "channel_id": "1113708682006261760",
       "genius_id": "1012738",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2021"
     },
     "news_updated": 1770531904218,
@@ -647967,7 +647868,7 @@
       "injury_return_date": "2027-01-03",
       "rookie_year": "2021"
     },
-    "news_updated": 1798403704611,
+    "news_updated": 1798482031007,
     "number": 53,
     "oddsjam_id": "D90D91FB996B",
     "opta_id": null,
@@ -653374,7 +653275,6 @@
     "metadata": {
       "channel_id": "1113708759298895872",
       "genius_id": "1007138",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2021"
     },
     "news_updated": 1798316746536,
@@ -660624,7 +660524,7 @@
       "injury_return_date": "2027-01-03",
       "rookie_year": "2022"
     },
-    "news_updated": 1798232438713,
+    "news_updated": 1798484129603,
     "number": 5,
     "oddsjam_id": "F0721E946355",
     "opta_id": null,
@@ -661503,7 +661403,7 @@
     "birth_state": null,
     "college": "Kentucky",
     "competitions": [],
-    "depth_chart_order": 6,
+    "depth_chart_order": 7,
     "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 23170,
@@ -662252,7 +662152,7 @@
       "genius_id": "1343382",
       "rookie_year": "2022"
     },
-    "news_updated": 1798435507189,
+    "news_updated": 1798473046079,
     "number": 3,
     "oddsjam_id": "FB08B18652D1",
     "opta_id": null,
@@ -662351,8 +662251,8 @@
     "birth_state": null,
     "college": "Georgia",
     "competitions": [],
-    "depth_chart_order": 5,
-    "depth_chart_position": "RB",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 22539,
     "fantasy_positions": [
@@ -663222,7 +663122,7 @@
       "genius_id": "1343381",
       "rookie_year": "2022"
     },
-    "news_updated": 1798423806442,
+    "news_updated": 1798468846164,
     "number": 9,
     "oddsjam_id": "59696B50F9E5",
     "opta_id": null,
@@ -663403,7 +663303,7 @@
       "genius_id": "1014956",
       "rookie_year": "2022"
     },
-    "news_updated": 1798410005385,
+    "news_updated": 1798474544969,
     "number": 15,
     "oddsjam_id": "0C67949114D1",
     "opta_id": null,
@@ -663871,18 +663771,19 @@
     "hashtag": "#malikwillis-NFL-MIA-2",
     "height": "73",
     "high_school": "Roswell (GA)",
-    "injury_body_part": null,
+    "injury_body_part": "Groin",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "83bb2293-a7ad-4092-8a18-601cd3994099",
     "last_name": "Willis",
     "metadata": {
       "channel_id": "1113708831713554433",
       "genius_id": "1015283",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2022"
     },
-    "news_updated": 1798440908997,
+    "news_updated": 1798480547102,
     "number": 2,
     "oddsjam_id": "BB802A531515",
     "opta_id": null,
@@ -664484,7 +664385,7 @@
       "genius_id": "1080483",
       "rookie_year": "2022"
     },
-    "news_updated": 1795454717089,
+    "news_updated": 1798476946646,
     "number": 84,
     "oddsjam_id": "76F1ADA9FF3C",
     "opta_id": null,
@@ -664906,7 +664807,6 @@
     "metadata": {
       "channel_id": "1113708719662723072",
       "genius_id": "1013949",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2022"
     },
     "news_updated": 1793049611079,
@@ -665333,7 +665233,7 @@
       "injury_override_regular_2025_9": "Out",
       "rookie_year": "2022"
     },
-    "news_updated": 1798422005785,
+    "news_updated": 1798466445424,
     "number": 13,
     "oddsjam_id": "337418C8A92F",
     "opta_id": null,
@@ -666968,7 +666868,7 @@
       "genius_id": "1357162",
       "rookie_year": "2022"
     },
-    "news_updated": 1798416305971,
+    "news_updated": 1798478747209,
     "number": 32,
     "oddsjam_id": "A190E422A5D4",
     "opta_id": null,
@@ -667429,7 +667329,7 @@
     "birth_state": null,
     "college": "Nevada",
     "competitions": [],
-    "depth_chart_order": 4,
+    "depth_chart_order": 3,
     "depth_chart_position": "TE",
     "espn_id": null,
     "fantasy_data_id": 22515,
@@ -667752,7 +667652,6 @@
     "metadata": {
       "channel_id": "1113708776470376448",
       "genius_id": "1013665",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2022"
     },
     "news_updated": 1786056059392,
@@ -668276,7 +668175,7 @@
     "birth_state": null,
     "college": "Oregon State",
     "competitions": [],
-    "depth_chart_order": 5,
+    "depth_chart_order": 4,
     "depth_chart_position": "TE",
     "espn_id": null,
     "fantasy_data_id": 23355,
@@ -668519,7 +668418,7 @@
     "birth_state": null,
     "college": "North Carolina",
     "competitions": [],
-    "depth_chart_order": 4,
+    "depth_chart_order": 5,
     "depth_chart_position": "RB",
     "espn_id": null,
     "fantasy_data_id": 21852,
@@ -671498,7 +671397,7 @@
       "injury_return_date": "2027-01-03",
       "rookie_year": "2022"
     },
-    "news_updated": 1798151131230,
+    "news_updated": 1798482931032,
     "number": 29,
     "oddsjam_id": "75C1238D810C",
     "opta_id": null,
@@ -672163,7 +672062,6 @@
     "metadata": {
       "channel_id": "1113708869613285376",
       "genius_id": "1080643",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2022"
     },
     "news_updated": 1797357058243,
@@ -672228,7 +672126,7 @@
       "injury_return_date": "2026-12-31",
       "rookie_year": "2022"
     },
-    "news_updated": 1798331747959,
+    "news_updated": 1798483230791,
     "number": 23,
     "oddsjam_id": "89890550F3E6",
     "opta_id": null,
@@ -676019,7 +675917,7 @@
     "birth_state": null,
     "college": "Minnesota",
     "competitions": [],
-    "depth_chart_order": 4,
+    "depth_chart_order": 3,
     "depth_chart_position": "NT",
     "espn_id": null,
     "fantasy_data_id": 23394,
@@ -677228,7 +677126,7 @@
     "birth_state": null,
     "college": "Houston",
     "competitions": [],
-    "depth_chart_order": 3,
+    "depth_chart_order": 2,
     "depth_chart_position": "LDE",
     "espn_id": null,
     "fantasy_data_id": 23383,
@@ -677779,8 +677677,8 @@
     "birth_state": null,
     "college": "Ole Miss",
     "competitions": [],
-    "depth_chart_order": 3,
-    "depth_chart_position": "LILB",
+    "depth_chart_order": 2,
+    "depth_chart_position": "RILB",
     "espn_id": null,
     "fantasy_data_id": 23536,
     "fantasy_positions": [
@@ -678207,7 +678105,7 @@
     "birth_state": null,
     "college": "UCF",
     "competitions": [],
-    "depth_chart_order": 2,
+    "depth_chart_order": 1,
     "depth_chart_position": "LDT",
     "espn_id": null,
     "fantasy_data_id": 23577,
@@ -678591,7 +678489,6 @@
     "metadata": {
       "channel_id": "1113708715409698816",
       "genius_id": "1075246",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2022"
     },
     "news_updated": 1795054856559,
@@ -679302,8 +679199,8 @@
     "birth_state": null,
     "college": "Miami (OH)",
     "competitions": [],
-    "depth_chart_order": 2,
-    "depth_chart_position": "LDE",
+    "depth_chart_order": null,
+    "depth_chart_position": "DL",
     "espn_id": null,
     "fantasy_data_id": 23385,
     "fantasy_positions": [
@@ -683278,19 +683175,19 @@
     "hashtag": "#tylerlinderbaum-NFL-LV-65",
     "height": "74",
     "high_school": "Solon (IA)",
-    "injury_body_part": "Elbow",
-    "injury_notes": null,
+    "injury_body_part": "Biceps",
+    "injury_notes": "Surgery",
     "injury_start_date": null,
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "kalshi_id": "b56617af-4f26-4c00-b963-a1d26b4a9c05",
     "last_name": "Linderbaum",
     "metadata": {
       "channel_id": "1113708871056125952",
       "genius_id": "1078455",
-      "injury_return_date": "2027-01-03",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
-    "news_updated": 1798413005977,
+    "news_updated": 1798489230096,
     "number": 65,
     "oddsjam_id": "967E1AC787A9",
     "opta_id": null,
@@ -688176,7 +688073,7 @@
     "birth_state": null,
     "college": "South Carolina",
     "competitions": [],
-    "depth_chart_order": 4,
+    "depth_chart_order": 3,
     "depth_chart_position": "TE",
     "espn_id": null,
     "fantasy_data_id": 23621,
@@ -691167,8 +691064,8 @@
     "birth_state": null,
     "college": "Fresno State",
     "competitions": [],
-    "depth_chart_order": 4,
-    "depth_chart_position": "ROLB",
+    "depth_chart_order": null,
+    "depth_chart_position": null,
     "espn_id": null,
     "fantasy_data_id": 23776,
     "fantasy_positions": [
@@ -713501,7 +713398,7 @@
       "genius_id": "1017014",
       "rookie_year": "2022"
     },
-    "news_updated": 1797994205435,
+    "news_updated": 1798477546650,
     "number": 9,
     "oddsjam_id": "35532C2D7F92",
     "opta_id": null,
@@ -716819,7 +716716,7 @@
     "birth_state": null,
     "college": "Northwestern",
     "competitions": [],
-    "depth_chart_order": 4,
+    "depth_chart_order": 6,
     "depth_chart_position": "RB",
     "espn_id": null,
     "fantasy_data_id": 24204,
@@ -716841,7 +716738,6 @@
     "metadata": {
       "channel_id": "1113708775748956160",
       "genius_id": "1399237",
-      "injury_return_date": "2027-01-03",
       "rookie_year": "2023"
     },
     "news_updated": 1798390202962,
@@ -717087,7 +716983,7 @@
       "injury_return_date": "2026-12-31",
       "rookie_year": "2023"
     },
-    "news_updated": 1798383902730,
+    "news_updated": 1798483230777,
     "number": 30,
     "oddsjam_id": "584E3945E8BF",
     "opta_id": null,
@@ -717148,7 +717044,7 @@
       "genius_id": "1399020",
       "rookie_year": "2023"
     },
-    "news_updated": 1798255542275,
+    "news_updated": 1798468544501,
     "number": 8,
     "oddsjam_id": "89BECF1D28D6",
     "opta_id": null,
@@ -717185,7 +717081,7 @@
     "birth_state": null,
     "college": "Texas A&M",
     "competitions": [],
-    "depth_chart_order": 6,
+    "depth_chart_order": 5,
     "depth_chart_position": "RB",
     "espn_id": null,
     "fantasy_data_id": 24179,
@@ -717393,7 +717289,7 @@
       "genius_id": "1398559",
       "rookie_year": "2023"
     },
-    "news_updated": 1798340750228,
+    "news_updated": 1798489831557,
     "number": 5,
     "oddsjam_id": "FD2C905B710A",
     "opta_id": null,
@@ -719242,7 +719138,7 @@
       "genius_id": "1398985",
       "rookie_year": "2023"
     },
-    "news_updated": 1798434607793,
+    "news_updated": 1798471246443,
     "number": 85,
     "oddsjam_id": "B67FA2B2755D",
     "opta_id": null,
@@ -719671,7 +719567,7 @@
       "genius_id": "1399246",
       "rookie_year": "2023"
     },
-    "news_updated": 1798437008976,
+    "news_updated": 1798472146331,
     "number": 11,
     "oddsjam_id": "6C394246A6D8",
     "opta_id": null,
@@ -720636,7 +720532,7 @@
       "genius_id": "1399008",
       "rookie_year": "2023"
     },
-    "news_updated": 1798426806429,
+    "news_updated": 1798468245989,
     "number": 12,
     "oddsjam_id": "ABFB4947D508",
     "opta_id": null,
@@ -721100,7 +720996,7 @@
     "birth_state": null,
     "college": "Tulane",
     "competitions": [],
-    "depth_chart_order": 5,
+    "depth_chart_order": 6,
     "depth_chart_position": "RB",
     "espn_id": null,
     "fantasy_data_id": 24123,
@@ -721188,7 +721084,7 @@
       "injury_return_date": "2027-01-03",
       "rookie_year": "2023"
     },
-    "news_updated": 1798232438706,
+    "news_updated": 1798483229499,
     "number": 7,
     "oddsjam_id": "61B0E77E8EAA",
     "opta_id": null,
@@ -723006,7 +722902,7 @@
       "injury_return_date": "2027-01-03",
       "rookie_year": "2023"
     },
-    "news_updated": 1798147831956,
+    "news_updated": 1798485029827,
     "number": 26,
     "oddsjam_id": "DD41FF156D28",
     "opta_id": null,
