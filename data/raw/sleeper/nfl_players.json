@@ -13439,13 +13439,13 @@
     "injury_body_part": "Ankle",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "kalshi_id": "681f4b15-f1e2-44c9-b0f0-5ea2489a78da",
     "last_name": "Gaines II",
     "metadata": {
       "channel_id": "1113708849065390081",
       "genius_id": "1079065",
-      "injury_return_date": "2027-01-03",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2023"
     },
     "news_updated": 1798396503853,
@@ -29270,7 +29270,7 @@
       "genius_id": "1092981",
       "rookie_year": "2023"
     },
-    "news_updated": 1798392303376,
+    "news_updated": 1798492230527,
     "number": 26,
     "oddsjam_id": "9436F5587D12",
     "opta_id": null,
@@ -51445,7 +51445,7 @@
       "genius_id": "1021380",
       "rookie_year": "2023"
     },
-    "news_updated": 1788310524623,
+    "news_updated": 1798493730671,
     "number": 9,
     "oddsjam_id": "300EEED4D183",
     "opta_id": null,
@@ -117817,7 +117817,7 @@
       "rookie_year": "2025",
       "source_id": "6b7dffef-8f47-481d-af06-6f723473df5c"
     },
-    "news_updated": 1798429808365,
+    "news_updated": 1798491330313,
     "number": 18,
     "oddsjam_id": "CEE0FA479B1E8D00",
     "opta_id": null,
@@ -169048,7 +169048,7 @@
       "rookie_year": "2026",
       "source_id": "970f7241-ce14-4d28-80ea-392675e4a14a"
     },
-    "news_updated": 1798438209366,
+    "news_updated": 1798494330724,
     "number": 19,
     "oddsjam_id": null,
     "opta_id": null,
@@ -170649,7 +170649,7 @@
       "rookie_year": "2026",
       "source_id": "4ea9b240-8e98-11ec-8d02-85ead82574a9"
     },
-    "news_updated": 1798440909296,
+    "news_updated": 1798492530366,
     "number": 7,
     "oddsjam_id": null,
     "opta_id": null,
@@ -178782,7 +178782,7 @@
       "rookie_year": "2026",
       "source_id": "5006311b-02c5-4c70-8126-fe099ed5d977"
     },
-    "news_updated": 1798465245553,
+    "news_updated": 1798492830342,
     "number": 26,
     "oddsjam_id": null,
     "opta_id": null,
@@ -233388,15 +233388,16 @@
     "hashtag": "#johnjenkins-NFL-BAL-94",
     "height": "75",
     "high_school": "Maloney (CT)",
-    "injury_body_part": "Coach's Decision",
+    "injury_body_part": "Undisclosed",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": "IR",
     "kalshi_id": "5e660bb8-6174-4bb1-8d88-190e07aa8673",
     "last_name": "Jenkins",
     "metadata": {
       "channel_id": "1113708769864347648",
       "genius_id": "757911",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2013"
     },
     "news_updated": 1785828615613,
@@ -464514,7 +464515,7 @@
       "genius_id": "1010526",
       "rookie_year": "2018"
     },
-    "news_updated": 1797912301745,
+    "news_updated": 1798494330726,
     "number": 80,
     "oddsjam_id": "F0C4936321E6",
     "opta_id": null,
@@ -578042,15 +578043,16 @@
     "hashtag": "#colbyparkinson-NFL-LAR-84",
     "height": "79",
     "high_school": "Oaks Christian (CA)",
-    "injury_body_part": null,
+    "injury_body_part": "Hip",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "feb56419-2cc2-4f3a-92cf-611386c938f5",
     "last_name": "Parkinson",
     "metadata": {
       "channel_id": "1113708701862096896",
       "genius_id": "1003426",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2020"
     },
     "news_updated": 1798302946539,
@@ -623108,7 +623110,7 @@
       "injury_return_date": "2026-12-28",
       "rookie_year": "2021"
     },
-    "news_updated": 1798484729620,
+    "news_updated": 1798494030516,
     "number": 14,
     "oddsjam_id": "D8CD5325EF95",
     "opta_id": null,
@@ -628282,13 +628284,13 @@
     "injury_body_part": "Back",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "IR",
+    "injury_status": "Questionable",
     "kalshi_id": "7491fa64-7683-46ab-9bab-dc2d0bdc9466",
     "last_name": "Turner",
     "metadata": {
       "channel_id": "1113708685525282817",
       "genius_id": "1011165",
-      "injury_return_date": "2027-02-15",
+      "injury_return_date": "2027-01-03",
       "rookie_year": "2021"
     },
     "news_updated": 1787876455103,
@@ -649293,7 +649295,7 @@
       "genius_id": "1290158",
       "rookie_year": "2021"
     },
-    "news_updated": 1786145423956,
+    "news_updated": 1798492830869,
     "number": 39,
     "oddsjam_id": "559E1CB1A949",
     "opta_id": null,
@@ -717407,7 +717409,7 @@
       "genius_id": "1399248",
       "rookie_year": "2023"
     },
-    "news_updated": 1798255542262,
+    "news_updated": 1798493730487,
     "number": 16,
     "oddsjam_id": "EA1A329780B4",
     "opta_id": null,
