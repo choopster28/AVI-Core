@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 990097041671892992
 - Division: 4
 - Waiver position: 9
-- Last updated from Sleeper exports: 2026-12-28
+- Last updated from Sleeper exports: 2026-12-29
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 459.5
-- championship_lineup_c_avi_avg: 57.44
-- offensive_roster_c_avi_sum: 607.6
-- offensive_roster_c_avi_avg: 40.51
-- offensive_roster_d_avi_sum: 1033.7
-- offensive_roster_d_avi_avg: 68.91
+- championship_lineup_c_avi_sum: 459.6
+- championship_lineup_c_avi_avg: 57.45
+- offensive_roster_c_avi_sum: 606.2
+- offensive_roster_c_avi_avg: 40.41
+- offensive_roster_d_avi_sum: 1033.5
+- offensive_roster_d_avi_avg: 68.90
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -37,7 +37,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: Jameson Williams | C-AVI: 75.1 | D-AVI: 86.2
 - TE: Tommy Tremble | C-AVI: 47.6 | D-AVI: 61.3
 - FLEX: Emeka Egbuka | C-AVI: 52.3 | D-AVI: 84.1
-- FLEX: Braelon Allen | C-AVI: 45.4 | D-AVI: 70.2
+- FLEX: Braelon Allen | C-AVI: 45.5 | D-AVI: 70.2
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -121,7 +121,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 22.0
-- Championship AVI (C-AVI, 0-100): 45.4
+- Championship AVI (C-AVI, 0-100): 45.5
 - Dynasty AVI (D-AVI, 0-100): 70.2
 - Projected PPR points: 52.2
 - Category: offense
@@ -172,8 +172,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 31.0
-- Championship AVI (C-AVI, 0-100): 18.7
-- Dynasty AVI (D-AVI, 0-100): 49.6
+- Championship AVI (C-AVI, 0-100): 17.2
+- Dynasty AVI (D-AVI, 0-100): 49.4
 - Projected PPR points: 69.8
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

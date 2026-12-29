@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 308805697879937024
 - Division: 2
 - Waiver position: 14
-- Last updated from Sleeper exports: 2026-12-28
+- Last updated from Sleeper exports: 2026-12-29
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -23,8 +23,8 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Raw Team Score Inputs, Not Static Rankings
 - championship_lineup_c_avi_sum: 604.8
 - championship_lineup_c_avi_avg: 75.60
-- offensive_roster_c_avi_sum: 719.2
-- offensive_roster_c_avi_avg: 44.95
+- offensive_roster_c_avi_sum: 719.1
+- offensive_roster_c_avi_avg: 44.94
 - offensive_roster_d_avi_sum: 1100.6
 - offensive_roster_d_avi_avg: 68.79
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
@@ -70,7 +70,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 26.0
-- Championship AVI (C-AVI, 0-100): 19.0
+- Championship AVI (C-AVI, 0-100): 18.9
 - Dynasty AVI (D-AVI, 0-100): 45.2
 - Projected PPR points: 12.7
 - Category: offense
@@ -171,7 +171,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - NFL team: HOU
 - Active: True
 - Status: Active
-- Age: 25.0
+- Age: 26.0
 - Championship AVI (C-AVI, 0-100): 21.1
 - Dynasty AVI (D-AVI, 0-100): 62.5
 - Projected PPR points: 83.8

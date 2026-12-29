@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 736994691492519936
 - Division: 4
 - Waiver position: 4
-- Last updated from Sleeper exports: 2026-12-28
+- Last updated from Sleeper exports: 2026-12-29
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,19 +21,19 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 1
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 594.9
-- championship_lineup_c_avi_avg: 74.36
-- offensive_roster_c_avi_sum: 679.8
-- offensive_roster_c_avi_avg: 52.29
-- offensive_roster_d_avi_sum: 913.7
-- offensive_roster_d_avi_avg: 70.28
+- championship_lineup_c_avi_sum: 596.4
+- championship_lineup_c_avi_avg: 74.55
+- offensive_roster_c_avi_sum: 681.3
+- offensive_roster_c_avi_avg: 52.41
+- offensive_roster_d_avi_sum: 914.0
+- offensive_roster_d_avi_avg: 70.31
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Brock Purdy | C-AVI: 82.6 | D-AVI: 87.2
 - RB: D'Andre Swift | C-AVI: 79.8 | D-AVI: 85.9
 - RB: Tony Pollard | C-AVI: 75.6 | D-AVI: 78.5
-- WR: Amon-Ra St. Brown | C-AVI: 92.4 | D-AVI: 97.3
+- WR: Amon-Ra St. Brown | C-AVI: 93.9 | D-AVI: 97.6
 - WR: Tee Higgins | C-AVI: 88.5 | D-AVI: 92.2
 - TE: Dallas Goedert | C-AVI: 48.1 | D-AVI: 74.1
 - FLEX: Justin Jefferson | C-AVI: 86.6 | D-AVI: 95.3
@@ -155,8 +155,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 27.0
-- Championship AVI (C-AVI, 0-100): 92.4
-- Dynasty AVI (D-AVI, 0-100): 97.3
+- Championship AVI (C-AVI, 0-100): 93.9
+- Dynasty AVI (D-AVI, 0-100): 97.6
 - Projected PPR points: 280.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 1178861684281753600
 - Division: 2
 - Waiver position: 3
-- Last updated from Sleeper exports: 2026-12-28
+- Last updated from Sleeper exports: 2026-12-29
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,10 +21,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 312.0
-- championship_lineup_c_avi_avg: 39.00
-- offensive_roster_c_avi_sum: 444.3
-- offensive_roster_c_avi_avg: 27.77
+- championship_lineup_c_avi_sum: 311.9
+- championship_lineup_c_avi_avg: 38.99
+- offensive_roster_c_avi_sum: 444.2
+- offensive_roster_c_avi_avg: 27.76
 - offensive_roster_d_avi_sum: 1055.3
 - offensive_roster_d_avi_avg: 65.96
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
@@ -36,7 +36,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: Adonai Mitchell | C-AVI: 36.6 | D-AVI: 68.4
 - WR: Omar Cooper Jr. | C-AVI: 26.2 | D-AVI: 72.6
 - TE: Colston Loveland | C-AVI: 49.8 | D-AVI: 84.7
-- FLEX: Quentin Johnston | C-AVI: 25.8 | D-AVI: 67.7
+- FLEX: Quentin Johnston | C-AVI: 25.7 | D-AVI: 67.7
 - FLEX: Denzel Boston | C-AVI: 25.1 | D-AVI: 75.8
 
 ## Current Roster — All Player Cards
@@ -155,7 +155,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 25.0
-- Championship AVI (C-AVI, 0-100): 25.8
+- Championship AVI (C-AVI, 0-100): 25.7
 - Dynasty AVI (D-AVI, 0-100): 67.7
 - Projected PPR points: 163.9
 - Category: offense

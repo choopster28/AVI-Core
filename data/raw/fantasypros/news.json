@@ -1,7 +1,205 @@
 {
-  "count": 25,
+  "count": 24,
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-28 22:47:47",
+      "created_formated": "Mon, Dec 28th 10:47pm UTC",
+      "desc": "Malik Willis (groin/core) is set to undergo surgery to repair a core injury and is out for the remainder of the 2026 season.",
+      "id": 629772,
+      "impact": "Willis was reportedly under evaluation as to whether or not he would finish out the season given his need for surgery at some point. With the Dolphins having lost to the Chargers and essentially securing them the No.1 overall pick, putting Willis on IR made the most sense for the team, helping further ensure their draft status.",
+      "link": "https://www.fantasypros.com/nfl/news/629772/malik-willis-groincore-out-remainder-2026.php",
+      "player_id": 23499,
+      "sport_id": "NFL",
+      "team_id": "MIA",
+      "title": "Malik Willis (groin/core) out for the remainder of 2026 "
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-29 03:10:51",
+      "created_formated": "Tue, Dec 29th 3:10am UTC",
+      "desc": "Brock Bowers caught all nine of his targets for 99 yards in the Raiders' 16-10 win over the Titans on Sunday. He also ran once for one yard.",
+      "id": 629855,
+      "impact": "Bowers had a big game against the Titans, leading the Raiders in receptions, targets, and yards. He now has six games with 90+ receiving yards this season out of eleven games played and is a top-tier TE1 in Week 17 against the Cardinals in a matchup between two top TE options: Bowers and Trey McBride.",
+      "link": "https://www.fantasypros.com/nfl/news/629855/brock-bowers-corrals-nine-passes-win-over-titansq.php",
+      "player_id": 22955,
+      "sport_id": "NFL",
+      "team_id": "LV",
+      "title": "Brock Bowers corrals nine passes in win over Titansq"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-29 03:23:32",
+      "created_formated": "Tue, Dec 29th 3:23am UTC",
+      "desc": "The Las Vegas Raiders D/ST racked up four sacks, a pick, and a fumble recovery in the team's 16-10 win over the Titans on Sunday.",
+      "id": 629860,
+      "impact": "The Raiders' defense played very well in this game against a Titans team that sorely missed the playmaking of Carnell Tate. They should have another decent matchup against the Cardinals next week if you are looking for a defense to stream.",
+      "link": "https://www.fantasypros.com/nfl/news/629860/las-vegas-raiders-dst-put-up-four-sacks-win.php",
+      "player_id": 8220,
+      "sport_id": "NFL",
+      "team_id": "LV",
+      "title": "Las Vegas Raiders D/ST put up four sacks in win"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-29 03:21:17",
+      "created_formated": "Tue, Dec 29th 3:21am UTC",
+      "desc": "Matt Gay hit three of four field goal attempts and his only PAT in the Raiders' 16-10 win over the Titans on Sunday.",
+      "id": 629859,
+      "impact": "Gay has now gone for 10+ kicking points in his last four games, though the unfortunate side effect is that the offense is stalling and not scoring touchdowns. Still, for those with Gay in their lineup, his recent run right in the home stretch and in the fantasy playoffs is a blessing.",
+      "link": "https://www.fantasypros.com/nfl/news/629859/matt-gay-goes-10-kicking-points-win.php",
+      "player_id": 18545,
+      "sport_id": "NFL",
+      "team_id": "LV",
+      "title": "Matt Gay goes for 10 kicking points in win"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-29 03:18:06",
+      "created_formated": "Tue, Dec 29th 3:18am UTC",
+      "desc": "Ian Thomas caught all eight of his targets for 65 yards in the Raiders' 16-10 win over the Titans on Sunday.",
+      "id": 629858,
+      "impact": "Thomas had a grand total of nine receptions this season before this game, where he exploded onto the scene. He unfortunately left the game early with an injury, but his mark had been made. He's not worth taking a look at in fantasy given how much of an outlier this performance is.",
+      "link": "https://www.fantasypros.com/nfl/news/629858/ian-thomas-catches-season-high-eight-passes-win.php",
+      "player_id": 17387,
+      "sport_id": "NFL",
+      "team_id": "LV",
+      "title": "Ian Thomas catches season-high eight passes in win"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-29 03:15:03",
+      "created_formated": "Tue, Dec 29th 3:15am UTC",
+      "desc": "Mike Washington Jr. ran seven times for 28 yards in the Raiders' 16-10 win over the Titans on Sunday. He also caught his only target for -1 yard.",
+      "id": 629857,
+      "impact": "Washington had a nice 16-yard gain in the first half but did little else besides it. He remains a handcuff for Ashton Jeanty, with limited upside while Jeanty is healthy.",
+      "link": "https://www.fantasypros.com/nfl/news/629857/mike-washington-jr-runs-28-yards-win.php",
+      "player_id": 28108,
+      "sport_id": "NFL",
+      "team_id": "LV",
+      "title": "Mike Washington Jr. runs for 28 yards in win"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-29 03:13:19",
+      "created_formated": "Tue, Dec 29th 3:13am UTC",
+      "desc": "Tre Tucker caught his only target for eight yards in the Raiders' 16-10 win over the Titans on Sunday.",
+      "id": 629856,
+      "impact": "Tucker was quiet in an easy matchup against the Titans, a bit surprising for the big-play receiver. He will look to bounce back against the Cardinals next week.",
+      "link": "https://www.fantasypros.com/nfl/news/629856/tre-tucker-catches-one-pass-win.php",
+      "player_id": 25337,
+      "sport_id": "NFL",
+      "team_id": "LV",
+      "title": "Tre Tucker catches one pass in win"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-29 03:06:59",
+      "created_formated": "Tue, Dec 29th 3:06am UTC",
+      "desc": "Ashton Jeanty ran 19 times for 101 yards and a touchdown in the Raiders' 16-10 win over the Titans on Sunday. He also caught six of seven targets for 56 yards.",
+      "id": 629854,
+      "impact": "Surprisingly, this was just Jeanty's second 100-yard rushing game of the season. The second year back has more receiving yards than rushing yards this season, and five receiving touchdowns compared to just two rushing scores. Even with his rushing yards depressed, he's still a valuable piece for fantasy right now because of his receiving work, and he's establishing himself as one of the premier pass-catching backs in the NFL.",
+      "link": "https://www.fantasypros.com/nfl/news/629854/ashton-jeanty-runs-101-yards-win-over-titans.php",
+      "player_id": 25989,
+      "sport_id": "NFL",
+      "team_id": "LV",
+      "title": "Ashton Jeanty runs for 101 yards in win over Titans"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-29 03:03:34",
+      "created_formated": "Tue, Dec 29th 3:03am UTC",
+      "desc": "Fernando Mendoza completed 29 of 35 passes for 241 yards in the Raiders' 16-10 win over the Titans on Sunday. He also ran six times for 16 yards.",
+      "id": 629853,
+      "impact": "Mendoza didn't have any passing touchdowns in this game, hurting his fantasy finish. But his yardage was respectable, and he completed nearly 83% of his passes, which is nothing to scoff at. He will go against Carson Beck (whom he last faced in the college national championship) and the Cardinals next week.",
+      "link": "https://www.fantasypros.com/nfl/news/629853/fernando-mendoza-has-decent-game-win-over-titans.php",
+      "player_id": 28013,
+      "sport_id": "NFL",
+      "team_id": "LV",
+      "title": "Fernando Mendoza has decent game in win over Titans"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-29 02:53:51",
+      "created_formated": "Tue, Dec 29th 2:53am UTC",
+      "desc": "The Tennessee Titans D/ST put up two sacks and a fumble recovery in the Titans' 16-10 loss to the Raiders on Sunday.",
+      "id": 629852,
+      "impact": "The Titans had one of their better performances of the season in this one, but it wasn't enough. The offense didn't do them any favors, failing to score on a Raiders defense that has given up 72 points in its previous two games. The defensive unit will try to do its best to contain the Steelers next week.",
+      "link": "https://www.fantasypros.com/nfl/news/629852/tennessee-titans-dst-hold-raiders-to-16-points-loss.php",
+      "player_id": 8300,
+      "sport_id": "NFL",
+      "team_id": "TEN",
+      "title": "Tennessee Titans D/ST hold Raiders to 16 points in loss"
+    },
+    {
+      "author": "Garrett Ball",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2026-12-29 02:49:10",
+      "created_formated": "Tue, Dec 29th 2:49am UTC",
+      "desc": "Joey Slye made his only field goal and PAT attempts on Sunday in the Titans' 16-10 loss to the Raiders on Sunday.",
+      "id": 629850,
+      "impact": "Slye saw his production cut in half after going 2-2 on field goals and 2-2 PATs against the Colts last week. He will hopefully have a bounce-back game next week against the Steelers.",
+      "link": "https://www.fantasypros.com/nfl/news/629850/joey-slye-quiet-loss-to-raiders.php",
+      "player_id": 19028,
+      "sport_id": "NFL",
+      "team_id": "TEN",
+      "title": "Joey Slye quiet in loss to Raiders"
+    },
     {
       "author": "Chris Schommer",
       "categories": [
@@ -9,16 +207,52 @@
         "News",
         "Injury"
       ],
-      "created": "2026-12-28 21:17:48",
-      "created_formated": "Mon, Dec 28th 9:17pm UTC",
-      "desc": "Amon-Ra St. Brown (ribs) will be a game-time decision for the Detroit Lions ahead of Monday night's matchup against the New York Giants.",
-      "id": 629759,
-      "impact": "St. Brown continues to push to take the field in Detroit's home finale Monday night despite exiting Week 15's win over the Minnesota Vikings with the rib injury, as the wideout would provide quarterback Jared Goff with his most reliable pass-catching option against the Giants Monday night.",
-      "link": "https://www.fantasypros.com/nfl/news/629759/amon-ra-st-brown-ribs-game-time-decision-monday.php",
+      "created": "2026-12-28 23:54:30",
+      "created_formated": "Mon, Dec 28th 11:54pm UTC",
+      "desc": "Isiah Pacheco (ankle) is inactive for Week 16 for the Detroit Lions against the New York Giants the team announced.",
+      "id": 629787,
+      "impact": "Pacheco will not suit up after carrying a questionable designation into Monday night, with Sione Vaki likely to slot in as RB2 behind superstar Jahmyr Gibbs in the Lions backfield against the Giants.",
+      "link": "https://www.fantasypros.com/nfl/news/629787/isiah-pacheco-ankle-inactive-week-16.php",
+      "player_id": 24333,
+      "sport_id": "NFL",
+      "team_id": "DET",
+      "title": "Isiah Pacheco (ankle) inactive for Week 16"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-28 23:51:41",
+      "created_formated": "Mon, Dec 28th 11:51pm UTC",
+      "desc": "Isaac TeSlaa is inactive for Week 16 for the Detroit Lions against the New York Giants according Nolan Bianchi.",
+      "id": 629784,
+      "impact": "TeSlaa will not suit up despite being fully healthy, with the recently added Cedrick Wilson likely to see snaps for head coach Dan Campbell against the Giants Monday night.",
+      "link": "https://www.fantasypros.com/nfl/news/629784/isaac-teslaa-inactive-week-16.php",
+      "player_id": 27446,
+      "sport_id": "NFL",
+      "team_id": "DET",
+      "title": "Isaac TeSlaa inactive for Week 16"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury",
+        "Breaking"
+      ],
+      "created": "2026-12-28 23:49:20",
+      "created_formated": "Mon, Dec 28th 11:49pm UTC",
+      "desc": "Amon-Ra St. Brown (ribs) is officially active for Week 16 for the Detroit Lions against the New York Giants according to Nolan Bianchi.",
+      "id": 629781,
+      "impact": "St. Brown is good to go after passing through pregame tests without any issues, boosting a Detroit passing attack that will look to take advantage of an injury-ravaged Giants secondary Monday night.",
+      "link": "https://www.fantasypros.com/nfl/news/629781/amon-ra-st-brown-ribs-active-week-16.php",
       "player_id": 19799,
       "sport_id": "NFL",
       "team_id": "DET",
-      "title": "Amon-Ra St. Brown (ribs) game-time decision Monday"
+      "title": "Amon-Ra St. Brown (ribs) active for Week 16"
     },
     {
       "author": "Chris Schommer",
@@ -197,257 +431,6 @@
       "sport_id": "NFL",
       "team_id": "BUF",
       "title": "Dalton Kincaid (hip) receives good news on injury"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-28 18:23:53",
-      "created_formated": "Mon, Dec 28th 6:23pm UTC",
-      "desc": "Bills coach Joe Brady said \"it was all good news\" about WR DJ Moore's knee injury.",
-      "id": 629717,
-      "impact": "Moore avoided the worst case scenario. He will be evaluated on a day-to-day basis. ",
-      "link": "https://www.fantasypros.com/nfl/news/629717/dj-moore-knee-receives-good-news-on-injury.php",
-      "player_id": 17265,
-      "sport_id": "NFL",
-      "team_id": "BUF",
-      "title": "DJ Moore (knee) receives good news on injury"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-28 18:22:34",
-      "created_formated": "Mon, Dec 28th 6:22pm UTC",
-      "desc": "Seahawks coach Mike Macdonald said the team is optimistic about Josh Jobe returning in Week 17 against the Panthers. ",
-      "id": 629716,
-      "impact": "Jobe did not play in Friday's game against the Rams. His status will need to be monitored in practice throughout the week. ",
-      "link": "https://www.fantasypros.com/nfl/news/629716/josh-jobe-knee-hopeful-to-return-week-17.php",
-      "player_id": 22720,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Josh Jobe (knee) hopeful to return in Week 17"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-28 18:21:25",
-      "created_formated": "Mon, Dec 28th 6:21pm UTC",
-      "desc": "Seahawks coach Mike Macdonald said the team is optimistic about RB Zach Charbonnet returning in Week 17 against the Panthers. ",
-      "id": 629715,
-      "impact": "Charbonnet remains in concussion protocol. He will need to be monitored in practice throughout the week. ",
-      "link": "https://www.fantasypros.com/nfl/news/629715/zach-charbonnet-concussion-hopeful-to-return-week-17.php",
-      "player_id": 23152,
-      "sport_id": "NFL",
-      "team_id": "SEA",
-      "title": "Zach Charbonnet (concussion) hopeful to return in Week 17"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-28 18:19:09",
-      "created_formated": "Mon, Dec 28th 6:19pm UTC",
-      "desc": "Rams CB Emmanuel Forbes Jr. dislocated his elbow in Friday's game against the Seahawks. ",
-      "id": 629713,
-      "impact": "Rams head coach Sean McVay said Forbes will be evaluated this week. ",
-      "link": "https://www.fantasypros.com/nfl/news/629713/emmanuel-forbes-jr-suffers-dislocated-elbow.php",
-      "player_id": 25278,
-      "sport_id": "NFL",
-      "team_id": "LAR",
-      "title": "Emmanuel Forbes Jr. suffers dislocated elbow"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-28 18:13:51",
-      "created_formated": "Mon, Dec 28th 6:13pm UTC",
-      "desc": "Falcons coach Kevin Stefanski said Drake London is considered day-to-day. ",
-      "id": 629712,
-      "impact": "London did not play in Sunday's game against the Buccaneers. Stefanski added that there should be a better update on his status on Wednesday as he remains in concussion protocol. ",
-      "link": "https://www.fantasypros.com/nfl/news/629712/drake-london-concussion-considered-day-to-day.php",
-      "player_id": 23163,
-      "sport_id": "NFL",
-      "team_id": "ATL",
-      "title": "Drake London (concussion) considered day-to-day "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-28 18:12:58",
-      "created_formated": "Mon, Dec 28th 6:12pm UTC",
-      "desc": "Falcons coach Kevin Stefanski said Bijan Robinson is considered day-to-day. ",
-      "id": 629711,
-      "impact": "Robinson did not play in Sunday's game against the Buccaneers. Stefanski added that there should be a better update on his status on Wednesday. ",
-      "link": "https://www.fantasypros.com/nfl/news/629711/bijan-robinson-knee-considered-day-to-day.php",
-      "player_id": 23133,
-      "sport_id": "NFL",
-      "team_id": "ATL",
-      "title": "Bijan Robinson (knee) considered day-to-day "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-28 18:09:58",
-      "created_formated": "Mon, Dec 28th 6:09pm UTC",
-      "desc": "Patriots coach Mike Vrabel said LB Christian Elliss is in the concussion protocol.",
-      "id": 629710,
-      "impact": "Elliss will need to clear the protocol this week to be cleared for Week 17. ",
-      "link": "https://www.fantasypros.com/nfl/news/629710/christian-elliss-placed-concussion-protocol.php",
-      "player_id": 23367,
-      "sport_id": "NFL",
-      "team_id": "NE",
-      "title": "Christian Elliss placed in concussion protocol "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-28 18:08:43",
-      "created_formated": "Mon, Dec 28th 6:08pm UTC",
-      "desc": "Pat Freiermuth said he is hopeful to return in Week 17 against the Titans. ",
-      "id": 629709,
-      "impact": "Freiermuth said he injured is hamstring against the Ravens and aggravated a knee injury he's been dealing with. He'll need to be monitored in practice throughout the week. ",
-      "link": "https://www.fantasypros.com/nfl/news/629709/pat-freiermuth-kneehamstring-hopeful-to-return-week-17.php",
-      "player_id": 20163,
-      "sport_id": "NFL",
-      "team_id": "PIT",
-      "title": "Pat Freiermuth (knee/hamstring) hopeful to return in Week 17"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-28 18:07:04",
-      "created_formated": "Mon, Dec 28th 6:07pm UTC",
-      "desc": "Cowboys CB Shavon Revel Jr suffered a dislocated ankle and is out for the season. ",
-      "id": 629708,
-      "impact": "Revel was carted off with an air cast against the Jaguars Sunday night. His season is officially over. ",
-      "link": "https://www.fantasypros.com/nfl/news/629708/shavon-revel-jr-ankle-out-season.php",
-      "player_id": 27024,
-      "sport_id": "NFL",
-      "team_id": "DAL",
-      "title": "Shavon Revel Jr. (ankle) out for season"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-28 18:04:31",
-      "created_formated": "Mon, Dec 28th 6:04pm UTC",
-      "desc": "TreVeyon Henderson (illness) could return to practice this week, per HC Mike Vrabel.",
-      "id": 629707,
-      "impact": "Henderson has been out for months due to mental health issues, but seems like he is close to returning. If the Patriots can get him back and he lives up to his potential, they have a useful weapon on their hands. However, there's no way to know if he will live up to that, and if anything he will likely have to shake off some rust after being off the field for so long.",
-      "link": "https://www.fantasypros.com/nfl/news/629707/treveyon-henderson-illness-could-return-to-practice-this-week.php",
-      "player_id": 23065,
-      "sport_id": "NFL",
-      "team_id": "NE",
-      "title": "TreVeyon Henderson (illness) could return to practice this week"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-28 18:00:56",
-      "created_formated": "Mon, Dec 28th 6:00pm UTC",
-      "desc": "Drake Maye (fibula) will not practice this week and thus will not return for the Patriots Week 17 contest against Denver.",
-      "id": 629706,
-      "impact": "Maye has been out of the lineup since the Patriots game against the Lions in Week 10, where he broke his leg during a sack by Aiden Hutchinson. The Patriots will once again be led by Tommy DeVito.",
-      "link": "https://www.fantasypros.com/nfl/news/629706/drake-maye-fibula-will-not-return-week-17.php",
-      "player_id": 23046,
-      "sport_id": "NFL",
-      "team_id": "NE",
-      "title": "Drake Maye (fibula) will not return in Week 17"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-28 17:58:03",
-      "created_formated": "Mon, Dec 28th 5:58pm UTC",
-      "desc": "Jauan Jennings has signed with the Commanders' practice squad, joining former 49ers teammate Brandon Aiyuk.",
-      "id": 629705,
-      "impact": "Jennings has had a tumultuous year, having failed to make much of anything stick since leaving San Fran and failing to find the field except on rare occasions. He could find some use in Washington, but his role will likely be minimal.",
-      "link": "https://www.fantasypros.com/nfl/news/629705/jauan-jennings-signing-with-commanders-practice-squad.php",
-      "player_id": 19590,
-      "sport_id": "NFL",
-      "team_id": "FA",
-      "title": "Jauan Jennings signing with Commanders practice squad"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-28 17:50:42",
-      "created_formated": "Mon, Dec 28th 5:50pm UTC",
-      "desc": "Malik Willis (groin) could be out for the remainder of the 2026 season due to groin and core injuries. He will require surgery at some point to fix said ailments, but the team has not decided on whether they will shut him down or let him play the final two games.",
-      "id": 629704,
-      "impact": "It's a tough blow for Willis in a year full of struggle. The QB has had decent play at times, but the supporting cast hasn't always been there for him. His future is also uncertain with Miami poised to have the top pick of the 2027 NFL Draft. A lot is hinging on the next few months.",
-      "link": "https://www.fantasypros.com/nfl/news/629704/malik-willis-groin-could-be-shut-down-remainder-2026.php",
-      "player_id": 23499,
-      "sport_id": "NFL",
-      "team_id": "MIA",
-      "title": "Malik Willis (groin) could be shut down for remainder of 2026"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-28 17:31:27",
-      "created_formated": "Mon, Dec 28th 5:31pm UTC",
-      "desc": "Davante Adams (hamstring) is unlikely to play this week against Tampa Bay, per HC Sean McVay.",
-      "id": 629703,
-      "impact": "Adams has missed an extended period with a bad hamstring injury, and doesn't seem to be returning any time soon. The Rams are on the brink of being eliminated from playoff contention, so any help in whatever form Adams can give would be welcome. However, it doesn't appear to be coming this week.",
-      "link": "https://www.fantasypros.com/nfl/news/629703/davante-adams-hamstring-unlikely-to-play-week-17.php",
-      "player_id": 12123,
-      "sport_id": "NFL",
-      "team_id": "LAR",
-      "title": "Davante Adams (hamstring) unlikely to play in Week 17"
     }
   ],
   "public_api": true,

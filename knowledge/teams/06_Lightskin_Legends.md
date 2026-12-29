@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 872509429436829696
 - Division: 2
 - Waiver position: 13
-- Last updated from Sleeper exports: 2026-12-28
+- Last updated from Sleeper exports: 2026-12-29
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,18 +21,18 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 432.4
-- championship_lineup_c_avi_avg: 54.05
-- offensive_roster_c_avi_sum: 617.3
-- offensive_roster_c_avi_avg: 36.31
-- offensive_roster_d_avi_sum: 1143.4
+- championship_lineup_c_avi_sum: 432.5
+- championship_lineup_c_avi_avg: 54.06
+- offensive_roster_c_avi_sum: 617.4
+- offensive_roster_c_avi_avg: 36.32
+- offensive_roster_d_avi_sum: 1143.5
 - offensive_roster_d_avi_avg: 67.26
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Dak Prescott | C-AVI: 83.5 | D-AVI: 82.9
 - RB: Javonte Williams | C-AVI: 82.0 | D-AVI: 89.4
-- RB: Travis Etienne Jr. | C-AVI: 46.1 | D-AVI: 75.3
+- RB: Travis Etienne Jr. | C-AVI: 46.2 | D-AVI: 75.4
 - WR: Parker Washington | C-AVI: 76.5 | D-AVI: 89.6
 - WR: Ladd McConkey | C-AVI: 52.0 | D-AVI: 83.5
 - TE: Kyle Pitts Sr. | C-AVI: 41.6 | D-AVI: 77.1
@@ -121,8 +121,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 27.0
-- Championship AVI (C-AVI, 0-100): 46.1
-- Dynasty AVI (D-AVI, 0-100): 75.3
+- Championship AVI (C-AVI, 0-100): 46.2
+- Dynasty AVI (D-AVI, 0-100): 75.4
 - Projected PPR points: 207.7
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
