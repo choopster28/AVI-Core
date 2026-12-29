@@ -20,8 +20,270 @@
       "foundationAssets": []
     },
     "createdAt": 1798584709390,
-    "updatedAt": 1798584710859,
+    "updatedAt": 1798584808615,
     "expiresAt": 1799016709390,
-    "status": "running"
+    "status": "completed",
+    "response": {
+      "ok": true,
+      "mode": "propose_trade",
+      "analysis": {
+        "verification": {
+          "userTeamVerified": true,
+          "targetTeamVerified": true,
+          "goalVerified": true,
+          "requiredFilesRetrieved": true,
+          "allPlayersVerified": true,
+          "allPicksVerified": true,
+          "officialAviRetrieved": true,
+          "readyForAnalysis": true,
+          "missingInformation": []
+        },
+        "executiveSummary": "No verified package passed the two-team checks. Main issue: No complete package was found around the selected assets.",
+        "trade": null,
+        "tradeAssessment": {
+          "submitted": {
+            "userGrade": "D",
+            "otherGrade": "F",
+            "userShare": 100,
+            "otherShare": 0,
+            "advantageFranchise": "Crimson Tide Pods",
+            "summary": "Targeting an essential starting running back on an 11-3 championship favorite without sending foundation assets creates an unviable proposal."
+          },
+          "recommended": null
+        },
+        "visualImpact": {
+          "sideA": {
+            "overall": {
+              "score": 100,
+              "summary": "Targeting an essential starting running back on an 11-3 championship favorite without sending foundation assets creates an unviable proposal."
+            },
+            "championshipOutlook": {
+              "score": 0,
+              "summary": "Current rebuilding status and weekly scoring trajectory unchanged."
+            },
+            "dynastyOutlook": {
+              "score": 0,
+              "summary": "Six 2027 first-round picks and core dynasty assets preserved."
+            },
+            "lineupQuality": {
+              "score": 0,
+              "summary": "Starting lineup configuration remains intact."
+            },
+            "depthResilience": {
+              "score": 0,
+              "summary": "Bench depth and positional distribution unaltered."
+            },
+            "flexibilityLiquidity": {
+              "score": 0,
+              "summary": "Draft capital flexibility maintained."
+            }
+          },
+          "sideB": {
+            "overall": {
+              "score": -100,
+              "summary": "Targeting an essential starting running back on an 11-3 championship favorite without sending foundation assets creates an unviable proposal."
+            },
+            "championshipOutlook": {
+              "score": 0,
+              "summary": "Maintains top-tier 11-3 championship contention trajectory."
+            },
+            "dynastyOutlook": {
+              "score": 0,
+              "summary": "Preserves 24-year-old starting RB contract asset."
+            },
+            "lineupQuality": {
+              "score": 0,
+              "summary": "Protects mandatory RB2 starting slot."
+            },
+            "depthResilience": {
+              "score": 0,
+              "summary": "Retains current backfield touch share."
+            },
+            "flexibilityLiquidity": {
+              "score": 0,
+              "summary": "Roster composition preserved for playoff run."
+            }
+          },
+          "explanation": "No transaction can be recommended because Corgi Loaf Baking Co. is an 11-3 championship contender dependent on Cam Skattebo for starting RB2 production, and Crimson Tide Pods lacks a starting-caliber RB asset to replace him."
+        },
+        "officialAviAnalysis": {
+          "sideAChampionshipImpact": "Acquiring Cam Skattebo (50.1 C-AVI) would add starting RB production, though Crimson Tide Pods (1-13) is focused on multi-year rebuilding.",
+          "sideADynastyImpact": "Skattebo (77.5 D-AVI, age 24.0) represents a valuable young dynasty RB asset with strong multi-year utility.",
+          "sideARosterImpact": "Skattebo would immediately become the lead starting RB for Crimson Tide Pods.",
+          "sideBChampionshipImpact": "Trading away Skattebo (50.1 C-AVI) severely compromises Corgi Loaf's 11-3 title run by forcing low-volume depth options into mandatory RB2 duty.",
+          "sideBDynastyImpact": "Losing Skattebo surrenders a 24-year-old starter under active contract.",
+          "sideBRosterImpact": "Creates an immediate, unfillable starting hole at RB2 during the championship push.",
+          "valueAssessment": "Cam Skattebo commands 50.1 C-AVI and 77.5 D-AVI as a vital starting RB for an 11-3 championship favorite."
+        },
+        "publicMarketAnalysis": {
+          "summary": "Cam Skattebo is valued as a dynamic, 24-year-old dual-threat RB for the New York Giants. While a Week 16 sideline exchange with head coach John Harbaugh drew media attention, his high-motor dual-threat profile anchors a solid dynasty RB2 valuation.",
+          "aviVsMarket": "AVI rates Skattebo at 50.1 C-AVI and 77.5 D-AVI, matching consensus market value for a productive young starting RB.",
+          "relevantContext": [
+            "Skattebo is active and fully healthy after resolving earlier minor calf management.",
+            "A Week 16 sideline spat with head coach John Harbaugh temporarily curbed his snap share against Detroit, but his baseline talent remains high.",
+            "Corgi Loaf Baking Co. is 11-3 and relies on Skattebo in their active starting lineup while Saquon Barkley is inactive."
+          ]
+        },
+        "frontOfficeAnalysis": {
+          "opposingGmMotivation": "Corgi Loaf Baking Co. (11-3) has zero motivation to surrender an active starting RB during a title run.",
+          "packageFit": "Crimson Tide Pods cannot supply a comparable starting RB asset to solve Corgi Loaf's immediate starting lineup requirement.",
+          "lineupReplacement": "Corgi Loaf has no internal replacement for Skattebo at RB2 other than significant downgrades like Ollie Gordon II (32.8 C-AVI).",
+          "competitiveWindowFit": "Trading Skattebo for future draft picks or non-RB depth directly weakens Corgi Loaf's championship window.",
+          "positionalScarcity": "Starting running backs in a 16-team league are extremely scarce and hold maximum win-now premium."
+        },
+        "marketReality": {
+          "availabilityStatus": "Unknown",
+          "scoring": {
+            "availability": 15,
+            "opposingGmMotivation": 0,
+            "packageMatch": 0,
+            "lineupReplacement": 0,
+            "competitiveWindow": 0
+          },
+          "validations": {
+            "availabilityPassed": true,
+            "managerMotivationPassed": false,
+            "packageMatchPassed": false,
+            "lineupReplacementPassed": false,
+            "competitiveWindowPassed": false
+          },
+          "acceptanceProbability": 15,
+          "classification": "Impossible",
+          "explanation": "Corgi Loaf Baking Co. is an 11-3 championship contender relying on Cam Skattebo at RB2. Because Crimson Tide Pods does not possess a starting-caliber RB to send in return, any trade surrendering Skattebo creates an unfillable hole at a mandatory starting slot during a title push."
+        },
+        "verdict": {
+          "decision": "No Realistic Trade",
+          "confidence": "Low",
+          "rationale": "No verified package passed the two-team checks. Main issue: No complete package was found around the selected assets."
+        },
+        "recommendedOffer": null,
+        "alternateOffer": null,
+        "noDealExplanation": {
+          "primaryObstacle": "No complete package was found around the selected assets.",
+          "summary": "No verified package passed the two-team checks. Main issue: No complete package was found around the selected assets.",
+          "failedFactors": [
+            {
+              "factor": "insufficientValue",
+              "explanation": "No complete package was found around the selected assets."
+            },
+            {
+              "factor": "managerMotivation",
+              "explanation": "Corgi Loaf Baking Co. (11-3) has zero motivation to surrender an active starting RB during a title run."
+            },
+            {
+              "factor": "packageMatch",
+              "explanation": "Crimson Tide Pods cannot supply a comparable starting RB asset to solve Corgi Loaf's immediate starting lineup requirement."
+            },
+            {
+              "factor": "lineupReplacement",
+              "explanation": "Corgi Loaf has no internal replacement for Skattebo at RB2 other than significant downgrades like Ollie Gordon II (32.8 C-AVI)."
+            },
+            {
+              "factor": "competitiveWindow",
+              "explanation": "Trading Skattebo for future draft picks or non-RB depth directly weakens Corgi Loaf's championship window."
+            }
+          ],
+          "opponentPerspective": "Corgi Loaf Baking Co. (11-3) has zero motivation to surrender an active starting RB during a title run.",
+          "userConstraintImpact": "No explicit personal-context constraint was supplied.",
+          "closestPathToDeal": "Crimson Tide Pods cannot supply a comparable starting RB asset to solve Corgi Loaf's immediate starting lineup requirement.",
+          "whatWouldNeedToChange": [
+            "No complete package was found around the selected assets.",
+            "No complete package was found around the selected assets.",
+            "Corgi Loaf Baking Co. (11-3) has zero motivation to surrender an active starting RB during a title run.",
+            "Crimson Tide Pods cannot supply a comparable starting RB asset to solve Corgi Loaf's immediate starting lineup requirement.",
+            "Corgi Loaf has no internal replacement for Skattebo at RB2 other than significant downgrades like Ollie Gordon II (32.8 C-AVI).",
+            "Trading Skattebo for future draft picks or non-RB depth directly weakens Corgi Loaf's championship window."
+          ]
+        },
+        "personalContext": {
+          "provided": false,
+          "applied": false,
+          "summary": null
+        },
+        "alternateScenarios": [],
+        "playoffImpact": [],
+        "organizationGoals": [
+          {
+            "team": "Crimson Tide Pods",
+            "goal": "Rebuild",
+            "source": "HQ window",
+            "status": "Rebuilder"
+          },
+          {
+            "team": "Corgi Loaf Baking Co.",
+            "goal": "Win Championship",
+            "source": "playoff picture",
+            "status": "Playoff Push",
+            "reason": "Top-six win-loss record (11-3) in verified current Sleeper standings; a championship contender, not a team merely trying to qualify."
+          }
+        ]
+      },
+      "metadata": {
+        "provider": "gemini",
+        "model": "gemini-3.6-flash",
+        "groundingAvailable": true,
+        "groundingModel": "gemini-3.5-flash-lite",
+        "groundingQueries": [
+          "Cam Skattebo news update",
+          "Cam Skattebo NFL draft 2025 2026 stats fantasy market"
+        ],
+        "groundingCitations": [
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFulEfYjH7Y3K-0R7K1gyiiu7beR0cc5OhWKjJeM4VLIThVzfRJswT6ayIV1Za1KEW0fG1P6MhrwCr6LF1HcY6EmStiHVAiqvL4NFGyS8YfoMYPwKyqmpQrdyNC-JjCJyAVLUlyEw_hkh1oyYQ=",
+            "title": "fantasydata.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVMa3PdVSEZH-BcBBfVUFLddhrsjoVJeS94q4S3FdHMmXsjTDPRzF1A0CHXEAgr3Q3qpVZ1C5d3268zd4dMkeK0oCHaE-TtOLGXhiJTFH5ADLIcismVckD0kjN-czOXBhrQrKsKGKi3b7VM6t_YusjjKk_7nRrRy0TdLTINj8aWyEuog==",
+            "title": "larrybrownsports.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbX9dViyfeq3Ca0ApR_uwWBYZiBk-2AKoJqdDmAPKPq8-pPXprUKyZe_3jo8pdfW5Kve-6hiXlEXerr1xqQRRZZqBhxmeZaNoJLFm83zz2pkUMw1VJDVBNUUFDnwSM_nq_v3jKUGq3hH07Rt6VGTFV3xI4L0SiKHCDXWb1",
+            "title": "ballstreetsports.app"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH96bNlXmrfRAlViUh38K9Rx1QtjRgi1TuHcJDelAvUOeUclJswK3KI_cg1K3tBf_RTjp0QeKqph7y8w80lxoGTrTPmUD-JedLg8y8tRCVGeP1Z3X7vlG8tcU0iaZL1p86DqBHTg5SaUEhDSWWe3icwbAusZ95p76u5aQNch25d4STxY0bL3KqnhEoZWwSOaJD78rkBcikBzlb6EcYcA33toOQiDIMZ",
+            "title": "nfl.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvLmugUWQW8WYIFYmz0N7alHW1BZg95M8-JQhI438_w7pQaE6cbwPJk6bp9VLc6pNXkkqG1KZ8M9xnmqUCnlwg5CBpE9v3IbNQr1sTXQZR72G9CDrqkMIopr9_i_D-n_Ji9cxmuNHDKGxkqddIY1keJg==",
+            "title": "gamedai.app"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGs6y21CGIOltpfDESsF54jfmxT5IQ2ONblKLSDGskacadQyNzwnd_zS-29gmaCSXC4-OYfB1NyeHef_ta0lUQJ3ZijJ-596y2soBvcrfmpBcFI7xYKOQZokwWgbd0UNYIVTr44HuIM",
+            "title": "foxsports.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGfGyJuv2jpz7W1-E4DCrx0N4rP2y4dyfY4VyFjJUIeaNpwrqb0k2w_JFBFrlLMEPc65BpxPALyDe16m1gGEGC34KaZQ0-mJpTPQX1aRzKbFLUf49ZMoIz4sU3UssdYY8XtltUbIHgLOl6b6t3HCni1CNyQkeHrwBjixuR3TTDtn2mR7tAnDWqdqMwT8LN20j1RThoTWdfzb6Q9Q==",
+            "title": "thescore.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeiGxCmzY0PQoxQHPhK-0IfqrCOy4J3q7u9M_ppymrqls9p5te4ZfZp_zjpcPsQpXVL-tYAZFRo23DCXbyVI7YxsIvCwtDchNXfuSFx1Q01Aqfi1AS0EiDml0SqCHRtIbJ1i7UZAH9Q-AMBzsrg2L_6fll53cUUmQgY_48s9shrKCqaitdTowro88H9QeDb6PnYtRQ-FGWUxdUqTpUFrbwVVC5lPwHqTenkjPq9K9Jkvp8ANHlZKD3b0q6Yw==",
+            "title": "nbcsports.com"
+          }
+        ],
+        "groundingError": null,
+        "aviCoreCommitSha": "701dfcf3d0130c4154f240383dcdaf720fa30d9c",
+        "aviCoreCommittedAt": "2026-12-29T21:40:30Z",
+        "sourcesUsed": [
+          "derived/verified-manager-directory",
+          "derived/keeper-contracts",
+          "derived/organizational-goals",
+          "knowledge/AVI_GPT_Instructions.md",
+          "knowledge/AVI_Methodology_Revision_Market_Reality_v2.md",
+          "knowledge/teams/16_Crimson_Tide_Pods.md",
+          "knowledge/teams/11_Corgi_Loaf_Baking_Co.md",
+          "knowledge/trade_block.json",
+          "knowledge/02_AVI_Historical_Trades.md",
+          "knowledge/01_AVI_Draft_Pick_Values_0_100.md",
+          "knowledge/03_AVI_Player_Current_Team_Lookup.md"
+        ],
+        "contextChars": 101239,
+        "groundedMarketChars": 2898,
+        "personalContextProvided": false,
+        "wholeRosterAuditApplied": false,
+        "factualWarnings": [],
+        "safeNarrativeEdits": []
+      }
+    }
   }
 ]
