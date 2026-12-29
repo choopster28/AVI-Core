@@ -1,5 +1,31 @@
 [
   {
+    "id": "my9az3po-0f2ab311",
+    "phase": "final",
+    "mode": "propose_trade",
+    "endpoint": "/api/trade-intelligence/refine",
+    "request": {
+      "mode": "propose_trade",
+      "tradeTiming": "in_season",
+      "userTeam": "Crimson Tide Pods",
+      "perspectiveMode": "franchise",
+      "goal": "",
+      "targetTeam": "Corgi Loaf Baking Co.",
+      "targetAssets": [
+        {
+          "name": "Cam Skattebo",
+          "assetType": "player"
+        }
+      ],
+      "foundationAssets": [],
+      "personalContext": "Not super high on this player. Offer only picks"
+    },
+    "createdAt": 1798584839195,
+    "updatedAt": 1798584839195,
+    "expiresAt": 1799016839195,
+    "status": "queued"
+  },
+  {
     "id": "my9awbny-1c5541e5",
     "phase": "initial",
     "mode": "propose_trade",
