@@ -267,12 +267,12 @@
       }
     },
     {
-      "average": 18.3,
+      "average": 18,
       "filename": "jared-goff.php",
-      "games": 14,
+      "games": 15,
       "player_id": 15501,
       "player_name": "Jared Goff",
-      "points": 256.70000000000005,
+      "points": 269.70000000000005,
       "position_id": "QB",
       "team_id": "DET",
       "weeks": {
@@ -283,6 +283,7 @@
         "13": 15.3,
         "14": 25.8,
         "15": 6.6,
+        "16": 13,
         "2": 29.8,
         "3": 19.4,
         "4": 20.5,
@@ -1006,12 +1007,12 @@
       }
     },
     {
-      "average": 7.4,
+      "average": 7,
       "filename": "jameis-winston.php",
-      "games": 13,
+      "games": 14,
       "player_id": 13891,
       "player_name": "Jameis Winston",
-      "points": 96.61999999999999,
+      "points": 97.66,
       "position_id": "QB",
       "team_id": "NYG",
       "weeks": {
@@ -1021,6 +1022,7 @@
         "13": 6.3,
         "14": -0.9,
         "15": 0.2,
+        "16": 1,
         "2": 3.5,
         "3": 6.1,
         "4": 20,
@@ -1233,10 +1235,10 @@
     {
       "average": 11.9,
       "filename": "jj-mccarthy.php",
-      "games": 10,
+      "games": 11,
       "player_id": 23018,
       "player_name": "J.J. McCarthy",
-      "points": 118.61999999999999,
+      "points": 130.39999999999998,
       "position_id": "QB",
       "team_id": "NYG",
       "weeks": {
@@ -1246,6 +1248,7 @@
         "13": 16,
         "14": 13.1,
         "15": 8.5,
+        "16": 11.8,
         "5": 0.2,
         "6": 17.3,
         "7": 10.2,
@@ -1360,15 +1363,16 @@
       }
     },
     {
-      "average": 1.3,
+      "average": 0.9,
       "filename": "joe-fagnano.php",
-      "games": 2,
+      "games": 3,
       "player_id": 28400,
       "player_name": "Joe Fagnano",
       "points": 2.6399999999999997,
       "position_id": "QB",
       "team_id": "BAL",
       "weeks": {
+        "16": 0,
         "8": 0.9,
         "9": 1.7
       }
