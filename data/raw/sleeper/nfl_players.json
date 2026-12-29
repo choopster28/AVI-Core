@@ -54374,7 +54374,7 @@
       "injury_return_date": "2027-01-16",
       "rookie_year": "2024"
     },
-    "news_updated": 1798576812330,
+    "news_updated": 1798577111750,
     "number": 18,
     "oddsjam_id": "D30AA87736CF",
     "opta_id": null,
@@ -68505,7 +68505,7 @@
       "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
-    "news_updated": 1798403406561,
+    "news_updated": 1798577411682,
     "number": 32,
     "oddsjam_id": "50AFECFABC3C",
     "opta_id": null,
@@ -107427,15 +107427,16 @@
     "hashtag": "#davidmartinrobinson-NFL-TEN-88",
     "height": "75",
     "high_school": "Hempfield (PA)",
-    "injury_body_part": null,
+    "injury_body_part": "Undisclosed",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "IR",
     "kalshi_id": "7bdc358c-e2b2-4ae1-aa20-542e005502df",
     "last_name": "Martin-Robinson",
     "metadata": {
       "channel_id": "1113708835689754624",
       "genius_id": "1484076",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2024"
     },
     "news_updated": 1795627810569,
@@ -117342,7 +117343,7 @@
       "rookie_year": "2025",
       "source_id": "231e3d24-a5eb-42d3-9cae-b1a2f92a86c9"
     },
-    "news_updated": 1798428007129,
+    "news_updated": 1798578911414,
     "number": 84,
     "oddsjam_id": "66B28B7BD1BA0685",
     "opta_id": null,
@@ -117741,7 +117742,7 @@
       "rookie_year": "2025",
       "source_id": "092d193d-8f4c-41c5-9e14-1475427dd64b"
     },
-    "news_updated": 1798553730055,
+    "news_updated": 1798578311879,
     "number": 6,
     "oddsjam_id": "4C8EBE787A8D7560",
     "opta_id": null,
@@ -119605,7 +119606,7 @@
       "rookie_year": "2025",
       "source_id": "e43e0e4c-c870-4b7e-879a-bebdac64de54"
     },
-    "news_updated": 1798389002836,
+    "news_updated": 1798579511420,
     "number": 25,
     "oddsjam_id": "179317EA833D6E22",
     "opta_id": null,
@@ -122240,7 +122241,7 @@
       "rookie_year": "2025",
       "source_id": "8f0c26be-2ff0-45be-9d24-b0b6b08bc775"
     },
-    "news_updated": 1798576812319,
+    "news_updated": 1798579211973,
     "number": 15,
     "oddsjam_id": "E8B0D847FA951452",
     "opta_id": null,
@@ -127646,10 +127647,10 @@
     "hashtag": "#billybowmanjr-NFL-ATL-33",
     "height": "70",
     "high_school": "Ryan (TX)",
-    "injury_body_part": "Knee",
+    "injury_body_part": "Hamstring",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Out",
+    "injury_status": "IR",
     "kalshi_id": "84be6ef6-a891-47ee-9fc5-ab3ff6b8bf92",
     "last_name": "Bowman Jr.",
     "metadata": {
@@ -127658,11 +127659,11 @@
       "draft_round": "4",
       "draft_team": "ATL",
       "genius_id": "1500212",
-      "injury_return_date": "2027-01-03",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2025",
       "source_id": "7593e7cc-1016-4415-a9a6-62887f8e8d57"
     },
-    "news_updated": 1798238439454,
+    "news_updated": 1798579812552,
     "number": 33,
     "oddsjam_id": "50D3055A655AA64C",
     "opta_id": null,
@@ -173558,7 +173559,7 @@
       "rookie_year": "2026",
       "source_id": "79f43bd0-5454-11ef-814f-e33f9194084a"
     },
-    "news_updated": 1798412406612,
+    "news_updated": 1798577411213,
     "number": 17,
     "oddsjam_id": null,
     "opta_id": null,
@@ -178016,7 +178017,7 @@
       "draft_round": "4",
       "draft_team": "LAC",
       "genius_id": "1500228",
-      "injury_return_date": "2027-01-02",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026",
       "source_id": "745c17a0-8f54-11ec-9f33-1965c9c46e44"
     },
@@ -192549,7 +192550,7 @@
       "rookie_year": "2026",
       "source_id": "99e381d8-5ab0-45bb-8ab3-4a22b7d09fe9"
     },
-    "news_updated": 1786694452588,
+    "news_updated": 1798577113046,
     "number": 99,
     "oddsjam_id": null,
     "opta_id": null,
@@ -195912,7 +195913,7 @@
     "metadata": {
       "channel_id": "1354228529406971904",
       "genius_id": "1491807",
-      "injury_return_date": "2027-01-02",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2026"
     },
     "news_updated": 1795308959727,
@@ -284470,7 +284471,7 @@
       "genius_id": "832666",
       "rookie_year": "2015"
     },
-    "news_updated": 1798565434343,
+    "news_updated": 1798579511949,
     "number": 19,
     "oddsjam_id": "8EA25F3B2E11",
     "opta_id": null,
@@ -469952,13 +469953,13 @@
     "injury_body_part": "Biceps",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Questionable",
+    "injury_status": "IR",
     "kalshi_id": "904d3085-cb98-450f-90fc-b36e9062cb5d",
     "last_name": "Gardeck",
     "metadata": {
       "channel_id": "1113708845391179776",
       "genius_id": "1071956",
-      "injury_return_date": "2027-01-02",
+      "injury_return_date": "2027-01-31",
       "rookie_year": "2018"
     },
     "news_updated": 1798429207399,
@@ -532613,7 +532614,7 @@
     "metadata": {
       "channel_id": "1113708737907945472",
       "genius_id": "1017481",
-      "injury_return_date": "2027-01-02",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2019"
     },
     "news_updated": 1792095031411,
@@ -578133,7 +578134,7 @@
       "genius_id": "1015480",
       "rookie_year": "2020"
     },
-    "news_updated": 1798257942833,
+    "news_updated": 1798578011435,
     "number": 34,
     "oddsjam_id": "0ECCBDDAB564",
     "opta_id": null,
@@ -593493,7 +593494,7 @@
       "injury_return_date": "2027-02-15",
       "rookie_year": "2020"
     },
-    "news_updated": 1798504225068,
+    "news_updated": 1798578911582,
     "number": 21,
     "oddsjam_id": "F6D62F024EFF",
     "opta_id": null,
@@ -618900,13 +618901,13 @@
     "injury_body_part": "Hamstring",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Questionable",
+    "injury_status": "IR",
     "kalshi_id": "63f7c9d2-e59b-4b52-b04a-9098ccee7fc4",
     "last_name": "Tart",
     "metadata": {
       "channel_id": "1113708739191402496",
       "genius_id": "1079126",
-      "injury_return_date": "2027-01-02",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2020"
     },
     "news_updated": 1798404004618,
@@ -629632,7 +629633,7 @@
     "metadata": {
       "channel_id": "1113708853565878272",
       "genius_id": "1297985",
-      "injury_return_date": "2027-01-02",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2021"
     },
     "news_updated": 1791935733816,
@@ -631513,7 +631514,7 @@
     "metadata": {
       "channel_id": "1113708691141455873",
       "genius_id": "1008299",
-      "injury_return_date": "2027-01-02",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2021"
     },
     "news_updated": 1797385805765,
@@ -664704,7 +664705,7 @@
       "genius_id": "1343382",
       "rookie_year": "2022"
     },
-    "news_updated": 1798473046079,
+    "news_updated": 1798578911424,
     "number": 3,
     "oddsjam_id": "FB08B18652D1",
     "opta_id": null,
@@ -666338,7 +666339,7 @@
       "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
-    "news_updated": 1798575911633,
+    "news_updated": 1798577412485,
     "number": 2,
     "oddsjam_id": "BB802A531515",
     "opta_id": null,
@@ -677921,13 +677922,13 @@
     "injury_body_part": "Concussion",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": "Questionable",
+    "injury_status": "IR",
     "kalshi_id": "43b15899-dad4-49be-8498-3477a34fdd27",
     "last_name": "Taylor",
     "metadata": {
       "channel_id": "1113708688700370944",
       "genius_id": "1077381",
-      "injury_return_date": "2027-01-03",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1798404004601,
@@ -685374,7 +685375,7 @@
     "metadata": {
       "channel_id": "1113708685911158784",
       "genius_id": "1084111",
-      "injury_return_date": "2027-01-02",
+      "injury_return_date": "2027-02-15",
       "rookie_year": "2022"
     },
     "news_updated": 1791690009890,
