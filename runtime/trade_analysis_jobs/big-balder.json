@@ -20,8 +20,312 @@
       "maxResults": 3
     },
     "createdAt": 1798667293104,
-    "updatedAt": 1798667294659,
+    "updatedAt": 1798667371951,
     "expiresAt": 1799099293104,
-    "status": "running"
+    "status": "completed",
+    "response": {
+      "ok": true,
+      "mode": "shop_assets",
+      "analysis": {
+        "verification": {
+          "userTeamVerified": true,
+          "goalVerified": true,
+          "requiredFilesRetrieved": true,
+          "officialAviRetrieved": true,
+          "readyForAnalysis": true,
+          "missingInformation": []
+        },
+        "executiveSummary": "Found 1 qualifying offer for Big Balder Brand.",
+        "teamDiagnosis": {
+          "competitiveWindow": "Playoff Push",
+          "strengths": [
+            "Elite RB production floor led by Chuba Hubbard (C-AVI: 88.3)",
+            "High-upside young RB core featuring Omarion Hampton (D-AVI: 83.0), Bhayshul Tuten (D-AVI: 87.2), and Jeremiyah Love (D-AVI: 85.5)",
+            "Strong TE foundation in Tyler Warren (C-AVI: 67.3, D-AVI: 84.5)"
+          ],
+          "priorityNeeds": [
+            "High-end WR starting firepower to complement Nico Collins (C-AVI: 78.0) and DeVonta Smith (C-AVI: 83.9)"
+          ],
+          "tradeableSurplus": [
+            "Running Back depth (Chuba Hubbard, Omarion Hampton, Bhayshul Tuten, Tyler Allgeier, Jeremiyah Love)"
+          ],
+          "constraintsApplied": [
+            "Must retain at least 2 starting-caliber RBs post-trade",
+            "Outgoing packages must centered around Chuba Hubbard per request",
+            "Target receiving asset must be a league-relative starting-caliber Wide Receiver"
+          ]
+        },
+        "marketRealitySummary": {
+          "managersEvaluated": 15,
+          "managersEliminated": 11,
+          "eliminationReasons": [
+            "Lack of usable WR surplus to part with for an RB",
+            "Rebuilding franchises unwilling to surrender young core WRs for a 27-year-old RB",
+            "Direct weekly matchup conflicts or unaligned competitive windows"
+          ]
+        },
+        "opportunities": [
+          {
+            "rank": 1,
+            "targetTeam": "Mile High Royal Lions",
+            "targetGoal": "Increase Playoff Odds",
+            "targetAssets": [
+              {
+                "name": "Garrett Wilson",
+                "assetType": "player",
+                "owner": "Mile High Royal Lions",
+                "position": "WR",
+                "age": 26,
+                "cavi": 75.4,
+                "davi": 88.8,
+                "publicMarket": 75.4,
+                "leagueMarket": 88.8
+              }
+            ],
+            "sendAssets": [
+              {
+                "name": "Chuba Hubbard",
+                "assetType": "player",
+                "owner": "Big Balder Brand",
+                "position": "RB",
+                "age": 27,
+                "cavi": 88.3,
+                "davi": 90.1,
+                "publicMarket": 88.3,
+                "leagueMarket": 90.1
+              }
+            ],
+            "scenarioType": "Direct Lineup Swap",
+            "strategicGoal": "Upgrade WR Starter Core",
+            "assessment": {
+              "userGrade": "A",
+              "otherGrade": "B+",
+              "userShare": 52,
+              "otherShare": 48,
+              "advantageFranchise": "Big Balder Brand",
+              "summary": "Straight player-for-player starter swap. Mile High Royal Lions is on a must-win playoff push with heavy WR depth (Drake London, Garrett Wilson, Deebo Samuel, Jaylen Waddle, Jakobi Meyers) but weak RB2 production behind Jahmyr Gibbs. Chuba Hubbard directly upgrades their starting lineup."
+            },
+            "scoring": {
+              "availability": 24,
+              "opposingGmMotivation": 22,
+              "packageMatch": 18,
+              "lineupReplacement": 14,
+              "competitiveWindow": 9
+            },
+            "validations": {
+              "managerMotivationPassed": true,
+              "packageMatchPassed": true,
+              "lineupReplacementPassed": true,
+              "competitiveWindowPassed": true
+            },
+            "acceptanceProbability": 87,
+            "classification": "Realistic",
+            "whyUserShouldDoIt": "Garrett Wilson provides a 26-year-old locked-in alpha WR signed through 2030, giving Big Balder Brand elite positional balance without giving up additional picks.",
+            "whyOpponentMightAccept": "Mile High Royal Lions is starting Jonah Coleman (68.5 C-AVI) or Raheim Sanders at RB2. Adding Chuba Hubbard (88.3 C-AVI) boosts their weekly RB floor by +19.8 points while leaning into their deep WR room (London, Samuel, Waddle).",
+            "championshipImpact": "Immediate FLEX/WR upgrade with dependable weekly target volume.",
+            "dynastyImpact": "Secures an elite 26-year-old WR cornerstone while capitalizing on Hubbard's peak career year.",
+            "rosterImpact": "Rebalances roster structure by distributing high-value assets across RB and WR positions.",
+            "publicMarketContext": "Garrett Wilson's recent 4-year, $130M extension guarantees long-term team security alongside Hubbard's 4-year Panthers deal.",
+            "risks": [
+              "Jets passing offense volatility relative to Carolina's concentrated rush volume"
+            ],
+            "negotiationPlan": {
+              "openingApproach": "Propose Chuba Hubbard straight up for Garrett Wilson.",
+              "acceptableConcession": "Add a late 2028 Round 3 pick if needed to close.",
+              "walkAwayPoint": "Walk away if Mile High demands a 1st-round draft pick or Bhayshul Tuten."
+            },
+            "playoffImpact": [],
+            "validationNotes": [],
+            "ownershipVerified": true,
+            "selectedAssetsPresent": true,
+            "explicitConstraintsPassed": true
+          }
+        ],
+        "noDealExplanation": null,
+        "personalContext": {
+          "provided": true,
+          "applied": true,
+          "summary": "User requested shopping Chuba Hubbard specifically for a star wide receiver, expressing openness to adding assets and emphasizing Chuba's high current seasonal performance ranking. Evaluated all league wide receivers and prioritized deals returning established starting WRs while ensuring Big Balder Brand retains at least two starting-caliber RBs (Hampton, Tuten, Love)."
+        },
+        "gradedPackages": [],
+        "searchCoverage": {
+          "scope": "All other teams",
+          "rostersCompared": 15,
+          "packagesReturnedForValidation": 4
+        },
+        "organizationGoals": [
+          {
+            "team": "Big Balder Brand",
+            "goal": "Increase Playoff Odds",
+            "source": "HQ window",
+            "status": "Playoff Push"
+          },
+          {
+            "team": "Mile High Royal Lions",
+            "goal": "Increase Playoff Odds",
+            "source": "HQ window",
+            "status": "Playoff Push"
+          }
+        ]
+      },
+      "metadata": {
+        "provider": "gemini",
+        "model": "gemini-3.6-flash",
+        "discoveryModel": null,
+        "groundingAvailable": true,
+        "groundingModel": "gemini-3.5-flash-lite",
+        "groundingQueries": [
+          "Isaiah Likely contract status news 2026 2027 NFL",
+          "Garrett Wilson news contract 2026 2027 NFL",
+          "Chuba Hubbard news contract 2026 2027 NFL",
+          "Harold Fannin Jr NFL draft scouting report college stats",
+          "Jonathan Taylor news contract 2026 2027 NFL injury",
+          "Joe Burrow news contract 2026 2027 NFL injury"
+        ],
+        "groundingCitations": [
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoIt8xkFi8H6Z_Yb9Y-LtQG_wJedeWQoBc_w9f18N1q5f1-nV5OAdMafoj4Ai_d-YOBY9uyzpsrfQkJo2zg4ZmcSnPJGj0QAFmNrqKMbbZGtjpyItzHlHMnXrNhRmYpc-mO1Q7Lt2wNCxX6-L5yewNq78RYpzAR5SxT-YOpSshSGu91MTOiC1M",
+            "title": "fieldlevelmedia.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_DPLwj9yWG-lQt30AtCSeXLMUdq-MZYuBaqVUfVKNsrAJ2g_I7GLY8UUA9DR4kPSdS_cJYFqTBEyLcF3_bK37uquJ05ef2FAImYw1CyyCFIrwYyLWHiVDMGUbjt14yulZHOqd42rLihj8gGkoJg6dTiN_BJ2TcneGt5CikhWaCI5OnDnQQP0um30h1PwpkIf9vp0W1g==",
+            "title": "nfl.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEF1TxcU3q9IEp78gCgBRWXJ80upNgN5acKqNNi5xLuwD6dygnV46-cJtKWY4Vlftf3DfRMFK6U9J__Oh34TyeETLpJA42fgxkEQRlNOTZNn7sKaKOWT9IpFgLo-65wp6ow",
+            "title": "youtube.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMQEvwKVvW3U0XEV6GFON-pNPkOyP03usR5Zg3on3q3eX-ZOqgB1Wmi_ieoMM4OwFSicz_SFs5TFHGdC7fdXSxI7m4ach6fIWevKKEmw95yytAPyRJpjQU-aJwKXgDvI5oopVNIInObxm3Cs29P6hUVoJEhEMC3jEJDo9NgYEIg8i_9qQfFDzA982Becb-6x4CMUqnz9DEpiPSQrWwHBY=",
+            "title": "foxsports.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQX5dn1RAqnrXhpJKg-yMlVRS__cn7jP0P9ocNFtnIcliJxwa_NAX8uvSkJ8N5TBtkFCr-HaMBQLS489i5_ZDY01L8IyW1AWkmILmlyREkNsZ_YO6k4CmgZ2oE7iQugivYNUZYPgJffxo6z9_tZbRywkcs7DbuW3qDqYllIEAsh8Wq4m1lzzsU",
+            "title": "newyorkjets.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGF9C2oq1NimyCnArAnNpnnNUhSk09MBvh4oI0ICa_euODmTgkNgG4_FBPcHgbhH2e_HbjHmLtj7dB6WoQqwfJ4HxvNuwyS85WKkTpl4HBOHWU4brgPObzPukXp98Hkt1eV09E9VJGyaTsSnkvSw3lmlYs_rY3f1Tda0g==",
+            "title": "draftscout.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQkqLhJuyCaYeJW5IszsCH69o6EgWcRH2Fi2T6wr0COaDb3ngoPm1U-_Zb2LJHJvktz5LQ0WE0zX8sXluX0P13sV3GUA6m5MqlX2iouG09BF6FMMIYuV-PvBbEku1ZUXMj",
+            "title": "youtube.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6OuJbw8HaRQQQuKbZpGoNyNcjKg_l7CiIiRRnfGX8vsZgjuslz4X8OL8rYxeBTzyNfds3dkl5a3m297vFPdNFUIhpNaRFSp-44h0_h6bNY8q3k-RIrvMCuP3e81jRFGoD2q6G8rK6OBfqFarZAsfw",
+            "title": "playerprofiler.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5BCSOuNs_LEtGmuAHFz1uAq1O3Cz2lWdAWCDoxGzk9x_NQtEZ7c9wvwXwEHsD6vPV_waIE15CdzpL4IEvgs8DWll4ndLaxXE6l8PHvqVIq5dVwaSOvMyQKn61iGuSQ70wkTHqbMvdAhU37HrNrLPknqRRDVWckqsxKHsw4Pz17xAIpuMUuaQkrGzhlFS0ArCsjw==",
+            "title": "gmenhq.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUzbnmUGA7ZU1Ed5qtEAqOepHGopB5ksZk2EdQNjYLX_J-GsCdwlqBFhqCcJXofWLzgEPSFwvoURMR9uST0RnjIT8kx54kdRbBX1XNwsPGNTEiLvtG2H9s-NKarXjVWA4bHJsB2HIq5WN3TMpji_18_NaPnxswWAb_NvROjG4z7beYhgZKG2obVjZR6z5lfjl4Irpa_qAyhlV2m2s=",
+            "title": "baltimoreravens.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGO72a2vLLJ1e86JQLHI7FFg7sec4UgytwGE3i-499A8fPa5FDkRJBy6MtrbE4qpLMPCFN69gHTMVoqhgyWBTAWgUt5nkMvZW2c9KjhyybSPf4SflrLvkJ9Qpnd492uA3ybMEyjgU-aIO-ob5mYV9wDlW28sdgxLCJsGNT8MrBfaIf7Jfv-nSRr7kA978mc8QbBSa_yknHHo1Z_xEq0JhQ-riBdBTfbdwrWXw==",
+            "title": "giants.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPdoauOFbN78_RkKXpw0NsRVNJVyZ_THr-decmntz9U7b5_rpSIcLMgI1Oeb0AAFL_SXW5Zi1Otby-5zMh_IkbihkCcUhEyev4PeevdJVpllJqMD-Vwxdg100Vz15eO4_mnDCGrgWA7igDCY-eB-4zKx_-z25CNHyfhTMUlCaqRd9ly9lNxUY_fv-7DMl14UpSc8le0HM=",
+            "title": "fantasypros.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkcgkbZ0JNrLN9ZMceK0hHPPfmIWa2szpsbtJ91cIOg-EKXMi91-t1JNqqJ8XvkfLLS5S7k6ZMbGFeJsQMIWOmNGbBCoASE5-W1B832QXRKeK_ufVt-QW3afR1_-Kp7UgjBzvrx_2Iu87HjdXn5ipXvbi9HrnTTK1HIP5LvQ0ofoMddIr63S04l1Tj7qsmvUPjTKd-WKdGoar1AYb20pmLf6bECpV3TjaRczbGiA==",
+            "title": "si.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ0l7Cgf2MTVfhxGBNTiZfQjVPYgG8KgwkophXXxk0nQMZZ9N7iG_j799Z-6M3fOf97VnL2a5FBRPsW61HQEESiGez8gjgbk_1v9pR2oEU6gk4XyLBk-guCv4LZSTz4HS_94A-TFkSt_aiAqyjX0wyGyDWyL_nQktWrstZlKsFBTu4MM8dLohnllr06ZxFJ8kIm8_muhbpEK_CTlY5LUpgKy8FJ23a4wPOe6_dq_WGN0ZtwHE=",
+            "title": "nbcsports.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3tNEnIKAdAwAbOGsy6o-0AFG8zt7zeXvskywBeUKhMKUco1RyjaWu5HmxtC9CuLx1z4e-QeKIrslWPKuITziq0hsC42PVK_xjJ_5mYsLlebBoaXWe_n4T8kxWTLIalutxCzT4L_XYN-V2DO6tWlvxiZCqSkY93o8dev5cG0pgydlyLrjuXx-dCF-_YDkHZYkE",
+            "title": "thefantasyfootballers.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG064uqO9_9hgS4SkXAJqXEwhujv1S_2dc_6-6AgUTvtQV8PSqqN42Uzf5Ee9qE_OP4HYEMYKU004MemhKUqMJ7EUJxZ21hRQp7D4y_bGGjVgj_Bpv-33rrFNzQdN_yMQqAciyVV0wIN2PNQxf1YU-o5BLrQzzf89-x",
+            "title": "frontofficesports.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7Z5SwkgFzcHtMBtfOrggaSgIB0dVDSvZodxof-SVnfkfsUnpZHWEQ67hYfaupYInszNI0kK0ibgIotSqBUs-i6Pq9JG2kh1AnfQ-ofThakyIJjEh78GXVGvj7WlZHCfBBSyIPs4sI8CYG0rPjlpBIjv-19JwmJO8gkKhIIGBs1PRKSxEu3ThMN6Ov4t-bWxJUbn_sMEz50dEX1do0jSn7mU3cOeHoRISqxTU5dnnm7BMVvfVzI80tkmCP9bU=",
+            "title": "newsbreak.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETarF27teBpQf2hLBWP4EbwuLqE4AoATfE30DJkgy3nzfJb4jNjPsGDvEIdS16V7IibXmxZq0mMXiLHkmNf0pOpXRwcmukm5FyuqyznTYQooqITTY_6QR87G0Kj1GWMSw=",
+            "title": "youtube.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-y2n7VTsDaNWJpkQvP7QzVTkXpygQ0s-uyt8UayEvueO7Y6vI8Hd73NsDq9BOPDpydQM2cXLPqlUj_gl0JC6SX-oDHzGCUifnll3XbPn_G1T9KULENJ2n27aQZXif2u7pQFhbG7uK2u8nAFyjVdvIn0Vb_CpSlAxteF3asJq0iH1xaK4q8pM3RrgYmahHsZRxLaPvl5Ij",
+            "title": "horseshoeheroes.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxINgqti7jQ4THtgW6FSTDUz3MRrOZRrDLfB-jlBB9jEnsVUOjuq4qxty7DOOAKTQOzFBpuu5qrlO5tJVvsKtNfjZDISPRxsdaTXyzmBhY9nZeqIzsz56ZRk_DM6BM8HeY8pC_nKjZOtfJt-pqB3r73dA60I_e7ebhULFRxQy6wlUGSv0pjjQbDHOnGGMV5DFIKWtyRVNOlRwLPelFRsr5qcIQjDZ04yJbjg==",
+            "title": "nbcsports.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2s1fp-QyMyvQ4aXKq5DiMqd-9U4gZWf1bjdC2ZyBHak0rvsEmPPuBR3gqpz0M_sxGVJ2fifEwfAI8PO4gYemV-JUjl5ey_XAFuWGA2hcSZVHkpnYJqGmjr69d2yGa74s=",
+            "title": "youtube.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8lNQNmkYFQ5885flTjEJQpmz0l2nArzYkyMjveIckGre2UTkkpw9AncV24KTSXONrdSHVLHg2XJ4Z5mcTLJGxD5K9nif-GXc64H9ggYTjH8c7mBXO1MkWyusFVVBPoz_2H49tisZaLu-tXbTAHJe3mK813GTboI96v-MWUpmavTzWKdAxYD9TEnfaBOjg",
+            "title": "athlonsports.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtMxf52ssddaZIHFcdJ2o9jxNGvnHKCmyLAk1Ghi_c_8G9ZfiP5R4VTBwq11tdqPfQ5tqvsLgIwd34raOdpe1WkgUbjfN9KJ4x1GHEsyUjhwVIHg3ZCI5ZFs6UrEYkeRKdUk5OtU6ra8AtcALuEQpAGBP-TmF-GMWOAEcwy828oY0N-nhO1uNxPps=",
+            "title": "heavy.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbV2DKLYljMmRFO6xAxGtyvtX2rsrMg0sxLihQ2wjpUb1mCGG49kjJ9EzHyfeuTnZGHF_vOw5qg4OW-OrF4FELTilIk1KHrYbmnY4fiPhYBkVt_HU-5_EaJhihmjE2ZKNQeDylfAUUkbV1lUxanUzZBblypigsF40_LZmQ9MJtO2FcomYjVTzlB9sj1TX_zdxzgVRw",
+            "title": "nfl.com"
+          }
+        ],
+        "groundingError": null,
+        "researchedPlayers": [
+          "Joe Burrow",
+          "Chuba Hubbard",
+          "Isaiah Likely",
+          "Garrett Wilson",
+          "Harold Fannin Jr.",
+          "Jonathan Taylor"
+        ],
+        "aviCoreCommitSha": "6749b149efebc03ef5a0f0cd15bafa27236f2a91",
+        "aviCoreCommittedAt": "2026-12-30T20:59:26Z",
+        "sourcesUsed": [
+          "derived/keeper-contracts",
+          "derived/organizational-goals",
+          "knowledge/AVI_GPT_Instructions.md",
+          "knowledge/AVI_Methodology_Revision_Market_Reality_v2.md",
+          "knowledge/trade_block.json",
+          "knowledge/01_AVI_Draft_Pick_Values_0_100.md",
+          "knowledge/02_AVI_Historical_Trades.md",
+          "knowledge/teams/01_Conquistadors.md",
+          "knowledge/teams/02_Rapid_Valley_Annihilation.md",
+          "knowledge/teams/03_Ravens_Regime.md",
+          "knowledge/teams/04_Mile_High_Royal_Lions.md",
+          "knowledge/teams/05_Northside_Kings.md",
+          "knowledge/teams/06_Lightskin_Legends.md",
+          "knowledge/teams/07_Badland_Banditos.md",
+          "knowledge/teams/08_All_Hail_King_Jesus.md",
+          "knowledge/teams/09_Big_Balder_Brand.md",
+          "knowledge/teams/10_SmokyValleyWheatWarriors.md",
+          "knowledge/teams/11_Corgi_Loaf_Baking_Co.md",
+          "knowledge/teams/12_DMV_Fantasy.md",
+          "knowledge/teams/12_tylerthersham.md",
+          "knowledge/teams/13_Southside_Savages.md",
+          "knowledge/teams/14_Phalhala_or_Bust.md",
+          "knowledge/teams/15_Gringo_s_Goblins.md",
+          "knowledge/teams/16_Crimson_Tide_Pods.md"
+        ],
+        "contextChars": 570264,
+        "personalContextProvided": true,
+        "starterCalibration": {
+          "method": "league-relative",
+          "leagueFormat": "16-team · 1QB · 2RB · 2WR · 1TE · 2FLEX",
+          "playerPoolSize": 253,
+          "starterCaliberPoolSize": 128
+        }
+      }
+    }
   }
 ]
