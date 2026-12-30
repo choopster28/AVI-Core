@@ -444,6 +444,7 @@
       "13297",
       "13337",
       "13365",
+      "13424",
       "2216",
       "2449",
       "4070",
@@ -453,7 +454,6 @@
       "6770",
       "7564",
       "8111",
-      "8119",
       "8151",
       "8154"
     ],
@@ -473,8 +473,8 @@
       "ppts_decimal": 57,
       "ties": 0,
       "total_moves": 0,
-      "waiver_budget_used": 9857,
-      "waiver_position": 15,
+      "waiver_budget_used": 9908,
+      "waiver_position": 16,
       "wins": 9
     },
     "starters": [
@@ -701,7 +701,7 @@
       "8144",
       "4217",
       "7611",
-      "12499",
+      "12474",
       "6083",
       "8385",
       "7648",
@@ -901,7 +901,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 9699,
-      "waiver_position": 16,
+      "waiver_position": 15,
       "wins": 3
     },
     "starters": [
