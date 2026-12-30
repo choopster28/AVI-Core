@@ -26,9 +26,10 @@
       ]
     },
     "createdAt": 1798667493583,
-    "updatedAt": 1798667495252,
+    "updatedAt": 1798667504416,
     "expiresAt": 1799099493583,
-    "status": "running"
+    "status": "failed",
+    "error": "The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)"
   },
   {
     "id": "myao2do0-0cb69257",
