@@ -1,5 +1,40 @@
 [
   {
+    "id": "myaqwslp-98b5834e",
+    "phase": "initial",
+    "mode": "analyze_trade",
+    "endpoint": "/api/ai/trade",
+    "request": {
+      "mode": "analyze_trade",
+      "tradeTiming": "in_season",
+      "userTeam": "Big Balder Brand",
+      "perspectiveMode": "franchise",
+      "personalContext": "I need an alpha WR, and am okay adding assets on each side to make sense. Chuba was the RB2 and overall #4 in fantasy this year.",
+      "goal": "Increase Playoff Odds",
+      "partnerGoal": "Increase Championship Odds",
+      "targetTeam": "Mile High Royal Lions",
+      "trade": {
+        "sideA": [
+          {
+            "name": "Chuba Hubbard",
+            "assetType": "player"
+          }
+        ],
+        "sideB": [
+          {
+            "name": "Drake London",
+            "assetType": "player"
+          }
+        ]
+      },
+      "alternateAssets": []
+    },
+    "createdAt": 1798672071373,
+    "updatedAt": 1798672071373,
+    "expiresAt": 1799104071373,
+    "status": "queued"
+  },
+  {
     "id": "myao6ocv-d3642ffb",
     "phase": "initial",
     "mode": "propose_trade",
