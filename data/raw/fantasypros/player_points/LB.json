@@ -2840,7 +2840,7 @@
       "player_name": "Mohamoud Diabate",
       "points": 3,
       "position_id": "LB",
-      "team_id": "GB",
+      "team_id": "FA",
       "weeks": {
         "1": 0,
         "10": 3
@@ -5312,7 +5312,7 @@
       "player_name": "Elias Neal",
       "points": 0,
       "position_id": "LB",
-      "team_id": "FA",
+      "team_id": "NE",
       "weeks": {
         "2": 0,
         "3": 0
@@ -5697,7 +5697,7 @@
       "player_name": "Jimmy Ciarlo",
       "points": 0,
       "position_id": "LB",
-      "team_id": "FA",
+      "team_id": "IND",
       "weeks": {
         "6": 0,
         "7": 0
