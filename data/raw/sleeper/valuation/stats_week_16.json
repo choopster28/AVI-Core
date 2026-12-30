@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-30T02:48:41.099228+00:00",
+  "fetched_at_utc": "2026-12-30T19:28:16.115106+00:00",
   "players": {
     "10210": {
       "gms_active": 1.0,
@@ -14867,7 +14867,11 @@
       "gp": 1.0,
       "pos_rank_half_ppr": 999.0,
       "pos_rank_ppr": 999.0,
-      "pos_rank_std": 999.0
+      "pos_rank_std": 999.0,
+      "st_snp": 9.0,
+      "tm_def_snp": 71.0,
+      "tm_off_snp": 63.0,
+      "tm_st_snp": 27.0
     },
     "13401": {
       "gms_active": 1.0,
@@ -16786,7 +16790,6 @@
     },
     "13616": {
       "gms_active": 1.0,
-      "gp": 1.0,
       "pos_rank_half_ppr": 999.0,
       "pos_rank_ppr": 999.0,
       "pos_rank_std": 999.0

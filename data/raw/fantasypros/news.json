@@ -3,6 +3,340 @@
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
     {
+      "author": "Nate Miller",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-30 17:26:43",
+      "created_formated": "Wed, Dec 30th 5:26pm UTC",
+      "desc": "DJ Moore (knee) was a non-participant in Wednesday's walk-through session. ",
+      "id": 630213,
+      "impact": "Further testing of Moore's injured knee earlier this week revealed nothing serious, but his status for Sunday's game against the Dolphins will be determined by how things progress in the coming days. Moore has been on a great run for the Bills, hauling in four touchdowns over the last three weeks. If he cannot go, Khalil Shakir and Keon Coleman could see increased targets.",
+      "link": "https://www.fantasypros.com/nfl/news/630213/dj-moore-knee-did-not-participate-wednesdays-practice.php",
+      "player_id": 17265,
+      "sport_id": "NFL",
+      "team_id": "BUF",
+      "title": "DJ Moore (knee) did not participate in Wednesday's practice"
+    },
+    {
+      "author": "Nate Miller",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-30 17:19:09",
+      "created_formated": "Wed, Dec 30th 5:19pm UTC",
+      "desc": "Geno Smith (knee) listed as a limited participant in Wednesday's walk-through. ",
+      "id": 630212,
+      "impact": "Jets head coach Aaron Glenn made it known Monday that Smith would remain the starting QB in Week 17 if able. His limited status Wednesday is a positive step toward that end. If Smith cannot play, rookie Cade Klubnik would start.",
+      "link": "https://www.fantasypros.com/nfl/news/630212/geno-smith-knee-limited-participant-wednesday.php",
+      "player_id": 11687,
+      "sport_id": "NFL",
+      "team_id": "NYJ",
+      "title": "Geno Smith (knee) a limited participant Wednesday"
+    },
+    {
+      "author": "Nate Miller",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-30 17:10:43",
+      "created_formated": "Wed, Dec 30th 5:10pm UTC",
+      "desc": "Bijan Robinson (knee) returned to the practice field Wednesday. ",
+      "id": 630211,
+      "impact": "Robinson missed this past Sunday's loss to the Buccaneers due to a knee injury. However, it appears the star running back is in good shape to return in Week 17, as HC Kevin Stefanski said Robinson is \"trending in the right direction.\" ",
+      "link": "https://www.fantasypros.com/nfl/news/630211/bijan-robinson-knee-practicing-wednesday.php",
+      "player_id": 23133,
+      "sport_id": "NFL",
+      "team_id": "ATL",
+      "title": "Bijan Robinson (knee) practicing Wednesday"
+    },
+    {
+      "author": "Nate Miller",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-30 17:08:02",
+      "created_formated": "Wed, Dec 30th 5:08pm UTC",
+      "desc": "Drake London (concussion) is trending toward playing against the Saints on Sunday. ",
+      "id": 630210,
+      "impact": "London missed this past Sunday's loss to the Buccaneers due to concussion symptoms. However, he is \"trending in the right direction\" for Week 17, according to HC Kevin Stefanski. Despite a quarterback situation that has been in flux all season, London has still managed to go over 70 grabs and 1,100 yards. If he does return Sunday, London will pair up with veteran QB Daniel Jones for the first time. ",
+      "link": "https://www.fantasypros.com/nfl/news/630210/drake-london-concussion-trending-toward-playing-sunday.php",
+      "player_id": 23163,
+      "sport_id": "NFL",
+      "team_id": "ATL",
+      "title": "Drake London (concussion) trending toward playing Sunday"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-30 03:10:18",
+      "created_formated": "Wed, Dec 30th 3:10am UTC",
+      "desc": "The Colts released DE Cameron Sample from their practice squad. ",
+      "id": 630148,
+      "impact": "Sample will figure to seek another opportunity. ",
+      "link": "https://www.fantasypros.com/nfl/news/630148/cameron-sample-released-by-colts.php",
+      "player_id": 22810,
+      "sport_id": "NFL",
+      "team_id": "FA",
+      "title": "Cameron Sample released by Colts "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-30 03:09:26",
+      "created_formated": "Wed, Dec 30th 3:09am UTC",
+      "desc": "The Colts signed LB Jimmy Ciarlo to their practice squad. ",
+      "id": 630147,
+      "impact": "Ciarlo will add depth in the linebacker room for Indianapolis. ",
+      "link": "https://www.fantasypros.com/nfl/news/630147/jimmy-ciarlo-signs-with-colts-practice-squad.php",
+      "player_id": 26672,
+      "sport_id": "NFL",
+      "team_id": "IND",
+      "title": "Jimmy Ciarlo signs with Colts practice squad "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-30 03:07:53",
+      "created_formated": "Wed, Dec 30th 3:07am UTC",
+      "desc": "The Dolphins signed S Mark Perry to their practice squad.  ",
+      "id": 630146,
+      "impact": "Perry will add depth in the secondary for Miami. ",
+      "link": "https://www.fantasypros.com/nfl/news/630146/mark-perry-signs-with-dolphins-practice-squad.php",
+      "player_id": 26735,
+      "sport_id": "NFL",
+      "team_id": "MIA",
+      "title": "Mark Perry signs with Dolphins practice squad "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-30 03:06:47",
+      "created_formated": "Wed, Dec 30th 3:06am UTC",
+      "desc": "The Dolphins placed CB Jaylin Simpson on injured reserve. ",
+      "id": 630145,
+      "impact": "Simpson will miss the final two games of the season for Miami. ",
+      "link": "https://www.fantasypros.com/nfl/news/630145/jaylin-simpson-placed-on-ir.php",
+      "player_id": 26323,
+      "sport_id": "NFL",
+      "team_id": "MIA",
+      "title": "Jaylin Simpson placed on IR "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-30 03:05:20",
+      "created_formated": "Wed, Dec 30th 3:05am UTC",
+      "desc": "The Jaguars placed LB Dennis Gardeck on injured reserve. ",
+      "id": 630144,
+      "impact": "Gardeck will be sidelined to close the regular season. ",
+      "link": "https://www.fantasypros.com/nfl/news/630144/dennis-gardeck-placed-on-ir.php",
+      "player_id": 17906,
+      "sport_id": "NFL",
+      "team_id": "JAC",
+      "title": "Dennis Gardeck placed on IR"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-30 03:04:27",
+      "created_formated": "Wed, Dec 30th 3:04am UTC",
+      "desc": "The Jaguars signed OL Michael Jordan. ",
+      "id": 630143,
+      "impact": "Jordan will add depth on the offensive line for Jacksonville. ",
+      "link": "https://www.fantasypros.com/nfl/news/630143/michael-jordan-signs-with-jaguars.php",
+      "player_id": 18592,
+      "sport_id": "NFL",
+      "team_id": "JAC",
+      "title": "Michael Jordan signs with Jaguars "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-30 03:03:10",
+      "created_formated": "Wed, Dec 30th 3:03am UTC",
+      "desc": "The Chargers opened the practice window for Deane Leonard. ",
+      "id": 630142,
+      "impact": "Leonard could be activated for the final two weeks of the regular season. ",
+      "link": "https://www.fantasypros.com/nfl/news/630142/deane-leonard-has-practice-window-opened.php",
+      "player_id": 24578,
+      "sport_id": "NFL",
+      "team_id": "LAC",
+      "title": "Deane Leonard has practice window opened "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-30 03:00:23",
+      "created_formated": "Wed, Dec 30th 3:00am UTC",
+      "desc": "The Chargers released RB Ian Wheeler from their practice squad. ",
+      "id": 630141,
+      "impact": "Wheeler will seek another opportunity. ",
+      "link": "https://www.fantasypros.com/nfl/news/630141/ian-wheeler-released-by-chargers.php",
+      "player_id": 26635,
+      "sport_id": "NFL",
+      "team_id": "FA",
+      "title": "Ian Wheeler released by Chargers"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-30 02:59:05",
+      "created_formated": "Wed, Dec 30th 2:59am UTC",
+      "desc": "The Chargers placed Teair Tart on injured reserve. ",
+      "id": 630140,
+      "impact": "Tart will miss the final two games of the season. ",
+      "link": "https://www.fantasypros.com/nfl/news/630140/teair-tart-placed-on-ir.php",
+      "player_id": 19561,
+      "sport_id": "NFL",
+      "team_id": "LAC",
+      "title": "Teair Tart placed on IR"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-30 02:57:33",
+      "created_formated": "Wed, Dec 30th 2:57am UTC",
+      "desc": "The Chargers signed LB Lander Barton to their active roster. ",
+      "id": 630139,
+      "impact": "Barton will add depth in the linebacker room for the Chargers. ",
+      "link": "https://www.fantasypros.com/nfl/news/630139/lander-barton-signs-with-chargers-active-roster.php",
+      "player_id": 27058,
+      "sport_id": "NFL",
+      "team_id": "LAC",
+      "title": "Lander Barton signs with Chargers active roster "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-30 02:56:03",
+      "created_formated": "Wed, Dec 30th 2:56am UTC",
+      "desc": "The Titans signed CB Jalen McMurray to their practice squad. ",
+      "id": 630138,
+      "impact": "McMurray will add depth in the secondary for Tennessee. ",
+      "link": "https://www.fantasypros.com/nfl/news/630138/jalen-mcmurray-signs-with-titans-practice-squad.php",
+      "player_id": 28580,
+      "sport_id": "NFL",
+      "team_id": "TEN",
+      "title": "Jalen McMurray signs with Titans practice squad "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-30 02:55:18",
+      "created_formated": "Wed, Dec 30th 2:55am UTC",
+      "desc": "The Titans placed TE David Martin-Robinson on injured reserve. ",
+      "id": 630137,
+      "impact": "Martin-Robinson will miss the final two games of the season. ",
+      "link": "https://www.fantasypros.com/nfl/news/630137/david-martin-robinson-placed-on-ir.php",
+      "player_id": 26922,
+      "sport_id": "NFL",
+      "team_id": "TEN",
+      "title": "David Martin-Robinson placed on IR "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News"
+      ],
+      "created": "2026-12-30 02:54:16",
+      "created_formated": "Wed, Dec 30th 2:54am UTC",
+      "desc": "The Titans signed DB Erick Hallett II to their active roster. ",
+      "id": 630135,
+      "impact": "Hallett will add depth in the secondary for Tennessee. ",
+      "link": "https://www.fantasypros.com/nfl/news/630135/erick-hallett-ii-signs-with-titans-active-roster.php",
+      "player_id": 25503,
+      "sport_id": "NFL",
+      "team_id": "TEN",
+      "title": "Erick Hallett II signs with Titans active roster "
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-30 02:52:52",
+      "created_formated": "Wed, Dec 30th 2:52am UTC",
+      "desc": "The Raiders placed TE Michael Mayer on injured reserve. ",
+      "id": 630134,
+      "impact": "Ian Thomas will see more snaps behind Brock Bowers to close the season if he can clear concussion protocol. ",
+      "link": "https://www.fantasypros.com/nfl/news/630134/michael-mayer-knee-placed-on-ir.php",
+      "player_id": 23056,
+      "sport_id": "NFL",
+      "team_id": "LV",
+      "title": "Michael Mayer (knee) placed on IR"
+    },
+    {
+      "author": "Ari Koslow",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-30 02:51:21",
+      "created_formated": "Wed, Dec 30th 2:51am UTC",
+      "desc": "The Raiders placed OL Tyler Linderbaum on injured reserve. ",
+      "id": 630132,
+      "impact": "Linderbaum will miss the final two games of the season. ",
+      "link": "https://www.fantasypros.com/nfl/news/630132/tyler-linderbaum-placed-on-ir.php",
+      "player_id": 22719,
+      "sport_id": "NFL",
+      "team_id": "LV",
+      "title": "Tyler Linderbaum placed on IR "
+    },
+    {
       "author": "Ari Koslow",
       "categories": [
         "Commentary",
@@ -105,340 +439,6 @@
       "sport_id": "NFL",
       "team_id": "ARI",
       "title": "Cameron Robertson signs with Cardinals active roster "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-29 23:16:25",
-      "created_formated": "Tue, Dec 29th 11:16pm UTC",
-      "desc": "The Cardinals placed DL Jared Harrison-Hunte on injured reserve. ",
-      "id": 630061,
-      "impact": "Harrison-Hunte will miss the rest of the season. ",
-      "link": "https://www.fantasypros.com/nfl/news/630061/jared-harrison-hunte-placed-on-ir.php",
-      "player_id": 23750,
-      "sport_id": "NFL",
-      "team_id": "ARI",
-      "title": "Jared Harrison-Hunte placed on IR"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-29 23:15:20",
-      "created_formated": "Tue, Dec 29th 11:15pm UTC",
-      "desc": "The Bears released DT Earnest Brown IV from their practice squad. ",
-      "id": 630060,
-      "impact": "Brown will figure to seek another opportunity. ",
-      "link": "https://www.fantasypros.com/nfl/news/630060/earnest-brown-iv-released-by-bears.php",
-      "player_id": 23276,
-      "sport_id": "NFL",
-      "team_id": "CHI",
-      "title": "Earnest Brown IV released by Bears "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-29 23:14:19",
-      "created_formated": "Tue, Dec 29th 11:14pm UTC",
-      "desc": "The Saints signed DB Trevian Thomas to their practice squad. ",
-      "id": 630059,
-      "impact": "Thomas will add depth in the secondary for New Orleans. ",
-      "link": "https://www.fantasypros.com/nfl/news/630059/trevian-thomas-signs-with-saints-practice-squad.php",
-      "player_id": 27710,
-      "sport_id": "NFL",
-      "team_id": "FA",
-      "title": "Trevian Thomas signs with Saints practice squad "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-29 23:13:41",
-      "created_formated": "Tue, Dec 29th 11:13pm UTC",
-      "desc": "The Saints signed DB Miles Battle to their practice squad. ",
-      "id": 630058,
-      "impact": "Battle will add depth in the secondary for New Orleans. ",
-      "link": "https://www.fantasypros.com/nfl/news/630058/miles-battle-signs-with-saints-practice-squad.php",
-      "player_id": 26765,
-      "sport_id": "NFL",
-      "team_id": "FA",
-      "title": "Miles Battle signs with Saints practice squad "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-29 23:11:43",
-      "created_formated": "Tue, Dec 29th 11:11pm UTC",
-      "desc": "The Dolphins signed DB/KR Jayden Price off the Saints practice squad. ",
-      "id": 630057,
-      "impact": "Price will join the active roster with Miami. ",
-      "link": "https://www.fantasypros.com/nfl/news/630057/jayden-price-signed-by-dolphins.php",
-      "player_id": 26773,
-      "sport_id": "NFL",
-      "team_id": "MIA",
-      "title": "Jayden Price signed by Dolphins "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-29 23:10:26",
-      "created_formated": "Tue, Dec 29th 11:10pm UTC",
-      "desc": "The Chargers signed LB Nikhai Hill-Green. ",
-      "id": 630056,
-      "impact": "Hill-Green lands a deal following a workout. He spent training camp with the Rams. ",
-      "link": "https://www.fantasypros.com/nfl/news/630056/nikhai-hill-green-signs-with-chargers.php",
-      "player_id": 28678,
-      "sport_id": "NFL",
-      "team_id": "FA",
-      "title": "Nikhai Hill-Green signs with Chargers "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-29 23:08:54",
-      "created_formated": "Tue, Dec 29th 11:08pm UTC",
-      "desc": "Chargers coach Jim Harbaugh said LB Daiyan Henley is unlikely to return this season. ",
-      "id": 630055,
-      "impact": "Henley had been dealt to the Broncos at the trade deadline, but he failed his physical. He has not played since then. ",
-      "link": "https://www.fantasypros.com/nfl/news/630055/daiyan-henley-knee-not-expected-to-return-this-season.php",
-      "player_id": 25436,
-      "sport_id": "NFL",
-      "team_id": "LAC",
-      "title": "Daiyan Henley (knee) not expected to return this season"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-29 22:40:11",
-      "created_formated": "Tue, Dec 29th 10:40pm UTC",
-      "desc": "Jaguars coach Liam Coen said S Jessie Bates is in concussion protocol.",
-      "id": 630044,
-      "impact": "Bates likely won't be able to clear the protocols in time for Saturday's game against the Commanders. ",
-      "link": "https://www.fantasypros.com/nfl/news/630044/jessie-bates-iii-concussion-protocol.php",
-      "player_id": 17544,
-      "sport_id": "NFL",
-      "team_id": "JAC",
-      "title": "Jessie Bates III in concussion protocol "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-29 22:30:31",
-      "created_formated": "Tue, Dec 29th 10:30pm UTC",
-      "desc": "The Titans placed CB Alontae Taylor on injured reserve.",
-      "id": 630043,
-      "impact": "Taylor will miss the final two games of the season. He has two more years left on his current contract with Tennessee. ",
-      "link": "https://www.fantasypros.com/nfl/news/630043/alontae-taylor-concussion-placed-on-ir.php",
-      "player_id": 23747,
-      "sport_id": "NFL",
-      "team_id": "TEN",
-      "title": "Alontae Taylor (concussion) placed on IR"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-29 22:29:27",
-      "created_formated": "Tue, Dec 29th 10:29pm UTC",
-      "desc": "The Falcons placed CB Billy Bowman on injured reserve.",
-      "id": 630042,
-      "impact": "Bowman will miss the final two games of the season for Atlanta. ",
-      "link": "https://www.fantasypros.com/nfl/news/630042/billy-bowman-jr-hamstring-placed-on-ir.php",
-      "player_id": 27187,
-      "sport_id": "NFL",
-      "team_id": "ATL",
-      "title": "Billy Bowman Jr. (hamstring) placed on IR"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-29 22:28:34",
-      "created_formated": "Tue, Dec 29th 10:28pm UTC",
-      "desc": "The Bears signed LB Matt Milano to their practice squad.",
-      "id": 630041,
-      "impact": "Milano will add depth and veteran leadership to the linebacker room for Chicago. ",
-      "link": "https://www.fantasypros.com/nfl/news/630041/matt-milano-signs-with-bears-practice-squad.php",
-      "player_id": 16510,
-      "sport_id": "NFL",
-      "team_id": "CHI",
-      "title": "Matt Milano signs with Bears practice squad "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-29 22:19:06",
-      "created_formated": "Tue, Dec 29th 10:19pm UTC",
-      "desc": "The Titans claimed TE Justin Joly off waivers from the Dolphins.",
-      "id": 630040,
-      "impact": "Joly will add depth in the tight end room for Tennessee. ",
-      "link": "https://www.fantasypros.com/nfl/news/630040/justin-joly-claimed-off-waivers-by-titans.php",
-      "player_id": 28079,
-      "sport_id": "NFL",
-      "team_id": "FA",
-      "title": "Justin Joly claimed off waivers by Titans"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-29 22:18:20",
-      "created_formated": "Tue, Dec 29th 10:18pm UTC",
-      "desc": "Kyle Hamilton did not practice on Tuesday. ",
-      "id": 630039,
-      "impact": "Hamilton remained sidelined from practice. He will need to be monitored on Wednesday ahead of Thursday's game. ",
-      "link": "https://www.fantasypros.com/nfl/news/630039/kyle-hamilton-groin-misses-practice-tuesday.php",
-      "player_id": 23494,
-      "sport_id": "NFL",
-      "team_id": "BAL",
-      "title": "Kyle Hamilton (groin) misses practice Tuesday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-29 22:16:51",
-      "created_formated": "Tue, Dec 29th 10:16pm UTC",
-      "desc": "Chase Brown was a full participant in practice on Tuesday. ",
-      "id": 630038,
-      "impact": "A full practice to begin the week puts Brown on track to return for Thursday's game against the Ravens. He'll still need to be monitored in practice on Wednesday. ",
-      "link": "https://www.fantasypros.com/nfl/news/630038/chase-brown-ankle-logs-full-practice-tuesday.php",
-      "player_id": 25324,
-      "sport_id": "NFL",
-      "team_id": "CIN",
-      "title": "Chase Brown (ankle) logs full practice Tuesday "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-29 20:51:49",
-      "created_formated": "Tue, Dec 29th 8:51pm UTC",
-      "desc": "Lions coach Dan Campbell said Devin Cochran \"has a chance\" to play in Week 17 against the Bears. ",
-      "id": 630024,
-      "impact": "The Lions offensive line remains very banged up. Cochran will need to be monitored in practice throughout the week. ",
-      "link": "https://www.fantasypros.com/nfl/news/630024/devin-cochran-knee-hopeful-to-play-week-17.php",
-      "player_id": 24246,
-      "sport_id": "NFL",
-      "team_id": "DET",
-      "title": "Devin Cochran (knee) hopeful to play in Week 17"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-29 20:51:11",
-      "created_formated": "Tue, Dec 29th 8:51pm UTC",
-      "desc": "Lions coach Dan Campbell said Blake Miller \"has a chance\" to play in Week 17 against the Bears. ",
-      "id": 630023,
-      "impact": "The Lions offensive line remains very banged up. Miller will need to be monitored in practice throughout the week. ",
-      "link": "https://www.fantasypros.com/nfl/news/630023/blake-miller-knee-hopeful-to-play-week-17.php",
-      "player_id": 27069,
-      "sport_id": "NFL",
-      "team_id": "DET",
-      "title": "Blake Miller (knee) hopeful to play in Week 17"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-29 20:47:16",
-      "created_formated": "Tue, Dec 29th 8:47pm UTC",
-      "desc": "The Dolphins placed QB Malik Willis on injured reserve. ",
-      "id": 630021,
-      "impact": "Willis is officially out for the season and will undergo core muscle surgery. ",
-      "link": "https://www.fantasypros.com/nfl/news/630021/malik-willis-core-placed-on-ir.php",
-      "player_id": 23499,
-      "sport_id": "NFL",
-      "team_id": "MIA",
-      "title": "Malik Willis (core) placed on IR"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-29 20:43:02",
-      "created_formated": "Tue, Dec 29th 8:43pm UTC",
-      "desc": "The Ravens signed DT Rayshaun Benny to their active roster. ",
-      "id": 630019,
-      "impact": "Benny will add depth on the defensive line for Baltimore over the final two weeks of the season. ",
-      "link": "https://www.fantasypros.com/nfl/news/630019/rayshaun-benny-signs-with-ravens-active-roster.php",
-      "player_id": 27997,
-      "sport_id": "NFL",
-      "team_id": "BAL",
-      "title": "Rayshaun Benny signs with Ravens' active roster"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-29 20:40:36",
-      "created_formated": "Tue, Dec 29th 8:40pm UTC",
-      "desc": "The Ravens are placing S Jaylinn Hawkins on injured reserve. ",
-      "id": 630017,
-      "impact": "The season will be over for Hawkins. ",
-      "link": "https://www.fantasypros.com/nfl/news/630017/jaylinn-hawkins-back-to-be-placed-on-ir.php",
-      "player_id": 19769,
-      "sport_id": "NFL",
-      "team_id": "BAL",
-      "title": "Jaylinn Hawkins (back) to be placed on IR"
     }
   ],
   "public_api": true,

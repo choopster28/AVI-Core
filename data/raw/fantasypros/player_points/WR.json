@@ -3448,9 +3448,9 @@
       }
     },
     {
-      "average": 3.8,
+      "average": 3.5,
       "filename": "darnell-mooney.php",
-      "games": 13,
+      "games": 14,
       "player_id": 19810,
       "player_name": "Darnell Mooney",
       "points": 49.1,
@@ -3463,6 +3463,7 @@
         "12": 1.2,
         "13": 13.6,
         "14": 0,
+        "16": 0,
         "2": 6.8,
         "3": 4.9,
         "4": 0,
