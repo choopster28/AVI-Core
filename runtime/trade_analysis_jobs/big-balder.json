@@ -1,5 +1,36 @@
 [
   {
+    "id": "myao6ocv-d3642ffb",
+    "phase": "initial",
+    "mode": "propose_trade",
+    "endpoint": "/api/ai/trade",
+    "request": {
+      "mode": "propose_trade",
+      "tradeTiming": "in_season",
+      "userTeam": "Big Balder Brand",
+      "perspectiveMode": "franchise",
+      "personalContext": "I want to capitalize on Chuba prime and peak. I need an alpha WR badly.",
+      "goal": "",
+      "targetTeam": "Mile High Royal Lions",
+      "targetAssets": [
+        {
+          "name": "Drake London",
+          "assetType": "player"
+        }
+      ],
+      "foundationAssets": [
+        {
+          "name": "Chuba Hubbard",
+          "assetType": "player"
+        }
+      ]
+    },
+    "createdAt": 1798667493583,
+    "updatedAt": 1798667493583,
+    "expiresAt": 1799099493583,
+    "status": "queued"
+  },
+  {
     "id": "myao2do0-0cb69257",
     "phase": "initial",
     "mode": "shop_assets",
