@@ -30,9 +30,300 @@
       "alternateAssets": []
     },
     "createdAt": 1798672071373,
-    "updatedAt": 1798672073104,
+    "updatedAt": 1798672130145,
     "expiresAt": 1799104071373,
-    "status": "running"
+    "status": "completed",
+    "response": {
+      "ok": true,
+      "mode": "analyze_trade",
+      "analysis": {
+        "verification": {
+          "userTeamVerified": true,
+          "targetTeamVerified": true,
+          "goalVerified": true,
+          "requiredFilesRetrieved": true,
+          "allPlayersVerified": true,
+          "allPicksVerified": true,
+          "officialAviRetrieved": true,
+          "readyForAnalysis": true,
+          "missingInformation": []
+        },
+        "executiveSummary": "Trading Chuba Hubbard for Drake London directly addresses Big Balder Brand's need for an alpha WR by securing a 25-year-old cornerstone (94.3 D-AVI). In return, the 10-4 Mile High Royal Lions gain high-volume RB production (88.3 C-AVI) to pair with Jahmyr Gibbs for their championship run, leveraging their deep WR bench. Market Reality evaluates this trade as Realistic with an 82% acceptance probability.",
+        "trade": {
+          "sideA": [
+            {
+              "name": "Chuba Hubbard",
+              "assetType": "player",
+              "owner": "Big Balder Brand",
+              "position": "RB",
+              "age": 27,
+              "cavi": 88.3,
+              "davi": 90.1,
+              "publicMarket": 85,
+              "leagueMarket": 88
+            }
+          ],
+          "sideB": [
+            {
+              "name": "Drake London",
+              "assetType": "player",
+              "owner": "Mile High Royal Lions",
+              "position": "WR",
+              "age": 25,
+              "cavi": 80.6,
+              "davi": 94.3,
+              "publicMarket": 92,
+              "leagueMarket": 90
+            }
+          ]
+        },
+        "tradeAssessment": {
+          "submitted": {
+            "userGrade": "A-",
+            "otherGrade": "B+",
+            "userShare": 52,
+            "otherShare": 48,
+            "advantageFranchise": "Big Balder Brand",
+            "summary": "Big Balder Brand secures the highest long-term dynasty asset in Drake London (94.3 D-AVI), slotting him alongside DeVonta Smith (83.9 C-AVI) and Nico Collins (78.0 C-AVI). Mile High Royal Lions upgrade their RB2 slot significantly for their 10-4 title push."
+          },
+          "recommended": {
+            "userGrade": "A-",
+            "otherGrade": "B+",
+            "userShare": 52,
+            "otherShare": 48,
+            "advantageFranchise": "Big Balder Brand",
+            "summary": "Big Balder Brand secures the highest long-term dynasty asset in Drake London (94.3 D-AVI), slotting him alongside DeVonta Smith (83.9 C-AVI) and Nico Collins (78.0 C-AVI). Mile High Royal Lions upgrade their RB2 slot significantly for their 10-4 title push."
+          }
+        },
+        "visualImpact": {
+          "sideA": {
+            "championshipOutlook": {
+              "score": 5,
+              "summary": "Slight C-AVI shift from Hubbard (88.3) to London (80.6), but upgrades overall WR starting ceiling."
+            },
+            "dynastyOutlook": {
+              "score": 45,
+              "summary": "Gains an S-tier dynasty wide receiver (94.3 D-AVI vs 90.1 D-AVI) with a long career window."
+            },
+            "lineupQuality": {
+              "score": 25,
+              "summary": "Establishes a formidable WR trio on the roster featuring DeVonta Smith, Drake London, and Nico Collins."
+            },
+            "depthResilience": {
+              "score": -10,
+              "summary": "Surrenders top-performing RB producer, shifting backfield reliance to Bhayshul Tuten and Jeremiyah Love."
+            },
+            "flexibilityLiquidity": {
+              "score": 30,
+              "summary": "Wide receivers carry higher long-term trade liquidity and insulation against positional insulation."
+            },
+            "overall": {
+              "score": 4,
+              "summary": "Big Balder Brand secures the highest long-term dynasty asset in Drake London (94.3 D-AVI), slotting him alongside DeVonta Smith (83.9 C-AVI) and Nico Collins (78.0 C-AVI). Mile High Royal Lions upgrade their RB2 slot significantly for their 10-4 title push."
+            }
+          },
+          "sideB": {
+            "championshipOutlook": {
+              "score": 40,
+              "summary": "Pairs Hubbard with Jahmyr Gibbs (96.0 C-AVI), creating an elite backfield combo for the playoff push."
+            },
+            "dynastyOutlook": {
+              "score": -20,
+              "summary": "Trades a 25-year-old elite receiver asset (94.3 D-AVI) for a 27-year-old running back (90.1 D-AVI)."
+            },
+            "lineupQuality": {
+              "score": 35,
+              "summary": "Upgrades RB2 over Jonah Coleman and pushes Coleman into a strong FLEX role."
+            },
+            "depthResilience": {
+              "score": 20,
+              "summary": "Deep wide receiver depth (Garrett Wilson, Pat Bryant, Jaylen Waddle) absorbs London's departure smoothly."
+            },
+            "flexibilityLiquidity": {
+              "score": -10,
+              "summary": "Exchanges long-term WR liquidity for immediate championship-run running back points."
+            },
+            "overall": {
+              "score": -4,
+              "summary": "Big Balder Brand secures the highest long-term dynasty asset in Drake London (94.3 D-AVI), slotting him alongside DeVonta Smith (83.9 C-AVI) and Nico Collins (78.0 C-AVI). Mile High Royal Lions upgrade their RB2 slot significantly for their 10-4 title push."
+            }
+          },
+          "explanation": "Big Balder Brand gains long-term dynasty value and fills its WR preference, while Mile High Royal Lions gain immediate starting lineup strength for their 2026 title push."
+        },
+        "officialAviAnalysis": {
+          "sideAChampionshipImpact": "Big Balder Brand trades 88.3 C-AVI for 80.6 C-AVI. While net current C-AVI drops slightly by 7.7 points, London immediately slots in alongside DeVonta Smith (83.9 C-AVI) as a core starter.",
+          "sideADynastyImpact": "Gains +4.2 D-AVI points and lowers asset age from 27.0 to 25.0, securing a 4-year locked-in NFL contract WR1.",
+          "sideARosterImpact": "Roster shifts weight to WR strength; RB room relies on Bhayshul Tuten (71.3 C-AVI), Omarion Hampton (47.5 C-AVI), and Tyler Allgeier (45.7 C-AVI).",
+          "sideBChampionshipImpact": "Mile High Royal Lions increase immediate RB starting power, replacing Jonah Coleman (68.5 C-AVI) with Hubbard (88.3 C-AVI) at RB2 and shifting Coleman to FLEX.",
+          "sideBDynastyImpact": "Surrenders top dynasty asset (94.3 D-AVI) to convert roster depth into immediate 2026 title contention.",
+          "sideBRosterImpact": "Balances roster structure by converting surplus WR depth into a top-tier RB pairing with Jahmyr Gibbs.",
+          "valueAssessment": "The trade is extremely balanced: 52% value share to Big Balder Brand (dynasty longevity) and 48% value share to Mile High Royal Lions (immediate championship push)."
+        },
+        "publicMarketAnalysis": {
+          "summary": "Drake London commands elite dynasty market value following his 4-year $141M extension, with current concussion protocol clearing expected short-term. Chuba Hubbard's back-to-back ~1,200 yard rushing seasons and 4-year extension solidify his status as a high-volume RB2.",
+          "aviVsMarket": "AVI aligns with market valuation, rating London at 94.3 D-AVI (Public Market 92) and Hubbard at 90.1 D-AVI (Public Market 85).",
+          "relevantContext": [
+            "Drake London is returning to play following Week 15 concussion protocol with long-term contract insulation in Atlanta.",
+            "Chuba Hubbard signed a 4-year, $33.2M extension through 2028 with Carolina, securing lead backfield duties.",
+            "In a 16-team PPR league, usable high-volume starters carry elevated trade liquidity."
+          ]
+        },
+        "frontOfficeAnalysis": {
+          "opposingGmMotivation": "Mile High Royal Lions are 10-4 and pushing for a championship. Adding Chuba Hubbard gives them a dominant RB1/RB2 punch alongside Jahmyr Gibbs.",
+          "packageFit": "Solves Mile High's RB depth need while utilizing their massive WR depth (Garrett Wilson, Pat Bryant, Jaylen Waddle, Deebo Samuel Sr., Jakobi Meyers).",
+          "lineupReplacement": "Mile High easily replaces London in the starting lineup using Garrett Wilson (75.4 C-AVI) and Pat Bryant (70.2 C-AVI).",
+          "competitiveWindowFit": "Perfectly aligned: Mile High is in Win Championship mode (10-4), whereas Big Balder Brand (5-9) focuses on increasing playoff/dynasty outlook.",
+          "positionalScarcity": "High-volume RBs carry supreme premium for contenders in 16-team formats."
+        },
+        "marketReality": {
+          "availabilityStatus": "Unknown",
+          "scoring": {
+            "availability": 20,
+            "opposingGmMotivation": 22,
+            "packageMatch": 17,
+            "lineupReplacement": 14,
+            "competitiveWindow": 9
+          },
+          "validations": {
+            "availabilityPassed": true,
+            "managerMotivationPassed": true,
+            "packageMatchPassed": true,
+            "lineupReplacementPassed": true,
+            "competitiveWindowPassed": true
+          },
+          "acceptanceProbability": 82,
+          "classification": "Realistic",
+          "explanation": "Mile High Royal Lions have a strong competitive motivation (10-4 record, Win Championship goal) to trade WR depth for an established RB2 like Chuba Hubbard."
+        },
+        "verdict": {
+          "decision": "Accept",
+          "rationale": "The proposed 1-for-1 trade successfully secures an alpha WR cornerstone in Drake London for Big Balder Brand while capitalizing on Chuba Hubbard's peak C-AVI value to a 5-9 championship contender.",
+          "confidence": "High"
+        },
+        "recommendedOffer": {
+          "send": [
+            {
+              "name": "Chuba Hubbard",
+              "assetType": "player",
+              "owner": "Big Balder Brand",
+              "position": "RB",
+              "age": 27,
+              "cavi": 88.3,
+              "davi": 90.1,
+              "publicMarket": 85,
+              "leagueMarket": 88
+            }
+          ],
+          "receive": [
+            {
+              "name": "Drake London",
+              "assetType": "player",
+              "owner": "Mile High Royal Lions",
+              "position": "WR",
+              "age": 25,
+              "cavi": 80.6,
+              "davi": 94.3,
+              "publicMarket": 92,
+              "leagueMarket": 90
+            }
+          ],
+          "whyUserShouldDoIt": "Fulfills the user's primary goal of acquiring an alpha WR (London, 94.3 D-AVI, age 25) while selling high on Hubbard's peak season output.",
+          "whyOpponentMightAccept": "Mile High Royal Lions are 10-4 and need RB firepower for the championship run; Hubbard provides an immediate upgrade at RB2 next to Jahmyr Gibbs."
+        },
+        "alternateOffer": null,
+        "noDealExplanation": null,
+        "personalContext": {
+          "provided": true,
+          "applied": true,
+          "summary": "User stated a need for an alpha WR and noted Chuba Hubbard's high performance; the 1-for-1 transaction directly satisfies the personal context requirement."
+        },
+        "alternateScenarios": [],
+        "organizationGoals": [
+          {
+            "team": "Big Balder Brand",
+            "goal": "Increase Playoff Odds",
+            "source": "selected",
+            "status": "Playoff Push"
+          },
+          {
+            "team": "Mile High Royal Lions",
+            "goal": "Increase Championship Odds",
+            "source": "selected",
+            "status": "Playoff Push"
+          }
+        ]
+      },
+      "metadata": {
+        "provider": "gemini",
+        "model": "gemini-3.6-flash",
+        "groundingAvailable": true,
+        "groundingModel": "gemini-3.5-flash-lite",
+        "groundingQueries": [
+          "Chuba Hubbard news 2026 contract status injury",
+          "Drake London news 2026 season status injury"
+        ],
+        "groundingCitations": [
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpaRL47jppsfW-T_74Y86EdCHbE40OehPB9bSaW1KaXs1mj7SEZvLnDbSiSNpkhyFkSgzzx7PwuPfWtTXfNUhEnl4jBA-orgW704sNsOTAJ3Di-UdRqYuiEa2UKvecxji7tmfRhRM6co_K70Opv8j6GSQU9hL9I3PJJ5nbSgJ_pvN8U5rtZgLl",
+            "title": "fieldlevelmedia.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnbXwpQ-noKIgXXAAlAAEHTlxIKd6Lbh68kW3QDpe8fONpEQrK4ZIGuDPwLJZ2iSD8S8HZnZOS21HEW8tX4DlrFV5MCYeAWyaas5C8BW1y5iJdLgQWqMMD8nfRDFJR7WKRC6LYTi2YdKfqFQqhit2fK9ta5qMSNY1hfWXW-uCyO84LVdVvENPuwJTu3XZtfSyn6PT-_My3dAbBuZCM1HMcbF-OAeV146P3QPUZsC9Jbcg=",
+            "title": "on3.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsasd-j0odrn3uu83N4-iwLcath-DH52sKBc5flZRMHHeQrJxewGmoa9A-UOpyrf_S74G-OWQSUtLldknofcoGF78i2LyeXnpDycrkNwTsHRi3x31bR4l2sLYu6NOqYCqDpElx7whytDEdTTDWCv7MD_xZQ5ji4xR9JIxX",
+            "title": "draftsharks.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwzInhjNTfd8_YpLuui-1bCHmYZ1KrbW97h-hUHmJnuPPMXBUpxW5-MMY9_dVjvX85HhaWwf_qfLIKUyH2qWILshfoJ1EUepPl99Rp5pPF12oq-Dta3UtohFH_89kODz8LC_CNkFiHXAvJgRFQ3sEjwaDC7mTRza421SYnWrblveWONACDv-ERSVlH",
+            "title": "sportscollectorsdaily.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgEkqqPBfZG-tpdl4lBqjGdwgsM9Sfp1mP9_vpeLKIyQUtUfJ0rrUVca-1l0DipDvIXjiYsZ55oZXoM_oHjypOCpmb8zZuVa96wAPV988z-odbB7ydQuqUFI4n5fBq9aKenDnMOxEA_wINY6GftdzhESVRz3AFKFND1ue1_CSTpo165yrXRvWm-glsWP4hkS46deN9lCxq04fFBLNUUdkEIVN4GFOPAFWhA0FqwhfU8SA=",
+            "title": "bloggingdirty.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTT4V4Ij72uIXSKnvuRi274D8y6zv-9LIQ9HXXAIT6dM5cUA8EHGY1pUr-09QN97jIbr196viSv-S4teygbXxmXFbRnoTg8hLCwIL2YzriayxIXA_5_7tW_nZOh8H5CteaHZUfkXgvoXSzvja8-YUDtcOVcBY0M6hE687m6kGSqy0dZSje4CTQzgngZL8OLSg9fV3XL2rmrp4MhwE=",
+            "title": "fantasypros.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyw5h_Gd3FjtypUJZLhc--tvuFVQM096m1k3ydswz5ZimS_EStO7PvkZvqjWbdtTtHudzA6AWtC0MkkQZZBLq3Gl8Lh18fAOzlvIo2f4fgqPcYMK_-2zAH8zzlz4HOPAXFf8JUr0yUH8MOGwwBVCIcZQBK7GHpshpXSrLbiAEFgmTqAw==",
+            "title": "atlantafalcons.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhBOYnBQMVJrQ1CvEuj05o7WTX0d9OthMkpQQDb7AacDWrIcQBun8sPTHNcGJyO1XrH7r6ZgCyEV29_h0QOUinMk3lIvhwDVy6Ahm8GE5UIDhGCeJAnUfB-dMxMve2S_dX5RUtVDhjyboGE49xMHyNKsFHwkgj5g4dj9GPWfcT7yNxBiQVc7uhArS25k2A",
+            "title": "rotowire.com"
+          },
+          {
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaqjCDTABLHLWoS73HQSiSu3ZMpX-bkgKg5_OTIOvthW4kvcUGBvytxyaOGwJ6prcH8rnzlEg5d46oTconcgVExyJ47xnNuo9XRNwyYwMVnORjj-bZhnpe940sY19ynTltPC7Lq9Yg5D-U0o_-WY5QMwNflamFqQFJNQ7mraZ-vqppXxN4MGGCyULwtO1sPLUS7hpgdC0SArOvjyMjULsDhCzYDNdt8puPZ4wAeu4q0Dz4kA==",
+            "title": "clutchpoints.com"
+          }
+        ],
+        "groundingError": null,
+        "aviCoreCommitSha": "6749b149efebc03ef5a0f0cd15bafa27236f2a91",
+        "aviCoreCommittedAt": "2026-12-30T20:59:26Z",
+        "sourcesUsed": [
+          "derived/verified-manager-directory",
+          "derived/keeper-contracts",
+          "derived/organizational-goals",
+          "knowledge/AVI_GPT_Instructions.md",
+          "knowledge/AVI_Methodology_Revision_Market_Reality_v2.md",
+          "knowledge/teams/09_Big_Balder_Brand.md",
+          "knowledge/teams/04_Mile_High_Royal_Lions.md",
+          "knowledge/trade_block.json",
+          "knowledge/02_AVI_Historical_Trades.md",
+          "knowledge/01_AVI_Draft_Pick_Values_0_100.md",
+          "knowledge/03_AVI_Player_Current_Team_Lookup.md"
+        ],
+        "contextChars": 90046,
+        "groundedMarketChars": 5214,
+        "personalContextProvided": true,
+        "wholeRosterAuditApplied": false,
+        "factualWarnings": [],
+        "safeNarrativeEdits": []
+      }
+    }
   },
   {
     "id": "myao6ocv-d3642ffb",
