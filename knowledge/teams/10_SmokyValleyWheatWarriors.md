@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 308805697879937024
 - Division: 2
 - Waiver position: 14
-- Last updated from Sleeper exports: 2026-12-30
+- Last updated from Sleeper exports: 2026-12-31
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 598.0
-- championship_lineup_c_avi_avg: 74.75
-- offensive_roster_c_avi_sum: 714.3
-- offensive_roster_c_avi_avg: 44.64
-- offensive_roster_d_avi_sum: 1062.3
-- offensive_roster_d_avi_avg: 66.39
+- championship_lineup_c_avi_sum: 596.5
+- championship_lineup_c_avi_avg: 74.56
+- offensive_roster_c_avi_sum: 712.8
+- offensive_roster_c_avi_avg: 44.55
+- offensive_roster_d_avi_sum: 1062.1
+- offensive_roster_d_avi_avg: 66.38
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -36,7 +36,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: CeeDee Lamb | C-AVI: 95.7 | D-AVI: 98.5
 - WR: Chris Olave | C-AVI: 86.2 | D-AVI: 93.2
 - TE: George Kittle | C-AVI: 84.1 | D-AVI: 84.9
-- FLEX: Rhamondre Stevenson | C-AVI: 69.7 | D-AVI: 74.4
+- FLEX: Rhamondre Stevenson | C-AVI: 68.2 | D-AVI: 74.2
 - FLEX: DeMario Douglas | C-AVI: 26.8 | D-AVI: 53.6
 
 ## Current Roster — All Player Cards
@@ -138,8 +138,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 28.0
-- Championship AVI (C-AVI, 0-100): 69.7
-- Dynasty AVI (D-AVI, 0-100): 74.4
+- Championship AVI (C-AVI, 0-100): 68.2
+- Dynasty AVI (D-AVI, 0-100): 74.2
 - Projected PPR points: 169.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

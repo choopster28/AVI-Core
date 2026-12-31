@@ -4605,7 +4605,7 @@
       "player_name": "Mitch Tinsley",
       "points": 12.4,
       "position_id": "WR",
-      "team_id": "CIN",
+      "team_id": "FA",
       "weeks": {
         "10": 0,
         "11": 0,
@@ -4940,7 +4940,7 @@
       "player_name": "Brandon Johnson",
       "points": 1.9,
       "position_id": "WR",
-      "team_id": "PIT",
+      "team_id": "FA",
       "weeks": {
         "6": 0,
         "7": 0,
@@ -5293,7 +5293,7 @@
       "player_name": "Jacob De Jesus",
       "points": 0,
       "position_id": "WR",
-      "team_id": "FA",
+      "team_id": "SEA",
       "weeks": {
         "10": 0
       }

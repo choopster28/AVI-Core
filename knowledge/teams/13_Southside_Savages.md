@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 998253660243054592
 - Division: 2
 - Waiver position: 15
-- Last updated from Sleeper exports: 2026-12-30
+- Last updated from Sleeper exports: 2026-12-31
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,17 +21,17 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 348.7
-- championship_lineup_c_avi_avg: 49.81
-- offensive_roster_c_avi_sum: 430.8
-- offensive_roster_c_avi_avg: 26.93
-- offensive_roster_d_avi_sum: 908.1
-- offensive_roster_d_avi_avg: 56.76
+- championship_lineup_c_avi_sum: 342.7
+- championship_lineup_c_avi_avg: 48.96
+- offensive_roster_c_avi_sum: 424.9
+- offensive_roster_c_avi_avg: 26.56
+- offensive_roster_d_avi_sum: 906.6
+- offensive_roster_d_avi_avg: 56.66
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
-- RB: Emanuel Wilson | C-AVI: 36.4 | D-AVI: 50.4
-- RB: Justice Hill | C-AVI: 34.0 | D-AVI: 49.6
+- RB: Justice Hill | C-AVI: 34.0 | D-AVI: 49.0
+- RB: Emanuel Wilson | C-AVI: 30.4 | D-AVI: 49.4
 - WR: Tetairoa McMillan | C-AVI: 91.8 | D-AVI: 94.6
 - WR: Luther Burden III | C-AVI: 63.5 | D-AVI: 85.7
 - TE: Pat Freiermuth | C-AVI: 50.7 | D-AVI: 58.6
@@ -75,23 +75,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Emanuel Wilson
-- Player name: Emanuel Wilson
-- Player ID: 11435
-- Current owner team: Southside Savages
-- Current owner roster ID: 13
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: SEA
-- Active: True
-- Status: Active
-- Age: 27.0
-- Championship AVI (C-AVI, 0-100): 36.4
-- Dynasty AVI (D-AVI, 0-100): 50.4
-- Projected PPR points: 56.5
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
 ### PLAYER: Justice Hill
 - Player name: Justice Hill
 - Player ID: 5995
@@ -104,8 +87,25 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 29.0
 - Championship AVI (C-AVI, 0-100): 34.0
-- Dynasty AVI (D-AVI, 0-100): 49.6
+- Dynasty AVI (D-AVI, 0-100): 49.0
 - Projected PPR points: 67.7
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Emanuel Wilson
+- Player name: Emanuel Wilson
+- Player ID: 11435
+- Current owner team: Southside Savages
+- Current owner roster ID: 13
+- Position: RB
+- Fantasy positions: ['RB']
+- NFL team: SEA
+- Active: True
+- Status: Active
+- Age: 27.0
+- Championship AVI (C-AVI, 0-100): 30.4
+- Dynasty AVI (D-AVI, 0-100): 49.4
+- Projected PPR points: 56.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -120,8 +120,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 24.0
-- Championship AVI (C-AVI, 0-100): 12.8
-- Dynasty AVI (D-AVI, 0-100): 35.9
+- Championship AVI (C-AVI, 0-100): 12.9
+- Dynasty AVI (D-AVI, 0-100): 36.0
 - Projected PPR points: 15.1
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

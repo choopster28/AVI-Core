@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 863881053000011776
 - Division: 1
 - Waiver position: 11
-- Last updated from Sleeper exports: 2026-12-30
+- Last updated from Sleeper exports: 2026-12-31
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,20 +21,20 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 1
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 546.5
-- championship_lineup_c_avi_avg: 68.31
-- offensive_roster_c_avi_sum: 733.9
-- offensive_roster_c_avi_avg: 43.17
-- offensive_roster_d_avi_sum: 1193.7
-- offensive_roster_d_avi_avg: 70.22
+- championship_lineup_c_avi_sum: 539.0
+- championship_lineup_c_avi_avg: 67.38
+- offensive_roster_c_avi_sum: 706.2
+- offensive_roster_c_avi_avg: 41.54
+- offensive_roster_d_avi_sum: 1189.7
+- offensive_roster_d_avi_avg: 69.98
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: C.J. Stroud | C-AVI: 60.2 | D-AVI: 76.6
 - RB: Chuba Hubbard | C-AVI: 88.3 | D-AVI: 90.1
 - RB: Bhayshul Tuten | C-AVI: 71.3 | D-AVI: 87.2
-- WR: DeVonta Smith | C-AVI: 83.9 | D-AVI: 89.1
 - WR: Nico Collins | C-AVI: 78.0 | D-AVI: 89.2
+- WR: DeVonta Smith | C-AVI: 76.4 | D-AVI: 87.9
 - TE: Tyler Warren | C-AVI: 67.3 | D-AVI: 84.5
 - FLEX: Rashee Rice | C-AVI: 50.0 | D-AVI: 79.2
 - FLEX: Omarion Hampton | C-AVI: 47.5 | D-AVI: 83.0
@@ -156,7 +156,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 26.0
 - Championship AVI (C-AVI, 0-100): 45.7
-- Dynasty AVI (D-AVI, 0-100): 62.7
+- Dynasty AVI (D-AVI, 0-100): 63.3
 - Projected PPR points: 77.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -178,23 +178,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Isiah Pacheco
-- Player name: Isiah Pacheco
-- Player ID: 8205
-- Current owner team: Big Balder Brand
-- Current owner roster ID: 9
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: DET
-- Active: True
-- Status: Active
-- Age: 27.0
-- Championship AVI (C-AVI, 0-100): 20.2
-- Dynasty AVI (D-AVI, 0-100): 42.9
-- Projected PPR points: 53.6
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
 ### PLAYER: Tank Bigsby
 - Player name: Tank Bigsby
 - Player ID: 9225
@@ -212,20 +195,20 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: DeVonta Smith
-- Player name: DeVonta Smith
-- Player ID: 7525
+### PLAYER: Isiah Pacheco
+- Player name: Isiah Pacheco
+- Player ID: 8205
 - Current owner team: Big Balder Brand
 - Current owner roster ID: 9
-- Position: WR
-- Fantasy positions: ['WR']
-- NFL team: PHI
+- Position: RB
+- Fantasy positions: ['RB']
+- NFL team: DET
 - Active: True
 - Status: Active
-- Age: 28.0
-- Championship AVI (C-AVI, 0-100): 83.9
-- Dynasty AVI (D-AVI, 0-100): 89.1
-- Projected PPR points: 229.2
+- Age: 27.0
+- Championship AVI (C-AVI, 0-100): 0.0
+- Dynasty AVI (D-AVI, 0-100): 39.5
+- Projected PPR points: 53.6
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -243,6 +226,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 78.0
 - Dynasty AVI (D-AVI, 0-100): 89.2
 - Projected PPR points: 262.0
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: DeVonta Smith
+- Player name: DeVonta Smith
+- Player ID: 7525
+- Current owner team: Big Balder Brand
+- Current owner roster ID: 9
+- Position: WR
+- Fantasy positions: ['WR']
+- NFL team: PHI
+- Active: True
+- Status: Active
+- Age: 28.0
+- Championship AVI (C-AVI, 0-100): 76.4
+- Dynasty AVI (D-AVI, 0-100): 87.9
+- Projected PPR points: 229.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
