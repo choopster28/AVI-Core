@@ -39,6 +39,18 @@
     {
       "active": true,
       "availability": "available",
+      "avi_id": "AVI-00008154",
+      "c_avi": 21.7,
+      "d_avi": 57.4,
+      "nfl_team": "ATL",
+      "player_name": "Brian Robinson Jr.",
+      "position": "RB",
+      "sleeper_id": "8154",
+      "status": "Active"
+    },
+    {
+      "active": true,
+      "availability": "available",
       "avi_id": "AVI-00010219",
       "c_avi": 21.3,
       "d_avi": 55.5,
@@ -190,18 +202,6 @@
       "player_name": "Drew Allar",
       "position": "QB",
       "sleeper_id": "13289",
-      "status": "Active"
-    },
-    {
-      "active": true,
-      "availability": "available",
-      "avi_id": "AVI-00013413",
-      "c_avi": 17.7,
-      "d_avi": 53.2,
-      "nfl_team": "KC",
-      "player_name": "Cyrus Allen",
-      "position": "WR",
-      "sleeper_id": "13413",
       "status": "Active"
     },
     {
@@ -3049,22 +3049,6 @@
     {
       "active": true,
       "availability": "rostered",
-      "avi_id": "AVI-00008154",
-      "c_avi": 21.7,
-      "d_avi": 57.4,
-      "nfl_team": "ATL",
-      "owner_id": "737531831641128960",
-      "player_name": "Brian Robinson Jr.",
-      "position": "RB",
-      "roster_id": 7,
-      "sleeper_id": "8154",
-      "status": "Active",
-      "team_file": "07_Badland_Banditos.md",
-      "team_name": "Badland Banditos "
-    },
-    {
-      "active": true,
-      "availability": "rostered",
       "avi_id": "AVI-00011631",
       "c_avi": 22.7,
       "d_avi": 67.3,
@@ -3509,6 +3493,22 @@
       "status": "Active",
       "team_file": "04_Mile_High_Royal_Lions.md",
       "team_name": "Mile High Royal Lions"
+    },
+    {
+      "active": true,
+      "availability": "rostered",
+      "avi_id": "AVI-00013413",
+      "c_avi": 17.7,
+      "d_avi": 53.2,
+      "nfl_team": "KC",
+      "owner_id": "737531831641128960",
+      "player_name": "Cyrus Allen",
+      "position": "WR",
+      "roster_id": 7,
+      "sleeper_id": "13413",
+      "status": "Active",
+      "team_file": "07_Badland_Banditos.md",
+      "team_name": "Badland Banditos "
     },
     {
       "active": true,
