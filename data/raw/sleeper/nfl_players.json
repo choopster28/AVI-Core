@@ -115278,10 +115278,10 @@
     "hashtag": "#woodymarks-NFL-HOU-4",
     "height": "70",
     "high_school": "Carver (GA)",
-    "injury_body_part": null,
+    "injury_body_part": "Ankle",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "c8746bbb-4002-498d-94b1-0d4574c8bd3b",
     "last_name": "Marks",
     "metadata": {
@@ -115291,10 +115291,11 @@
       "draft_round": "4",
       "draft_team": "HOU",
       "genius_id": "1521064",
+      "injury_return_date": "2027-01-04",
       "rookie_year": "2025",
       "source_id": "52279091-3ccb-4637-8ae8-cbad321bb08c"
     },
-    "news_updated": 1798254042130,
+    "news_updated": 1798745112194,
     "number": 4,
     "oddsjam_id": "C9D9A3B5B3635A4C",
     "opta_id": null,
@@ -339725,7 +339726,7 @@
       "genius_id": "941605",
       "rookie_year": "2016"
     },
-    "news_updated": 1798329647816,
+    "news_updated": 1798744512128,
     "number": 11,
     "oddsjam_id": "299439B8A140",
     "opta_id": null,
@@ -458339,7 +458340,7 @@
       "injury_return_date": "2027-01-03",
       "rookie_year": "2018"
     },
-    "news_updated": 1798652703793,
+    "news_updated": 1798746012279,
     "number": 2,
     "oddsjam_id": "9D6ED1CC6CA2",
     "opta_id": null,
@@ -515298,7 +515299,7 @@
       "genius_id": "1013859",
       "rookie_year": "2019"
     },
-    "news_updated": 1798514426212,
+    "news_updated": 1798744812005,
     "number": 1,
     "oddsjam_id": "4E6A6983DF4F",
     "opta_id": null,
@@ -629767,7 +629768,7 @@
       "injury_return_date": "2027-01-03",
       "rookie_year": "2021"
     },
-    "news_updated": 1798671607058,
+    "news_updated": 1798746012281,
     "number": 38,
     "oddsjam_id": "A0E1810E494A",
     "opta_id": null,
@@ -723352,7 +723353,7 @@
       "injury_return_date": "2027-01-04",
       "rookie_year": "2023"
     },
-    "news_updated": 1798158031699,
+    "news_updated": 1798745712156,
     "number": 1,
     "oddsjam_id": "D2BEC2F1C55E",
     "opta_id": null,

@@ -1147,12 +1147,12 @@
       }
     },
     {
-      "average": 5.2,
+      "average": 5.3,
       "filename": "quincy-riley.php",
       "games": 14,
       "player_id": 27061,
       "player_name": "Quincy Riley",
-      "points": 73,
+      "points": 73.75,
       "position_id": "CB",
       "team_id": "NO",
       "weeks": {
@@ -1162,7 +1162,7 @@
         "12": 3,
         "14": 8.3,
         "15": 16.5,
-        "16": 3,
+        "16": 3.8,
         "2": 3,
         "3": 2.3,
         "4": 4.5,
@@ -1807,12 +1807,12 @@
       }
     },
     {
-      "average": 9.4,
+      "average": 9.5,
       "filename": "denzel-ward.php",
       "games": 15,
       "player_id": 17314,
       "player_name": "Denzel Ward",
-      "points": 140.5,
+      "points": 142,
       "position_id": "CB",
       "team_id": "CLE",
       "weeks": {
@@ -1822,7 +1822,7 @@
         "13": 21,
         "14": 10,
         "15": 6.8,
-        "16": 14.5,
+        "16": 16,
         "2": 10.8,
         "3": 4.5,
         "4": 11.8,
@@ -3286,12 +3286,12 @@
       }
     },
     {
-      "average": 12.2,
+      "average": 12.1,
       "filename": "amik-robertson.php",
       "games": 12,
       "player_id": 19364,
       "player_name": "Amik Robertson",
-      "points": 146.5,
+      "points": 145,
       "position_id": "CB",
       "team_id": "WAS",
       "weeks": {
@@ -3299,7 +3299,7 @@
         "10": 13.3,
         "14": 14.5,
         "15": 20.3,
-        "16": 18.5,
+        "16": 17,
         "2": 10.5,
         "3": 17.5,
         "4": 13.5,

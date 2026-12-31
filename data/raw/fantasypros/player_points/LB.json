@@ -28,12 +28,12 @@
       }
     },
     {
-      "average": 8.9,
+      "average": 8.8,
       "filename": "drake-thomas.php",
       "games": 13,
       "player_id": 25905,
       "player_name": "Drake Thomas",
-      "points": 116,
+      "points": 114.5,
       "position_id": "LB",
       "team_id": "SEA",
       "weeks": {
@@ -43,7 +43,7 @@
         "13": 4.5,
         "14": 6.8,
         "15": 9,
-        "16": 9,
+        "16": 7.5,
         "2": 12.3,
         "3": 13,
         "4": 15.8,
@@ -3859,12 +3859,12 @@
       }
     },
     {
-      "average": 3.6,
+      "average": 3.5,
       "filename": "smael-mondon-jr.php",
       "games": 14,
       "player_id": 26114,
       "player_name": "Smael Mondon Jr.",
-      "points": 50.25,
+      "points": 49.5,
       "position_id": "LB",
       "team_id": "PHI",
       "weeks": {
@@ -3873,7 +3873,7 @@
         "13": 13,
         "14": 21.3,
         "15": 0,
-        "16": 10.8,
+        "16": 10,
         "2": 0,
         "3": 0,
         "4": 0,

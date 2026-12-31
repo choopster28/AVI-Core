@@ -769,7 +769,7 @@
       "games": 15,
       "player_id": 19394,
       "player_name": "Julian Blackmon",
-      "points": 120.5,
+      "points": 119.75,
       "position_id": "S",
       "team_id": "NO",
       "weeks": {
@@ -780,7 +780,7 @@
         "13": 14.8,
         "14": 3,
         "15": 6.8,
-        "16": 22,
+        "16": 21.3,
         "2": 9.5,
         "3": 3.8,
         "4": 11.3,
@@ -2318,12 +2318,12 @@
       }
     },
     {
-      "average": 10.6,
+      "average": 10.8,
       "filename": "nick-cross.php",
       "games": 13,
       "player_id": 24198,
       "player_name": "Nick Cross",
-      "points": 138.25,
+      "points": 139.75,
       "position_id": "S",
       "team_id": "WAS",
       "weeks": {
@@ -2334,7 +2334,7 @@
         "13": 9,
         "14": 12.5,
         "15": 14,
-        "16": 15,
+        "16": 16.5,
         "2": 7,
         "5": 0,
         "6": 3,

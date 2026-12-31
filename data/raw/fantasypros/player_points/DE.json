@@ -28,12 +28,12 @@
       }
     },
     {
-      "average": 5.9,
+      "average": 6,
       "filename": "demarcus-lawrence.php",
       "games": 14,
       "player_id": 12217,
       "player_name": "DeMarcus Lawrence",
-      "points": 82.5,
+      "points": 84,
       "position_id": "DE",
       "team_id": "SEA",
       "weeks": {
@@ -42,7 +42,7 @@
         "12": 3.8,
         "13": 2.3,
         "14": 1.5,
-        "16": 2.3,
+        "16": 3.8,
         "2": 1.5,
         "3": 7.8,
         "4": 9.5,
@@ -3229,7 +3229,7 @@
       "player_name": "James Pearce Jr.",
       "points": 6.5,
       "position_id": "DE",
-      "team_id": "ATL",
+      "team_id": "FA",
       "weeks": {
         "10": 0.8,
         "12": 0,
@@ -3392,7 +3392,7 @@
       "player_name": "Cameron Sample",
       "points": 2.25,
       "position_id": "DE",
-      "team_id": "FA",
+      "team_id": "LAR",
       "weeks": {
         "15": 2.3
       }
