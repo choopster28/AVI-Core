@@ -166486,15 +166486,16 @@
     "hashtag": "#kaimonrucker-NFL-BAL-56",
     "height": "74",
     "high_school": "Hart County (GA)",
-    "injury_body_part": null,
+    "injury_body_part": "Shoulder",
     "injury_notes": null,
     "injury_start_date": null,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "kalshi_id": "8b169e20-b1c2-48c1-918a-46fe5f36e32c",
     "last_name": "Rucker",
     "metadata": {
       "channel_id": "1228026879202570240",
       "genius_id": "1499044",
+      "injury_return_date": "2026-12-31",
       "rookie_year": "2025"
     },
     "news_updated": 1798590922069,
@@ -576132,7 +576133,7 @@
       "genius_id": "1017003",
       "rookie_year": "2020"
     },
-    "news_updated": 1798239639639,
+    "news_updated": 1798772114937,
     "number": 88,
     "oddsjam_id": "4F52B037428B",
     "opta_id": null,
@@ -675349,7 +675350,7 @@
       "injury_return_date": "2027-01-10",
       "rookie_year": "2022"
     },
-    "news_updated": 1798770914659,
+    "news_updated": 1798771814330,
     "number": 6,
     "oddsjam_id": "AF4F0AEC9C2D",
     "opta_id": null,
