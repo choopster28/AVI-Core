@@ -478,12 +478,12 @@
       }
     },
     {
-      "average": 10.2,
+      "average": 9.6,
       "filename": "bryan-cook.php",
-      "games": 14,
+      "games": 15,
       "player_id": 23854,
       "player_name": "Bryan Cook",
-      "points": 143,
+      "points": 143.75,
       "position_id": "S",
       "team_id": "CIN",
       "weeks": {
@@ -495,6 +495,7 @@
         "14": 12.5,
         "15": 9.8,
         "16": 24.8,
+        "17": 0.8,
         "2": 5.3,
         "3": 3,
         "5": 6,
@@ -531,12 +532,12 @@
       }
     },
     {
-      "average": 11.5,
+      "average": 11.2,
       "filename": "jordan-battle.php",
-      "games": 15,
+      "games": 16,
       "player_id": 23471,
       "player_name": "Jordan Battle",
-      "points": 171.75,
+      "points": 178.5,
       "position_id": "S",
       "team_id": "CIN",
       "weeks": {
@@ -548,6 +549,7 @@
         "14": 11.8,
         "15": 9.8,
         "16": 19,
+        "17": 6.8,
         "2": 10.5,
         "3": 11.8,
         "4": 5.3,
@@ -578,12 +580,12 @@
       }
     },
     {
-      "average": 0.6,
+      "average": 0.8,
       "filename": "pj-jules.php",
-      "games": 15,
+      "games": 16,
       "player_id": 26664,
       "player_name": "PJ Jules",
-      "points": 8.25,
+      "points": 12,
       "position_id": "S",
       "team_id": "CIN",
       "weeks": {
@@ -595,6 +597,7 @@
         "14": 0,
         "15": 0.8,
         "16": 2.3,
+        "17": 3.8,
         "2": 0,
         "3": 0,
         "4": 5.3,
@@ -1169,12 +1172,12 @@
       }
     },
     {
-      "average": 9.1,
+      "average": 9,
       "filename": "malaki-starks.php",
-      "games": 15,
+      "games": 16,
       "player_id": 27017,
       "player_name": "Malaki Starks",
-      "points": 135.75,
+      "points": 144,
       "position_id": "S",
       "team_id": "BAL",
       "weeks": {
@@ -1185,6 +1188,7 @@
         "14": 7.5,
         "15": 14,
         "16": 10.8,
+        "17": 8.3,
         "2": 5.3,
         "3": 7.5,
         "4": 11.5,
@@ -1243,9 +1247,9 @@
       }
     },
     {
-      "average": 0.5,
+      "average": 0.4,
       "filename": "keondre-jackson.php",
-      "games": 15,
+      "games": 16,
       "player_id": 27871,
       "player_name": "Keondre Jackson",
       "points": 6.75,
@@ -1259,6 +1263,7 @@
         "14": 0,
         "15": 0,
         "16": 0,
+        "17": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -1459,10 +1464,10 @@
     {
       "average": 2.7,
       "filename": "rayshawn-jenkins.php",
-      "games": 9,
+      "games": 10,
       "player_id": 16616,
       "player_name": "Rayshawn Jenkins",
-      "points": 24.25,
+      "points": 26.5,
       "position_id": "S",
       "team_id": "BAL",
       "weeks": {
@@ -1470,6 +1475,7 @@
         "12": 6.3,
         "14": 0,
         "16": 0,
+        "17": 2.3,
         "2": 6.8,
         "3": 10.5,
         "4": 0,
@@ -3278,12 +3284,12 @@
       }
     },
     {
-      "average": 4.4,
+      "average": 5,
       "filename": "kvon-wallace.php",
-      "games": 9,
+      "games": 10,
       "player_id": 19319,
       "player_name": "K'Von Wallace",
-      "points": 39.75,
+      "points": 50.25,
       "position_id": "S",
       "team_id": "BAL",
       "weeks": {
@@ -3291,6 +3297,7 @@
         "11": 8.3,
         "12": 3.8,
         "16": 8.3,
+        "17": 10.5,
         "4": 0,
         "5": 0,
         "7": 4.5,
@@ -3299,18 +3306,19 @@
       }
     },
     {
-      "average": 1,
+      "average": 1.5,
       "filename": "russ-yeast.php",
-      "games": 7,
+      "games": 8,
       "player_id": 23974,
       "player_name": "Russ Yeast",
-      "points": 6.75,
+      "points": 12,
       "position_id": "S",
       "team_id": "CIN",
       "weeks": {
         "10": 0,
         "11": 0,
         "16": 3,
+        "17": 5.3,
         "4": 3.8,
         "5": 0,
         "8": 0,

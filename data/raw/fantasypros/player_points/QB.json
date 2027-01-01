@@ -198,12 +198,12 @@
       }
     },
     {
-      "average": 22.8,
+      "average": 23.4,
       "filename": "joe-burrow.php",
-      "games": 15,
+      "games": 16,
       "player_id": 19196,
       "player_name": "Joe Burrow",
-      "points": 341.92,
+      "points": 374.52000000000004,
       "position_id": "QB",
       "team_id": "CIN",
       "weeks": {
@@ -215,6 +215,7 @@
         "14": 14.7,
         "15": 17.2,
         "16": 21.5,
+        "17": 32.6,
         "2": 16.2,
         "3": 22.6,
         "4": 25.7,
@@ -589,12 +590,12 @@
       }
     },
     {
-      "average": 14.4,
+      "average": 14.5,
       "filename": "jacoby-brissett.php",
-      "games": 14,
+      "games": 15,
       "player_id": 15642,
       "player_name": "Jacoby Brissett",
-      "points": 201.98000000000002,
+      "points": 217.10000000000002,
       "position_id": "QB",
       "team_id": "BAL",
       "weeks": {
@@ -605,6 +606,7 @@
         "14": 22.5,
         "15": 6.3,
         "16": 13,
+        "17": 15.1,
         "2": 7.5,
         "3": 25.6,
         "4": 13.4,

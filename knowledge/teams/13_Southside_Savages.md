@@ -21,20 +21,20 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 349.0
-- championship_lineup_c_avi_avg: 49.86
-- offensive_roster_c_avi_sum: 431.5
-- offensive_roster_c_avi_avg: 26.97
-- offensive_roster_d_avi_sum: 959.7
-- offensive_roster_d_avi_avg: 59.98
+- championship_lineup_c_avi_sum: 352.1
+- championship_lineup_c_avi_avg: 50.30
+- offensive_roster_c_avi_sum: 434.6
+- offensive_roster_c_avi_avg: 27.16
+- offensive_roster_d_avi_sum: 960.2
+- offensive_roster_d_avi_avg: 60.01
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - RB: Emanuel Wilson | C-AVI: 36.5 | D-AVI: 55.6
-- RB: Justice Hill | C-AVI: 34.0 | D-AVI: 53.9
+- RB: Justice Hill | C-AVI: 34.1 | D-AVI: 53.9
 - WR: Tetairoa McMillan | C-AVI: 91.9 | D-AVI: 95.3
 - WR: Luther Burden III | C-AVI: 63.5 | D-AVI: 86.4
-- TE: Pat Freiermuth | C-AVI: 50.7 | D-AVI: 61.9
+- TE: Pat Freiermuth | C-AVI: 53.7 | D-AVI: 62.4
 - FLEX: DK Metcalf | C-AVI: 46.7 | D-AVI: 73.2
 - FLEX: Kayshon Boutte | C-AVI: 25.7 | D-AVI: 55.1
 
@@ -103,26 +103,9 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 29.0
-- Championship AVI (C-AVI, 0-100): 34.0
+- Championship AVI (C-AVI, 0-100): 34.1
 - Dynasty AVI (D-AVI, 0-100): 53.9
 - Projected PPR points: 67.7
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
-### PLAYER: Zonovan Knight
-- Player name: Zonovan Knight
-- Player ID: 8122
-- Current owner team: Southside Savages
-- Current owner roster ID: 13
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: ARI
-- Active: True
-- Status: Active
-- Age: 25.0
-- Championship AVI (C-AVI, 0-100): 13.0
-- Dynasty AVI (D-AVI, 0-100): 40.2
-- Projected PPR points: 10.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -140,6 +123,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 12.9
 - Dynasty AVI (D-AVI, 0-100): 40.7
 - Projected PPR points: 15.1
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Zonovan Knight
+- Player name: Zonovan Knight
+- Player ID: 8122
+- Current owner team: Southside Savages
+- Current owner roster ID: 13
+- Position: RB
+- Fantasy positions: ['RB']
+- NFL team: ARI
+- Active: True
+- Status: Active
+- Age: 25.0
+- Championship AVI (C-AVI, 0-100): 12.9
+- Dynasty AVI (D-AVI, 0-100): 40.2
+- Projected PPR points: 10.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -239,7 +239,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 33.0
-- Championship AVI (C-AVI, 0-100): 19.6
+- Championship AVI (C-AVI, 0-100): 19.7
 - Dynasty AVI (D-AVI, 0-100): 41.8
 - Projected PPR points: 57.6
 - Category: offense
@@ -273,8 +273,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 28.0
-- Championship AVI (C-AVI, 0-100): 50.7
-- Dynasty AVI (D-AVI, 0-100): 61.9
+- Championship AVI (C-AVI, 0-100): 53.7
+- Dynasty AVI (D-AVI, 0-100): 62.4
 - Projected PPR points: 128.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

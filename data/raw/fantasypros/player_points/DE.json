@@ -496,12 +496,12 @@
       }
     },
     {
-      "average": 11.4,
+      "average": 11.5,
       "filename": "boye-mafe.php",
-      "games": 15,
+      "games": 16,
       "player_id": 23736,
       "player_name": "Boye Mafe",
-      "points": 171,
+      "points": 183.5,
       "position_id": "DE",
       "team_id": "CIN",
       "weeks": {
@@ -513,6 +513,7 @@
         "14": 20.8,
         "15": 2.3,
         "16": 3.8,
+        "17": 12.5,
         "2": 2.3,
         "3": 0.8,
         "4": 17.5,
@@ -523,12 +524,12 @@
       }
     },
     {
-      "average": 4.9,
+      "average": 4.6,
       "filename": "myles-murphy.php",
-      "games": 15,
+      "games": 16,
       "player_id": 24709,
       "player_name": "Myles Murphy",
-      "points": 73,
+      "points": 73.75,
       "position_id": "DE",
       "team_id": "CIN",
       "weeks": {
@@ -540,6 +541,7 @@
         "14": 1.5,
         "15": 4.8,
         "16": 4.5,
+        "17": 0.8,
         "2": 1.5,
         "3": 0,
         "4": 8.8,
@@ -1217,12 +1219,12 @@
       }
     },
     {
-      "average": 4.8,
+      "average": 4.5,
       "filename": "calais-campbell.php",
-      "games": 15,
+      "games": 16,
       "player_id": 10585,
       "player_name": "Calais Campbell",
-      "points": 71.25,
+      "points": 72.75,
       "position_id": "DE",
       "team_id": "BAL",
       "weeks": {
@@ -1233,6 +1235,7 @@
         "14": 8,
         "15": 3.8,
         "16": 31,
+        "17": 1.5,
         "2": 0.8,
         "3": 2.3,
         "4": 1.5,
@@ -1266,12 +1269,12 @@
       }
     },
     {
-      "average": 3.4,
+      "average": 3.9,
       "filename": "ethan-burke.php",
-      "games": 15,
+      "games": 16,
       "player_id": 27160,
       "player_name": "Ethan Burke",
-      "points": 51.5,
+      "points": 62.5,
       "position_id": "DE",
       "team_id": "BAL",
       "weeks": {
@@ -1282,6 +1285,7 @@
         "14": 3,
         "15": 8,
         "16": 0.8,
+        "17": 11,
         "2": 0,
         "3": 0,
         "4": 8,
@@ -1295,10 +1299,10 @@
     {
       "average": 3.5,
       "filename": "zion-young.php",
-      "games": 15,
+      "games": 16,
       "player_id": 28091,
       "player_name": "Zion Young",
-      "points": 51.75,
+      "points": 55.5,
       "position_id": "DE",
       "team_id": "BAL",
       "weeks": {
@@ -1309,6 +1313,7 @@
         "14": 11,
         "15": 8.3,
         "16": 9.5,
+        "17": 3.8,
         "2": 2.3,
         "3": 3,
         "4": 1.5,

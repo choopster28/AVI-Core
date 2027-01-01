@@ -21,21 +21,21 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 496.9
-- championship_lineup_c_avi_avg: 62.11
-- offensive_roster_c_avi_sum: 690.8
-- offensive_roster_c_avi_avg: 40.64
-- offensive_roster_d_avi_sum: 1196.3
-- offensive_roster_d_avi_avg: 70.37
+- championship_lineup_c_avi_sum: 498.8
+- championship_lineup_c_avi_avg: 62.35
+- offensive_roster_c_avi_sum: 692.7
+- offensive_roster_c_avi_avg: 40.75
+- offensive_roster_d_avi_sum: 1196.6
+- offensive_roster_d_avi_avg: 70.39
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Matthew Stafford | C-AVI: 21.1 | D-AVI: 59.6
 - RB: Jahmyr Gibbs | C-AVI: 96.0 | D-AVI: 97.9
 - RB: Jonah Coleman | C-AVI: 68.6 | D-AVI: 83.6
-- WR: Drake London | C-AVI: 80.7 | D-AVI: 94.6
+- WR: Drake London | C-AVI: 82.5 | D-AVI: 94.9
 - WR: Garrett Wilson | C-AVI: 75.4 | D-AVI: 89.0
-- TE: Dalton Schultz | C-AVI: 30.7 | D-AVI: 56.7
+- TE: Dalton Schultz | C-AVI: 30.8 | D-AVI: 56.7
 - FLEX: Pat Bryant | C-AVI: 70.2 | D-AVI: 83.3
 - FLEX: Jakobi Meyers | C-AVI: 54.2 | D-AVI: 72.7
 
@@ -155,8 +155,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 25.0
-- Championship AVI (C-AVI, 0-100): 80.7
-- Dynasty AVI (D-AVI, 0-100): 94.6
+- Championship AVI (C-AVI, 0-100): 82.5
+- Dynasty AVI (D-AVI, 0-100): 94.9
 - Projected PPR points: 250.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -325,7 +325,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 30.0
-- Championship AVI (C-AVI, 0-100): 30.7
+- Championship AVI (C-AVI, 0-100): 30.8
 - Dynasty AVI (D-AVI, 0-100): 56.7
 - Projected PPR points: 150.9
 - Category: offense

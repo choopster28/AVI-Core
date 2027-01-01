@@ -454,12 +454,12 @@
       }
     },
     {
-      "average": 13.2,
+      "average": 12.9,
       "filename": "chase-brown.php",
-      "games": 14,
+      "games": 15,
       "player_id": 25324,
       "player_name": "Chase Brown",
-      "points": 184.70000000000002,
+      "points": 193.9,
       "position_id": "RB",
       "team_id": "CIN",
       "weeks": {
@@ -470,6 +470,7 @@
         "13": 10.3,
         "14": 21,
         "15": 11.1,
+        "17": 9.2,
         "2": 11.2,
         "3": 8.9,
         "4": 19.1,
@@ -480,12 +481,12 @@
       }
     },
     {
-      "average": 8.2,
+      "average": 8.1,
       "filename": "samaje-perine.php",
-      "games": 15,
+      "games": 16,
       "player_id": 16423,
       "player_name": "Samaje Perine",
-      "points": 122.9,
+      "points": 129.4,
       "position_id": "RB",
       "team_id": "CIN",
       "weeks": {
@@ -497,6 +498,7 @@
         "14": 3.1,
         "15": 3.6,
         "16": 31.6,
+        "17": 6.5,
         "2": 3.2,
         "3": 2.4,
         "4": 0.7,
@@ -509,7 +511,7 @@
     {
       "average": 0.5,
       "filename": "tahj-brooks.php",
-      "games": 15,
+      "games": 16,
       "player_id": 26212,
       "player_name": "Tahj Brooks",
       "points": 7.3999999999999995,
@@ -524,6 +526,7 @@
         "14": 0,
         "15": 0.3,
         "16": 3.5,
+        "17": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -921,12 +924,12 @@
       }
     },
     {
-      "average": 14.2,
+      "average": 14.8,
       "filename": "derrick-henry.php",
-      "games": 15,
+      "games": 16,
       "player_id": 15514,
       "player_name": "Derrick Henry",
-      "points": 212.38000000000002,
+      "points": 237.08,
       "position_id": "RB",
       "team_id": "BAL",
       "weeks": {
@@ -937,6 +940,7 @@
         "14": 8.6,
         "15": 13.4,
         "16": 0.4,
+        "17": 24.7,
         "2": 17.7,
         "3": 21.9,
         "4": 15.9,
@@ -948,12 +952,12 @@
       }
     },
     {
-      "average": 9.7,
+      "average": 10,
       "filename": "justice-hill.php",
-      "games": 15,
+      "games": 16,
       "player_id": 18256,
       "player_name": "Justice Hill",
-      "points": 145.20000000000002,
+      "points": 160.20000000000002,
       "position_id": "RB",
       "team_id": "BAL",
       "weeks": {
@@ -964,6 +968,7 @@
         "14": 12.9,
         "15": 13,
         "16": 17.3,
+        "17": 15,
         "2": 3.8,
         "3": 3.3,
         "4": 4.5,

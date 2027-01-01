@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 523.1
-- championship_lineup_c_avi_avg: 65.39
-- offensive_roster_c_avi_sum: 636.3
-- offensive_roster_c_avi_avg: 35.35
-- offensive_roster_d_avi_sum: 1244.9
-- offensive_roster_d_avi_avg: 69.16
+- championship_lineup_c_avi_sum: 481.1
+- championship_lineup_c_avi_avg: 60.14
+- offensive_roster_c_avi_sum: 571.6
+- offensive_roster_c_avi_avg: 31.76
+- offensive_roster_d_avi_sum: 1234.2
+- offensive_roster_d_avi_avg: 68.57
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -36,8 +36,8 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: Jaxon Smith-Njigba | C-AVI: 99.2 | D-AVI: 99.8
 - WR: Malik Nabers | C-AVI: 76.6 | D-AVI: 94.4
 - TE: Trey McBride | C-AVI: 91.4 | D-AVI: 92.2
-- FLEX: DJ Moore | C-AVI: 64.7 | D-AVI: 80.7
 - FLEX: Ollie Gordon II | C-AVI: 32.8 | D-AVI: 66.1
+- FLEX: Malachi Fields | C-AVI: 22.7 | D-AVI: 65.9
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -212,23 +212,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: DJ Moore
-- Player name: DJ Moore
-- Player ID: 4983
-- Current owner team: Corgi Loaf Baking Co. 
-- Current owner roster ID: 11
-- Position: WR
-- Fantasy positions: ['WR']
-- NFL team: BUF
-- Active: True
-- Status: Active
-- Age: 29.0
-- Championship AVI (C-AVI, 0-100): 64.7
-- Dynasty AVI (D-AVI, 0-100): 80.7
-- Projected PPR points: 179.0
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
 ### PLAYER: Malachi Fields
 - Player name: Malachi Fields
 - Player ID: 13285
@@ -294,6 +277,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 14.3
 - Dynasty AVI (D-AVI, 0-100): 48.2
 - Projected PPR points: 32.4
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: DJ Moore
+- Player name: DJ Moore
+- Player ID: 4983
+- Current owner team: Corgi Loaf Baking Co. 
+- Current owner roster ID: 11
+- Position: WR
+- Fantasy positions: ['WR']
+- NFL team: BUF
+- Active: True
+- Status: Active
+- Age: 29.0
+- Championship AVI (C-AVI, 0-100): 0.0
+- Dynasty AVI (D-AVI, 0-100): 70.0
+- Projected PPR points: 179.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 

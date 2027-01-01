@@ -715,12 +715,12 @@
       }
     },
     {
-      "average": 16.9,
+      "average": 17,
       "filename": "tee-higgins.php",
-      "games": 13,
+      "games": 14,
       "player_id": 19211,
       "player_name": "Tee Higgins",
-      "points": 220.2,
+      "points": 237.79999999999998,
       "position_id": "WR",
       "team_id": "CIN",
       "weeks": {
@@ -730,6 +730,7 @@
         "14": 7.6,
         "15": 21.6,
         "16": 7.3,
+        "17": 17.6,
         "2": 14.5,
         "3": 21,
         "4": 26.7,
@@ -740,12 +741,12 @@
       }
     },
     {
-      "average": 4.3,
+      "average": 4.1,
       "filename": "dohnte-meyers.php",
-      "games": 15,
+      "games": 16,
       "player_id": 28178,
       "player_name": "Dohnte Meyers",
-      "points": 63.9,
+      "points": 65.9,
       "position_id": "WR",
       "team_id": "CIN",
       "weeks": {
@@ -757,6 +758,7 @@
         "14": 1.6,
         "15": 2.1,
         "16": 1.5,
+        "17": 2,
         "2": 0,
         "3": 5.9,
         "4": 15.2,
@@ -767,12 +769,12 @@
       }
     },
     {
-      "average": 19.3,
+      "average": 21.1,
       "filename": "jamarr-chase.php",
-      "games": 15,
+      "games": 16,
       "player_id": 19788,
       "player_name": "Ja'Marr Chase",
-      "points": 289.7,
+      "points": 338.2,
       "position_id": "WR",
       "team_id": "CIN",
       "weeks": {
@@ -784,6 +786,7 @@
         "14": 15,
         "15": 27.1,
         "16": 14,
+        "17": 48.5,
         "2": 26.5,
         "3": 24.8,
         "4": 5.7,
@@ -794,12 +797,12 @@
       }
     },
     {
-      "average": 3.1,
+      "average": 3.9,
       "filename": "andrei-iosivas.php",
-      "games": 7,
+      "games": 8,
       "player_id": 25335,
       "player_name": "Andrei Iosivas",
-      "points": 21.7,
+      "points": 31.2,
       "position_id": "WR",
       "team_id": "CIN",
       "weeks": {
@@ -809,16 +812,17 @@
         "14": 0,
         "15": 2.2,
         "16": 0,
+        "17": 9.5,
         "2": 1.7
       }
     },
     {
-      "average": 2.1,
+      "average": 2.2,
       "filename": "colbie-young.php",
-      "games": 12,
+      "games": 13,
       "player_id": 26037,
       "player_name": "Colbie Young",
-      "points": 25,
+      "points": 29.2,
       "position_id": "WR",
       "team_id": "CIN",
       "weeks": {
@@ -829,6 +833,7 @@
         "13": 3.3,
         "14": 1.1,
         "15": 3.2,
+        "17": 4.2,
         "2": 1.7,
         "3": 1.2,
         "7": 0,
@@ -1625,12 +1630,12 @@
       }
     },
     {
-      "average": 15.5,
+      "average": 16,
       "filename": "zay-flowers.php",
-      "games": 14,
+      "games": 15,
       "player_id": 22916,
       "player_name": "Zay Flowers",
-      "points": 217.40000000000003,
+      "points": 240.30000000000004,
       "position_id": "WR",
       "team_id": "BAL",
       "weeks": {
@@ -1641,6 +1646,7 @@
         "14": 18.8,
         "15": 10.4,
         "16": 10.9,
+        "17": 22.9,
         "3": 15.4,
         "4": 25.8,
         "5": 14.6,
@@ -1691,12 +1697,12 @@
       }
     },
     {
-      "average": 5.6,
+      "average": 5.5,
       "filename": "jakobi-lane.php",
-      "games": 11,
+      "games": 12,
       "player_id": 27337,
       "player_name": "Ja'Kobi Lane",
-      "points": 61.099999999999994,
+      "points": 65.69999999999999,
       "position_id": "WR",
       "team_id": "BAL",
       "weeks": {
@@ -1707,6 +1713,7 @@
         "14": 11,
         "15": 10.3,
         "16": 12.8,
+        "17": 4.6,
         "6": 8,
         "7": 5.5,
         "8": 2.3,
@@ -2737,9 +2744,9 @@
       }
     },
     {
-      "average": 0.7,
+      "average": 0.6,
       "filename": "devin-duvernay.php",
-      "games": 14,
+      "games": 15,
       "player_id": 19270,
       "player_name": "Devin Duvernay",
       "points": 9.7,
@@ -2752,6 +2759,7 @@
         "12": -2,
         "15": 0,
         "16": 0,
+        "17": 0,
         "2": 0,
         "3": 0,
         "4": 0,
@@ -5429,18 +5437,19 @@
       }
     },
     {
-      "average": 0.5,
+      "average": 2.7,
       "filename": "gage-larvadain.php",
-      "games": 3,
+      "games": 4,
       "player_id": 27829,
       "player_name": "Gage Larvadain",
-      "points": 1.6,
+      "points": 10.799999999999999,
       "position_id": "WR",
       "team_id": "BAL",
       "weeks": {
         "12": 0,
         "14": 0,
-        "16": 1.6
+        "16": 1.6,
+        "17": 9.2
       }
     },
     {

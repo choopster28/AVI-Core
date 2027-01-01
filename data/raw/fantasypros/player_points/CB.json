@@ -750,10 +750,10 @@
     {
       "average": 5.1,
       "filename": "dj-turner-cb.php",
-      "games": 15,
+      "games": 16,
       "player_id": 25262,
       "player_name": "DJ Turner II",
-      "points": 76,
+      "points": 81.25,
       "position_id": "CB",
       "team_id": "CIN",
       "weeks": {
@@ -765,6 +765,7 @@
         "14": 0,
         "15": 1.5,
         "16": 9.5,
+        "17": 5.3,
         "2": 9.8,
         "3": 1.5,
         "4": 5.3,
@@ -775,12 +776,12 @@
       }
     },
     {
-      "average": 1.9,
+      "average": 3,
       "filename": "dj-ivey.php",
-      "games": 15,
+      "games": 16,
       "player_id": 25485,
       "player_name": "DJ Ivey",
-      "points": 27.75,
+      "points": 47.75,
       "position_id": "CB",
       "team_id": "CIN",
       "weeks": {
@@ -792,6 +793,7 @@
         "14": 1.5,
         "15": 1.5,
         "16": 1.5,
+        "17": 20,
         "2": 0,
         "3": 1.5,
         "4": 4.5,
@@ -802,9 +804,9 @@
       }
     },
     {
-      "average": 1,
+      "average": 0.9,
       "filename": "tacario-davis.php",
-      "games": 15,
+      "games": 16,
       "player_id": 27037,
       "player_name": "Tacario Davis",
       "points": 14.25,
@@ -819,6 +821,7 @@
         "14": 0,
         "15": 0,
         "16": 0,
+        "17": 0,
         "2": 1.5,
         "3": 7.5,
         "4": 3,
@@ -1580,12 +1583,12 @@
       }
     },
     {
-      "average": 4.5,
+      "average": 4.8,
       "filename": "nate-wiggins.php",
-      "games": 12,
+      "games": 13,
       "player_id": 26100,
       "player_name": "Nate Wiggins",
-      "points": 53.75,
+      "points": 62,
       "position_id": "CB",
       "team_id": "BAL",
       "weeks": {
@@ -1594,6 +1597,7 @@
         "11": 5.3,
         "12": 1.5,
         "14": 1.5,
+        "17": 8.3,
         "2": 6.8,
         "3": 6.8,
         "4": 0,
@@ -1656,12 +1660,12 @@
       }
     },
     {
-      "average": 7.1,
+      "average": 8.3,
       "filename": "tj-tampa.php",
-      "games": 9,
+      "games": 10,
       "player_id": 26147,
       "player_name": "T.J. Tampa Jr.",
-      "points": 63.75,
+      "points": 82.5,
       "position_id": "CB",
       "team_id": "BAL",
       "weeks": {
@@ -1672,6 +1676,7 @@
         "14": 14,
         "15": 10,
         "16": 3.8,
+        "17": 18.8,
         "8": 8.5,
         "9": 4.5
       }
@@ -3878,18 +3883,19 @@
       }
     },
     {
-      "average": 3.3,
+      "average": 3.5,
       "filename": "chandler-rivers.php",
-      "games": 10,
+      "games": 11,
       "player_id": 28020,
       "player_name": "Chandler Rivers",
-      "points": 32.75,
+      "points": 38.75,
       "position_id": "CB",
       "team_id": "BAL",
       "weeks": {
         "11": 0,
         "15": 6.3,
         "16": 10.3,
+        "17": 6,
         "2": 5.5,
         "3": 2.3,
         "4": 5.5,
@@ -4431,10 +4437,10 @@
     {
       "average": 5.3,
       "filename": "josh-newton.php",
-      "games": 12,
+      "games": 13,
       "player_id": 26129,
       "player_name": "Josh Newton",
-      "points": 64,
+      "points": 68.5,
       "position_id": "CB",
       "team_id": "CIN",
       "weeks": {
@@ -4445,6 +4451,7 @@
         "14": 5.3,
         "15": 5.3,
         "16": 18,
+        "17": 4.5,
         "4": 0,
         "5": 0,
         "7": 0.8,

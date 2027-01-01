@@ -21,10 +21,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 474.2
-- championship_lineup_c_avi_avg: 59.27
-- offensive_roster_c_avi_sum: 619.9
-- offensive_roster_c_avi_avg: 41.33
+- championship_lineup_c_avi_sum: 474.1
+- championship_lineup_c_avi_avg: 59.26
+- offensive_roster_c_avi_sum: 619.8
+- offensive_roster_c_avi_avg: 41.32
 - offensive_roster_d_avi_sum: 1023.0
 - offensive_roster_d_avi_avg: 68.20
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
@@ -32,7 +32,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Bo Nix | C-AVI: 35.4 | D-AVI: 69.2
 - RB: Kyren Williams | C-AVI: 73.5 | D-AVI: 82.8
-- RB: Braelon Allen | C-AVI: 48.7 | D-AVI: 76.6
+- RB: Braelon Allen | C-AVI: 48.6 | D-AVI: 76.6
 - WR: Christian Watson | C-AVI: 89.0 | D-AVI: 92.4
 - WR: Jameson Williams | C-AVI: 75.2 | D-AVI: 86.5
 - TE: Juwan Johnson | C-AVI: 46.2 | D-AVI: 67.2
@@ -104,7 +104,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 22.0
-- Championship AVI (C-AVI, 0-100): 48.7
+- Championship AVI (C-AVI, 0-100): 48.6
 - Dynasty AVI (D-AVI, 0-100): 76.6
 - Projected PPR points: 52.2
 - Category: offense

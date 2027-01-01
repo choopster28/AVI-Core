@@ -21,22 +21,22 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 526.7
-- championship_lineup_c_avi_avg: 65.84
-- offensive_roster_c_avi_sum: 640.3
-- offensive_roster_c_avi_avg: 40.02
-- offensive_roster_d_avi_sum: 1086.0
-- offensive_roster_d_avi_avg: 67.88
+- championship_lineup_c_avi_sum: 456.0
+- championship_lineup_c_avi_avg: 57.00
+- offensive_roster_c_avi_sum: 569.7
+- offensive_roster_c_avi_avg: 35.61
+- offensive_roster_d_avi_sum: 1074.2
+- offensive_roster_d_avi_avg: 67.14
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Trevor Lawrence | C-AVI: 54.8 | D-AVI: 81.6
 - RB: James Cook III | C-AVI: 85.9 | D-AVI: 94.6
 - RB: Rhamondre Stevenson | C-AVI: 68.2 | D-AVI: 75.8
-- WR: CeeDee Lamb | C-AVI: 95.7 | D-AVI: 98.2
 - WR: Chris Olave | C-AVI: 86.2 | D-AVI: 93.5
+- WR: DeMario Douglas | C-AVI: 26.8 | D-AVI: 53.2
 - TE: George Kittle | C-AVI: 84.1 | D-AVI: 85.6
-- FLEX: DeMario Douglas | C-AVI: 26.8 | D-AVI: 53.2
+- FLEX: CeeDee Lamb | C-AVI: 25.0 | D-AVI: 86.4
 - FLEX: Christian McCaffrey | C-AVI: 25.0 | D-AVI: 80.5
 
 ## Current Roster — All Player Cards
@@ -70,7 +70,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 26.0
-- Championship AVI (C-AVI, 0-100): 17.0
+- Championship AVI (C-AVI, 0-100): 17.1
 - Dynasty AVI (D-AVI, 0-100): 50.6
 - Projected PPR points: 12.7
 - Category: offense
@@ -178,23 +178,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: CeeDee Lamb
-- Player name: CeeDee Lamb
-- Player ID: 6786
-- Current owner team: SmokyValleyWheatWarriors
-- Current owner roster ID: 10
-- Position: WR
-- Fantasy positions: ['WR']
-- NFL team: DAL
-- Active: True
-- Status: Active
-- Age: 27.0
-- Championship AVI (C-AVI, 0-100): 95.7
-- Dynasty AVI (D-AVI, 0-100): 98.2
-- Projected PPR points: 270.5
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
 ### PLAYER: Chris Olave
 - Player name: Chris Olave
 - Player ID: 8144
@@ -226,6 +209,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 26.8
 - Dynasty AVI (D-AVI, 0-100): 53.2
 - Projected PPR points: 80.4
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: CeeDee Lamb
+- Player name: CeeDee Lamb
+- Player ID: 6786
+- Current owner team: SmokyValleyWheatWarriors
+- Current owner roster ID: 10
+- Position: WR
+- Fantasy positions: ['WR']
+- NFL team: DAL
+- Active: True
+- Status: Active
+- Age: 27.0
+- Championship AVI (C-AVI, 0-100): 25.0
+- Dynasty AVI (D-AVI, 0-100): 86.4
+- Projected PPR points: 270.5
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 

@@ -763,12 +763,12 @@
       }
     },
     {
-      "average": 5.3,
+      "average": 5.6,
       "filename": "jonathan-allen.php",
-      "games": 15,
+      "games": 16,
       "player_id": 16371,
       "player_name": "Jonathan Allen",
-      "points": 78.75,
+      "points": 89.75,
       "position_id": "DT",
       "team_id": "CIN",
       "weeks": {
@@ -780,6 +780,7 @@
         "14": 1.5,
         "15": 3.8,
         "16": 0.8,
+        "17": 11,
         "2": 16,
         "3": 2.3,
         "4": 3,
@@ -819,10 +820,10 @@
     {
       "average": 2.2,
       "filename": "tedarrell-slaton.php",
-      "games": 15,
+      "games": 16,
       "player_id": 19304,
       "player_name": "T.J. Slaton Jr.",
-      "points": 33.5,
+      "points": 35,
       "position_id": "DT",
       "team_id": "CIN",
       "weeks": {
@@ -834,6 +835,7 @@
         "14": 7,
         "15": 1.5,
         "16": 0.8,
+        "17": 1.5,
         "2": 3,
         "3": 1.5,
         "4": 1.5,
@@ -846,10 +848,10 @@
     {
       "average": 3.6,
       "filename": "bj-hill.php",
-      "games": 12,
+      "games": 13,
       "player_id": 17402,
       "player_name": "B.J. Hill",
-      "points": 42.75,
+      "points": 46.5,
       "position_id": "DT",
       "team_id": "CIN",
       "weeks": {
@@ -861,6 +863,7 @@
         "14": 3.8,
         "15": 3.8,
         "16": 2.3,
+        "17": 3.8,
         "5": 3,
         "7": 6,
         "8": 3.8,
@@ -868,12 +871,12 @@
       }
     },
     {
-      "average": 8.4,
+      "average": 9.1,
       "filename": "dexter-lawrence.php",
-      "games": 15,
+      "games": 16,
       "player_id": 18211,
       "player_name": "Dexter Lawrence II",
-      "points": 125.5,
+      "points": 146,
       "position_id": "DT",
       "team_id": "CIN",
       "weeks": {
@@ -885,6 +888,7 @@
         "14": 22,
         "15": 3,
         "16": 11,
+        "17": 20.5,
         "2": 6.3,
         "3": 20.8,
         "4": 7,
@@ -1593,12 +1597,12 @@
       }
     },
     {
-      "average": 6.2,
+      "average": 5.9,
       "filename": "travis-jones.php",
-      "games": 15,
+      "games": 16,
       "player_id": 23799,
       "player_name": "Travis Jones",
-      "points": 92.25,
+      "points": 94.5,
       "position_id": "DT",
       "team_id": "BAL",
       "weeks": {
@@ -1609,6 +1613,7 @@
         "14": 5.5,
         "15": 3,
         "16": 3.8,
+        "17": 2.3,
         "2": 3,
         "3": 12.8,
         "4": 0,
@@ -1620,12 +1625,12 @@
       }
     },
     {
-      "average": 3,
+      "average": 2.8,
       "filename": "broderick-washington.php",
-      "games": 13,
+      "games": 14,
       "player_id": 19503,
       "player_name": "Broderick Washington Jr.",
-      "points": 39,
+      "points": 39.75,
       "position_id": "DT",
       "team_id": "BAL",
       "weeks": {
@@ -1636,6 +1641,7 @@
         "14": 2.3,
         "15": 3.8,
         "16": 1.5,
+        "17": 0.8,
         "2": 3,
         "3": 0,
         "4": 0.8,
@@ -4285,12 +4291,12 @@
       }
     },
     {
-      "average": 6.6,
+      "average": 6.9,
       "filename": "justin-madubuike.php",
-      "games": 11,
+      "games": 12,
       "player_id": 19272,
       "player_name": "Nnamdi Madubuike",
-      "points": 72.5,
+      "points": 82.75,
       "position_id": "DT",
       "team_id": "BAL",
       "weeks": {
@@ -4298,6 +4304,7 @@
         "14": 19,
         "15": 7.8,
         "16": 13.3,
+        "17": 10.3,
         "3": 3,
         "4": 5.3,
         "5": 2.3,

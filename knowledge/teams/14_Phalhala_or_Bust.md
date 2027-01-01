@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 416.1
-- championship_lineup_c_avi_avg: 52.01
-- offensive_roster_c_avi_sum: 489.3
-- offensive_roster_c_avi_avg: 34.95
-- offensive_roster_d_avi_sum: 914.9
-- offensive_roster_d_avi_avg: 65.35
+- championship_lineup_c_avi_sum: 416.0
+- championship_lineup_c_avi_avg: 52.00
+- offensive_roster_c_avi_sum: 489.2
+- offensive_roster_c_avi_avg: 34.94
+- offensive_roster_d_avi_sum: 914.8
+- offensive_roster_d_avi_avg: 65.34
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -37,7 +37,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: Makai Lemon | C-AVI: 27.3 | D-AVI: 76.0
 - TE: Sam LaPorta | C-AVI: 63.9 | D-AVI: 83.8
 - FLEX: Hunter Henry | C-AVI: 47.8 | D-AVI: 67.1
-- FLEX: Cooper Kupp | C-AVI: 20.6 | D-AVI: 39.5
+- FLEX: Cooper Kupp | C-AVI: 20.5 | D-AVI: 39.4
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -189,8 +189,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 33.0
-- Championship AVI (C-AVI, 0-100): 20.6
-- Dynasty AVI (D-AVI, 0-100): 39.5
+- Championship AVI (C-AVI, 0-100): 20.5
+- Dynasty AVI (D-AVI, 0-100): 39.4
 - Projected PPR points: 86.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

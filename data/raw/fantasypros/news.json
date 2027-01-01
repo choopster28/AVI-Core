@@ -1,5 +1,5 @@
 {
-  "count": 23,
+  "count": 25,
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
     {
@@ -7,55 +7,18 @@
       "categories": [
         "Commentary",
         "News",
-        "Injury",
-        "Breaking"
-      ],
-      "created": "2026-12-31 23:37:12",
-      "created_formated": "Thu, Dec 31st 11:37pm UTC",
-      "desc": "Christian McCaffrey (kidney) is expected to miss Week 17 for the San Francisco 49ers against the Philadelphia Eagles according to Ian Rapoport.",
-      "id": 630342,
-      "impact": "McCaffrey popped up on the injury report Thursday with the kidney issue and continues to undergo testing according to Rapaport, with Kaelon Black in line for RB1 duties for head coach Kyle Shanahan against the Eagles Sunday.",
-      "link": "https://www.fantasypros.com/nfl/news/630342/christian-mccaffrey-kidney-expected-to-miss-week-17.php",
-      "player_id": 16393,
-      "sport_id": "NFL",
-      "team_id": "SF",
-      "title": "Christian McCaffrey (kidney) expected to miss Week 17"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
         "Injury"
       ],
-      "created": "2026-12-31 20:09:27",
-      "created_formated": "Thu, Dec 31st 8:09pm UTC",
-      "desc": "Dawson Knox (ankle/knee) was not seen practicing for the Buffalo Bills Thursday according to Joe Buscaglia.",
-      "id": 630312,
-      "impact": "Knox joined Dalton Kincaid (hip) being unable to practice for head coach Joe Brady, with Jackson Hawes and Zach Davidson next in line for tight end snaps if both are unable to suit up against the Miami Dolphins Sunday.",
-      "link": "https://www.fantasypros.com/nfl/news/630312/dawson-knox-ankleknee-not-seen-practicing-thursday.php",
-      "player_id": 18631,
-      "sport_id": "NFL",
-      "team_id": "BUF",
-      "title": "Dawson Knox (ankle/knee) not seen practicing Thursday"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-31 20:04:28",
-      "created_formated": "Thu, Dec 31st 8:04pm UTC",
-      "desc": "Dalton Kincaid (hip) was not seen practicing for the Buffalo Bills Thursday according to Joe Buscaglia.",
-      "id": 630311,
-      "impact": "Kincaid continues to battle a lingering hip injury for head coach Joe Brady while being unable to take the practice field, leaving the tight end's availability in question for Sunday's matchup against the Miami Dolphins, with Jackson Hawes and Zach Davidson potentially in line for increased usage at tight end.",
-      "link": "https://www.fantasypros.com/nfl/news/630311/dalton-kincaid-hip-not-seen-practicing-thursday.php",
+      "created": "2027-01-01 19:43:45",
+      "created_formated": "Fri, Jan 1st 7:43pm UTC",
+      "desc": "Dalton Kincaid (hip) is questionable for Week 17 for the Buffalo Bills against the Miami Dolphins according to Cameron Wolfe.",
+      "id": 630408,
+      "impact": "Kincaid will look to progress through pregame testing without any issues in hopes of suiting up against the Dolphins. Jackson Hawes and Zach Davidson could be in line for large workloads at tight end with Dawson Knox (ankle/knee) already ruled out.",
+      "link": "https://www.fantasypros.com/nfl/news/630408/dalton-kincaid-hip-questionable-week-17.php",
       "player_id": 25247,
       "sport_id": "NFL",
       "team_id": "BUF",
-      "title": "Dalton Kincaid (hip) not seen practicing Thursday"
+      "title": "Dalton Kincaid (hip) questionable for Week 17"
     },
     {
       "author": "Chris Schommer",
@@ -64,355 +27,435 @@
         "News",
         "Injury"
       ],
-      "created": "2026-12-31 20:00:37",
-      "created_formated": "Thu, Dec 31st 8:00pm UTC",
-      "desc": "DJ Moore (knee) was not seen practicing for the Buffalo Bills Thursday according to Joe Buscaglia.",
-      "id": 630309,
-      "impact": "Moore has yet to take the practice field this week for head coach Joe Brady, leaving the pass-catcher's availability in question against the Miami Dolphins. Khalil Shakir, Tyrell Shavers, and Keon Coleman would be in line for increased snaps if Moore is unable to suit up.",
-      "link": "https://www.fantasypros.com/nfl/news/630309/dj-moore-knee-not-seen-practicing-thursday.php",
-      "player_id": 17265,
+      "created": "2027-01-01 19:41:13",
+      "created_formated": "Fri, Jan 1st 7:41pm UTC",
+      "desc": "Dawson Knox (ankle/knee) has been ruled out for Week 17 for the Buffalo Bills against the Miami Dolphins according to Cameron Wolfe.",
+      "id": 630407,
+      "impact": "Knox will receive the matchup off as Buffalo looks to offer some of their pass-catchers extra recovery time. Jackson Hawes and potentially Zach Davidson could be in line for increased snaps against the Dolphins Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/630407/dawson-knox-ankleknee-ruled-out-week-17.php",
+      "player_id": 18631,
       "sport_id": "NFL",
       "team_id": "BUF",
-      "title": "DJ Moore (knee) not seen practicing Thursday"
+      "title": "Dawson Knox (ankle/knee) ruled out for Week 17"
     },
     {
       "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-31 19:57:10",
-      "created_formated": "Thu, Dec 31st 7:57pm UTC",
-      "desc": "Jahmyr Gibbs (hip) was not seen practicing for the Detroit Lions Thursday according to Eric Woodyard.",
-      "id": 630308,
-      "impact": "Gibbs suffered a hip contusion late in the fourth quarter of Monday night's win over the New York Giants. The running back's status during Friday's practice session will need to be monitored as the Lions prepare for an NFC North winner-take-all matchup against the Chicago Bears.",
-      "link": "https://www.fantasypros.com/nfl/news/630308/jahmyr-gibbs-hip-not-seen-practicing-thursday.php",
-      "player_id": 22968,
-      "sport_id": "NFL",
-      "team_id": "DET",
-      "title": "Jahmyr Gibbs (hip) not seen practicing Thursday"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-31 19:46:50",
-      "created_formated": "Thu, Dec 31st 7:46pm UTC",
-      "desc": "DeVonta Smith (calf) is not practicing for the Philadelphia Eagles Thursday according to Dave Zangaro.",
-      "id": 630306,
-      "impact": "Smith has yet to take the practice field this week for head coach Nick Sirianni, putting the pass-catcher's availability in question for Week 17 against the 49ers. Makai Lemon, Darius Cooper, Britain Covey, and Elijah Moore would be in line for increased snaps if Smith is unable to suit up Sunday.",
-      "link": "https://www.fantasypros.com/nfl/news/630306/devonta-smith-calf-not-practicing-thursday.php",
-      "player_id": 19222,
-      "sport_id": "NFL",
-      "team_id": "PHI",
-      "title": "DeVonta Smith (calf) not practicing Thursday"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-31 18:47:38",
-      "created_formated": "Thu, Dec 31st 6:47pm UTC",
-      "desc": "Stefon Diggs (illness) practiced for the Washington Commanders Thursday according to John Keim.",
-      "id": 630304,
-      "impact": "Digs returned to the practice field after missing Wednesday's session with the illness, boosting a Washington wideout group preparing for a Week 17 matchup against the Jacksonville Jaguars on Saturday.",
-      "link": "https://www.fantasypros.com/nfl/news/630304/stefon-diggs-illness-practicing-thursday.php",
-      "player_id": 13981,
-      "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Stefon Diggs (illness) practicing Thursday "
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-31 18:28:56",
-      "created_formated": "Thu, Dec 31st 6:28pm UTC",
-      "desc": "Carnell Tate (ankle) is unlikely to practice for the Tennessee Titans Thursday according to Turron Davenport.",
-      "id": 630303,
-      "impact": "Tate will work on the side as the pass-catcher has yet to take the practice field this week, leaving the wideout's status in question for Sunday's contest against the Pittsburgh Steelers. Xavier Restrepo, Elic Ayomanor, and Calvin Ridley would once again see increased snaps if Tate remains sidelined.",
-      "link": "https://www.fantasypros.com/nfl/news/630303/carnell-tate-ankle-unlikely-to-practice-thursday.php",
-      "player_id": 26009,
-      "sport_id": "NFL",
-      "team_id": "TEN",
-      "title": "Carnell Tate (ankle) unlikely to practice Thursday"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-31 18:22:10",
-      "created_formated": "Thu, Dec 31st 6:22pm UTC",
-      "desc": "Treylon Burks (quad) has been ruled out for Week 17 for the Washington Commanders against the Jacksonville Jaguars according to Nicki Jhabvala.",
-      "id": 630302,
-      "impact": "Burks will remain sidelined for head coach Dan Quinn while continuing to work through a quad injury, with Antonio Williams, Stefon Diggs, and Van Jefferson likely to lead the Washington wideout group against the Jaguars Saturday.",
-      "link": "https://www.fantasypros.com/nfl/news/630302/treylon-burks-quad-ruled-out-week-17.php",
-      "player_id": 22905,
-      "sport_id": "NFL",
-      "team_id": "WAS",
-      "title": "Treylon Burks (quad) ruled out for Week 17"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-30 22:02:23",
-      "created_formated": "Wed, Dec 30th 10:02pm UTC",
-      "desc": "CeeDee Lamb (concussion) was an estimated DNP for Wednesday due to a concussion.",
-      "id": 630236,
-      "impact": "Lamb's status for Week 17 is very much in danger, as most players who go into the NFL concussion protocol end up missing at least a game. We still have several days of practice left, so no reason to panic yet. But it's still wise to prepare, so picking up Ryan Flournoy or Brycen Spann-Ford would be a good idea.",
-      "link": "https://www.fantasypros.com/nfl/news/630236/ceedee-lamb-concussion-estimated-dnp-on-wednesday.php",
-      "player_id": 19202,
-      "sport_id": "NFL",
-      "team_id": "DAL",
-      "title": "CeeDee Lamb (concussion) estimated DNP on Wednesday"
-    },
-    {
-      "author": "Garrett Ball",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-30 21:58:56",
-      "created_formated": "Wed, Dec 30th 9:58pm UTC",
-      "desc": "George PIckens has been fined $100,000 for not speaking to the media. He received a written warning several weeks ago, and the league has moved forward with a monetary fine.",
-      "id": 630235,
-      "impact": "Pickens surely won't be happy with the fine, but as for his on-field performance, it's unlikely that this truly changes his outlook. That is, unless he decides to be a diva about it, which is fully in the realm of possibility.",
-      "link": "https://www.fantasypros.com/nfl/news/630235/george-pickens-fined-100k-not-speaking-to-media.php",
-      "player_id": 22963,
-      "sport_id": "NFL",
-      "team_id": "DAL",
-      "title": "George Pickens fined $100k for not speaking to media"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-30 21:21:50",
-      "created_formated": "Wed, Dec 30th 9:21pm UTC",
-      "desc": "Ronnie Stanley (ankle) has been ruled out for Week 17 for the Baltimore Ravens against the Cincinnati Bengals according to Jamison Hensley.",
-      "id": 630228,
-      "impact": "Stanley will not suit up after not practicing on a short week for head coach Jesse Minter, leaving the Baltimore offensive line shorthanded against the Bengals Thursday night.",
-      "link": "https://www.fantasypros.com/nfl/news/630228/ronnie-stanley-ankle-ruled-out-week-17.php",
-      "player_id": 15490,
-      "sport_id": "NFL",
-      "team_id": "BAL",
-      "title": "Ronnie Stanley (ankle) ruled out for Week 17"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-30 21:19:19",
-      "created_formated": "Wed, Dec 30th 9:19pm UTC",
-      "desc": "Marlon Humphrey (stinger) has been ruled out for Week 17 for the Baltimore Ravens against the Cincinnati Bengals according to Jamison Hensley.",
-      "id": 630227,
-      "impact": "Humphrey will not suit up while being unable to take the practice field on a short week, leaving a Baltimore secondary shorthanded against a strong Bengals passing attack Thursday night.",
-      "link": "https://www.fantasypros.com/nfl/news/630227/marlon-humphrey-stinger-ruled-out-week-17.php",
-      "player_id": 16390,
-      "sport_id": "NFL",
-      "team_id": "BAL",
-      "title": "Marlon Humphrey (stinger) ruled out for Week 17"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-30 21:16:28",
-      "created_formated": "Wed, Dec 30th 9:16pm UTC",
-      "desc": "Kyle Hamilton (groin) has been ruled out for Week 17 for the Baltimore Ravens against the Cincinnati Bengals according to Jamison Hensley.",
-      "id": 630226,
-      "impact": "Hamilton will not suit up after being unable to practice on a short week for head coach Jesse Minter, leaving the Baltimore defense without a key secondary option against a high-powered Bengals passing attack Thursday night.",
-      "link": "https://www.fantasypros.com/nfl/news/630226/kyle-hamilton-groin-ruled-out-week-17.php",
-      "player_id": 23494,
-      "sport_id": "NFL",
-      "team_id": "BAL",
-      "title": "Kyle Hamilton (groin) ruled out for Week 17"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-30 21:12:36",
-      "created_formated": "Wed, Dec 30th 9:12pm UTC",
-      "desc": "Mike Evans (achilles) is unlikely to play in Week 17 for the San Francisco 49ers against the Philadelphia Eagles according to Mike Garafolo.",
-      "id": 630225,
-      "impact": "Evans continues to battle a lingering achilles issue for head coach Kyle Shanahan, with the veteran wideout likely to remain sidelined along with Deebo Samuel Sr. (shoulder) against the Eagles Sunday.",
-      "link": "https://www.fantasypros.com/nfl/news/630225/mike-evans-achilles-unlikely-to-play-week-17.php",
-      "player_id": 12119,
-      "sport_id": "NFL",
-      "team_id": "SF",
-      "title": "Mike Evans (achilles) unlikely to play Week 17"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-30 21:10:11",
-      "created_formated": "Wed, Dec 30th 9:10pm UTC",
-      "desc": "Deebo Samuel Sr. (shoulder) is unlikely to play in Week 17 for the San Francisco 49ers against the Philadelphia Eagles according to Mike Garafolo.",
-      "id": 630224,
-      "impact": "Samuel Sr. has yet to progress to taking the practice field for head coach Kyle Shanahan, as the wideout could potentially end up on the sidelines once again with Mike Evans (Achilles) against the Eagles Sunday.",
-      "link": "https://www.fantasypros.com/nfl/news/630224/deebo-samuel-sr-shoulder-unlikely-to-play-week-17.php",
-      "player_id": 18244,
-      "sport_id": "NFL",
-      "team_id": "SF",
-      "title": "Deebo Samuel Sr. (shoulder) unlikely to play Week 17"
-    },
-    {
-      "author": "Kelly Kirby",
       "categories": [
         "Commentary",
         "News",
         "Injury",
         "Breaking"
       ],
-      "created": "2026-12-30 20:05:52",
-      "created_formated": "Wed, Dec 30th 8:05pm UTC",
-      "desc": "Chase Brown was not listed on the Bengals' injury report on Wednesday and should be good to go for Cincinnati's Thursday Night Football game against Baltimore.",
-      "id": 630219,
-      "impact": "Brown was inactive in Week 16 due to an ankle injury, which allowed Samaje Perine to rack up 30+ fantasy points. Unfortunately for fantasy managers, Brown's return puts the Bengals' backfield workload in murky territory. The Ravens give up only 18.5 fantasy points per game to running backs, so if there is another option on the roster, they may be the safer play. ",
-      "link": "https://www.fantasypros.com/nfl/news/630219/chase-brown-without-injury-designation-will-play-week-17.php",
+      "created": "2027-01-01 19:31:53",
+      "created_formated": "Fri, Jan 1st 7:31pm UTC",
+      "desc": "DJ Moore (knee) has been ruled out for Week 17's matchup between the Buffalo Bills and Miami Dolphins according to Cameron Wolfe.",
+      "id": 630406,
+      "impact": "Moore will not suit up after being unable to practice throughout the week for head coach Joe Brady, with Khalil Shakir, Keon Coleman, and Tyrell Shavers to see increased snaps against the Dolphins Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/630406/dj-moore-knee-ruled-out-week-17.php",
+      "player_id": 17265,
+      "sport_id": "NFL",
+      "team_id": "BUF",
+      "title": "DJ Moore (knee) ruled out for Week 17"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2027-01-01 19:23:43",
+      "created_formated": "Fri, Jan 1st 7:23pm UTC",
+      "desc": "Joe Burrow completed 36-of-59 pass attempts for 410 yards and four touchdowns while also rushing once for two yards in the Bengals' 37-30 Week 17 win over the Ravens.",
+      "id": 630405,
+      "impact": "Burrow has been dynamic behind center of late, passing for two or more touchdowns in each of his last three games. The signal-caller could see reduced snaps in a Week 18 matchup against the Cleveland Browns with a postseason berth already locked up for the Bengals, recording 4,543 passing yards to go along with 40 touchdowns and just eight interceptions so far this season.",
+      "link": "https://www.fantasypros.com/nfl/news/630405/joe-burrow-tosses-four-touchdowns-week-17-win-over-ravens.php",
+      "player_id": 19196,
+      "sport_id": "NFL",
+      "team_id": "CIN",
+      "title": "Joe Burrow tosses four touchdowns in Week 17 win over Ravens"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2027-01-01 19:20:57",
+      "created_formated": "Fri, Jan 1st 7:20pm UTC",
+      "desc": "Ja'Marr Chase hauled in 12 of his 20 targets for a team-leading 185 receiving yards and three touchdowns in the Bengals' 37-30 Week 17 win over the Ravens.",
+      "id": 630404,
+      "impact": "Chase continues a productive stretch of late, registering 80 or more receiving yards in four of his last five games. The dynamic wideout could be in line for decreased playing time if the Bengals rest any of their starters in a Week 18 matchup against the Cleveland Browns, registering 115 receptions for 1,512 receiving yards and 12 touchdowns so far this season.",
+      "link": "https://www.fantasypros.com/nfl/news/630404/jamarr-chase-hauls-three-touchdowns-week-17-win-over-ravens.php",
+      "player_id": 19788,
+      "sport_id": "NFL",
+      "team_id": "CIN",
+      "title": "Ja'Marr Chase hauls in three touchdowns in Week 17 win over Ravens"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2027-01-01 19:17:53",
+      "created_formated": "Fri, Jan 1st 7:17pm UTC",
+      "desc": "Tee Higgins hauled in seven of his 13 targets for 106 yards in the Bengals' 37-30 Week 17 win over the Ravens.",
+      "id": 630403,
+      "impact": "Higgins has heated back up in the Cincinnati passing attack of late, recording six or more receptions and over 95 receiving yards in two of his last three games. The streaky wideout could be in line for reduced snaps for a Bengals team with little to play for in a Week 18 matchup against the Cleveland Browns.",
+      "link": "https://www.fantasypros.com/nfl/news/630403/tee-higgins-surpasses-100-yards-week-17-win-over-ravens.php",
+      "player_id": 19211,
+      "sport_id": "NFL",
+      "team_id": "CIN",
+      "title": "Tee Higgins surpasses 100 yards in Week 17 win over Ravens"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2027-01-01 19:15:10",
+      "created_formated": "Fri, Jan 1st 7:15pm UTC",
+      "desc": "Chase Brown rushed four times for 12 yards while also hauling in five of his six targets for 30 yards in the Bengals' 37-30 Week 17 win over the Ravens.",
+      "id": 630402,
+      "impact": "Brown fell victim to a strong Baltimore rushing defense Thursday night, rushing for less than 4.5 yards per carry for the first time in his last four games. The running back will look for more productive results in a Week 18 matchup against the Cleveland Browns.",
+      "link": "https://www.fantasypros.com/nfl/news/630402/chase-brown-bottled-up-week-17-win.php",
       "player_id": 25324,
       "sport_id": "NFL",
       "team_id": "CIN",
-      "title": "Chase Brown without injury designation, will play Week 17"
+      "title": "Chase Brown bottled up in Week 17 win"
     },
     {
-      "author": "Nate Miller",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Injury"
+        "Results"
       ],
-      "created": "2026-12-30 17:19:09",
-      "created_formated": "Wed, Dec 30th 5:19pm UTC",
-      "desc": "Geno Smith (knee) listed as a limited participant in Wednesday's walk-through. ",
-      "id": 630212,
-      "impact": "Jets head coach Aaron Glenn made it known Monday that Smith would remain the starting QB in Week 17 if able. His limited status Wednesday is a positive step toward that end. If Smith cannot play, rookie Cade Klubnik would start.",
-      "link": "https://www.fantasypros.com/nfl/news/630212/geno-smith-knee-limited-participant-wednesday.php",
-      "player_id": 11687,
+      "created": "2027-01-01 19:12:41",
+      "created_formated": "Fri, Jan 1st 7:12pm UTC",
+      "desc": "Samaje Perine carried the ball eight times for 22 yards while also hauling in three of his four targets for 13 yards in the Bengals' 37-30 Week 17 win over the Ravens.",
+      "id": 630401,
+      "impact": "Perine was unable to find much room against a stout Baltimore rushing defense, averaging just 2.8 yards per carry in the win. The running back will look to offer more impactful results out of the backfield in Week 18 against the Cleveland Browns.",
+      "link": "https://www.fantasypros.com/nfl/news/630401/samaje-perine-held-check-week-17-win.php",
+      "player_id": 16423,
       "sport_id": "NFL",
-      "team_id": "NYJ",
-      "title": "Geno Smith (knee) a limited participant Wednesday"
+      "team_id": "CIN",
+      "title": "Samaje Perine held in check in Week 17 win"
     },
     {
-      "author": "Nate Miller",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Injury"
+        "Results"
       ],
-      "created": "2026-12-30 17:10:43",
-      "created_formated": "Wed, Dec 30th 5:10pm UTC",
-      "desc": "Bijan Robinson (knee) returned to the practice field Wednesday. ",
-      "id": 630211,
-      "impact": "Robinson missed this past Sunday's loss to the Buccaneers due to a knee injury. However, it appears the star running back is in good shape to return in Week 17, as HC Kevin Stefanski said Robinson is \"trending in the right direction.\" ",
-      "link": "https://www.fantasypros.com/nfl/news/630211/bijan-robinson-knee-practicing-wednesday.php",
-      "player_id": 23133,
+      "created": "2027-01-01 19:01:59",
+      "created_formated": "Fri, Jan 1st 7:01pm UTC",
+      "desc": "Mike Gesicki caught three of his four targets for 25 yards in the Bengals' 37-30 Week 17 win over the Ravens.",
+      "id": 630400,
+      "impact": "Gesicki has offered minimal impact in the Cincinnati offense of late, registering 25 receiving yards or less in six of his last eight contests. The tight remains difficult to trust in any format entering a Week 18 matchup against the Cleveland Browns.",
+      "link": "https://www.fantasypros.com/nfl/news/630400/mike-gesicki-catches-three-passes-week-17-win.php",
+      "player_id": 17272,
       "sport_id": "NFL",
-      "team_id": "ATL",
-      "title": "Bijan Robinson (knee) practicing Wednesday"
+      "team_id": "CIN",
+      "title": "Mike Gesicki catches three passes in Week 17 win"
     },
     {
-      "author": "Nate Miller",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
         "News",
-        "Injury"
+        "Results"
       ],
-      "created": "2026-12-30 17:08:02",
-      "created_formated": "Wed, Dec 30th 5:08pm UTC",
-      "desc": "Drake London (concussion) is trending toward playing against the Saints on Sunday. ",
-      "id": 630210,
-      "impact": "London missed this past Sunday's loss to the Buccaneers due to concussion symptoms. However, he is \"trending in the right direction\" for Week 17, according to HC Kevin Stefanski. Despite a quarterback situation that has been in flux all season, London has still managed to go over 70 grabs and 1,100 yards. If he does return Sunday, London will pair up with veteran QB Daniel Jones for the first time. ",
-      "link": "https://www.fantasypros.com/nfl/news/630210/drake-london-concussion-trending-toward-playing-sunday.php",
+      "created": "2027-01-01 18:58:47",
+      "created_formated": "Fri, Jan 1st 6:58pm UTC",
+      "desc": "Andrei Iosivas caught two of his three targets for 15 yards and one touchdown in the Bengals' 37-30 Week 17 win over the Ravens.",
+      "id": 630399,
+      "impact": "Iosivas has made minimal impact on offense of late, finishing with 15 receiving yards or less in each of his last four contests. The wideout could be in line for increased volume if starters are rested in a Week 18 contest against the Cleveland Browns.",
+      "link": "https://www.fantasypros.com/nfl/news/630399/andrei-iosivas-finds-end-zone-week-17-win.php",
+      "player_id": 25335,
+      "sport_id": "NFL",
+      "team_id": "CIN",
+      "title": "Andrei Iosivas finds end zone in Week 17 win"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2027-01-01 18:55:59",
+      "created_formated": "Fri, Jan 1st 6:55pm UTC",
+      "desc": "Dohnte Meyers caught one of his two targets for 10 yards in the Bengals' 37-30 win over the Ravens in Week 17.",
+      "id": 630398,
+      "impact": "Meyers has made minimal impact on offense of late, finishing under 25 receiving yards in each of his last eight contests. The wideout remains difficult to trust in any format ahead of a Week 18 contest against the Cleveland Browns.",
+      "link": "https://www.fantasypros.com/nfl/news/630398/dohnte-meyers-catches-pass-week-17.php",
+      "player_id": 28178,
+      "sport_id": "NFL",
+      "team_id": "CIN",
+      "title": "Dohnte Meyers catches pass in Week 17"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2027-01-01 18:48:28",
+      "created_formated": "Fri, Jan 1st 6:48pm UTC",
+      "desc": "Drew Sample caught one of his two targets for 14 yards in the Bengals' 37-30 win over the Ravens in Week 17.",
+      "id": 630395,
+      "impact": "Sample has made minimal impact in the Cincinnati offense, finishing with under 25 receiving yards in all 16 contests. The tight end can remain off rosters in all formats head of a Week 18 contest against the Cleveland Browns.",
+      "link": "https://www.fantasypros.com/nfl/news/630395/drew-sample-catches-pass-week-17.php",
+      "player_id": 18561,
+      "sport_id": "NFL",
+      "team_id": "CIN",
+      "title": "Drew Sample catches pass in Week 17"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2027-01-01 18:45:51",
+      "created_formated": "Fri, Jan 1st 6:45pm UTC",
+      "desc": "Colbie Young rushed once for 10 yards while also catching two of his three targets for 12 yards in the Bengals' 37-30 win over the Ravens in Week 17.",
+      "id": 630394,
+      "impact": "Young has made minimal impact on offense, finishing with less than 25 receiving yards in each of his last six contests. The wideout can remain off rosters in all formats ahead of a Week 18 contest against the Cleveland Browns.",
+      "link": "https://www.fantasypros.com/nfl/news/630394/colbie-young-sees-three-touches-week-17.php",
+      "player_id": 26037,
+      "sport_id": "NFL",
+      "team_id": "CIN",
+      "title": "Colbie Young sees three touches in Week 17"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2027-01-01 18:31:12",
+      "created_formated": "Fri, Jan 1st 6:31pm UTC",
+      "desc": "The Bengals D/ST recorded four sacks while also recovering two fumbles in a 37-30 win over the Ravens in Week 17.",
+      "id": 630393,
+      "impact": "The defense played more of a bend-don't-break game Thursday night, allowing 485 offensive yards in the win. The unit will look for more impactful results in a Week 18 contest against the Cleveland Browns.",
+      "link": "https://www.fantasypros.com/nfl/news/630393/bengals-dst-records-four-sacks-week-17.php",
+      "player_id": 8060,
+      "sport_id": "NFL",
+      "team_id": "CIN",
+      "title": "Bengals D/ST records four sacks in Week 17"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2027-01-01 18:27:42",
+      "created_formated": "Fri, Jan 1st 6:27pm UTC",
+      "desc": "Evan McPherson converted three of his four field goal attempts as well as all three of his extra point attempts to finish with 13 points in the Bengals' 37-30 win over the Ravens in Week 17.",
+      "id": 630392,
+      "impact": "McPherson continues a productive stretch of late, recording eight or more points in each of his last three contests. The kicker will look for another impactful performance to close out the season in a Week 18 contest against the Cleveland Browns.",
+      "link": "https://www.fantasypros.com/nfl/news/630392/evan-mcpherson-misses-field-goal-week-17.php",
+      "player_id": 23297,
+      "sport_id": "NFL",
+      "team_id": "CIN",
+      "title": "Evan McPherson misses field goal in Week 17"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury",
+        "Breaking"
+      ],
+      "created": "2027-01-01 18:16:13",
+      "created_formated": "Fri, Jan 1st 6:16pm UTC",
+      "desc": "Jahmyr Gibbs (ankle) is good to go for Sunday's matchup between the Detroit Lions and Chicago Bears according to Ian Rapoport.",
+      "id": 630391,
+      "impact": "Gibbs popped back up on the injury report Thursday with an ankle issue after originally being cleared earlier in the week, offering an explosive RB1 option in all formats facing a tough Chicago Bears defense in Week 17.",
+      "link": "https://www.fantasypros.com/nfl/news/630391/jahmyr-gibbs-ankle-good-to-go-sunday.php",
+      "player_id": 22968,
+      "sport_id": "NFL",
+      "team_id": "DET",
+      "title": "Jahmyr Gibbs (ankle) good to go Sunday"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury",
+        "Breaking"
+      ],
+      "created": "2027-01-01 18:13:25",
+      "created_formated": "Fri, Jan 1st 6:13pm UTC",
+      "desc": "Drake London (concussion) is good to go and will play for the Atlanta Falcons Sunday.",
+      "id": 630390,
+      "impact": "London will suit up after being able to pass though the league's concussion protocols, offering head coach Kevin Stefanski an impactful pass-catching option against the New Orleans Saints Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/630390/drake-london-concussion-good-to-go-sunday.php",
       "player_id": 23163,
       "sport_id": "NFL",
       "team_id": "ATL",
-      "title": "Drake London (concussion) trending toward playing Sunday"
+      "title": "Drake London (concussion) good to go Sunday"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
-        "News"
+        "News",
+        "Injury",
+        "Breaking"
       ],
-      "created": "2026-12-30 03:10:18",
-      "created_formated": "Wed, Dec 30th 3:10am UTC",
-      "desc": "The Colts released DE Cameron Sample from their practice squad. ",
-      "id": 630148,
-      "impact": "Sample will figure to seek another opportunity. ",
-      "link": "https://www.fantasypros.com/nfl/news/630148/cameron-sample-released-by-colts.php",
-      "player_id": 22810,
+      "created": "2027-01-01 18:10:31",
+      "created_formated": "Fri, Jan 1st 6:10pm UTC",
+      "desc": "Bijan Robinson (knee) is cleared to play for the Atlanta Falcons Sunday according to Ian Rapoport.",
+      "id": 630389,
+      "impact": "Robinson is good to go after sitting out Week 16 due to the knee issue, offering head coach Kevin Stefanski a dynamic backfield option against the New Orleans Saints Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/630389/bijan-robinson-knee-cleared-to-play-sunday.php",
+      "player_id": 23133,
       "sport_id": "NFL",
-      "team_id": "FA",
-      "title": "Cameron Sample released by Colts "
+      "team_id": "ATL",
+      "title": "Bijan Robinson (knee) cleared to play Sunday"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
-        "News"
+        "News",
+        "Injury"
       ],
-      "created": "2026-12-30 03:09:26",
-      "created_formated": "Wed, Dec 30th 3:09am UTC",
-      "desc": "The Colts signed LB Jimmy Ciarlo to their practice squad. ",
-      "id": 630147,
-      "impact": "Ciarlo will add depth in the linebacker room for Indianapolis. ",
-      "link": "https://www.fantasypros.com/nfl/news/630147/jimmy-ciarlo-signs-with-colts-practice-squad.php",
-      "player_id": 26672,
+      "created": "2027-01-01 17:52:07",
+      "created_formated": "Fri, Jan 1st 5:52pm UTC",
+      "desc": "Geno Smith (knee) is questionable for Week 17 for the New York Jets against the Minnesota Vikings according to Rich Cimini.",
+      "id": 630384,
+      "impact": "Smith has practiced on a limited basis throughout the week after exiting Week 16 with the knee injury, giving the veteran signal-caller a potential opportunity to not miss time. Cade Klubnik would be in line to start behind center against the Vikings Sunday if Smith is unable to suit up.",
+      "link": "https://www.fantasypros.com/nfl/news/630384/geno-smith-knee-questionable-week-17.php",
+      "player_id": 11687,
       "sport_id": "NFL",
-      "team_id": "IND",
-      "title": "Jimmy Ciarlo signs with Colts practice squad "
+      "team_id": "NYJ",
+      "title": "Geno Smith (knee) questionable for Week 17"
     },
     {
-      "author": "Ari Koslow",
+      "author": "Chris Schommer",
       "categories": [
         "Commentary",
-        "News"
+        "News",
+        "Injury"
       ],
-      "created": "2026-12-30 03:07:53",
-      "created_formated": "Wed, Dec 30th 3:07am UTC",
-      "desc": "The Dolphins signed S Mark Perry to their practice squad.  ",
-      "id": 630146,
-      "impact": "Perry will add depth in the secondary for Miami. ",
-      "link": "https://www.fantasypros.com/nfl/news/630146/mark-perry-signs-with-dolphins-practice-squad.php",
-      "player_id": 26735,
+      "created": "2027-01-01 17:45:10",
+      "created_formated": "Fri, Jan 1st 5:45pm UTC",
+      "desc": "Josh Jacobs (quad) is not practicing for the Green Bay Packers Friday according to Matt Schneidman.",
+      "id": 630383,
+      "impact": "Jacobs has yet to reach the practice field this week, with the running back's status for Monday night in question. Chris Brooks, MarShawn Lloyd, and Kaleb Johnson would be in line for increased volume against the Houston Texans if Jacobs is unable to suit up.",
+      "link": "https://www.fantasypros.com/nfl/news/630383/josh-jacobs-quad-not-practicing-friday.php",
+      "player_id": 18269,
       "sport_id": "NFL",
-      "team_id": "MIA",
-      "title": "Mark Perry signs with Dolphins practice squad "
+      "team_id": "GB",
+      "title": "Josh Jacobs (quad) not practicing Friday"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2027-01-01 17:41:27",
+      "created_formated": "Fri, Jan 1st 5:41pm UTC",
+      "desc": "Travis Hunter (thumb) is expected to play in Week 17 for the Jacksonville Jaguars according to Ian Rapoport.",
+      "id": 630382,
+      "impact": "Hunter continues to trend in the right direction for head coach Liam Cohen after missing Week 16 with the thumb injury, with CB/WR in line to return barring any issues during pregame tests ahead of Saturday's matchup against the Washington Commanders.",
+      "link": "https://www.fantasypros.com/nfl/news/630382/travis-hunter-thumb-expected-to-play-week-17.php",
+      "player_id": 26034,
+      "sport_id": "NFL",
+      "team_id": "JAC",
+      "title": "Travis Hunter (thumb) expected to play in Week 17"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2027-01-01 17:32:50",
+      "created_formated": "Fri, Jan 1st 5:32pm UTC",
+      "desc": "Bucky Irving (ankle/personal) has been ruled out for Week 17 for the Tampa Bay Buccaneers according to Greg Auman.",
+      "id": 630381,
+      "impact": "Irving remains sidelined while working through personal issues as well as an ankle injury for head coach Todd Bowles, with Sean Tucker once again expected to handle RB1 duties out of the backfield against the Rams Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/630381/bucky-irving-anklepersonal-ruled-out-week-17.php",
+      "player_id": 25981,
+      "sport_id": "NFL",
+      "team_id": "TB",
+      "title": "Bucky Irving (ankle/personal) ruled out for Week 17"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury",
+        "Breaking"
+      ],
+      "created": "2027-01-01 17:28:54",
+      "created_formated": "Fri, Jan 1st 5:28pm UTC",
+      "desc": "Carnell Tate (ankle) has been ruled out for Week 17 for the Tennessee Titans according to Jim Wyatt.",
+      "id": 630380,
+      "impact": "Tate will sit out after being unable to practice throughout the week, leaving the Tennessee passing attack without the dynamic wideout against a tough Pittsburgh Steelers defense Sunday. Elic Ayomanor, Xavier Restrepo, and Calvin Ridley will once again see increased snaps for head coach Robert Saleh Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/630380/carnell-tate-ankle-ruled-out-week-17.php",
+      "player_id": 26009,
+      "sport_id": "NFL",
+      "team_id": "TEN",
+      "title": "Carnell Tate (ankle) ruled out for Week 17"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2027-01-01 17:21:32",
+      "created_formated": "Fri, Jan 1st 5:21pm UTC",
+      "desc": "Jacoby Brissett completed 23-of-31 pass attempts for 328 yards and one touchdown while also rushing once for no gain in the Ravens' 37-30 Week 17 loss to the Bengals.",
+      "id": 630379,
+      "impact": "Brissett turned in an efficient performance Thursday night, completing over 70.0% of his pass attempts for the first time his last 12 games in the loss. The veteran signal-caller faces a stiff test to close out the season against a tough Pittsburgh Steelers defense in Week 18.",
+      "link": "https://www.fantasypros.com/nfl/news/630379/jacoby-brissett-surpasses-300-yards-week-17-loss-to-bengals.php",
+      "player_id": 15642,
+      "sport_id": "NFL",
+      "team_id": "BAL",
+      "title": "Jacoby Brissett surpasses 300 yards in Week 17 loss to Bengals"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Results"
+      ],
+      "created": "2027-01-01 17:18:25",
+      "created_formated": "Fri, Jan 1st 5:18pm UTC",
+      "desc": "Zay Flowers hauled in seven of 11 targets for a team-leading 120 yards while also rushing once for 39 yards in the Ravens' 37-30 Week 17 loss to the Bengals.",
+      "id": 630378,
+      "impact": "Flowers continues a productive stretch of late, registering over 95 receiving yards in four of his last six contests. The wideout remains one of the few impactful offensive options in the Baltimore offense ahead of a Week 18 matchup against the Pittsburgh Steelers.",
+      "link": "https://www.fantasypros.com/nfl/news/630378/zay-flowers-leads-pass-catchers-week-17-loss-to-bengals.php",
+      "player_id": 22916,
+      "sport_id": "NFL",
+      "team_id": "BAL",
+      "title": "Zay Flowers leads pass-catchers in Week 17 loss to Bengals"
     }
   ],
   "public_api": true,

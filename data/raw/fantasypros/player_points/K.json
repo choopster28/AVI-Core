@@ -153,12 +153,12 @@
       }
     },
     {
-      "average": 9.8,
+      "average": 10.3,
       "filename": "evan-mcpherson.php",
-      "games": 15,
+      "games": 16,
       "player_id": 23297,
       "player_name": "Evan McPherson",
-      "points": 147,
+      "points": 165,
       "position_id": "K",
       "team_id": "CIN",
       "weeks": {
@@ -170,6 +170,7 @@
         "14": 16,
         "15": 10,
         "16": 13,
+        "17": 18,
         "2": 12,
         "3": 11,
         "4": 5,
@@ -340,18 +341,19 @@
       }
     },
     {
-      "average": 9.2,
+      "average": 9.6,
       "filename": "tyler-loop.php",
-      "games": 10,
+      "games": 11,
       "player_id": 27534,
       "player_name": "Tyler Loop",
-      "points": 92,
+      "points": 106,
       "position_id": "K",
       "team_id": "BAL",
       "weeks": {
         "1": 14,
         "15": 9,
         "16": 14,
+        "17": 14,
         "2": 6,
         "3": 12,
         "4": 8,
