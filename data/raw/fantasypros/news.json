@@ -1,7 +1,116 @@
 {
-  "count": 25,
+  "count": 23,
   "description": "Breaking Fantasy Football player news along with the impact for fantasy managers",
   "items": [
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury",
+        "Breaking"
+      ],
+      "created": "2026-12-31 23:37:12",
+      "created_formated": "Thu, Dec 31st 11:37pm UTC",
+      "desc": "Christian McCaffrey (kidney) is expected to miss Week 17 for the San Francisco 49ers against the Philadelphia Eagles according to Ian Rapoport.",
+      "id": 630342,
+      "impact": "McCaffrey popped up on the injury report Thursday with the kidney issue and continues to undergo testing according to Rapaport, with Kaelon Black in line for RB1 duties for head coach Kyle Shanahan against the Eagles Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/630342/christian-mccaffrey-kidney-expected-to-miss-week-17.php",
+      "player_id": 16393,
+      "sport_id": "NFL",
+      "team_id": "SF",
+      "title": "Christian McCaffrey (kidney) expected to miss Week 17"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-31 20:09:27",
+      "created_formated": "Thu, Dec 31st 8:09pm UTC",
+      "desc": "Dawson Knox (ankle/knee) was not seen practicing for the Buffalo Bills Thursday according to Joe Buscaglia.",
+      "id": 630312,
+      "impact": "Knox joined Dalton Kincaid (hip) being unable to practice for head coach Joe Brady, with Jackson Hawes and Zach Davidson next in line for tight end snaps if both are unable to suit up against the Miami Dolphins Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/630312/dawson-knox-ankleknee-not-seen-practicing-thursday.php",
+      "player_id": 18631,
+      "sport_id": "NFL",
+      "team_id": "BUF",
+      "title": "Dawson Knox (ankle/knee) not seen practicing Thursday"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-31 20:04:28",
+      "created_formated": "Thu, Dec 31st 8:04pm UTC",
+      "desc": "Dalton Kincaid (hip) was not seen practicing for the Buffalo Bills Thursday according to Joe Buscaglia.",
+      "id": 630311,
+      "impact": "Kincaid continues to battle a lingering hip injury for head coach Joe Brady while being unable to take the practice field, leaving the tight end's availability in question for Sunday's matchup against the Miami Dolphins, with Jackson Hawes and Zach Davidson potentially in line for increased usage at tight end.",
+      "link": "https://www.fantasypros.com/nfl/news/630311/dalton-kincaid-hip-not-seen-practicing-thursday.php",
+      "player_id": 25247,
+      "sport_id": "NFL",
+      "team_id": "BUF",
+      "title": "Dalton Kincaid (hip) not seen practicing Thursday"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-31 20:00:37",
+      "created_formated": "Thu, Dec 31st 8:00pm UTC",
+      "desc": "DJ Moore (knee) was not seen practicing for the Buffalo Bills Thursday according to Joe Buscaglia.",
+      "id": 630309,
+      "impact": "Moore has yet to take the practice field this week for head coach Joe Brady, leaving the pass-catcher's availability in question against the Miami Dolphins. Khalil Shakir, Tyrell Shavers, and Keon Coleman would be in line for increased snaps if Moore is unable to suit up.",
+      "link": "https://www.fantasypros.com/nfl/news/630309/dj-moore-knee-not-seen-practicing-thursday.php",
+      "player_id": 17265,
+      "sport_id": "NFL",
+      "team_id": "BUF",
+      "title": "DJ Moore (knee) not seen practicing Thursday"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-31 19:57:10",
+      "created_formated": "Thu, Dec 31st 7:57pm UTC",
+      "desc": "Jahmyr Gibbs (hip) was not seen practicing for the Detroit Lions Thursday according to Eric Woodyard.",
+      "id": 630308,
+      "impact": "Gibbs suffered a hip contusion late in the fourth quarter of Monday night's win over the New York Giants. The running back's status during Friday's practice session will need to be monitored as the Lions prepare for an NFC North winner-take-all matchup against the Chicago Bears.",
+      "link": "https://www.fantasypros.com/nfl/news/630308/jahmyr-gibbs-hip-not-seen-practicing-thursday.php",
+      "player_id": 22968,
+      "sport_id": "NFL",
+      "team_id": "DET",
+      "title": "Jahmyr Gibbs (hip) not seen practicing Thursday"
+    },
+    {
+      "author": "Chris Schommer",
+      "categories": [
+        "Commentary",
+        "News",
+        "Injury"
+      ],
+      "created": "2026-12-31 19:46:50",
+      "created_formated": "Thu, Dec 31st 7:46pm UTC",
+      "desc": "DeVonta Smith (calf) is not practicing for the Philadelphia Eagles Thursday according to Dave Zangaro.",
+      "id": 630306,
+      "impact": "Smith has yet to take the practice field this week for head coach Nick Sirianni, putting the pass-catcher's availability in question for Week 17 against the 49ers. Makai Lemon, Darius Cooper, Britain Covey, and Elijah Moore would be in line for increased snaps if Smith is unable to suit up Sunday.",
+      "link": "https://www.fantasypros.com/nfl/news/630306/devonta-smith-calf-not-practicing-thursday.php",
+      "player_id": 19222,
+      "sport_id": "NFL",
+      "team_id": "PHI",
+      "title": "DeVonta Smith (calf) not practicing Thursday"
+    },
     {
       "author": "Chris Schommer",
       "categories": [
@@ -55,25 +164,6 @@
       "sport_id": "NFL",
       "team_id": "WAS",
       "title": "Treylon Burks (quad) ruled out for Week 17"
-    },
-    {
-      "author": "Chris Schommer",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury",
-        "Breaking"
-      ],
-      "created": "2026-12-30 22:05:23",
-      "created_formated": "Wed, Dec 30th 10:05pm UTC",
-      "desc": "Jahmyr Gibbs (hip) is not listed on the injury report for Week 17 for the Detroit Lions against the Chicago Bears according to Adam Schefter.",
-      "id": 630237,
-      "impact": "Gibbs looks good to go after exiting in the fourth quarter of Monday night's win over the New York Giants due to a hip contusion, providing head coach Dan Campbell with his explosive RB1 option against the Bears Sunday.",
-      "link": "https://www.fantasypros.com/nfl/news/630237/jahmyr-gibbs-hip-off-injury-report-week-17.php",
-      "player_id": 22968,
-      "sport_id": "NFL",
-      "team_id": "DET",
-      "title": "Jahmyr Gibbs (hip) off injury report for Week 17"
     },
     {
       "author": "Garrett Ball",
@@ -226,24 +316,6 @@
         "News",
         "Injury"
       ],
-      "created": "2026-12-30 17:26:43",
-      "created_formated": "Wed, Dec 30th 5:26pm UTC",
-      "desc": "DJ Moore (knee) was a non-participant in Wednesday's walk-through session. ",
-      "id": 630213,
-      "impact": "Further testing of Moore's injured knee earlier this week revealed nothing serious, but his status for Sunday's game against the Dolphins will be determined by how things progress in the coming days. Moore has been on a great run for the Bills, hauling in four touchdowns over the last three weeks. If he cannot go, Khalil Shakir and Keon Coleman could see increased targets.",
-      "link": "https://www.fantasypros.com/nfl/news/630213/dj-moore-knee-did-not-participate-wednesdays-practice.php",
-      "player_id": 17265,
-      "sport_id": "NFL",
-      "team_id": "BUF",
-      "title": "DJ Moore (knee) did not participate in Wednesday's practice"
-    },
-    {
-      "author": "Nate Miller",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
       "created": "2026-12-30 17:19:09",
       "created_formated": "Wed, Dec 30th 5:19pm UTC",
       "desc": "Geno Smith (knee) listed as a limited participant in Wednesday's walk-through. ",
@@ -341,112 +413,6 @@
       "sport_id": "NFL",
       "team_id": "MIA",
       "title": "Mark Perry signs with Dolphins practice squad "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-30 03:06:47",
-      "created_formated": "Wed, Dec 30th 3:06am UTC",
-      "desc": "The Dolphins placed CB Jaylin Simpson on injured reserve. ",
-      "id": 630145,
-      "impact": "Simpson will miss the final two games of the season for Miami. ",
-      "link": "https://www.fantasypros.com/nfl/news/630145/jaylin-simpson-placed-on-ir.php",
-      "player_id": 26323,
-      "sport_id": "NFL",
-      "team_id": "MIA",
-      "title": "Jaylin Simpson placed on IR "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-30 03:05:20",
-      "created_formated": "Wed, Dec 30th 3:05am UTC",
-      "desc": "The Jaguars placed LB Dennis Gardeck on injured reserve. ",
-      "id": 630144,
-      "impact": "Gardeck will be sidelined to close the regular season. ",
-      "link": "https://www.fantasypros.com/nfl/news/630144/dennis-gardeck-placed-on-ir.php",
-      "player_id": 17906,
-      "sport_id": "NFL",
-      "team_id": "JAC",
-      "title": "Dennis Gardeck placed on IR"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-30 03:04:27",
-      "created_formated": "Wed, Dec 30th 3:04am UTC",
-      "desc": "The Jaguars signed OL Michael Jordan. ",
-      "id": 630143,
-      "impact": "Jordan will add depth on the offensive line for Jacksonville. ",
-      "link": "https://www.fantasypros.com/nfl/news/630143/michael-jordan-signs-with-jaguars.php",
-      "player_id": 18592,
-      "sport_id": "NFL",
-      "team_id": "JAC",
-      "title": "Michael Jordan signs with Jaguars "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-30 03:03:10",
-      "created_formated": "Wed, Dec 30th 3:03am UTC",
-      "desc": "The Chargers opened the practice window for Deane Leonard. ",
-      "id": 630142,
-      "impact": "Leonard could be activated for the final two weeks of the regular season. ",
-      "link": "https://www.fantasypros.com/nfl/news/630142/deane-leonard-has-practice-window-opened.php",
-      "player_id": 24578,
-      "sport_id": "NFL",
-      "team_id": "LAC",
-      "title": "Deane Leonard has practice window opened "
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News"
-      ],
-      "created": "2026-12-30 03:00:23",
-      "created_formated": "Wed, Dec 30th 3:00am UTC",
-      "desc": "The Chargers released RB Ian Wheeler from their practice squad. ",
-      "id": 630141,
-      "impact": "Wheeler will seek another opportunity. ",
-      "link": "https://www.fantasypros.com/nfl/news/630141/ian-wheeler-released-by-chargers.php",
-      "player_id": 26635,
-      "sport_id": "NFL",
-      "team_id": "FA",
-      "title": "Ian Wheeler released by Chargers"
-    },
-    {
-      "author": "Ari Koslow",
-      "categories": [
-        "Commentary",
-        "News",
-        "Injury"
-      ],
-      "created": "2026-12-30 02:59:05",
-      "created_formated": "Wed, Dec 30th 2:59am UTC",
-      "desc": "The Chargers placed Teair Tart on injured reserve. ",
-      "id": 630140,
-      "impact": "Tart will miss the final two games of the season. ",
-      "link": "https://www.fantasypros.com/nfl/news/630140/teair-tart-placed-on-ir.php",
-      "player_id": 19561,
-      "sport_id": "NFL",
-      "team_id": "LAC",
-      "title": "Teair Tart placed on IR"
     }
   ],
   "public_api": true,

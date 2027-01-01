@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 471824466389757952
 - Division: 1
 - Waiver position: 8
-- Last updated from Sleeper exports: 2026-12-31
+- Last updated from Sleeper exports: 2027-01-01
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 226.1
-- championship_lineup_c_avi_avg: 28.26
-- offensive_roster_c_avi_sum: 294.7
-- offensive_roster_c_avi_avg: 21.05
-- offensive_roster_d_avi_sum: 861.7
-- offensive_roster_d_avi_avg: 61.55
+- championship_lineup_c_avi_sum: 220.9
+- championship_lineup_c_avi_avg: 27.61
+- offensive_roster_c_avi_sum: 272.0
+- offensive_roster_c_avi_avg: 19.43
+- offensive_roster_d_avi_sum: 856.5
+- offensive_roster_d_avi_avg: 61.18
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -34,10 +34,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Dylan Sampson | C-AVI: 25.4 | D-AVI: 60.6
 - RB: Kaytron Allen | C-AVI: 15.7 | D-AVI: 48.6
 - WR: Germie Bernard | C-AVI: 25.7 | D-AVI: 67.8
-- WR: Brian Thomas Jr. | C-AVI: 22.7 | D-AVI: 67.3
+- WR: Michael Pittman Jr. | C-AVI: 21.9 | D-AVI: 59.2
 - TE: Dalton Kincaid | C-AVI: 60.2 | D-AVI: 79.3
-- FLEX: Michael Pittman Jr. | C-AVI: 21.9 | D-AVI: 59.2
-- FLEX: Gunnar Helm | C-AVI: 18.2 | D-AVI: 61.7
+- FLEX: Gunnar Helm | C-AVI: 18.2 | D-AVI: 61.0
+- FLEX: Zachariah Branch | C-AVI: 17.5 | D-AVI: 57.0
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -161,23 +161,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Brian Thomas Jr.
-- Player name: Brian Thomas Jr.
-- Player ID: 11631
-- Current owner team: Crimson Tide Pods
-- Current owner roster ID: 16
-- Position: WR
-- Fantasy positions: ['WR']
-- NFL team: JAX
-- Active: True
-- Status: Active
-- Age: 24.0
-- Championship AVI (C-AVI, 0-100): 22.7
-- Dynasty AVI (D-AVI, 0-100): 67.3
-- Projected PPR points: 195.4
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
 ### PLAYER: Michael Pittman Jr.
 - Player name: Michael Pittman Jr.
 - Player ID: 6819
@@ -229,6 +212,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
+### PLAYER: Brian Thomas Jr.
+- Player name: Brian Thomas Jr.
+- Player ID: 11631
+- Current owner team: Crimson Tide Pods
+- Current owner roster ID: 16
+- Position: WR
+- Fantasy positions: ['WR']
+- NFL team: JAX
+- Active: True
+- Status: Active
+- Age: 24.0
+- Championship AVI (C-AVI, 0-100): 0.0
+- Dynasty AVI (D-AVI, 0-100): 63.5
+- Projected PPR points: 195.4
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
 ### PLAYER: Harrison Wallace III
 - Player name: Harrison Wallace III
 - Player ID: 13670
@@ -275,7 +275,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 24.0
 - Championship AVI (C-AVI, 0-100): 18.2
-- Dynasty AVI (D-AVI, 0-100): 61.7
+- Dynasty AVI (D-AVI, 0-100): 61.0
 - Projected PPR points: 130.3
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -292,7 +292,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Active
 - Age: 23.0
 - Championship AVI (C-AVI, 0-100): 17.4
-- Dynasty AVI (D-AVI, 0-100): 60.9
+- Dynasty AVI (D-AVI, 0-100): 60.2
 - Projected PPR points: 141.8
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

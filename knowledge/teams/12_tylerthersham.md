@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 1002040303710224384
 - Division: 4
 - Waiver position: 5
-- Last updated from Sleeper exports: 2026-12-31
+- Last updated from Sleeper exports: 2027-01-01
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,8 +21,8 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 256.0
-- championship_lineup_c_avi_avg: 32.00
+- championship_lineup_c_avi_sum: 255.9
+- championship_lineup_c_avi_avg: 31.99
 - offensive_roster_c_avi_sum: 326.2
 - offensive_roster_c_avi_avg: 23.30
 - offensive_roster_d_avi_sum: 830.0
@@ -37,7 +37,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: Antonio Williams | C-AVI: 44.2 | D-AVI: 77.7
 - TE: Brenton Strange | C-AVI: 27.8 | D-AVI: 70.0
 - FLEX: Jauan Jennings | C-AVI: 18.5 | D-AVI: 43.5
-- FLEX: Chig Okonkwo | C-AVI: 18.2 | D-AVI: 64.9
+- FLEX: Chig Okonkwo | C-AVI: 18.1 | D-AVI: 63.4
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -274,8 +274,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 27.0
-- Championship AVI (C-AVI, 0-100): 18.2
-- Dynasty AVI (D-AVI, 0-100): 64.9
+- Championship AVI (C-AVI, 0-100): 18.1
+- Dynasty AVI (D-AVI, 0-100): 63.4
 - Projected PPR points: 144.1
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -290,9 +290,9 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - NFL team: LAR
 - Active: True
 - Status: Active
-- Age: 33.0
-- Championship AVI (C-AVI, 0-100): 13.1
-- Dynasty AVI (D-AVI, 0-100): 36.9
+- Age: 34.0
+- Championship AVI (C-AVI, 0-100): 13.2
+- Dynasty AVI (D-AVI, 0-100): 38.4
 - Projected PPR points: 32.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

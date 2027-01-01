@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 986498458162970624
 - Division: 3
 - Waiver position: 7
-- Last updated from Sleeper exports: 2026-12-31
+- Last updated from Sleeper exports: 2027-01-01
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,23 +21,23 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 527.6
-- championship_lineup_c_avi_avg: 65.95
-- offensive_roster_c_avi_sum: 640.8
-- offensive_roster_c_avi_avg: 35.60
-- offensive_roster_d_avi_sum: 1241.3
-- offensive_roster_d_avi_avg: 68.96
+- championship_lineup_c_avi_sum: 523.1
+- championship_lineup_c_avi_avg: 65.39
+- offensive_roster_c_avi_sum: 636.3
+- offensive_roster_c_avi_avg: 35.35
+- offensive_roster_d_avi_sum: 1244.9
+- offensive_roster_d_avi_avg: 69.16
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Patrick Mahomes | C-AVI: 58.0 | D-AVI: 78.3
-- RB: Josh Jacobs | C-AVI: 57.8 | D-AVI: 77.2
+- RB: Josh Jacobs | C-AVI: 50.3 | D-AVI: 75.9
 - RB: Cam Skattebo | C-AVI: 50.1 | D-AVI: 77.8
 - WR: Jaxon Smith-Njigba | C-AVI: 99.2 | D-AVI: 99.8
 - WR: Malik Nabers | C-AVI: 76.6 | D-AVI: 94.4
 - TE: Trey McBride | C-AVI: 91.4 | D-AVI: 92.2
 - FLEX: DJ Moore | C-AVI: 64.7 | D-AVI: 80.7
-- FLEX: Ollie Gordon II | C-AVI: 29.8 | D-AVI: 65.6
+- FLEX: Ollie Gordon II | C-AVI: 32.8 | D-AVI: 66.1
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -104,8 +104,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 28.0
-- Championship AVI (C-AVI, 0-100): 57.8
-- Dynasty AVI (D-AVI, 0-100): 77.2
+- Championship AVI (C-AVI, 0-100): 50.3
+- Dynasty AVI (D-AVI, 0-100): 75.9
 - Projected PPR points: 139.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -138,8 +138,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 22.0
-- Championship AVI (C-AVI, 0-100): 29.8
-- Dynasty AVI (D-AVI, 0-100): 65.6
+- Championship AVI (C-AVI, 0-100): 32.8
+- Dynasty AVI (D-AVI, 0-100): 66.1
 - Projected PPR points: 23.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -343,7 +343,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Status: Inactive
 - Age: 25.0
 - Championship AVI (C-AVI, 0-100): 0.0
-- Dynasty AVI (D-AVI, 0-100): 57.0
+- Dynasty AVI (D-AVI, 0-100): 61.4
 - Projected PPR points: 80.8
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

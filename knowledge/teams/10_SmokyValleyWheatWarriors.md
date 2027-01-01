@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 308805697879937024
 - Division: 2
 - Waiver position: 14
-- Last updated from Sleeper exports: 2026-12-31
+- Last updated from Sleeper exports: 2027-01-01
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,23 +21,23 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 596.6
-- championship_lineup_c_avi_avg: 74.58
-- offensive_roster_c_avi_sum: 710.3
-- offensive_roster_c_avi_avg: 44.39
-- offensive_roster_d_avi_sum: 1097.6
-- offensive_roster_d_avi_avg: 68.60
+- championship_lineup_c_avi_sum: 526.7
+- championship_lineup_c_avi_avg: 65.84
+- offensive_roster_c_avi_sum: 640.3
+- offensive_roster_c_avi_avg: 40.02
+- offensive_roster_d_avi_sum: 1086.0
+- offensive_roster_d_avi_avg: 67.88
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
 - QB: Trevor Lawrence | C-AVI: 54.8 | D-AVI: 81.6
-- RB: Christian McCaffrey | C-AVI: 94.9 | D-AVI: 92.1
 - RB: James Cook III | C-AVI: 85.9 | D-AVI: 94.6
+- RB: Rhamondre Stevenson | C-AVI: 68.2 | D-AVI: 75.8
 - WR: CeeDee Lamb | C-AVI: 95.7 | D-AVI: 98.2
 - WR: Chris Olave | C-AVI: 86.2 | D-AVI: 93.5
 - TE: George Kittle | C-AVI: 84.1 | D-AVI: 85.6
-- FLEX: Rhamondre Stevenson | C-AVI: 68.2 | D-AVI: 75.8
 - FLEX: DeMario Douglas | C-AVI: 26.8 | D-AVI: 53.2
+- FLEX: Christian McCaffrey | C-AVI: 25.0 | D-AVI: 80.5
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -70,7 +70,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 26.0
-- Championship AVI (C-AVI, 0-100): 17.1
+- Championship AVI (C-AVI, 0-100): 17.0
 - Dynasty AVI (D-AVI, 0-100): 50.6
 - Projected PPR points: 12.7
 - Category: offense
@@ -92,23 +92,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Projected PPR points: None
 - Category: offense
 - Valuation status: NOT_IN_AVI_OUTPUT
-
-### PLAYER: Christian McCaffrey
-- Player name: Christian McCaffrey
-- Player ID: 4034
-- Current owner team: SmokyValleyWheatWarriors
-- Current owner roster ID: 10
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: SF
-- Active: True
-- Status: Active
-- Age: 30.0
-- Championship AVI (C-AVI, 0-100): 94.9
-- Dynasty AVI (D-AVI, 0-100): 92.1
-- Projected PPR points: 291.0
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
 
 ### PLAYER: James Cook III
 - Player name: James Cook III
@@ -141,6 +124,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 68.2
 - Dynasty AVI (D-AVI, 0-100): 75.8
 - Projected PPR points: 169.0
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Christian McCaffrey
+- Player name: Christian McCaffrey
+- Player ID: 4034
+- Current owner team: SmokyValleyWheatWarriors
+- Current owner roster ID: 10
+- Position: RB
+- Fantasy positions: ['RB']
+- NFL team: SF
+- Active: True
+- Status: Active
+- Age: 30.0
+- Championship AVI (C-AVI, 0-100): 25.0
+- Dynasty AVI (D-AVI, 0-100): 80.5
+- Projected PPR points: 291.0
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
