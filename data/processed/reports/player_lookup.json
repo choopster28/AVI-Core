@@ -1359,18 +1359,6 @@
     {
       "active": true,
       "availability": "available",
-      "avi_id": "AVI-00002306",
-      "c_avi": 10.4,
-      "d_avi": 45.9,
-      "nfl_team": "NYG",
-      "player_name": "Jameis Winston",
-      "position": "QB",
-      "sleeper_id": "2306",
-      "status": "Active"
-    },
-    {
-      "active": true,
-      "availability": "available",
       "avi_id": "AVI-00012473",
       "c_avi": 10.4,
       "d_avi": 35.3,
@@ -2690,8 +2678,8 @@
     }
   ],
   "counts": {
-    "available_players": 224,
-    "rostered_players": 254
+    "available_players": 223,
+    "rostered_players": 255
   },
   "rostered_players": [
     {
@@ -4242,7 +4230,7 @@
       "position": "QB",
       "roster_id": 14,
       "sleeper_id": "11565",
-      "status": "Active",
+      "status": "Inactive",
       "team_file": "14_Phalhala_or_Bust.md",
       "team_name": "Phalhala or Bust"
     },
@@ -4453,6 +4441,22 @@
       "status": "Active",
       "team_file": "14_Phalhala_or_Bust.md",
       "team_name": "Phalhala or Bust"
+    },
+    {
+      "active": true,
+      "availability": "rostered",
+      "avi_id": "AVI-00002306",
+      "c_avi": 10.4,
+      "d_avi": 45.9,
+      "nfl_team": "NYG",
+      "owner_id": "736992907139158016",
+      "player_name": "Jameis Winston",
+      "position": "QB",
+      "roster_id": 4,
+      "sleeper_id": "2306",
+      "status": "Active",
+      "team_file": "04_Mile_High_Royal_Lions.md",
+      "team_name": "Mile High Royal Lions"
     },
     {
       "active": true,
