@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 737531831641128960
 - Division: 3
 - Waiver position: 16
-- Last updated from Sleeper exports: 2027-01-01
+- Last updated from Sleeper exports: 2027-01-02
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 4
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 572.1
-- championship_lineup_c_avi_avg: 71.51
-- offensive_roster_c_avi_sum: 703.6
-- offensive_roster_c_avi_avg: 41.39
-- offensive_roster_d_avi_sum: 1138.3
-- offensive_roster_d_avi_avg: 66.96
+- championship_lineup_c_avi_sum: 559.6
+- championship_lineup_c_avi_avg: 69.95
+- offensive_roster_c_avi_sum: 644.7
+- offensive_roster_c_avi_avg: 37.92
+- offensive_roster_d_avi_sum: 1128.4
+- offensive_roster_d_avi_avg: 66.38
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -34,10 +34,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Kenneth Walker III | C-AVI: 92.6 | D-AVI: 96.0
 - RB: Emmett Johnson | C-AVI: 42.0 | D-AVI: 69.2
 - WR: Ja'Marr Chase | C-AVI: 94.7 | D-AVI: 98.7
-- WR: Mike Evans | C-AVI: 58.9 | D-AVI: 75.6
+- WR: Caleb Douglas | C-AVI: 51.3 | D-AVI: 78.0
 - TE: Brock Bowers | C-AVI: 94.4 | D-AVI: 93.4
-- FLEX: Caleb Douglas | C-AVI: 51.3 | D-AVI: 78.0
 - FLEX: Stefon Diggs | C-AVI: 48.7 | D-AVI: 67.3
+- FLEX: Tre Tucker | C-AVI: 46.4 | D-AVI: 64.6
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -178,23 +178,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Mike Evans
-- Player name: Mike Evans
-- Player ID: 2216
-- Current owner team: Badland Banditos 
-- Current owner roster ID: 7
-- Position: WR
-- Fantasy positions: ['WR']
-- NFL team: SF
-- Active: True
-- Status: Active
-- Age: 33.0
-- Championship AVI (C-AVI, 0-100): 58.9
-- Dynasty AVI (D-AVI, 0-100): 75.6
-- Projected PPR points: 222.2
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
 ### PLAYER: Caleb Douglas
 - Player name: Caleb Douglas
 - Player ID: 13296
@@ -277,6 +260,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 17.5
 - Dynasty AVI (D-AVI, 0-100): 50.3
 - Projected PPR points: 26.1
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Mike Evans
+- Player name: Mike Evans
+- Player ID: 2216
+- Current owner team: Badland Banditos 
+- Current owner roster ID: 7
+- Position: WR
+- Fantasy positions: ['WR']
+- NFL team: SF
+- Active: True
+- Status: Active
+- Age: 33.0
+- Championship AVI (C-AVI, 0-100): 0.0
+- Dynasty AVI (D-AVI, 0-100): 65.7
+- Projected PPR points: 222.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 

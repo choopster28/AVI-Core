@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 736994691492519936
 - Division: 4
 - Waiver position: 4
-- Last updated from Sleeper exports: 2027-01-01
+- Last updated from Sleeper exports: 2027-01-02
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 1
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 596.6
-- championship_lineup_c_avi_avg: 74.58
-- offensive_roster_c_avi_sum: 683.5
-- offensive_roster_c_avi_avg: 52.58
-- offensive_roster_d_avi_sum: 906.5
-- offensive_roster_d_avi_avg: 69.73
+- championship_lineup_c_avi_sum: 595.7
+- championship_lineup_c_avi_avg: 74.46
+- offensive_roster_c_avi_sum: 608.1
+- offensive_roster_c_avi_avg: 46.78
+- offensive_roster_d_avi_sum: 893.9
+- offensive_roster_d_avi_avg: 68.76
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -37,7 +37,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: Justin Jefferson | C-AVI: 86.4 | D-AVI: 95.2
 - TE: Dallas Goedert | C-AVI: 50.4 | D-AVI: 69.4
 - FLEX: Tee Higgins | C-AVI: 86.1 | D-AVI: 91.5
-- FLEX: Zach Charbonnet | C-AVI: 42.3 | D-AVI: 77.3
+- FLEX: Keenan Allen | C-AVI: 41.4 | D-AVI: 56.9
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -110,23 +110,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Zach Charbonnet
-- Player name: Zach Charbonnet
-- Player ID: 9753
-- Current owner team: All Hail King Jesus
-- Current owner roster ID: 8
-- Position: RB
-- Fantasy positions: ['RB']
-- NFL team: SEA
-- Active: True
-- Status: Active
-- Age: 25.0
-- Championship AVI (C-AVI, 0-100): 42.3
-- Dynasty AVI (D-AVI, 0-100): 77.3
-- Projected PPR points: 67.2
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
 ### PLAYER: Austin Ekeler
 - Player name: Austin Ekeler
 - Player ID: 4663
@@ -143,6 +126,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Projected PPR points: None
 - Category: offense
 - Valuation status: INACTIVE_UNRANKED
+
+### PLAYER: Zach Charbonnet
+- Player name: Zach Charbonnet
+- Player ID: 9753
+- Current owner team: All Hail King Jesus
+- Current owner roster ID: 8
+- Position: RB
+- Fantasy positions: ['RB']
+- NFL team: SEA
+- Active: True
+- Status: Active
+- Age: 25.0
+- Championship AVI (C-AVI, 0-100): 0.0
+- Dynasty AVI (D-AVI, 0-100): 70.2
+- Projected PPR points: 67.2
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
 
 ### PLAYER: Amon-Ra St. Brown
 - Player name: Amon-Ra St. Brown
@@ -229,23 +229,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Darren Waller
-- Player name: Darren Waller
-- Player ID: 2505
-- Current owner team: All Hail King Jesus
-- Current owner roster ID: 8
-- Position: TE
-- Fantasy positions: ['TE']
-- NFL team: CAR
-- Active: True
-- Status: Active
-- Age: 34.0
-- Championship AVI (C-AVI, 0-100): 33.1
-- Dynasty AVI (D-AVI, 0-100): 44.0
-- Projected PPR points: 122.6
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
 ### PLAYER: Jonnu Smith
 - Player name: Jonnu Smith
 - Player ID: 4144
@@ -260,6 +243,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 12.4
 - Dynasty AVI (D-AVI, 0-100): 26.4
 - Projected PPR points: 35.9
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Darren Waller
+- Player name: Darren Waller
+- Player ID: 2505
+- Current owner team: All Hail King Jesus
+- Current owner roster ID: 8
+- Position: TE
+- Fantasy positions: ['TE']
+- NFL team: CAR
+- Active: True
+- Status: Active
+- Age: 34.0
+- Championship AVI (C-AVI, 0-100): 0.0
+- Dynasty AVI (D-AVI, 0-100): 38.5
+- Projected PPR points: 122.6
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 

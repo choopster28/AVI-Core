@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 863881053000011776
 - Division: 1
 - Waiver position: 11
-- Last updated from Sleeper exports: 2027-01-01
+- Last updated from Sleeper exports: 2027-01-02
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 1
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 539.1
-- championship_lineup_c_avi_avg: 67.39
-- offensive_roster_c_avi_sum: 698.1
-- offensive_roster_c_avi_avg: 41.06
-- offensive_roster_d_avi_sum: 1219.3
-- offensive_roster_d_avi_avg: 71.72
+- championship_lineup_c_avi_sum: 508.5
+- championship_lineup_c_avi_avg: 63.56
+- offensive_roster_c_avi_sum: 621.7
+- offensive_roster_c_avi_avg: 36.57
+- offensive_roster_d_avi_sum: 1206.6
+- offensive_roster_d_avi_avg: 70.98
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -34,10 +34,10 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Chuba Hubbard | C-AVI: 88.3 | D-AVI: 90.8
 - RB: Bhayshul Tuten | C-AVI: 71.3 | D-AVI: 88.0
 - WR: Nico Collins | C-AVI: 78.0 | D-AVI: 90.2
-- WR: DeVonta Smith | C-AVI: 76.4 | D-AVI: 88.6
+- WR: Rashee Rice | C-AVI: 50.0 | D-AVI: 79.9
 - TE: Tyler Warren | C-AVI: 67.3 | D-AVI: 85.1
-- FLEX: Rashee Rice | C-AVI: 50.0 | D-AVI: 79.9
 - FLEX: Omarion Hampton | C-AVI: 47.5 | D-AVI: 84.5
+- FLEX: Tyler Allgeier | C-AVI: 45.8 | D-AVI: 66.5
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -229,23 +229,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: DeVonta Smith
-- Player name: DeVonta Smith
-- Player ID: 7525
-- Current owner team: Big Balder Brand
-- Current owner roster ID: 9
-- Position: WR
-- Fantasy positions: ['WR']
-- NFL team: PHI
-- Active: True
-- Status: Active
-- Age: 28.0
-- Championship AVI (C-AVI, 0-100): 76.4
-- Dynasty AVI (D-AVI, 0-100): 88.6
-- Projected PPR points: 229.2
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
 ### PLAYER: Rashee Rice
 - Player name: Rashee Rice
 - Player ID: 10229
@@ -277,6 +260,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 0.0
 - Dynasty AVI (D-AVI, 0-100): 66.8
 - Projected PPR points: 167.0
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: DeVonta Smith
+- Player name: DeVonta Smith
+- Player ID: 7525
+- Current owner team: Big Balder Brand
+- Current owner roster ID: 9
+- Position: WR
+- Fantasy positions: ['WR']
+- NFL team: PHI
+- Active: True
+- Status: Active
+- Age: 28.0
+- Championship AVI (C-AVI, 0-100): 0.0
+- Dynasty AVI (D-AVI, 0-100): 75.9
+- Projected PPR points: 229.2
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 

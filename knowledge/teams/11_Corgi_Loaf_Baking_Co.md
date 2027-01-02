@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 986498458162970624
 - Division: 3
 - Waiver position: 7
-- Last updated from Sleeper exports: 2027-01-01
+- Last updated from Sleeper exports: 2027-01-02
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 481.1
-- championship_lineup_c_avi_avg: 60.14
-- offensive_roster_c_avi_sum: 571.6
-- offensive_roster_c_avi_avg: 31.76
-- offensive_roster_d_avi_sum: 1234.2
-- offensive_roster_d_avi_avg: 68.57
+- championship_lineup_c_avi_sum: 482.6
+- championship_lineup_c_avi_avg: 60.33
+- offensive_roster_c_avi_sum: 573.1
+- offensive_roster_c_avi_avg: 31.84
+- offensive_roster_d_avi_sum: 1234.4
+- offensive_roster_d_avi_avg: 68.58
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -35,7 +35,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Cam Skattebo | C-AVI: 50.1 | D-AVI: 77.8
 - WR: Jaxon Smith-Njigba | C-AVI: 99.2 | D-AVI: 99.8
 - WR: Malik Nabers | C-AVI: 76.6 | D-AVI: 94.4
-- TE: Trey McBride | C-AVI: 91.4 | D-AVI: 92.2
+- TE: Trey McBride | C-AVI: 92.9 | D-AVI: 92.4
 - FLEX: Ollie Gordon II | C-AVI: 32.8 | D-AVI: 66.1
 - FLEX: Malachi Fields | C-AVI: 22.7 | D-AVI: 65.9
 
@@ -325,8 +325,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 27.0
-- Championship AVI (C-AVI, 0-100): 91.4
-- Dynasty AVI (D-AVI, 0-100): 92.2
+- Championship AVI (C-AVI, 0-100): 92.9
+- Dynasty AVI (D-AVI, 0-100): 92.4
 - Projected PPR points: 234.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

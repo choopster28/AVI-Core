@@ -9,7 +9,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 1132141719354535936
 - Division: 3
 - Waiver position: 1
-- Last updated from Sleeper exports: 2027-01-01
+- Last updated from Sleeper exports: 2027-01-02
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
@@ -21,12 +21,12 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 416.0
-- championship_lineup_c_avi_avg: 52.00
-- offensive_roster_c_avi_sum: 489.2
-- offensive_roster_c_avi_avg: 34.94
-- offensive_roster_d_avi_sum: 914.8
-- offensive_roster_d_avi_avg: 65.34
+- championship_lineup_c_avi_sum: 416.1
+- championship_lineup_c_avi_avg: 52.01
+- offensive_roster_c_avi_sum: 486.3
+- offensive_roster_c_avi_avg: 34.74
+- offensive_roster_d_avi_sum: 914.4
+- offensive_roster_d_avi_avg: 65.31
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -37,7 +37,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - WR: Makai Lemon | C-AVI: 27.3 | D-AVI: 76.0
 - TE: Sam LaPorta | C-AVI: 63.9 | D-AVI: 83.8
 - FLEX: Hunter Henry | C-AVI: 47.8 | D-AVI: 67.1
-- FLEX: Cooper Kupp | C-AVI: 20.5 | D-AVI: 39.4
+- FLEX: Cooper Kupp | C-AVI: 20.6 | D-AVI: 39.5
 
 ## Current Roster — All Player Cards
 Every player card repeats owner and roster ID so retrieval can verify ownership independently.
@@ -85,7 +85,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Fantasy positions: ['QB']
 - NFL team: NYG
 - Active: True
-- Status: Active
+- Status: Inactive
 - Age: 23.0
 - Championship AVI (C-AVI, 0-100): 0.0
 - Dynasty AVI (D-AVI, 0-100): 56.6
@@ -189,8 +189,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 33.0
-- Championship AVI (C-AVI, 0-100): 20.5
-- Dynasty AVI (D-AVI, 0-100): 39.4
+- Championship AVI (C-AVI, 0-100): 20.6
+- Dynasty AVI (D-AVI, 0-100): 39.5
 - Projected PPR points: 86.4
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
@@ -206,8 +206,8 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 27.0
-- Championship AVI (C-AVI, 0-100): 19.3
-- Dynasty AVI (D-AVI, 0-100): 50.5
+- Championship AVI (C-AVI, 0-100): 16.3
+- Dynasty AVI (D-AVI, 0-100): 50.0
 - Projected PPR points: 130.6
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON

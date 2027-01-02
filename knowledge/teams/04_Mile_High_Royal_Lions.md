@@ -9,24 +9,24 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - Owner ID: 736992907139158016
 - Division: 4
 - Waiver position: 2
-- Last updated from Sleeper exports: 2027-01-01
+- Last updated from Sleeper exports: 2027-01-02
 - AVI value source: AVI automated model — FantasyPros projections + FantasyPros rankings + Autobots league context
 
 ## Roster Counts
-- total_players: 21
-- offense: 17
+- total_players: 22
+- offense: 18
 - kickers: 1
 - idp: 3
 - other: 0
 - keepers: 0
 
 ## Raw Team Score Inputs, Not Static Rankings
-- championship_lineup_c_avi_sum: 498.8
-- championship_lineup_c_avi_avg: 62.35
-- offensive_roster_c_avi_sum: 692.7
-- offensive_roster_c_avi_avg: 40.75
-- offensive_roster_d_avi_sum: 1196.6
-- offensive_roster_d_avi_avg: 70.39
+- championship_lineup_c_avi_sum: 498.7
+- championship_lineup_c_avi_avg: 62.34
+- offensive_roster_c_avi_sum: 649.7
+- offensive_roster_c_avi_avg: 36.09
+- offensive_roster_d_avi_sum: 1233.6
+- offensive_roster_d_avi_avg: 68.53
 - note: Scores are data supports for live analysis; rankings should still be generated in-chat.
 
 ## Championship Lineup Used For Raw C-AVI Input
@@ -35,7 +35,7 @@ Retrieval purpose: authoritative current roster, player cards, team assets, and 
 - RB: Jonah Coleman | C-AVI: 68.6 | D-AVI: 83.6
 - WR: Drake London | C-AVI: 82.5 | D-AVI: 94.9
 - WR: Garrett Wilson | C-AVI: 75.4 | D-AVI: 89.0
-- TE: Dalton Schultz | C-AVI: 30.8 | D-AVI: 56.7
+- TE: Dalton Schultz | C-AVI: 30.7 | D-AVI: 56.7
 - FLEX: Pat Bryant | C-AVI: 70.2 | D-AVI: 83.3
 - FLEX: Jakobi Meyers | C-AVI: 54.2 | D-AVI: 72.7
 
@@ -56,6 +56,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Championship AVI (C-AVI, 0-100): 21.1
 - Dynasty AVI (D-AVI, 0-100): 59.6
 - Projected PPR points: 280.2
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
+### PLAYER: Jameis Winston
+- Player name: Jameis Winston
+- Player ID: 2306
+- Current owner team: Mile High Royal Lions
+- Current owner roster ID: 4
+- Position: QB
+- Fantasy positions: ['QB']
+- NFL team: NYG
+- Active: True
+- Status: Active
+- Age: 32.0
+- Championship AVI (C-AVI, 0-100): 10.4
+- Dynasty AVI (D-AVI, 0-100): 45.9
+- Projected PPR points: 12.9
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
@@ -212,23 +229,6 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
-### PLAYER: Deebo Samuel Sr.
-- Player name: Deebo Samuel Sr.
-- Player ID: 5872
-- Current owner team: Mile High Royal Lions
-- Current owner roster ID: 4
-- Position: WR
-- Fantasy positions: ['WR']
-- NFL team: SF
-- Active: True
-- Status: Active
-- Age: 30.0
-- Championship AVI (C-AVI, 0-100): 53.3
-- Dynasty AVI (D-AVI, 0-100): 68.7
-- Projected PPR points: 155.7
-- Category: offense
-- Valuation status: ACTIVE_2026_3_IN_SEASON
-
 ### PLAYER: Jaylen Waddle
 - Player name: Jaylen Waddle
 - Player ID: 7526
@@ -314,6 +314,23 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Category: offense
 - Valuation status: ACTIVE_2026_3_IN_SEASON
 
+### PLAYER: Deebo Samuel Sr.
+- Player name: Deebo Samuel Sr.
+- Player ID: 5872
+- Current owner team: Mile High Royal Lions
+- Current owner roster ID: 4
+- Position: WR
+- Fantasy positions: ['WR']
+- NFL team: SF
+- Active: True
+- Status: Active
+- Age: 30.0
+- Championship AVI (C-AVI, 0-100): 0.0
+- Dynasty AVI (D-AVI, 0-100): 59.8
+- Projected PPR points: 155.7
+- Category: offense
+- Valuation status: ACTIVE_2026_3_IN_SEASON
+
 ### PLAYER: Dalton Schultz
 - Player name: Dalton Schultz
 - Player ID: 5001
@@ -325,7 +342,7 @@ Every player card repeats owner and roster ID so retrieval can verify ownership 
 - Active: True
 - Status: Active
 - Age: 30.0
-- Championship AVI (C-AVI, 0-100): 30.8
+- Championship AVI (C-AVI, 0-100): 30.7
 - Dynasty AVI (D-AVI, 0-100): 56.7
 - Projected PPR points: 150.9
 - Category: offense
